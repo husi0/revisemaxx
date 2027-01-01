@@ -1,0 +1,3384 @@
+{
+  "slug": "myp-physical-and-health-education",
+  "name": "MYP Physical and Health Education",
+  "description": "MYP physical and health education from MYP 1 to MYP 5: movement skills, tactics, training and health, built around the key concepts change, communication, development and relationships. It also covers the four assessment criteria and what each achievement band looks like.",
+  "level": "MYP",
+  "officialUrl": "https://www.ibo.org/programmes/middle-years-programme/curriculum/physical-and-health-education/",
+  "topics": [
+    {
+      "name": "MYP 1: Unit overview",
+      "summary": "A typical MYP 1 physical and health education year (age 11 to 12) builds the basic movement skills, simple game play and healthy habits that everything later depends on; schools write their own units, so this is a typical example.",
+      "notes": [
+        "Fundamental movement skills come first: running, jumping, throwing, catching, striking and balancing, practised in small sided games before full sided ones.",
+        "Every lesson follows a routine of pulse raiser, mobility and stretching at the start, then a cool down at the end, and students learn what each part does.",
+        "Invasion games teach passing and moving into space, simple marking, basic rules and fair play, with everyone trying several positions.",
+        "Gymnastics and athletics introduce balances, rolls, short sequences, sprint starts, relay changeovers and a safe long jump takeoff.",
+        "Health topics are practical: hydration, breakfast and energy, sleep, hygiene after exercise, and taking your own resting heart rate at the wrist or neck.",
+        "A typical unit might be 'Who needs space?' using invasion games, with key concept relationships, related concepts space and movement, and global context identities and relationships; the four PHE key concepts are change, communication, development and relationships."
+      ],
+      "definitions": [
+        [
+          "Warm up",
+          "The activity done before exercise to raise heart rate, loosen joints and prepare muscles, which lowers the risk of injury."
+        ],
+        [
+          "Resting heart rate",
+          "The number of heartbeats per minute when you are calm and still, measured in beats per minute (bpm)."
+        ],
+        [
+          "Fundamental movement skill",
+          "A basic movement such as running, jumping, throwing or catching that more advanced sports skills are built from."
+        ]
+      ],
+      "formulas": [
+        "Heart rate = beats counted in 15 s × 4, in beats per minute (bpm)",
+        "Estimated maximum heart rate ≈ 220 − age, in bpm",
+        "Average speed = distance ÷ time, with distance in m and time in s giving m s⁻¹"
+      ],
+      "mcq": [
+        {
+          "q": "Why does a lesson start with a pulse raiser?",
+          "options": [
+            "To stretch the hamstrings as far as possible",
+            "To raise heart rate and warm the muscles before harder work",
+            "To cool the body down after activity",
+            "To measure resting heart rate accurately"
+          ],
+          "answer": 1,
+          "explanation": "A pulse raiser increases heart rate and muscle temperature so the body is ready for effort. Resting heart rate has to be taken before any activity."
+        },
+        {
+          "q": "A student counts 18 beats in 15 seconds. What is the heart rate?",
+          "options": [
+            "36 bpm",
+            "54 bpm",
+            "68 bpm",
+            "72 bpm"
+          ],
+          "answer": 3,
+          "explanation": "18 × 4 = 72 bpm, because there are four 15 second blocks in a minute."
+        },
+        {
+          "q": "In an invasion game, what does moving into space help a team do?",
+          "options": [
+            "Receive a pass more easily because defenders are further away",
+            "Tire out the goalkeeper",
+            "Keep every player in the same area",
+            "Avoid having to pass at all"
+          ],
+          "answer": 0,
+          "explanation": "Space gives the receiver time to control the ball, which is why attackers move away from defenders rather than towards the ball."
+        },
+        {
+          "q": "Which of these best shows fair play?",
+          "options": [
+            "Arguing with the official after a decision",
+            "Passing only to your friends",
+            "Telling the official the ball came off you last",
+            "Slowing the game down when you are losing"
+          ],
+          "answer": 2,
+          "explanation": "Fair play means being honest even when it costs your team, and respecting opponents and officials."
+        }
+      ],
+      "flashcards": [
+        [
+          "What are the four MYP PHE key concepts?",
+          "Change, communication, development and relationships."
+        ],
+        [
+          "Name the three parts of a warm up.",
+          "A pulse raiser, mobility work for the joints, and stretching of the muscles to be used."
+        ],
+        [
+          "Why cool down after exercise?",
+          "It brings heart rate and breathing down gradually and helps clear waste products from the muscles."
+        ],
+        [
+          "How do you estimate maximum heart rate?",
+          "About 220 minus your age in years, so a 12 year old is roughly 208 bpm."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe the three parts of a warm up and state why warming up before a game matters.",
+          "marks": 4,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Describes a pulse raiser such as jogging or a tag game",
+              "keywords": [
+                "pulse raiser",
+                "jog",
+                "run",
+                "heart rate"
+              ]
+            },
+            {
+              "point": "Describes mobility work for the joints",
+              "keywords": [
+                "mobil",
+                "joint",
+                "arm circle",
+                "rotat"
+              ]
+            },
+            {
+              "point": "Describes stretching of the muscles that will be used",
+              "keywords": [
+                "stretch",
+                "muscle"
+              ]
+            },
+            {
+              "point": "States that warming up reduces injury risk or prepares the body to perform",
+              "keywords": [
+                "injur",
+                "prepar",
+                "ready",
+                "perform"
+              ]
+            }
+          ],
+          "modelAnswer": "A warm up starts with a pulse raiser such as jogging or a tag game, which lifts heart rate and breathing. Next comes mobility work, moving the joints you will use through their full range, for example arm circles and leg swings. Then the muscles that will work hardest are stretched, usually with movement rather than holding still. Warming up matters because warm muscles and loose joints are less likely to be strained, and the body starts the game already delivering oxygen quickly instead of catching up in the first few minutes."
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: Movement skills and invasion games",
+      "summary": "Running, throwing, catching and using space to attack and defend.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Basic movement skills include running, jumping, throwing, catching, kicking and balancing.",
+        "In invasion games, such as football, basketball and handball, teams enter the other team's area to score.",
+        "When you attack, spread out, move into space and pass quickly. When you defend, stay between your opponent and the goal.",
+        "For a catch, watch the ball, reach out with soft hands and bring it in to your body.",
+        "Fair play means respecting rules, opponents and officials."
+      ],
+      "definitions": [
+        [
+          "Invasion game",
+          "A game in which teams enter the opponent's area to score."
+        ],
+        [
+          "Agility",
+          "The ability to change direction quickly and with control."
+        ],
+        [
+          "Marking",
+          "Staying close to an opponent to stop them from receiving the ball."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which of these is an invasion game?",
+          "options": [
+            "basketball",
+            "tennis",
+            "golf",
+            "cricket"
+          ],
+          "answer": 0,
+          "explanation": "Teams move into each other's half to score."
+        },
+        {
+          "q": "Your team has the ball. What is usually the best way to help a teammate?",
+          "options": [
+            "Move into an open space",
+            "Stand next to them",
+            "Stand still behind a defender",
+            "Shout at the referee"
+          ],
+          "answer": 0,
+          "explanation": "It gives them a safe pass."
+        },
+        {
+          "q": "Where should a defender usually stand?",
+          "options": [
+            "Behind the goal",
+            "Between the attacker and the goal",
+            "Far from the attacker",
+            "Next to their own coach"
+          ],
+          "answer": 1,
+          "explanation": "This blocks the shortest way to score."
+        },
+        {
+          "q": "What does 'soft hands' mean in catching?",
+          "options": [
+            "Wearing gloves",
+            "Keeping your arms stiff",
+            "Letting your hands give as the ball arrives",
+            "Closing your eyes"
+          ],
+          "answer": 2,
+          "explanation": "It absorbs the force so that the ball does not bounce out."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is a chest pass used for?",
+          "A quick, direct pass over a short distance."
+        ],
+        [
+          "What is dribbling?",
+          "Moving with the ball under control."
+        ],
+        [
+          "What is fair play?",
+          "Respecting rules, opponents and officials."
+        ],
+        [
+          "Name three basic movement skills.",
+          "Run, jump, throw"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain two ways in which an attacking team can create space in an invasion game.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Spread out",
+              "keywords": [
+                "spread",
+                "wide"
+              ]
+            },
+            {
+              "point": "Movement off the ball",
+              "keywords": [
+                "run",
+                "move"
+              ]
+            },
+            {
+              "point": "Effect on defenders",
+              "keywords": [
+                "defender"
+              ]
+            }
+          ],
+          "modelAnswer": "Players can spread out wide, so that defenders have to cover more of the pitch. A player without the ball can also run away from the goal and pull a defender with them. This leaves a gap for a teammate to use."
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: Warm-up and cool-down",
+      "summary": "Preparing the body for activity and helping it to recover.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A warm-up raises the heart rate slowly, sends more blood to the muscles and helps to lower the risk of injury.",
+        "A good order is: easy movement such as jogging, then dynamic stretches such as leg swings, then drills from the sport.",
+        "Dynamic stretches involve movement. Static stretches are held still and suit the cool-down.",
+        "A cool-down brings the heart rate and breathing back to normal slowly.",
+        "Drink water, wear suitable shoes, and tell a teacher if something hurts. Sharp pain means stop."
+      ],
+      "definitions": [
+        [
+          "Warm-up",
+          "Light activity that prepares the body for exercise."
+        ],
+        [
+          "Dynamic stretch",
+          "A stretch made with controlled movement."
+        ],
+        [
+          "Cool-down",
+          "Easy activity after exercise that helps the body return to rest."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which activity should come first in a warm-up?",
+          "options": [
+            "Light jogging",
+            "A maximum sprint",
+            "A long static stretch",
+            "A full match"
+          ],
+          "answer": 0,
+          "explanation": "Raise the heart rate slowly first."
+        },
+        {
+          "q": "Which is a dynamic stretch?",
+          "options": [
+            "Holding a toe touch for 30 seconds",
+            "Sitting still",
+            "Lying down",
+            "Walking lunges"
+          ],
+          "answer": 3,
+          "explanation": "The body moves through the stretch."
+        },
+        {
+          "q": "What does a warm-up do to blood flow to the muscles?",
+          "options": [
+            "Stops it",
+            "Decreases it",
+            "Increases it",
+            "Does not change it"
+          ],
+          "answer": 2,
+          "explanation": "Muscles need more oxygen for exercise."
+        },
+        {
+          "q": "You feel a sharp pain in your knee. What should you do?",
+          "options": [
+            "Run faster",
+            "Stop and tell an adult",
+            "Hide it",
+            "Stretch as hard as you can"
+          ],
+          "answer": 1,
+          "explanation": "Sharp pain may be a sign of injury."
+        }
+      ],
+      "flashcards": [
+        [
+          "What are the three parts of a warm-up?",
+          "Easy movement, dynamic stretches, sport drills"
+        ],
+        [
+          "When are static stretches most useful?",
+          "In the cool-down."
+        ],
+        [
+          "Why drink water during exercise?",
+          "To replace what you lose in sweat."
+        ],
+        [
+          "Name a dynamic stretch.",
+          "Leg swings or arm circles"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Design a five-minute warm-up for football and explain each part.",
+          "marks": 4,
+          "commandTerm": "Design",
+          "markScheme": [
+            {
+              "point": "Pulse raiser",
+              "keywords": [
+                "jog"
+              ]
+            },
+            {
+              "point": "Dynamic stretch",
+              "keywords": [
+                "leg swings",
+                "lunges"
+              ]
+            },
+            {
+              "point": "Sport skill",
+              "keywords": [
+                "pass",
+                "dribbl"
+              ]
+            },
+            {
+              "point": "Reason",
+              "keywords": [
+                "heart rate",
+                "muscles"
+              ]
+            }
+          ],
+          "modelAnswer": "Two minutes of easy jogging would raise the heart rate. Then one minute of leg swings and lunges would move the hip and leg muscles through a wide range. The last two minutes would be passing in pairs while moving, to practise the skill before the game."
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: Healthy habits",
+      "summary": "Sleep, activity, hygiene, water and feelings.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "The World Health Organization recommends that children and teenagers aged 5 to 17 do an average of at least 60 minutes of moderate to vigorous activity a day.",
+        "Teenagers usually need 8 to 10 hours of sleep. Children aged 6 to 12 need 9 to 12.",
+        "Wash your hands, shower after sport and brush your teeth twice a day.",
+        "Health has several sides: physical, mental and social.",
+        "Small habits last better than big changes. Link a new habit to one you already have.",
+        "If you feel worried or sad for a long time, talk to an adult you trust."
+      ],
+      "definitions": [
+        [
+          "Hygiene",
+          "Keeping yourself and your surroundings clean to stay healthy."
+        ],
+        [
+          "Wellbeing",
+          "Feeling well in your body, mind and relationships."
+        ],
+        [
+          "Moderate activity",
+          "Exercise that makes you breathe faster but still able to talk."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "How much activity does the WHO recommend for people aged 5 to 17?",
+          "options": [
+            "10 minutes a day",
+            "60 minutes a week",
+            "An average of 60 minutes a day",
+            "5 hours a day"
+          ],
+          "answer": 2,
+          "explanation": "It should be moderate to vigorous."
+        },
+        {
+          "q": "About how much sleep does a 14-year-old need?",
+          "options": [
+            "4 to 5 hours",
+            "8 to 10 hours",
+            "6 hours",
+            "14 hours"
+          ],
+          "answer": 1,
+          "explanation": "Sleep helps growth, memory and mood."
+        },
+        {
+          "q": "Which is a sign of moderate activity?",
+          "options": [
+            "You breathe faster but can still talk",
+            "You cannot speak at all",
+            "Your breathing does not change",
+            "You are asleep"
+          ],
+          "answer": 0,
+          "explanation": "This is called the talk test."
+        },
+        {
+          "q": "Which plan is most likely to become a habit?",
+          "options": [
+            "Change everything on Monday",
+            "Exercise when I feel like it",
+            "Do ten squats each time I brush my teeth",
+            "Run 20 km tomorrow"
+          ],
+          "answer": 2,
+          "explanation": "It is small and linked to something you already do."
+        }
+      ],
+      "flashcards": [
+        [
+          "What are the three sides of health?",
+          "Physical, mental and social"
+        ],
+        [
+          "How often should you brush your teeth?",
+          "Twice a day"
+        ],
+        [
+          "What can help you to fall asleep?",
+          "A regular bedtime and no screens just before it."
+        ],
+        [
+          "What should you do if a worry does not go away?",
+          "Talk to an adult you trust."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Choose one habit to improve. Write a plan with an action, a time and a way to check progress.",
+          "marks": 3,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Action",
+              "keywords": [
+                "will"
+              ]
+            },
+            {
+              "point": "Time",
+              "keywords": [
+                "after",
+                "before",
+                "at"
+              ]
+            },
+            {
+              "point": "Check",
+              "keywords": [
+                "tick",
+                "record",
+                "chart"
+              ]
+            }
+          ],
+          "modelAnswer": "I will walk for 20 minutes after school every weekday. I will ask my brother to come with me, so that it is harder to skip. I will tick a chart on the fridge each day and look at it on Sunday to see how I did."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Unit overview",
+      "summary": "A typical MYP 2 physical and health education year (age 12 to 13) widens the range of activities, names the components of fitness and starts using heart rate data as evidence; schools write their own units, so this is a typical example.",
+      "notes": [
+        "Activities widen to net and wall games such as badminton and volleyball and to striking and fielding games such as rounders, with each technique broken into preparation, action and follow through.",
+        "The components of fitness are named and tested: cardiovascular endurance, muscular strength, muscular endurance, flexibility, speed, agility, coordination and balance.",
+        "Heart rate becomes evidence rather than a curiosity, with resting, working and recovery rates recorded and compared across the unit.",
+        "Simple tactics appear: hitting into the gap, serving to the weaker side, backing up in the field, and rotating to cover a teammate.",
+        "Health work covers energy balance between food eaten and activity done, the main food groups, and matching the warm up to the activity.",
+        "A typical unit might be 'Where is the gap?' using net and wall games, with key concept communication, related concepts space and function, and global context identities and relationships."
+      ],
+      "definitions": [
+        [
+          "Component of fitness",
+          "One measurable part of overall fitness, such as cardiovascular endurance, flexibility or speed."
+        ],
+        [
+          "Recovery rate",
+          "How quickly heart rate falls back towards resting after exercise, used as a sign of cardiovascular fitness."
+        ],
+        [
+          "Tactic",
+          "A decision made during play to gain an advantage, such as serving to an opponent's weaker side."
+        ]
+      ],
+      "formulas": [
+        "Recovery rate = heart rate just after exercise − heart rate one minute later, in bpm",
+        "BMI = mass (kg) ÷ height² (m²)",
+        "Work rate in a shuttle test = number of shuttles ÷ time taken, in shuttles per minute"
+      ],
+      "mcq": [
+        {
+          "q": "Which component of fitness does a multi stage shuttle run test mainly measure?",
+          "options": [
+            "Flexibility",
+            "Muscular strength",
+            "Cardiovascular endurance",
+            "Coordination"
+          ],
+          "answer": 2,
+          "explanation": "The test keeps the heart and lungs working for several minutes at rising intensity, which is cardiovascular endurance."
+        },
+        {
+          "q": "Two students do the same exercise. One returns to near resting heart rate much faster. What does that suggest?",
+          "options": [
+            "Better cardiovascular fitness",
+            "Lower flexibility",
+            "Greater body mass",
+            "Weaker technique"
+          ],
+          "answer": 0,
+          "explanation": "A faster recovery rate is one of the clearest signs of better cardiovascular fitness."
+        },
+        {
+          "q": "A player has a mass of 60 kg and a height of 1.60 m. What is their BMI, to one decimal place?",
+          "options": [
+            "18.8",
+            "21.0",
+            "25.6",
+            "23.4"
+          ],
+          "answer": 3,
+          "explanation": "1.60² = 2.56, and 60 ÷ 2.56 = 23.4."
+        },
+        {
+          "q": "In badminton, deliberately serving to an opponent's backhand is an example of what?",
+          "options": [
+            "A rule of the game",
+            "A tactic",
+            "A component of fitness",
+            "A cool down"
+          ],
+          "answer": 1,
+          "explanation": "It is a decision made to gain an advantage in play, which is a tactic rather than a skill or a rule."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name four components of fitness.",
+          "Cardiovascular endurance, muscular strength, flexibility and speed; agility, balance, coordination and muscular endurance are also components."
+        ],
+        [
+          "What three heart rates are worth recording in a unit?",
+          "Resting heart rate, working heart rate during activity, and recovery heart rate one minute after stopping."
+        ],
+        [
+          "What is the difference between a skill and a tactic?",
+          "A skill is how you execute a movement; a tactic is the decision about where, when or why to use it."
+        ],
+        [
+          "What is energy balance?",
+          "The match between the energy taken in from food and the energy used by the body, including activity."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how a student could use heart rate data to show that their fitness improved over a six week unit.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States that resting heart rate may fall over the unit",
+              "keywords": [
+                "resting",
+                "lower",
+                "fall",
+                "decrease"
+              ]
+            },
+            {
+              "point": "States that the same work can be done at a lower working heart rate",
+              "keywords": [
+                "working",
+                "same work",
+                "same intensity",
+                "lower heart rate"
+              ]
+            },
+            {
+              "point": "States that recovery rate becomes faster, with readings compared from the start and end",
+              "keywords": [
+                "recover",
+                "faster",
+                "one minute",
+                "compare"
+              ]
+            }
+          ],
+          "modelAnswer": "The student should record the same three measurements in week one and week six. Resting heart rate often falls as the heart becomes stronger and pumps more blood per beat. Working heart rate during the same drill at the same intensity should also be lower, which shows the body is coping better with that workload. Finally, the student can compare recovery rate by taking the pulse immediately after the drill and again one minute later: a bigger drop at the end of the unit than at the start is evidence that cardiovascular fitness improved."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Components of fitness",
+      "summary": "What fitness is made of, and which parts each sport needs.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Health-related components: cardiovascular endurance, muscular strength, muscular endurance, flexibility and body composition.",
+        "Skill-related components: agility, balance, coordination, power, reaction time and speed.",
+        "Power is strength multiplied by speed.",
+        "Each sport needs a different mix. A gymnast needs flexibility and balance. A sprinter needs power and reaction time.",
+        "Tests include the multi-stage fitness test for endurance, sit and reach for flexibility and the Illinois run for agility.",
+        "Use a test to see your own progress and not to judge other people."
+      ],
+      "definitions": [
+        [
+          "Cardiovascular endurance",
+          "The ability of the heart and lungs to supply oxygen during long activity."
+        ],
+        [
+          "Power",
+          "The ability to use strength quickly."
+        ],
+        [
+          "Flexibility",
+          "The range of movement at a joint."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which component does a sit and reach test measure?",
+          "options": [
+            "Flexibility",
+            "Speed",
+            "Power",
+            "Reaction time"
+          ],
+          "answer": 0,
+          "explanation": "It measures how far you can bend forwards."
+        },
+        {
+          "q": "Which component is the most important for a marathon?",
+          "options": [
+            "Reaction time",
+            "Power",
+            "Agility",
+            "Cardiovascular endurance"
+          ],
+          "answer": 3,
+          "explanation": "The heart and lungs must supply oxygen for hours."
+        },
+        {
+          "q": "What is power?",
+          "options": [
+            "Lifting slowly",
+            "Running for a long time",
+            "Strength used at speed",
+            "Standing on one leg"
+          ],
+          "answer": 2,
+          "explanation": "A jump is a good example."
+        },
+        {
+          "q": "Which is a skill-related component?",
+          "options": [
+            "Flexibility",
+            "Coordination",
+            "Muscular endurance",
+            "Body composition"
+          ],
+          "answer": 1,
+          "explanation": "It is about using body parts together."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name the five health-related components.",
+          "Cardiovascular endurance, muscular strength, muscular endurance, flexibility, body composition"
+        ],
+        [
+          "What does the Illinois test measure?",
+          "Agility"
+        ],
+        [
+          "What is muscular endurance?",
+          "Using a muscle many times without tiring."
+        ],
+        [
+          "Which component helps a sprinter to leave the blocks?",
+          "Reaction time"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Choose a sport and explain which two components of fitness matter most in it.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "First component",
+              "keywords": [
+                "agility",
+                "endurance",
+                "power",
+                "balance"
+              ]
+            },
+            {
+              "point": "Example from the sport",
+              "keywords": [
+                "when"
+              ]
+            },
+            {
+              "point": "Second component",
+              "keywords": [
+                "reaction",
+                "speed",
+                "strength",
+                "flexibility"
+              ]
+            }
+          ],
+          "modelAnswer": "In badminton, agility matters because players must change direction when the shuttle drops near the net. Reaction time matters too, because a smash gives the player less than a second to respond."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Net and wall games, and striking games",
+      "summary": "Tactics for badminton, volleyball, cricket, rounders and similar games.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "In net and wall games, such as tennis and volleyball, you try to land the ball where your opponent cannot return it.",
+        "Move your opponent about: play long and then short, or left and then right. After each shot, go back to a good base position.",
+        "In volleyball a team has up to three touches: often dig, set and spike.",
+        "In striking and fielding games, such as cricket, baseball and rounders, batters look for gaps and fielders try to stop runs.",
+        "Fielders should move as the ball is hit, back each other up and throw to the right place.",
+        "Choose a tactic that uses your strengths and your opponent's weak points."
+      ],
+      "definitions": [
+        [
+          "Base position",
+          "The place a player returns to between shots."
+        ],
+        [
+          "Tactic",
+          "A planned action used to gain an advantage in a game."
+        ],
+        [
+          "Rally",
+          "A series of shots between players before a point is won."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Your opponent is standing at the back of the court. Which shot is often best?",
+          "options": [
+            "A long shot to the back",
+            "A short shot just over the net",
+            "A shot straight at them",
+            "A shot into your own net"
+          ],
+          "answer": 1,
+          "explanation": "They have a long way to run."
+        },
+        {
+          "q": "Why return to your base position?",
+          "options": [
+            "To cover as much of the court as possible",
+            "To rest",
+            "To see the umpire",
+            "To change your racket"
+          ],
+          "answer": 0,
+          "explanation": "You are ready for the next shot wherever it goes."
+        },
+        {
+          "q": "What is the usual order of touches in a volleyball attack?",
+          "options": [
+            "Spike, dig, set",
+            "Set, spike, dig",
+            "Serve, dig, serve",
+            "Dig, set, spike"
+          ],
+          "answer": 3,
+          "explanation": "The set puts the ball in place for the spike."
+        },
+        {
+          "q": "Which of these is a striking and fielding game?",
+          "options": [
+            "badminton",
+            "handball",
+            "rounders",
+            "squash"
+          ],
+          "answer": 2,
+          "explanation": "One team bats and the other fields."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name two net games.",
+          "Tennis and volleyball"
+        ],
+        [
+          "What should a batter look for?",
+          "Gaps between fielders."
+        ],
+        [
+          "What is a drop shot?",
+          "A soft shot that falls just over the net."
+        ],
+        [
+          "What does 'backing up' mean in fielding?",
+          "Standing behind a teammate in case they miss the ball."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain a tactic you could use in badminton against a player who is strong but slow.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Move the opponent",
+              "keywords": [
+                "corner",
+                "front",
+                "back"
+              ]
+            },
+            {
+              "point": "Reason",
+              "keywords": [
+                "slow"
+              ]
+            },
+            {
+              "point": "Outcome",
+              "keywords": [
+                "space",
+                "tired"
+              ]
+            }
+          ],
+          "modelAnswer": "I would play the shuttle to the back corner and then drop it short at the front of the court. Because the opponent is slow, they would arrive late and play a weak return. This leaves space for me to attack, and they would also become tired."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Food, energy and nutrition",
+      "summary": "What nutrients do, and how to fuel activity in a balanced way.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Carbohydrates are the body's main fuel. Protein builds and repairs tissue. Fat stores energy, protects organs and helps the body to take in some vitamins.",
+        "Vitamins and minerals keep the body working. Calcium helps bones and iron helps blood to carry oxygen. Fibre helps digestion.",
+        "Water controls temperature and carries substances round the body.",
+        "Bodies need different amounts of energy, depending on age, size, growth and activity. Growing teenagers need plenty.",
+        "No single food is 'good' or 'bad'. What matters is variety and balance over time.",
+        "Before sport, eat something with carbohydrates and leave time to digest it. Afterwards, have some carbohydrate and protein."
+      ],
+      "definitions": [
+        [
+          "Nutrient",
+          "A substance in food that the body needs to live and grow."
+        ],
+        [
+          "Carbohydrate",
+          "A nutrient that is the body's main source of energy, found in foods such as rice and bread."
+        ],
+        [
+          "Balanced diet",
+          "Eating a variety of foods in the amounts that the body needs."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which nutrient mainly repairs muscle?",
+          "options": [
+            "fibre",
+            "fat",
+            "protein",
+            "vitamin C"
+          ],
+          "answer": 2,
+          "explanation": "It is found in foods such as eggs, beans and fish."
+        },
+        {
+          "q": "Which mineral helps blood to carry oxygen?",
+          "options": [
+            "calcium",
+            "sodium",
+            "iron",
+            "fluoride"
+          ],
+          "answer": 2,
+          "explanation": "It is part of haemoglobin."
+        },
+        {
+          "q": "What is a sensible snack an hour before training?",
+          "options": [
+            "A banana",
+            "A large fried meal",
+            "Nothing all day",
+            "Only coffee"
+          ],
+          "answer": 0,
+          "explanation": "It gives carbohydrate and is easy to digest."
+        },
+        {
+          "q": "Which statement is the most accurate?",
+          "options": [
+            "All fat is harmful",
+            "Everybody needs the same amount of food",
+            "You should never eat bread",
+            "A healthy diet has variety and balance"
+          ],
+          "answer": 3,
+          "explanation": "Bodies and needs are different."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name the main nutrient groups.",
+          "Carbohydrates, protein, fats, vitamins, minerals, plus fibre and water"
+        ],
+        [
+          "What does calcium do?",
+          "Helps to build strong bones and teeth."
+        ],
+        [
+          "What does fibre do?",
+          "Helps food to move through the digestive system."
+        ],
+        [
+          "Why do active teenagers need more energy?",
+          "They are growing and they use energy when they move."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Plan a lunch for a student who has a match in the afternoon, and explain three of your choices.",
+          "marks": 3,
+          "commandTerm": "Plan",
+          "markScheme": [
+            {
+              "point": "Carbohydrate",
+              "keywords": [
+                "carbohydrate"
+              ]
+            },
+            {
+              "point": "Protein",
+              "keywords": [
+                "protein"
+              ]
+            },
+            {
+              "point": "Water, fruit or vegetables",
+              "keywords": [
+                "water",
+                "vitamin"
+              ]
+            }
+          ],
+          "modelAnswer": "I would choose a wrap with chicken or beans, salad and yoghurt, with a glass of water. The wrap gives carbohydrate for energy. The chicken or beans give protein to repair muscle. The salad adds vitamins, and the water helps to control temperature. I would eat it two or three hours before the match."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Unit overview",
+      "summary": "A typical MYP 3 physical and health education year (age 13 to 14) applies training principles, calculates heart rate zones and asks students to plan and follow a short personal programme; schools write their own units, so this is a typical example.",
+      "notes": [
+        "Training principles are applied rather than named: specificity, progressive overload, reversibility and rest, used with FITT to build sessions that actually suit a goal.",
+        "Target training zones are calculated from estimated maximum heart rate, with roughly 60% to 80% used for aerobic work, and checked during activity.",
+        "Body systems are linked to performance: how the heart, lungs and muscles respond during exercise, and how they adapt over several weeks of training.",
+        "Composition work in gymnastics, dance or aerobics is judged on skill, use of space, timing and the transitions between movements, not just the hardest element.",
+        "Students write a short personal plan with SMART goals, record data from each session, and say at the end whether the goal was met.",
+        "A typical unit might be 'Can I change my fitness?', with key concept change, related concepts adaptation and energy, and global context scientific and technical innovation when fitness trackers or apps are used."
+      ],
+      "definitions": [
+        [
+          "Progressive overload",
+          "Gradually increasing how often, how hard or how long you train so the body keeps adapting."
+        ],
+        [
+          "FITT",
+          "Frequency, intensity, time and type: the four things you set when planning training sessions."
+        ],
+        [
+          "SMART goal",
+          "A goal that is specific, measurable, achievable, relevant and time bound, such as running 5 km in under 30 minutes within eight weeks."
+        ]
+      ],
+      "formulas": [
+        "Estimated maximum heart rate ≈ 220 − age, in bpm",
+        "Lower edge of the aerobic zone = 0.6 × estimated maximum heart rate, in bpm",
+        "Percentage improvement = ((new score − old score) ÷ old score) × 100"
+      ],
+      "mcq": [
+        {
+          "q": "A 14 year old wants to train at about 70% of estimated maximum heart rate. Which figure is closest?",
+          "options": [
+            "120 bpm",
+            "130 bpm",
+            "206 bpm",
+            "144 bpm"
+          ],
+          "answer": 3,
+          "explanation": "220 − 14 = 206 bpm, and 0.70 × 206 is about 144 bpm."
+        },
+        {
+          "q": "What does the principle of specificity mean?",
+          "options": [
+            "Training must get harder every week",
+            "Training should match the demands of the activity or goal",
+            "Fitness is lost when training stops",
+            "Rest days must be built into a programme"
+          ],
+          "answer": 1,
+          "explanation": "Specificity is about matching the training to the goal. Getting harder is overload, losing fitness is reversibility."
+        },
+        {
+          "q": "Which of these is written as a SMART goal?",
+          "options": [
+            "Run 5 km in under 30 minutes within eight weeks",
+            "Get fitter this term",
+            "Be better at football",
+            "Train as hard as I can"
+          ],
+          "answer": 0,
+          "explanation": "Only the first is specific, measurable and time bound, so progress towards it can be checked."
+        },
+        {
+          "q": "A student's sit up score rises from 20 to 25 in one minute. What is the percentage improvement?",
+          "options": [
+            "5%",
+            "20%",
+            "25%",
+            "50%"
+          ],
+          "answer": 2,
+          "explanation": "The increase is 5, and 5 ÷ 20 = 0.25, so the improvement is 25%."
+        }
+      ],
+      "flashcards": [
+        [
+          "What do the letters FITT stand for?",
+          "Frequency, intensity, time and type."
+        ],
+        [
+          "Name four principles of training.",
+          "Specificity, progressive overload, reversibility and rest or recovery."
+        ],
+        [
+          "How do you work out a 60% to 80% aerobic zone?",
+          "Estimate maximum heart rate as 220 minus age, then take 60% and 80% of it."
+        ],
+        [
+          "What happens if a programme has no overload?",
+          "The body has nothing new to adapt to, so fitness stays where it is."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe how a student could use FITT to plan training that improves cardiovascular endurance.",
+          "marks": 4,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Sets a frequency, for example three sessions a week",
+              "keywords": [
+                "frequen",
+                "three times",
+                "per week",
+                "sessions a week"
+              ]
+            },
+            {
+              "point": "Sets an intensity, ideally as a heart rate zone or percentage of maximum",
+              "keywords": [
+                "intensit",
+                "heart rate",
+                "%",
+                "zone"
+              ]
+            },
+            {
+              "point": "Sets a time or duration for each session",
+              "keywords": [
+                "time",
+                "duration",
+                "minutes",
+                "how long"
+              ]
+            },
+            {
+              "point": "Chooses a type of activity that is aerobic and so specific to the goal",
+              "keywords": [
+                "type",
+                "aerobic",
+                "running",
+                "swimming",
+                "cycling"
+              ]
+            }
+          ],
+          "modelAnswer": "The student could train three times a week with a rest day between sessions, which is the frequency. Intensity would be set as a heart rate zone, around 60% to 80% of estimated maximum heart rate, checked with a monitor or by counting the pulse. Each session would last about 25 to 30 minutes of continuous work, which is the time, building up over the weeks as an overload. The type would be continuous aerobic activity such as running, cycling or swimming, because the training has to be specific to cardiovascular endurance rather than to strength."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Principles of training and FITT",
+      "summary": "How to plan training that works and is safe.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "The main principles are specificity, progressive overload, reversibility, variety and rest.",
+        "Progressive overload means slowly asking the body to do more than it is used to.",
+        "Reversibility means that fitness is lost when training stops.",
+        "FITT stands for frequency, intensity, time and type. Change one of them at a time.",
+        "Training methods include continuous, interval, fartlek, circuit, resistance and flexibility training.",
+        "Rest is part of training, because the body adapts during recovery. Too much training with too little rest causes injury and tiredness."
+      ],
+      "definitions": [
+        [
+          "Progressive overload",
+          "Gradually increasing the demands of training so that the body adapts."
+        ],
+        [
+          "Specificity",
+          "Training in a way that matches the sport or goal."
+        ],
+        [
+          "Interval training",
+          "Periods of hard work with periods of rest or easy work between them."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A runner goes from 20 minutes to 22 minutes a session. Which principle is this?",
+          "options": [
+            "Reversibility",
+            "Progressive overload",
+            "Variety",
+            "Rest"
+          ],
+          "answer": 1,
+          "explanation": "The load goes up a little at a time."
+        },
+        {
+          "q": "What does the I in FITT stand for?",
+          "options": [
+            "Interval",
+            "Interest",
+            "Improvement",
+            "Intensity"
+          ],
+          "answer": 3,
+          "explanation": "It means how hard you work."
+        },
+        {
+          "q": "After a month of injury a player is less fit. What is this called?",
+          "options": [
+            "Specificity",
+            "Overload",
+            "Reversibility",
+            "Fartlek"
+          ],
+          "answer": 2,
+          "explanation": "Gains are lost when training stops."
+        },
+        {
+          "q": "Which training is the most specific for a swimmer?",
+          "options": [
+            "Long bike rides",
+            "Swimming intervals in a pool",
+            "Bowling",
+            "Table tennis"
+          ],
+          "answer": 1,
+          "explanation": "It uses the same movements and muscles."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does FITT stand for?",
+          "Frequency, intensity, time, type"
+        ],
+        [
+          "What is fartlek training?",
+          "Continuous running with changes of speed and ground."
+        ],
+        [
+          "When does the body adapt to training?",
+          "During rest and recovery."
+        ],
+        [
+          "What is circuit training?",
+          "A set of exercise stations done one after another."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Use FITT to improve this plan for a beginner who wants to run 5 km: 'I will run as fast as I can every day.'",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Frequency with rest",
+              "keywords": [
+                "three",
+                "rest"
+              ]
+            },
+            {
+              "point": "Intensity lower",
+              "keywords": [
+                "talk",
+                "easy"
+              ]
+            },
+            {
+              "point": "Time increases gradually",
+              "keywords": [
+                "minutes"
+              ]
+            },
+            {
+              "point": "Type",
+              "keywords": [
+                "interval",
+                "walk"
+              ]
+            }
+          ],
+          "modelAnswer": "The runner should run three times a week with rest days between, because the body adapts during rest. The intensity should be easy enough to talk. They can begin with 20 minutes and add about two minutes a week. The type could be a mixture of running and walking at first, and one interval session later."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Heart rate and training zones",
+      "summary": "Measuring your pulse and working at the right intensity.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Heart rate is measured in beats per minute (bpm). Count the pulse at the wrist or neck for 15 seconds and multiply by 4.",
+        "A typical resting heart rate for teenagers and adults is between 60 and 100 bpm. It is often lower in people who train.",
+        "A common estimate of maximum heart rate is 220 minus age. Real values can differ by 10 bpm or more.",
+        "Moderate exercise is at about 50 to 70% of maximum, and vigorous exercise is at about 70 to 85%.",
+        "Recovery rate is how fast your pulse falls after exercise. A quicker fall usually shows better fitness.",
+        "You can also use the talk test or a scale of effort from 1 to 10."
+      ],
+      "definitions": [
+        [
+          "Resting heart rate",
+          "The number of heart beats per minute when the body is at rest."
+        ],
+        [
+          "Maximum heart rate",
+          "The highest number of times the heart can beat in a minute, often estimated as 220 minus age."
+        ],
+        [
+          "Recovery rate",
+          "How quickly the heart rate returns to normal after exercise."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "You count 32 beats in 15 seconds. What is your heart rate?",
+          "options": [
+            "96 bpm",
+            "64 bpm",
+            "128 bpm",
+            "160 bpm"
+          ],
+          "answer": 2,
+          "explanation": "32 × 4 = 128."
+        },
+        {
+          "q": "What is the estimated maximum heart rate of a 15-year-old?",
+          "options": [
+            "220 bpm",
+            "205 bpm",
+            "190 bpm",
+            "235 bpm"
+          ],
+          "answer": 1,
+          "explanation": "220 − 15 = 205."
+        },
+        {
+          "q": "Which result usually shows better fitness?",
+          "options": [
+            "The pulse returns to normal quickly",
+            "The pulse stays high for an hour",
+            "The resting pulse rises each month",
+            "The pulse does not change in a sprint"
+          ],
+          "answer": 0,
+          "explanation": "A fit heart recovers faster."
+        },
+        {
+          "q": "Why should you treat '220 minus age' with care?",
+          "options": [
+            "It is an average and people differ",
+            "It works only for athletes",
+            "It measures sleep",
+            "It is always exactly right"
+          ],
+          "answer": 0,
+          "explanation": "It is an estimate and not a personal measurement."
+        }
+      ],
+      "flashcards": [
+        [
+          "Where can you feel your pulse?",
+          "At the wrist or the side of the neck."
+        ],
+        [
+          "What does bpm mean?",
+          "Beats per minute"
+        ],
+        [
+          "What percentage of maximum is vigorous exercise?",
+          "About 70 to 85%"
+        ],
+        [
+          "What happens to resting heart rate with endurance training?",
+          "It usually falls."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Calculate the moderate training zone (50 to 70% of maximum) for a 14-year-old.",
+          "marks": 3,
+          "commandTerm": "Calculate",
+          "markScheme": [
+            {
+              "point": "Maximum 206",
+              "keywords": [
+                "206"
+              ]
+            },
+            {
+              "point": "Lower limit 103",
+              "keywords": [
+                "103"
+              ]
+            },
+            {
+              "point": "Upper limit about 144",
+              "keywords": [
+                "144"
+              ]
+            }
+          ],
+          "modelAnswer": "The estimated maximum is 220 − 14 = 206 bpm. 50% of 206 is 103 bpm, and 70% of 206 is 144.2, or about 144 bpm. The zone is about 103 to 144 bpm."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: How the body responds to exercise",
+      "summary": "The heart, lungs and muscles during a session and after months of training.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "During exercise the heart rate, breathing rate and depth of breathing increase, so that muscles get more oxygen.",
+        "Blood is sent towards working muscles and the skin. Sweat cools the body as it evaporates.",
+        "Cardiac output = stroke volume × heart rate. It is the volume of blood pumped each minute.",
+        "Over weeks and months of endurance training, the heart becomes stronger and pumps more blood with each beat. Resting heart rate falls.",
+        "Resistance training makes muscles stronger and can make them larger. Bones and tendons get stronger too.",
+        "Muscle soreness a day or two after new exercise is common and usually passes."
+      ],
+      "definitions": [
+        [
+          "Stroke volume",
+          "The amount of blood pumped by one side of the heart in one beat."
+        ],
+        [
+          "Cardiac output",
+          "The amount of blood pumped by one side of the heart in one minute."
+        ],
+        [
+          "Adaptation",
+          "A lasting change in the body caused by training."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is a long-term effect of endurance training?",
+          "options": [
+            "Sweating",
+            "A red face",
+            "A lower resting heart rate",
+            "Faster breathing"
+          ],
+          "answer": 2,
+          "explanation": "The others happen during one session."
+        },
+        {
+          "q": "Stroke volume is 70 ml and heart rate is 100 bpm. What is the cardiac output?",
+          "options": [
+            "7 litres per minute",
+            "0.7 litres per minute",
+            "170 ml per minute",
+            "70 litres per minute"
+          ],
+          "answer": 0,
+          "explanation": "70 × 100 = 7000 ml."
+        },
+        {
+          "q": "Why do we breathe faster during exercise?",
+          "options": [
+            "To cool the feet",
+            "To slow the heart",
+            "To stop sweating",
+            "To take in more oxygen and remove carbon dioxide"
+          ],
+          "answer": 3,
+          "explanation": "Working muscles need more oxygen for respiration."
+        },
+        {
+          "q": "How does sweating cool the body?",
+          "options": [
+            "Sweat is cold",
+            "Heat is removed as sweat evaporates",
+            "It blocks sunlight",
+            "It slows the blood"
+          ],
+          "answer": 1,
+          "explanation": "Evaporation takes energy from the skin."
+        }
+      ],
+      "flashcards": [
+        [
+          "Which gas do muscles need more of during exercise?",
+          "Oxygen"
+        ],
+        [
+          "Why does skin go red during exercise?",
+          "Blood vessels near the skin widen to lose heat."
+        ],
+        [
+          "What does resistance training do to bones?",
+          "Helps to make them stronger."
+        ],
+        [
+          "What is the unit of cardiac output?",
+          "Litres per minute"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain two immediate effects and one long-term effect of regular running on the body.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Heart rate rises",
+              "keywords": [
+                "heart rate"
+              ]
+            },
+            {
+              "point": "Breathing or sweating",
+              "keywords": [
+                "breathing",
+                "sweat"
+              ]
+            },
+            {
+              "point": "Long-term effect",
+              "keywords": [
+                "stronger",
+                "lower resting"
+              ]
+            }
+          ],
+          "modelAnswer": "During a run the heart rate rises to carry more oxygen to the leg muscles. Breathing also becomes faster and deeper. After months of running the heart becomes stronger and pumps more blood with each beat, so the runner has a lower resting heart rate."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Composing movement sequences",
+      "summary": "Building a gymnastics or dance routine with clear links and variety.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A sequence joins actions such as balances, rolls, jumps and travelling with smooth links.",
+        "Use a clear start and finish position.",
+        "Vary level, speed, direction and shape so that the routine is interesting.",
+        "Body tension, pointed toes and control make movements look finished.",
+        "With a partner you can match, mirror, use canon or support each other's weight safely.",
+        "Film your work and compare it with success criteria that you agreed on."
+      ],
+      "definitions": [
+        [
+          "Sequence",
+          "A planned series of movements joined together."
+        ],
+        [
+          "Transition",
+          "A movement that links one action to the next."
+        ],
+        [
+          "Body tension",
+          "Holding muscles tight to keep a strong, controlled shape."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What makes a sequence flow well?",
+          "options": [
+            "Long pauses between actions",
+            "The same jump each time",
+            "No finish",
+            "Smooth transitions"
+          ],
+          "answer": 3,
+          "explanation": "Links make it one piece and not a list of tricks."
+        },
+        {
+          "q": "Which change adds variety of level?",
+          "options": [
+            "Going faster",
+            "Going from a floor roll to a jump",
+            "Turning left",
+            "Changing music"
+          ],
+          "answer": 1,
+          "explanation": "It moves from low to high."
+        },
+        {
+          "q": "Your partner copies you as if in a mirror. What is this called?",
+          "options": [
+            "Mirroring",
+            "Canon",
+            "Travelling",
+            "Counterbalance"
+          ],
+          "answer": 0,
+          "explanation": "Your left matches their right."
+        },
+        {
+          "q": "What is a counterbalance?",
+          "options": [
+            "One person balances alone",
+            "Two people lean apart or together to stay balanced",
+            "Two people jump together",
+            "A balance on a beam"
+          ],
+          "answer": 1,
+          "explanation": "Each needs the other's weight."
+        }
+      ],
+      "flashcards": [
+        [
+          "What should you agree on before you film a routine?",
+          "Success criteria"
+        ],
+        [
+          "Name four actions for a gymnastics sequence.",
+          "Balance, roll, jump, travel"
+        ],
+        [
+          "Why hold a balance for about three seconds?",
+          "To show control."
+        ],
+        [
+          "What is a base of support?",
+          "The part of the body in contact with the floor or equipment."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Design a six-part sequence for two people, and explain how it shows variety.",
+          "marks": 4,
+          "commandTerm": "Design",
+          "markScheme": [
+            {
+              "point": "Start and finish",
+              "keywords": [
+                "start",
+                "finish"
+              ]
+            },
+            {
+              "point": "Actions",
+              "keywords": [
+                "roll",
+                "jump",
+                "balance"
+              ]
+            },
+            {
+              "point": "Partner work",
+              "keywords": [
+                "mirror",
+                "canon",
+                "counterbalance"
+              ]
+            },
+            {
+              "point": "Variety",
+              "keywords": [
+                "level",
+                "speed",
+                "direction"
+              ]
+            }
+          ],
+          "modelAnswer": "We start back to back and low on the floor. We do a forward roll away from each other, turn and travel back with mirrored cartwheels. We jump in canon, move into a counterbalance for three seconds and finish in matching lunges. The routine changes level from low to high and has slow and fast parts."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Unit overview",
+      "summary": "A typical MYP 4 physical and health education year (age 14 to 15) runs a full training programme with pre and post tests, adds anatomy and physiology, and gives students leading and coaching roles; schools write their own units, so this is a typical example.",
+      "notes": [
+        "A six to eight week programme is planned, justified, carried out and monitored, with pre tests and post tests so any change can be measured rather than claimed.",
+        "Anatomy and physiology become named content: the major muscles and joints, the cardiovascular and respiratory responses to exercise, and when the body uses aerobic or anaerobic energy.",
+        "Technique is analysed with movement ideas such as balance, force, levers and follow through, so students can say why a technique works, not only whether it looked right.",
+        "Students lead warm ups, coach a peer and officiate, which is the interpersonal evidence that criterion D asks for.",
+        "Health work broadens to sleep, stress, screen time, the risks of substance misuse, and how media images affect how young people see their bodies.",
+        "A typical unit might be 'Training for a purpose', with key concept development, related concepts refinement and interaction, and global context identities and relationships."
+      ],
+      "definitions": [
+        [
+          "Aerobic exercise",
+          "Exercise at an intensity the body can supply with oxygen, used for long duration work such as distance running."
+        ],
+        [
+          "Anaerobic exercise",
+          "Short, high intensity exercise where energy is released without enough oxygen, such as a sprint or a heavy lift."
+        ],
+        [
+          "Adaptation",
+          "A lasting change in the body caused by repeated training, such as a stronger heart or larger muscles."
+        ]
+      ],
+      "formulas": [
+        "Training zone = (0.6 to 0.8) × (220 − age), in bpm",
+        "Percentage change in a fitness test = ((post test − pre test) ÷ pre test) × 100",
+        "Power in a step test ≈ (mass in kg × 9.8 × step height in m × number of steps) ÷ time in s, in watts"
+      ],
+      "mcq": [
+        {
+          "q": "Which activity relies mainly on anaerobic energy release?",
+          "options": [
+            "A steady 5 km jog",
+            "A 100 m sprint",
+            "A 60 minute walk",
+            "Gentle cycling to school"
+          ],
+          "answer": 1,
+          "explanation": "A sprint is short and maximal, so energy is released faster than oxygen can be delivered. The others are all aerobic."
+        },
+        {
+          "q": "What happens to breathing at the start of hard exercise?",
+          "options": [
+            "Rate and depth both fall",
+            "Rate rises but depth falls",
+            "Rate and depth both rise to deliver more oxygen",
+            "Breathing is unchanged until the cool down"
+          ],
+          "answer": 2,
+          "explanation": "Breathing becomes both faster and deeper so more oxygen reaches the blood and more carbon dioxide is removed."
+        },
+        {
+          "q": "A student improves from 30 press ups in the pre test to 36 in the post test. What is the percentage improvement?",
+          "options": [
+            "20%",
+            "16%",
+            "6%",
+            "25%"
+          ],
+          "answer": 0,
+          "explanation": "The increase is 6, and 6 ÷ 30 = 0.2, so the improvement is 20%."
+        },
+        {
+          "q": "Which action shows good leadership when coaching a classmate?",
+          "options": [
+            "Performing the drill for them instead",
+            "Pointing out only what went wrong",
+            "Keeping your observations to yourself",
+            "Giving one clear teaching point, then specific praise when it improves"
+          ],
+          "answer": 3,
+          "explanation": "One focused point at a time with specific feedback helps the performer change something, which is what criterion D credits."
+        }
+      ],
+      "flashcards": [
+        [
+          "Why take a pre test before a training programme?",
+          "It gives baseline data, so the post test can show whether the programme actually worked."
+        ],
+        [
+          "Give two short term responses to exercise.",
+          "Heart rate rises and breathing becomes faster and deeper; body temperature and sweating also increase."
+        ],
+        [
+          "Give two long term adaptations to aerobic training.",
+          "A lower resting heart rate and a stronger heart muscle, along with better oxygen delivery to the working muscles."
+        ],
+        [
+          "What makes feedback useful when coaching?",
+          "It is specific, focuses on one point at a time, and tells the performer what to do rather than only what was wrong."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how a student should plan and monitor a six week programme to improve sprint speed.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States that a baseline test is taken first, for example a timed 30 m sprint",
+              "keywords": [
+                "baseline",
+                "pre test",
+                "timed",
+                "30 m",
+                "before"
+              ]
+            },
+            {
+              "point": "States that the training must be specific, using short maximal efforts with rest",
+              "keywords": [
+                "specific",
+                "sprint",
+                "short",
+                "maximal",
+                "interval",
+                "rest"
+              ]
+            },
+            {
+              "point": "States that overload is applied gradually across the weeks",
+              "keywords": [
+                "overload",
+                "progress",
+                "increase",
+                "gradual"
+              ]
+            },
+            {
+              "point": "States that data is recorded each week and the test repeated at the end to judge the plan",
+              "keywords": [
+                "record",
+                "data",
+                "post test",
+                "repeat",
+                "compare"
+              ]
+            }
+          ],
+          "modelAnswer": "The student should start with a baseline test, such as three timed 30 m sprints with the best time recorded, so there is something to compare against later. The training itself has to be specific to speed, which means short maximal sprints with full recovery between them rather than continuous running. Overload is then applied week by week, for example by adding repetitions or lengthening the sprint while keeping the recovery long enough for each effort to stay maximal. Times and session details are recorded each week, and the 30 m test is repeated in week six so the student can say with data whether the plan worked and explain why."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Muscles, joints and levers",
+      "summary": "How the skeleton and muscles work together to move the body.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "The skeleton gives support, protects organs, allows movement, stores minerals and makes blood cells.",
+        "Ligaments join bone to bone. Tendons join muscle to bone. Cartilage protects the ends of bones.",
+        "The main types of synovial joint include hinge (elbow, knee), ball and socket (shoulder, hip) and pivot (neck).",
+        "Muscles can only pull, so they work in pairs. When you bend your elbow, the biceps is the agonist and the triceps is the antagonist.",
+        "In a concentric contraction the muscle shortens. In an eccentric contraction it lengthens under tension. In an isometric contraction its length does not change.",
+        "The body uses levers. A biceps curl is a third-class lever: the effort is between the elbow (fulcrum) and the load."
+      ],
+      "definitions": [
+        [
+          "Antagonistic pair",
+          "Two muscles that work in opposite ways to move a joint."
+        ],
+        [
+          "Tendon",
+          "Strong tissue that joins muscle to bone."
+        ],
+        [
+          "Ligament",
+          "Strong tissue that joins bone to bone at a joint."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which type of joint is the hip?",
+          "options": [
+            "Ball and socket",
+            "Hinge",
+            "Pivot",
+            "Fixed"
+          ],
+          "answer": 0,
+          "explanation": "It moves in many directions."
+        },
+        {
+          "q": "You lower a dumbbell slowly. How is the biceps working?",
+          "options": [
+            "Concentrically",
+            "Isometrically",
+            "It is not working",
+            "Eccentrically"
+          ],
+          "answer": 3,
+          "explanation": "It lengthens while it controls the weight."
+        },
+        {
+          "q": "Which muscle straightens the knee?",
+          "options": [
+            "Hamstrings",
+            "Quadriceps",
+            "Biceps",
+            "Calf"
+          ],
+          "answer": 1,
+          "explanation": "The hamstrings bend it."
+        },
+        {
+          "q": "What does a tendon do?",
+          "options": [
+            "Joins muscle to bone",
+            "Joins bone to bone",
+            "Makes blood cells",
+            "Cushions the skull"
+          ],
+          "answer": 0,
+          "explanation": "It passes on the pull of the muscle."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is the agonist?",
+          "The muscle that causes the movement."
+        ],
+        [
+          "Give an example of an isometric contraction.",
+          "Holding a plank"
+        ],
+        [
+          "Name a hinge joint.",
+          "Knee or elbow"
+        ],
+        [
+          "Where is the fulcrum in a biceps curl?",
+          "At the elbow"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Analyse the upward phase of a press-up at the elbow: joint type, movement, agonist, antagonist and type of contraction.",
+          "marks": 4,
+          "commandTerm": "Analyse",
+          "markScheme": [
+            {
+              "point": "Hinge joint and extension",
+              "keywords": [
+                "hinge"
+              ]
+            },
+            {
+              "point": "Movement",
+              "keywords": [
+                "extension"
+              ]
+            },
+            {
+              "point": "Agonist triceps, antagonist biceps",
+              "keywords": [
+                "triceps"
+              ]
+            },
+            {
+              "point": "Concentric",
+              "keywords": [
+                "concentric"
+              ]
+            }
+          ],
+          "modelAnswer": "The elbow is a hinge joint. In the upward phase it straightens, which is extension. The triceps is the agonist and shortens, so the contraction is concentric. The biceps is the antagonist and relaxes."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Aerobic and anaerobic energy",
+      "summary": "How the body supplies energy for sprints, matches and long runs.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "All movement uses energy from a molecule called ATP. Muscles store very little, so it must be remade all the time.",
+        "The ATP-PC system gives very fast energy for up to about 10 seconds, as in a sprint start or jump.",
+        "The lactic acid (anaerobic glycolytic) system breaks down glucose without oxygen for hard efforts from about 10 seconds to 2 minutes.",
+        "The aerobic system uses oxygen and can last for hours at a lower intensity.",
+        "The systems work together. The mixture depends on how hard and how long you work.",
+        "After hard exercise you keep breathing heavily, to help the body return to rest."
+      ],
+      "definitions": [
+        [
+          "ATP",
+          "The molecule that supplies energy for muscle contraction."
+        ],
+        [
+          "Aerobic",
+          "Using oxygen to release energy."
+        ],
+        [
+          "Anaerobic",
+          "Releasing energy without using oxygen."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which system supplies most of the energy in a marathon?",
+          "options": [
+            "ATP-PC",
+            "Lactic acid",
+            "Aerobic",
+            "None"
+          ],
+          "answer": 2,
+          "explanation": "The effort is long and steady."
+        },
+        {
+          "q": "Which activity depends most on the ATP-PC system?",
+          "options": [
+            "A 10 km run",
+            "A long swim",
+            "A two-hour hike",
+            "A high jump"
+          ],
+          "answer": 3,
+          "explanation": "It lasts only a few seconds at full power."
+        },
+        {
+          "q": "A 400 m run at full speed takes about 60 seconds. Which system is especially important?",
+          "options": [
+            "Lactic acid system",
+            "ATP-PC only",
+            "Digestive system",
+            "No energy system"
+          ],
+          "answer": 0,
+          "explanation": "It covers hard efforts between about 10 seconds and 2 minutes."
+        },
+        {
+          "q": "What does the aerobic system need that the others do not?",
+          "options": [
+            "glucose",
+            "oxygen",
+            "ATP",
+            "rest"
+          ],
+          "answer": 1,
+          "explanation": "Oxygen lets the body release more energy from fuel."
+        }
+      ],
+      "flashcards": [
+        [
+          "How long does the ATP-PC system last at full effort?",
+          "Up to about 10 seconds"
+        ],
+        [
+          "Which fuels does the aerobic system use?",
+          "Mainly carbohydrates and fats"
+        ],
+        [
+          "What is lactate?",
+          "A substance made when glucose is broken down quickly without enough oxygen."
+        ],
+        [
+          "Which system makes the most ATP in total?",
+          "The aerobic system"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how a football player uses all three energy systems in a match.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "ATP-PC in sprint or jump",
+              "keywords": [
+                "ATP-PC"
+              ]
+            },
+            {
+              "point": "Lactic system in repeated hard efforts",
+              "keywords": [
+                "lactic"
+              ]
+            },
+            {
+              "point": "Aerobic for the whole match",
+              "keywords": [
+                "aerobic"
+              ]
+            }
+          ],
+          "modelAnswer": "The ATP-PC system supplies a short sprint to the ball or a jump for a header. If the player makes several hard runs with little rest, the lactic acid system gives more of the energy. The aerobic system works for the whole 90 minutes, in jogging and in recovery between sprints."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Planning and testing a fitness programme",
+      "summary": "Setting goals, testing, training for weeks and judging the results.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Begin with a SMART goal: specific, measurable, achievable, relevant and time-bound.",
+        "Test before you start (baseline) and again at the end, in the same conditions.",
+        "A test is valid if it measures what it claims to. It is reliable if it gives similar results when repeated.",
+        "Plan for about six weeks, with rest days, and use the principles of training.",
+        "Record each session and change the plan if you are ill, tired or hurt.",
+        "Percentage change = (new − old) ÷ old × 100. Then explain the result and the limits of your data."
+      ],
+      "definitions": [
+        [
+          "SMART goal",
+          "A goal that is specific, measurable, achievable, relevant and time-bound."
+        ],
+        [
+          "Validity",
+          "Whether a test measures what it is meant to measure."
+        ],
+        [
+          "Reliability",
+          "Whether a test gives consistent results when repeated."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which goal is SMART?",
+          "options": [
+            "Get fitter",
+            "Be the best",
+            "Do more sport some day",
+            "Improve my plank from 40 to 60 seconds in six weeks"
+          ],
+          "answer": 3,
+          "explanation": "It is measurable and has a time limit."
+        },
+        {
+          "q": "Your press-ups go from 20 to 25. What is the percentage improvement?",
+          "options": [
+            "5%",
+            "20%",
+            "25%",
+            "80%"
+          ],
+          "answer": 2,
+          "explanation": "5 ÷ 20 × 100 = 25."
+        },
+        {
+          "q": "You use a sprint test to measure flexibility. What is the problem?",
+          "options": [
+            "It is not reliable",
+            "It is not valid",
+            "It is too SMART",
+            "It is too short"
+          ],
+          "answer": 1,
+          "explanation": "The test measures speed, not flexibility."
+        },
+        {
+          "q": "Why repeat the test in the same conditions?",
+          "options": [
+            "So that the comparison is fair",
+            "To save time",
+            "To make the score higher",
+            "To avoid warming up"
+          ],
+          "answer": 0,
+          "explanation": "Changes in time, floor or shoes could affect the result."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does the M in SMART stand for?",
+          "Measurable"
+        ],
+        [
+          "What is a baseline test?",
+          "A test done before the programme starts."
+        ],
+        [
+          "How can you make a test more reliable?",
+          "Repeat it and use the same method each time."
+        ],
+        [
+          "What should you do if you feel ill?",
+          "Rest and change the plan."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A student's shuttle run level goes from 6.0 to 6.9 after a six-week plan. Calculate the percentage change and evaluate the plan.",
+          "marks": 4,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "15%",
+              "keywords": [
+                "15%"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "worked",
+                "improve"
+              ]
+            },
+            {
+              "point": "Limit",
+              "keywords": [
+                "however",
+                "one test"
+              ]
+            },
+            {
+              "point": "Next step",
+              "keywords": [
+                "next"
+              ]
+            }
+          ],
+          "modelAnswer": "The change is 0.9 ÷ 6.0 × 100 = 15%. This suggests that the plan worked. However, there was only one test at the end, and the student may have been more motivated or better at the test itself. Next time I would do two tests before and two after, and record sleep and other sport."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Sleep, stress and wellbeing",
+      "summary": "Understanding stress, sleeping well and knowing where to get help.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Stress is the body's response to a demand. A little can help you to focus. Too much for too long can harm sleep, mood and health.",
+        "Signs include headaches, tight muscles, being easily annoyed and poor sleep.",
+        "Helpful strategies include exercise, slow breathing, planning work, talking to someone and time outdoors.",
+        "For better sleep, keep regular hours, avoid caffeine late in the day, and keep screens out of bed.",
+        "Exercise can improve mood and help you to manage stress.",
+        "If low mood or worry lasts for more than two weeks, or feels too heavy, ask for help from an adult you trust, a school counsellor or a doctor."
+      ],
+      "definitions": [
+        [
+          "Stress",
+          "The body's physical and mental response to a demand or pressure."
+        ],
+        [
+          "Resilience",
+          "The ability to cope with difficulty and recover from it."
+        ],
+        [
+          "Coping strategy",
+          "Something you do to deal with stress or difficult feelings."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is a helpful way to cope with exam stress?",
+          "options": [
+            "Stay up all night",
+            "Stop seeing friends",
+            "Break the work into small steps",
+            "Skip meals"
+          ],
+          "answer": 2,
+          "explanation": "Small steps feel possible and show progress."
+        },
+        {
+          "q": "Which habit helps sleep most?",
+          "options": [
+            "Coffee in the evening",
+            "Going to bed at a regular time",
+            "Playing games in bed",
+            "Long naps at 6 pm"
+          ],
+          "answer": 1,
+          "explanation": "The body clock likes routine."
+        },
+        {
+          "q": "Can stress ever be useful?",
+          "options": [
+            "Yes, a little can help you to focus",
+            "No, never",
+            "Only when you are asleep",
+            "Yes, the more the better"
+          ],
+          "answer": 0,
+          "explanation": "Problems come when it is strong and lasts a long time."
+        },
+        {
+          "q": "A friend has seemed very sad for several weeks. What is a good first step?",
+          "options": [
+            "Tell them to cheer up",
+            "Post about it online",
+            "Ignore it",
+            "Listen, and encourage them to talk to a trusted adult"
+          ],
+          "answer": 3,
+          "explanation": "Listening and getting help both matter."
+        }
+      ],
+      "flashcards": [
+        [
+          "Give two physical signs of stress.",
+          "Headaches and tight muscles"
+        ],
+        [
+          "What does caffeine do to sleep?",
+          "It can make it harder to fall asleep."
+        ],
+        [
+          "What is a simple breathing exercise?",
+          "Breathe in for four counts and out for six."
+        ],
+        [
+          "Who can you ask for help at school?",
+          "A teacher, nurse or counsellor"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Create a plan for the week before exams that protects your wellbeing. Include three actions and a reason for each.",
+          "marks": 4,
+          "commandTerm": "Create",
+          "markScheme": [
+            {
+              "point": "Sleep",
+              "keywords": [
+                "sleep"
+              ]
+            },
+            {
+              "point": "Exercise or a break",
+              "keywords": [
+                "walk",
+                "exercise"
+              ]
+            },
+            {
+              "point": "Planning or support",
+              "keywords": [
+                "plan",
+                "talk"
+              ]
+            },
+            {
+              "point": "Reasons",
+              "keywords": [
+                "because"
+              ]
+            }
+          ],
+          "modelAnswer": "I will stop working at 9 pm and go to sleep at 10, because memory needs sleep. I will walk for 20 minutes after school, because exercise lowers stress. I will plan three short study blocks a day and talk to a friend on Wednesday, because seeing progress and sharing worries helps me to stay calm."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Unit overview",
+      "summary": "A typical MYP 5 physical and health education year (age 15 to 16) asks students to design, justify and evaluate their own performance or health plan and to analyse performance with real evidence; schools write their own units, so this is a typical example.",
+      "notes": [
+        "You take charge of a plan from start to finish: choosing the goal, justifying the training or health choices, collecting data each week and evaluating the outcome honestly.",
+        "Performance is analysed with evidence such as video, counts of successful passes or shots, and comparison against a model performer or an agreed technique checklist.",
+        "Strategies are chosen for the situation and changed during play, for example switching from pressing to dropping deep, and then explained afterwards.",
+        "Leading, officiating, encouraging teammates and settling disagreements all count as evidence for the interpersonal strand of criterion D, so they are planned for, not left to chance.",
+        "Health study moves to lifelong participation: barriers to being active, how to judge whether health advice or a fitness app is reliable, and the place of sport in society.",
+        "A typical unit might be 'Planning my own performance', with key concept development, related concepts refinement and choice, and global context identities and relationships."
+      ],
+      "definitions": [
+        [
+          "Strategy",
+          "An overall plan for how a team or performer will play, such as pressing high or using fast breaks."
+        ],
+        [
+          "Performance analysis",
+          "Collecting evidence about a performance, such as video or counts of successful actions, and using it to judge what to improve."
+        ],
+        [
+          "Baseline data",
+          "The measurements taken before a programme starts, used later to judge whether performance really changed."
+        ]
+      ],
+      "formulas": [
+        "Pass completion % = (completed passes ÷ attempted passes) × 100",
+        "Mean score from repeated tests = sum of the scores ÷ number of attempts",
+        "Target heart rate = chosen intensity % × (220 − age), in bpm"
+      ],
+      "mcq": [
+        {
+          "q": "Which is the strongest evidence that a training plan worked?",
+          "options": [
+            "The student enjoyed every session",
+            "The sessions looked harder than before",
+            "Pre test and post test data showing a measured change",
+            "The plan was written out neatly in advance"
+          ],
+          "answer": 2,
+          "explanation": "Criterion B asks you to analyse and evaluate the plan from the outcome, which needs measured results rather than impressions."
+        },
+        {
+          "q": "A player completes 20 of 25 attempted passes. What is their pass completion?",
+          "options": [
+            "80%",
+            "75%",
+            "20%",
+            "25%"
+          ],
+          "answer": 0,
+          "explanation": "20 ÷ 25 = 0.8, so pass completion is 80%."
+        },
+        {
+          "q": "Which of these is a strategy rather than a skill?",
+          "options": [
+            "A chest pass",
+            "A high serve",
+            "A forward roll",
+            "Pressing high up the pitch to force mistakes"
+          ],
+          "answer": 3,
+          "explanation": "Pressing is a team plan for how to play. The other three are techniques performed by an individual."
+        },
+        {
+          "q": "A student followed a six week plan but their sprint time did not improve. What is the most likely reason?",
+          "options": [
+            "The tests were done at the same time of day each time",
+            "The training was continuous aerobic work rather than short maximal sprints",
+            "The goal was written in SMART form",
+            "Heart rate was recorded in every session"
+          ],
+          "answer": 1,
+          "explanation": "Training that is not specific to the goal will not produce the adaptation wanted, however well it was followed."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does criterion B expect from a plan in MYP 5?",
+          "That you design it, explain it, justify the choices made, and then analyse and evaluate how well it worked from the outcome."
+        ],
+        [
+          "Name two ways to gather evidence about a performance.",
+          "Video analysis against a technique checklist, and counts such as pass completion, shots on target or successful tackles."
+        ],
+        [
+          "Why repeat a fitness test more than once?",
+          "A single score can be affected by tiredness or a poor start, so a mean of repeats is more reliable."
+        ],
+        [
+          "How do you judge whether health advice online is reliable?",
+          "Check who wrote it and why, whether evidence is given, whether other reputable sources agree, and whether anything is being sold."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how you would judge whether your own six week training plan had been effective.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States that the post test result is compared with the baseline data",
+              "keywords": [
+                "baseline",
+                "pre test",
+                "post test",
+                "compare"
+              ]
+            },
+            {
+              "point": "States that the testing conditions are kept the same so the comparison is fair",
+              "keywords": [
+                "same condition",
+                "fair",
+                "reliab",
+                "same test",
+                "control"
+              ]
+            },
+            {
+              "point": "States that the result is judged against the original goal or success criteria",
+              "keywords": [
+                "goal",
+                "target",
+                "criteri",
+                "aim"
+              ]
+            },
+            {
+              "point": "Explains reasons for the result and what would change next time",
+              "keywords": [
+                "reason",
+                "why",
+                "improve",
+                "next time",
+                "change"
+              ]
+            }
+          ],
+          "modelAnswer": "I would compare the post test result with the baseline I recorded in week one, for example bleep test level or sprint time. The test would be run under the same conditions, same surface, same time of day and the same warm up, so any difference comes from the training rather than from the circumstances. I would then judge the result against the goal I set, for example reaching level 9.5 within six weeks, and say whether that was met. Finally I would explain the result: if attendance dropped in week four, or the sessions were not specific enough to the goal, that would explain a small gain, and I would change the frequency or the type of session in the next plan."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Analysing performance",
+      "summary": "Watching, recording and giving feedback that leads to improvement.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Break a skill into phases: preparation, execution and follow-through (or recovery).",
+        "Observe from a useful angle, and use video in slow motion.",
+        "Use data: shots taken and scored, passes completed, distance covered.",
+        "Success rate = successful attempts ÷ total attempts × 100.",
+        "Good feedback is specific, kind and useful at once. Start with what works and then give one or two points to improve.",
+        "Set the next practice from the analysis, and measure again."
+      ],
+      "definitions": [
+        [
+          "Notational analysis",
+          "Recording events in a game, such as shots and passes, to study performance."
+        ],
+        [
+          "Feedback",
+          "Information about a performance that helps the performer to improve."
+        ],
+        [
+          "Execution phase",
+          "The main part of a skill, when the action happens."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A player completes 36 of 48 passes. What is the success rate?",
+          "options": [
+            "36%",
+            "75%",
+            "48%",
+            "67%"
+          ],
+          "answer": 1,
+          "explanation": "36 ÷ 48 × 100 = 75."
+        },
+        {
+          "q": "Which feedback is the most useful?",
+          "options": [
+            "Bad jump",
+            "Bend your knees more before you jump",
+            "Well done",
+            "Try to win"
+          ],
+          "answer": 1,
+          "explanation": "It tells the player what to change."
+        },
+        {
+          "q": "What comes first when you analyse a skill in phases?",
+          "options": [
+            "Follow-through",
+            "Recovery",
+            "Preparation",
+            "Execution"
+          ],
+          "answer": 2,
+          "explanation": "It includes stance and grip."
+        },
+        {
+          "q": "Why use slow-motion video?",
+          "options": [
+            "To make the game shorter",
+            "To change the score",
+            "To avoid practice",
+            "To see details that are too quick for the eye"
+          ],
+          "answer": 3,
+          "explanation": "It shows body position at each moment."
+        }
+      ],
+      "flashcards": [
+        [
+          "What are the three phases of a skill?",
+          "Preparation, execution, follow-through"
+        ],
+        [
+          "What is intrinsic feedback?",
+          "What the performer feels from the movement itself."
+        ],
+        [
+          "What is extrinsic feedback?",
+          "Information from outside, such as a coach or video."
+        ],
+        [
+          "How many points should you give at once?",
+          "One or two"
+        ]
+      ],
+      "free": [
+        {
+          "q": "A basketball player scores 6 of 20 free throws. Analyse the data and suggest how to improve.",
+          "marks": 4,
+          "commandTerm": "Analyse",
+          "markScheme": [
+            {
+              "point": "30%",
+              "keywords": [
+                "30%"
+              ]
+            },
+            {
+              "point": "Possible cause",
+              "keywords": [
+                "elbow",
+                "knees",
+                "follow-through"
+              ]
+            },
+            {
+              "point": "Practice",
+              "keywords": [
+                "practise",
+                "practice"
+              ]
+            },
+            {
+              "point": "Measure again",
+              "keywords": [
+                "again"
+              ]
+            }
+          ],
+          "modelAnswer": "The success rate is 6 ÷ 20 × 100 = 30%. I would film the shot from the side to check the technique. If the elbow points outwards, the ball will miss to the side. The player could practise 50 shots from close to the basket with the elbow under the ball, then move back, and take 20 free throws again after two weeks."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Strategy, teamwork and leadership",
+      "summary": "Choosing a plan, leading others and changing tactics during play.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A strategy is the overall plan. Tactics are the actions that carry it out.",
+        "Study strengths and weaknesses of both teams before you choose a plan.",
+        "Leaders can be democratic (ask the group), autocratic (decide alone) or laissez-faire (leave the group to it). The best style depends on the situation.",
+        "Good teams have clear roles, talk to each other and trust each other.",
+        "Be ready to change. If the plan is not working, find out why and adjust one thing at a time.",
+        "Good leaders notice quiet players and make sure that everyone is involved."
+      ],
+      "definitions": [
+        [
+          "Strategy",
+          "An overall plan for reaching a goal."
+        ],
+        [
+          "Democratic leader",
+          "A leader who involves the group in decisions."
+        ],
+        [
+          "Team cohesion",
+          "How well a group sticks together to reach its goals."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "There are 20 seconds left and the coach must decide quickly. Which style may work best?",
+          "options": [
+            "Autocratic",
+            "Laissez-faire",
+            "Democratic",
+            "None"
+          ],
+          "answer": 0,
+          "explanation": "There is no time to discuss it."
+        },
+        {
+          "q": "Which is a tactic and not a strategy?",
+          "options": [
+            "Win by keeping the ball",
+            "Play a defensive season",
+            "Aim to finish in the top three",
+            "Pass to the left wing on this attack"
+          ],
+          "answer": 3,
+          "explanation": "It is a single action within the plan."
+        },
+        {
+          "q": "What helps team cohesion most?",
+          "options": [
+            "Blaming mistakes",
+            "Secret plans",
+            "Clear roles and shared goals",
+            "Changing the team every minute"
+          ],
+          "answer": 2,
+          "explanation": "People know what to do and why."
+        },
+        {
+          "q": "Your team keeps losing the ball in midfield. What should you do first?",
+          "options": [
+            "Change every position",
+            "Work out why it is happening",
+            "Give up",
+            "Shout louder"
+          ],
+          "answer": 1,
+          "explanation": "You need the cause before you choose a solution."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is laissez-faire leadership?",
+          "The leader lets the group make its own decisions."
+        ],
+        [
+          "What is a set play?",
+          "A planned move used after play stops, such as a corner."
+        ],
+        [
+          "Name three skills of a good leader.",
+          "Communication, decision making and empathy"
+        ],
+        [
+          "When does a democratic style work well?",
+          "When there is time and the group has experience."
+        ]
+      ],
+      "free": [
+        {
+          "q": "You lead a group of mixed ability in a volleyball lesson. Explain your leadership style and two actions you would take.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Style",
+              "keywords": [
+                "democratic"
+              ]
+            },
+            {
+              "point": "Reason",
+              "keywords": [
+                "because"
+              ]
+            },
+            {
+              "point": "Action for inclusion",
+              "keywords": [
+                "everyone",
+                "rotate"
+              ]
+            },
+            {
+              "point": "Action for improvement",
+              "keywords": [
+                "role",
+                "pairs"
+              ]
+            }
+          ],
+          "modelAnswer": "I would mostly use a democratic style, because asking the group for ideas helps people to feel involved. I would rotate positions so that everyone gets a turn to set and serve. I would also put stronger and newer players in pairs, and give each pair a clear role to practise."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Judging health information and staying active for life",
+      "summary": "Checking claims about health, and planning to stay active after school.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Check who is speaking, what evidence they have and whether they gain money from it.",
+        "Strong evidence comes from large, controlled studies and from reviews of many studies. One person's story is weak evidence.",
+        "Watch for warning signs: 'miracle', 'secret', 'works for everyone', or photos with no explanation.",
+        "Photos online are often posed, filtered or edited. They are not a good guide to what a healthy body looks like.",
+        "Never start a supplement, strict diet or medicine because of a post. Ask a doctor or a parent.",
+        "People stay active when they enjoy it, can afford it, can get there easily and have company."
+      ],
+      "definitions": [
+        [
+          "Evidence-based",
+          "Supported by good-quality research."
+        ],
+        [
+          "Conflict of interest",
+          "When someone may gain personally from what they recommend."
+        ],
+        [
+          "Barrier to participation",
+          "Something that makes it harder to take part in physical activity."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which source is the most reliable for a question about vaccines?",
+          "options": [
+            "A celebrity's post",
+            "The World Health Organization",
+            "An advert",
+            "A comment under a video"
+          ],
+          "answer": 1,
+          "explanation": "It uses reviews of research by experts."
+        },
+        {
+          "q": "An influencer is paid to promote a protein powder. What is this called?",
+          "options": [
+            "A controlled study",
+            "A balanced view",
+            "A barrier",
+            "A conflict of interest"
+          ],
+          "answer": 3,
+          "explanation": "They gain money if you believe them."
+        },
+        {
+          "q": "Which phrase is a warning sign?",
+          "options": [
+            "The study had 2000 people",
+            "Talk to your doctor",
+            "Miracle results in three days",
+            "Results varied"
+          ],
+          "answer": 2,
+          "explanation": "Real changes in health take time."
+        },
+        {
+          "q": "What makes a person most likely to stay active for years?",
+          "options": [
+            "Punishing workouts",
+            "Training only for a photo",
+            "Following a stranger's plan",
+            "Choosing an activity they enjoy"
+          ],
+          "answer": 3,
+          "explanation": "Enjoyment is a strong reason to go on."
+        }
+      ],
+      "flashcards": [
+        [
+          "Why is one person's story weak evidence?",
+          "It may be due to chance or other causes, and may not apply to others."
+        ],
+        [
+          "Give three barriers to being active.",
+          "Cost, time and lack of safe places"
+        ],
+        [
+          "What is a control group?",
+          "A group that does not get the treatment, for comparison."
+        ],
+        [
+          "Who should you ask before you take a supplement?",
+          "A doctor or pharmacist, and a parent"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Evaluate this post: 'I drank this tea for a week and lost 5 kg! Use my code for 20% off.'",
+          "marks": 4,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "One person's experience",
+              "keywords": [
+                "one person"
+              ]
+            },
+            {
+              "point": "Conflict of interest",
+              "keywords": [
+                "code",
+                "money"
+              ]
+            },
+            {
+              "point": "Missing evidence",
+              "keywords": [
+                "study",
+                "evidence"
+              ]
+            },
+            {
+              "point": "Conclusion",
+              "keywords": [
+                "trust",
+                "doctor"
+              ]
+            }
+          ],
+          "modelAnswer": "The claim is based on one person, so it is weak evidence, and there may be other reasons for the change, such as losing water. The writer offers a discount code, so they probably earn money from sales. No study is mentioned. I would not trust the post, and I would ask a doctor before I tried a product like this."
+        }
+      ]
+    },
+    {
+      "name": "Criterion A",
+      "summary": "Criterion A, Knowing and understanding, assesses how well you explain physical and health education knowledge, apply it to analyse issues and solve problems in familiar and unfamiliar situations, and use subject terminology to communicate.",
+      "notes": [
+        "The three strands in MYP year 5 are: explain factual, procedural and conceptual knowledge; apply that knowledge to analyse issues and solve problems set in familiar and unfamiliar situations; and apply physical and health terminology effectively to communicate understanding.",
+        "Band 1 to 2: you state pieces of knowledge, apply them to suggest solutions to problems in familiar situations, and use terminology with limited success.",
+        "Band 3 to 4: you outline knowledge, apply it to solve problems in familiar situations, and use terminology correctly some of the time.",
+        "Band 5 to 6: you describe knowledge, apply it to analyse issues and solve problems in both familiar and unfamiliar situations, and use terminology accurately in most of your answers.",
+        "Band 7 to 8: you explain knowledge with reasons, apply it to analyse issues and solve problems in familiar and unfamiliar situations, and use terminology consistently and effectively.",
+        "To score highly, give the reason behind each fact rather than the fact alone, use the correct terms such as progressive overload or anaerobic instead of everyday words, and practise questions set in sports or health contexts you have not studied."
+      ],
+      "definitions": [
+        [
+          "Factual knowledge",
+          "Specific information such as the name of a muscle, a joint type or a component of fitness."
+        ],
+        [
+          "Procedural knowledge",
+          "Knowing how something is done, such as how to take a recovery heart rate or how to apply overload safely."
+        ],
+        [
+          "Conceptual knowledge",
+          "Understanding the bigger ideas, such as why adaptation happens or how training principles fit together."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the title of criterion A in MYP physical and health education?",
+          "options": [
+            "Inquiring and analysing",
+            "Knowing and understanding",
+            "Planning for performance",
+            "Applying and performing"
+          ],
+          "answer": 1,
+          "explanation": "A is Knowing and understanding. B is Planning for performance, C is Applying and performing and D is Reflecting and improving performance."
+        },
+        {
+          "q": "Which answer best shows the top band of the first strand of criterion A?",
+          "options": [
+            "Heart rate rises during exercise",
+            "Heart rate is measured in beats per minute",
+            "Heart rate rises during exercise because the muscles need more oxygen, so the heart pumps more often to deliver it",
+            "Heart rate rises and then falls again"
+          ],
+          "answer": 2,
+          "explanation": "Explaining means giving the reason or mechanism. The other options state or outline the fact without saying why."
+        },
+        {
+          "q": "A student answers questions well on the sports studied in class but cannot apply the same ideas to an unfamiliar sport. Which band fits best?",
+          "options": [
+            "1 to 2",
+            "3 to 4",
+            "5 to 6",
+            "7 to 8"
+          ],
+          "answer": 1,
+          "explanation": "Solving problems only in familiar situations fits band 3 to 4; unfamiliar situations are needed for band 5 to 6 and above."
+        },
+        {
+          "q": "Which sentence uses physical and health education terminology effectively?",
+          "options": [
+            "You should make the training a bit harder each week so you keep getting better",
+            "Do more each week and your body will get used to it",
+            "Keep pushing yourself until it feels tough",
+            "Progressive overload means gradually increasing intensity, so adaptation continues"
+          ],
+          "answer": 3,
+          "explanation": "Only the last option names the principle and the process correctly, which is what the terminology strand credits."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name the three strands of criterion A.",
+          "Explain factual, procedural and conceptual knowledge; apply it to analyse issues and solve problems in familiar and unfamiliar situations; apply terminology effectively."
+        ],
+        [
+          "How is criterion A usually assessed?",
+          "Written tests, worksheets, data based questions, case studies or presentations rather than practical performance."
+        ],
+        [
+          "What moves an answer from 'describe' to 'explain'?",
+          "A reason or mechanism, usually signalled by because, so that or therefore."
+        ],
+        [
+          "Give three terms worth using accurately.",
+          "Progressive overload, anaerobic, and adaptation; cardiovascular endurance and recovery rate are also useful."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A student regularly scores band 3 to 4 in criterion A tests. Explain three changes that would move their answers towards band 7 to 8.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States that answers must explain with reasons rather than outline facts",
+              "keywords": [
+                "explain",
+                "reason",
+                "because",
+                "mechanism"
+              ]
+            },
+            {
+              "point": "States that knowledge must be applied to unfamiliar situations as well as familiar ones",
+              "keywords": [
+                "unfamiliar",
+                "new situation",
+                "new context",
+                "different sport"
+              ]
+            },
+            {
+              "point": "States that correct subject terminology must be used consistently",
+              "keywords": [
+                "terminolog",
+                "term",
+                "vocabulary",
+                "correct word"
+              ]
+            }
+          ],
+          "modelAnswer": "The first change is to explain rather than outline: after stating that breathing gets deeper during exercise, add that this is because the muscles need more oxygen and produce more carbon dioxide. The second is to practise applying the same ideas to sports and health situations not covered in class, since the top bands require problems set in unfamiliar situations. The third is to use the correct terms consistently, writing progressive overload, anaerobic or recovery rate instead of everyday phrases, because the third strand is assessed on how effectively terminology communicates the understanding."
+        }
+      ]
+    },
+    {
+      "name": "Criterion B",
+      "summary": "Criterion B, Planning for performance, assesses the plan you design to improve physical performance and health, the reasons you give for it, and how well you analyse and evaluate whether it worked.",
+      "notes": [
+        "The two strands in MYP year 5 are: design, explain and justify a plan to improve physical performance and health; and analyse and evaluate the effectiveness of that plan based on the outcome.",
+        "Band 1 to 2: you state goals and produce a basic plan, and state whether it was effective.",
+        "Band 3 to 4: you outline a plan for improving performance and health, and outline how effective it was.",
+        "Band 5 to 6: you design and explain a plan, and analyse its effectiveness using the outcome.",
+        "Band 7 to 8: you design, explain and justify the plan, and both analyse and evaluate its effectiveness from the outcome.",
+        "To score highly, build the plan from baseline test data, justify each choice with a training principle or health reason, and finish with an evaluation that says what worked, what did not and what you would change."
+      ],
+      "definitions": [
+        [
+          "Plan",
+          "A written programme of sessions or health actions with frequency, intensity, time and type set out for each one."
+        ],
+        [
+          "Justification",
+          "A reason that links a choice in the plan to evidence, such as baseline data, a training principle or the demands of the activity."
+        ],
+        [
+          "Effectiveness",
+          "How far the plan achieved its goal, judged from the outcome data rather than from how the sessions felt."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which of these is assessed under criterion B?",
+          "options": [
+            "The quality of your passing in a game",
+            "The plan you design to improve performance and health",
+            "How you encourage teammates during a match",
+            "The terminology used in a written test"
+          ],
+          "answer": 1,
+          "explanation": "Criterion B is the planning criterion. Performing is C, interpersonal work is D and terminology sits in A."
+        },
+        {
+          "q": "What does 'justify' add to a plan that 'explain' does not?",
+          "options": [
+            "Longer sentences",
+            "Evidence or reasoning showing why that choice was better than the alternatives",
+            "More sessions in the week",
+            "A neater layout"
+          ],
+          "answer": 1,
+          "explanation": "A justification defends the choice, for example by referring to baseline data, the goal or a training principle."
+        },
+        {
+          "q": "A student writes a plan but judges it only by saying 'I think it helped'. Which band does the second strand fit?",
+          "options": [
+            "7 to 8",
+            "5 to 6",
+            "3 to 4",
+            "1 to 2"
+          ],
+          "answer": 3,
+          "explanation": "Simply stating the effectiveness without data or analysis is the lowest band. Analysing and evaluating needs outcome evidence."
+        },
+        {
+          "q": "Which feature would most improve a plan aimed at the top band?",
+          "options": [
+            "Each session links to baseline data and a training principle, with weekly data recorded",
+            "Every session is a different activity to stay interesting",
+            "The plan is printed in colour",
+            "The plan copies a professional athlete's week"
+          ],
+          "answer": 0,
+          "explanation": "Justification and later evaluation both depend on data and reasons, so a plan built from the student's own results scores best."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name the two strands of criterion B.",
+          "Design, explain and justify a plan to improve physical performance and health; analyse and evaluate its effectiveness based on the outcome."
+        ],
+        [
+          "What should a plan be built from?",
+          "Baseline test data and the demands of the goal, so each session can be justified rather than guessed."
+        ],
+        [
+          "What does the evaluation strand need?",
+          "Outcome data compared with the goal, with reasons for the result and changes you would make next time."
+        ],
+        [
+          "Give two training principles worth citing in a justification.",
+          "Specificity and progressive overload; reversibility and rest are also useful."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe the features a training plan needs to reach band 7 to 8 in criterion B.",
+          "marks": 4,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "States that the plan sets out frequency, intensity, time and type for each session",
+              "keywords": [
+                "frequen",
+                "intensit",
+                "time",
+                "type",
+                "FITT"
+              ]
+            },
+            {
+              "point": "States that the plan is built from baseline data and a clear goal",
+              "keywords": [
+                "baseline",
+                "pre test",
+                "goal",
+                "target",
+                "data"
+              ]
+            },
+            {
+              "point": "States that each choice is justified with a training principle or the demands of the activity",
+              "keywords": [
+                "justif",
+                "principle",
+                "specific",
+                "overload",
+                "reason"
+              ]
+            },
+            {
+              "point": "States that the plan is analysed and evaluated afterwards using the outcome",
+              "keywords": [
+                "evaluat",
+                "analys",
+                "outcome",
+                "post test",
+                "effective"
+              ]
+            }
+          ],
+          "modelAnswer": "The plan needs each session set out clearly, with how often it happens, how hard it is in heart rate or load terms, how long it lasts and what type of activity it uses. It should start from baseline test results and a measurable goal, so the sessions are aimed at something and the finishing point can be checked. Every important choice needs a reason: for example, choosing interval sprints because the goal is speed, which is specificity, and adding a repetition each week, which is progressive overload. Finally the plan has to be analysed and evaluated once it is finished, comparing the post test with the baseline, explaining why the result came out as it did and stating what would change in the next cycle."
+        }
+      ]
+    },
+    {
+      "name": "Criterion C",
+      "summary": "Criterion C, Applying and performing, assesses the skills and techniques you demonstrate, the strategies and movement concepts you apply, and how well you use information to perform effectively.",
+      "notes": [
+        "The three strands in MYP year 5 are: demonstrate and apply a range of skills and techniques effectively; demonstrate and apply a range of strategies and movement concepts; and analyse and apply information to perform effectively.",
+        "Band 1 to 2: you demonstrate skills, techniques and strategies with limited success and mainly recall information rather than use it.",
+        "Band 3 to 4: you demonstrate skills, techniques and strategies with some success, and identify and apply information to perform.",
+        "Band 5 to 6: you demonstrate and apply skills and strategies effectively, and analyse and apply information to perform.",
+        "Band 7 to 8: you demonstrate and apply a range of skills, techniques, strategies and movement concepts effectively, and analyse and apply information to perform effectively.",
+        "To score highly, perform the skills under real pressure in a game rather than in a drill, show you can change strategy when the game changes, and use feedback or match information during play, not only afterwards."
+      ],
+      "definitions": [
+        [
+          "Technique",
+          "The way a skill is performed, such as the grip, stance and follow through used in a serve."
+        ],
+        [
+          "Movement concept",
+          "An idea that shapes how you move, such as use of space, timing, balance, weight transfer or body awareness."
+        ],
+        [
+          "Applying information",
+          "Using what you notice during play, such as an opponent's weak side or a coach's instruction, to change what you do."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which of these is assessed under criterion C?",
+          "options": [
+            "The written plan for a training programme",
+            "Performing skills and strategies in activities",
+            "Explaining how the heart responds to exercise",
+            "Setting goals to improve a teammate's confidence"
+          ],
+          "answer": 1,
+          "explanation": "Criterion C is the performance criterion. Planning is B, explaining physiology is A and goal setting with others is D."
+        },
+        {
+          "q": "A student performs a drill well but loses control of the same skill in a game. Which band fits best for that strand?",
+          "options": [
+            "7 to 8",
+            "3 to 4 or 5 to 6, depending on how often it succeeds",
+            "It is not assessed in a game",
+            "1 to 2 only"
+          ],
+          "answer": 1,
+          "explanation": "The top band requires skills applied effectively in the activity itself, so success in drills alone sits in the middle bands."
+        },
+        {
+          "q": "Which is an example of applying a movement concept?",
+          "options": [
+            "Naming the muscles used in a jump",
+            "Writing a warm up plan",
+            "Transferring weight from the back foot to the front foot to hit with more force",
+            "Recording the score for your team"
+          ],
+          "answer": 2,
+          "explanation": "Weight transfer is a movement concept applied while performing, not knowledge recalled in writing."
+        },
+        {
+          "q": "In a game your opponent keeps winning points down the line. What would the top band of the third strand look like?",
+          "options": [
+            "Changing your position to cover the line and adjusting where you play your own shots",
+            "Carrying on with the same plan",
+            "Writing about it in the evaluation afterwards",
+            "Asking the teacher to stop the game"
+          ],
+          "answer": 0,
+          "explanation": "Analysing and applying information to perform effectively means reading the game and changing what you do while it is happening."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name the three strands of criterion C.",
+          "Demonstrate and apply a range of skills and techniques effectively; demonstrate and apply a range of strategies and movement concepts; analyse and apply information to perform effectively."
+        ],
+        [
+          "What does 'a range' mean in criterion C?",
+          "Several different skills and strategies, not one strong skill repeated, so the full demands of the activity are covered."
+        ],
+        [
+          "Where is criterion C evidence collected?",
+          "In the activity itself, usually games, performances or sequences, often supported by video or teacher observation."
+        ],
+        [
+          "Give three movement concepts.",
+          "Use of space, timing and balance; weight transfer and body awareness also count."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how a student could move from band 5 to 6 to band 7 to 8 in criterion C during an invasion game unit.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States that a range of skills must be performed effectively under game pressure, not only in drills",
+              "keywords": [
+                "range",
+                "game",
+                "pressure",
+                "match",
+                "effective"
+              ]
+            },
+            {
+              "point": "States that a range of strategies and movement concepts must be applied, including changing strategy as the game changes",
+              "keywords": [
+                "strateg",
+                "change",
+                "adapt",
+                "space",
+                "movement concept"
+              ]
+            },
+            {
+              "point": "States that information from the game must be analysed and used during play",
+              "keywords": [
+                "analys",
+                "information",
+                "read the game",
+                "during",
+                "feedback"
+              ]
+            }
+          ],
+          "modelAnswer": "The student needs to show more than one strong skill: passing, receiving, shooting and defending all have to hold up when an opponent is pressuring them, because the top band asks for a range applied effectively in the game. They also need to use a range of strategies and movement concepts, for example switching from a wide attacking shape to a compact defensive one when their team goes ahead. Finally they need to read the game as it happens, noticing that an opponent always turns to one side and marking that side, which is what analysing and applying information to perform effectively means."
+        }
+      ]
+    },
+    {
+      "name": "Criterion D",
+      "summary": "Criterion D, Reflecting and improving performance, assesses the strategies you use to work well with others, the goals you set to improve performance, and how well you analyse and evaluate performance.",
+      "notes": [
+        "The three strands in MYP year 5 are: explain and demonstrate strategies that enhance interpersonal skills; develop goals and apply strategies to enhance performance; and analyse and evaluate performance.",
+        "Band 1 to 2: you identify strategies for working with others, outline goals, and outline your performance.",
+        "Band 3 to 4: you outline strategies and show them with some success, outline goals and apply some strategies, and describe performance.",
+        "Band 5 to 6: you describe and demonstrate strategies for working with others, develop goals and apply strategies to improve, and explain performance.",
+        "Band 7 to 8: you explain and demonstrate strategies that enhance interpersonal skills, develop goals and apply strategies that enhance performance, and both analyse and evaluate performance.",
+        "To score highly, name the interpersonal strategy you used and show it in a lesson, set goals that are measurable and reviewed, and support every judgment about performance with evidence such as video, statistics or test scores."
+      ],
+      "definitions": [
+        [
+          "Interpersonal skill",
+          "A skill used when working with other people, such as encouraging a teammate, listening, leading a warm up or settling a disagreement."
+        ],
+        [
+          "Goal",
+          "A measurable target for improvement, with a time frame, used to direct practice."
+        ],
+        [
+          "Analysing performance",
+          "Breaking a performance into parts using evidence, then judging strengths and weaknesses rather than giving a general impression."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the title of criterion D in MYP physical and health education?",
+          "options": [
+            "Evaluating",
+            "Reflecting and improving performance",
+            "Applying and performing",
+            "Responding"
+          ],
+          "answer": 1,
+          "explanation": "In this subject group D is Reflecting and improving performance. Evaluating is the design criterion D, and Responding belongs to the arts."
+        },
+        {
+          "q": "Which is the strongest evidence for the interpersonal strand of criterion D?",
+          "options": [
+            "Writing that teamwork is important",
+            "Leading a warm up and giving specific feedback to a partner, then explaining why that approach helped",
+            "Scoring the most points in a game",
+            "Knowing the rules of the sport"
+          ],
+          "answer": 1,
+          "explanation": "The strand asks you to explain and demonstrate strategies, so it needs both the action in lessons and the reasoning behind it."
+        },
+        {
+          "q": "A student writes 'my performance was quite good but I need to improve my fitness'. Which band does the analysis strand fit?",
+          "options": [
+            "7 to 8",
+            "5 to 6",
+            "1 to 2 or 3 to 4",
+            "It cannot be assessed"
+          ],
+          "answer": 2,
+          "explanation": "That is a general impression with no evidence. Explaining, analysing and evaluating all need specific evidence such as data or video."
+        },
+        {
+          "q": "Which goal would best support the second strand of criterion D?",
+          "options": [
+            "Raise first serve success from 45% to 60% over the next four weeks",
+            "Be a better server",
+            "Try harder in matches",
+            "Win more games than last term"
+          ],
+          "answer": 0,
+          "explanation": "It is measurable and time bound, so strategies can be chosen for it and progress can be reviewed with evidence."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name the three strands of criterion D.",
+          "Explain and demonstrate strategies to enhance interpersonal skills; develop goals and apply strategies to enhance performance; analyse and evaluate performance."
+        ],
+        [
+          "Give three interpersonal strategies.",
+          "Giving specific encouragement, listening and agreeing roles before play, and resolving a disagreement calmly; leading a warm up also counts."
+        ],
+        [
+          "What evidence supports an analysis of performance?",
+          "Video against a technique checklist, match statistics such as pass completion, and fitness test scores."
+        ],
+        [
+          "What does 'evaluate performance' require beyond analysis?",
+          "A judgment on how successful the performance was overall, with reasons and the next steps for improvement."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe how a student could analyse and evaluate their performance in a badminton unit so that criterion D reaches the top band.",
+          "marks": 4,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Describes collecting evidence, such as video or counts of successful shots",
+              "keywords": [
+                "video",
+                "record",
+                "count",
+                "statistic",
+                "data"
+              ]
+            },
+            {
+              "point": "Describes comparing the evidence with a model technique or agreed criteria",
+              "keywords": [
+                "compare",
+                "model",
+                "checklist",
+                "criteri",
+                "technique"
+              ]
+            },
+            {
+              "point": "Identifies specific strengths and weaknesses rather than general comments",
+              "keywords": [
+                "strength",
+                "weakness",
+                "specific"
+              ]
+            },
+            {
+              "point": "Sets goals and strategies to improve, and judges overall success with reasons",
+              "keywords": [
+                "goal",
+                "target",
+                "strateg",
+                "improve",
+                "evaluat"
+              ]
+            }
+          ],
+          "modelAnswer": "The student should gather evidence first, for example filming a game and counting how many first serves landed in and how many clears reached the back third. That evidence is then compared with a model technique or an agreed checklist, so the analysis names what is actually happening, such as the racket face opening too early on the serve. From there the student can state specific strengths and weaknesses rather than saying the performance was good, for example strong net play but only 45% of first serves in. Finally they set a measurable goal with a strategy to reach it, such as serve practice three times a week aiming for 60%, and judge overall success at the end of the unit, giving the reasons behind whatever the data shows."
+        }
+      ]
+    }
+  ]
+}

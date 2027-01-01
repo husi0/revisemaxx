@@ -1,0 +1,1926 @@
+{
+  "slug": "dp-film",
+  "name": "Film",
+  "description": "DP Film as set out in the guide first assessed in 2019, where students read, contextualise and make film across a range of production roles. These notes map each topic to the assessed tasks: the textual analysis, the comparative study, the film portfolio and the HL collaborative film project.",
+  "level": "DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/the-arts/film/",
+  "topics": [
+    {
+      "name": "Textual analysis",
+      "summary": "Reading film closely: how film language makes meaning in a short extract, the skills behind the externally assessed textual analysis (SL 30%, HL 20%).",
+      "notes": [
+        "The textual analysis is a written analysis of up to 1,750 words on a continuous extract of no more than five minutes, taken from a film on the IB's prescribed film list.",
+        "Film language has four main elements: mise-en-scène (setting, costume, lighting, performance, props), cinematography (shot size, angle, movement, focus, framing), editing (cuts, pace, transitions) and sound (dialogue, effects, score, silence).",
+        "Strong analysis links one specific technique to its effect on meaning or on the audience, for example a low-angle shot that makes a character look powerful.",
+        "Place the extract within the whole film and its context (when, where, by whom and for whom it was made), because context helps explain why choices were made.",
+        "Anchor points with timecodes and a few well-chosen screenshots, and keep the focus on how meaning is made instead of retelling the plot."
+      ],
+      "definitions": [
+        [
+          "Mise-en-scène",
+          "Everything placed in front of the camera and arranged in the frame: setting, props, costume, make-up, lighting and the actors' movement."
+        ],
+        [
+          "Diegetic sound",
+          "Sound that exists in the world of the story and that characters could hear, such as dialogue or a door slamming."
+        ],
+        [
+          "Continuity editing",
+          "A style of editing that hides cuts and keeps time and space clear, using rules such as the 180-degree rule and eyeline matches."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the maximum length of the film extract used in the textual analysis?",
+          "options": [
+            "Two minutes",
+            "Five minutes",
+            "Ten minutes",
+            "Fifteen minutes"
+          ],
+          "answer": 1,
+          "explanation": "The textual analysis focuses on one continuous extract of no more than five minutes."
+        },
+        {
+          "q": "Which of these is an example of non-diegetic sound?",
+          "options": [
+            "A car horn in the street outside",
+            "Two characters arguing",
+            "An orchestral score the characters cannot hear",
+            "A radio playing in a character's kitchen"
+          ],
+          "answer": 2,
+          "explanation": "Non-diegetic sound comes from outside the story world, such as a score or a narrator. The other sounds exist inside the scene."
+        },
+        {
+          "q": "A student writes: 'The camera looks down on the boy, who is framed small in the corner of the shot.' What would most improve this point?",
+          "options": [
+            "Explaining how the high angle and framing make him seem vulnerable",
+            "Describing what happens in the next scene",
+            "Adding the director's date of birth",
+            "Replacing the terms with the word 'shot'"
+          ],
+          "answer": 0,
+          "explanation": "The student has identified techniques but not their effect. Good analysis explains what the choice communicates."
+        },
+        {
+          "q": "Which of these belongs to cinematography rather than mise-en-scène?",
+          "options": [
+            "Costume design",
+            "Set dressing",
+            "Actor blocking",
+            "Rack focus"
+          ],
+          "answer": 3,
+          "explanation": "A rack focus is a camera technique that shifts focus between planes. Costume, set dressing and blocking are part of mise-en-scène."
+        }
+      ],
+      "flashcards": [
+        [
+          "Textual analysis: length and weighting",
+          "Up to 1,750 words on an extract of up to 5 minutes; external, SL 30%, HL 20%."
+        ],
+        [
+          "The four elements of film language",
+          "Mise-en-scène, cinematography, editing and sound."
+        ],
+        [
+          "Low-key lighting",
+          "Lighting with strong contrast and deep shadows, often used for mystery, threat or tension."
+        ],
+        [
+          "The 180-degree rule",
+          "Keeping the camera on one side of an imaginary line between characters so their screen positions stay consistent."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Analyse how editing could be used to build tension in a short film extract.",
+          "marks": 3,
+          "commandTerm": "Analyse",
+          "markScheme": [
+            {
+              "point": "Identifies a specific editing technique such as cross-cutting, cutaways, jump cuts or shot length",
+              "keywords": [
+                "cross-cut",
+                "crosscut",
+                "parallel edit",
+                "cutaway",
+                "jump cut",
+                "shot length",
+                "montage"
+              ]
+            },
+            {
+              "point": "Explains how the pace or rhythm of editing changes",
+              "keywords": [
+                "pace",
+                "rhythm",
+                "faster",
+                "shorter shots",
+                "quick cuts",
+                "accelerat"
+              ]
+            },
+            {
+              "point": "Links the technique to its effect on the audience",
+              "keywords": [
+                "tension",
+                "suspense",
+                "anxi",
+                "anticipat",
+                "audience",
+                "viewer"
+              ]
+            }
+          ],
+          "modelAnswer": "Cross-cutting between a character hiding and an intruder searching the house lets the audience see both sides at once. As the intruder gets closer, the shots become shorter and the pace speeds up. This quickening rhythm builds suspense, because the viewer knows the danger before the character does."
+        },
+        {
+          "q": "Explain why context should be discussed in a textual analysis.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Identifies a relevant type of context, such as sociocultural, historical or production context",
+              "keywords": [
+                "sociocultural",
+                "cultural",
+                "historical",
+                "social",
+                "political",
+                "production",
+                "industr"
+              ]
+            },
+            {
+              "point": "Explains that context helps account for film choices and meaning",
+              "keywords": [
+                "explain",
+                "why",
+                "meaning",
+                "choices",
+                "interpret",
+                "shaped"
+              ]
+            }
+          ],
+          "modelAnswer": "Context includes the sociocultural and production setting in which the film was made. It helps explain why the film-makers made certain choices, for example a low budget leading to location shooting, so the analysis can interpret meaning more fully."
+        }
+      ]
+    },
+    {
+      "name": "Comparative study",
+      "summary": "Comparing films across cultures: the externally assessed comparative study, a recorded multimedia presentation of up to 10 minutes (SL 30%, HL 20%).",
+      "notes": [
+        "Students choose an area of film focus, such as a genre, a film movement or a film theory, and study two films from contrasting cultural contexts through it.",
+        "A clear, focused question keeps the comparison tight, so both films are studied through the same lens.",
+        "The study is a recorded presentation of no more than 10 minutes, combining voice-over with clips, stills and on-screen text, plus a list of sources.",
+        "Compare throughout, point by point, instead of describing one film and then the other.",
+        "Explain how each film's cultural, historical or industrial context shaped its choices, using precise film vocabulary.",
+        "Design the visuals so what is on screen supports each spoken point; the presentation itself should show film awareness."
+      ],
+      "definitions": [
+        [
+          "Area of film focus",
+          "The lens chosen for the comparative study, such as a genre, movement or theory, used to compare two films."
+        ],
+        [
+          "Film movement",
+          "A group of films and film-makers sharing a style and approach in a particular time and place, such as Italian Neorealism."
+        ],
+        [
+          "Genre conventions",
+          "The familiar features of a type of film, such as settings, characters, plots and techniques, that audiences expect."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the maximum length of the comparative study recording?",
+          "options": [
+            "5 minutes",
+            "10 minutes",
+            "15 minutes",
+            "20 minutes"
+          ],
+          "answer": 1,
+          "explanation": "The comparative study is a recorded multimedia presentation of up to 10 minutes."
+        },
+        {
+          "q": "Which requirement applies to the two films chosen for the comparative study?",
+          "options": [
+            "They must be made in the same decade",
+            "They must share a director",
+            "They must both be on the textual analysis list",
+            "They must come from contrasting cultural contexts"
+          ],
+          "answer": 3,
+          "explanation": "The films are compared across contrasting cultural contexts through one area of film focus."
+        },
+        {
+          "q": "Which structure best suits a comparative study?",
+          "options": [
+            "Discuss film A fully, then film B fully",
+            "Organise by point, comparing both films in each section",
+            "List every technique in film A",
+            "Summarise both plots in detail first"
+          ],
+          "answer": 1,
+          "explanation": "A point-by-point structure keeps the comparison active throughout."
+        },
+        {
+          "q": "Which of these is a film movement?",
+          "options": [
+            "Italian Neorealism",
+            "Close-up",
+            "Jump cut",
+            "Three-point lighting"
+          ],
+          "answer": 0,
+          "explanation": "Italian Neorealism is a post-war movement known for location shooting and non-professional actors. The others are techniques."
+        }
+      ],
+      "flashcards": [
+        [
+          "Comparative study: format and weighting",
+          "Recorded multimedia presentation of up to 10 minutes; external, SL 30%, HL 20%."
+        ],
+        [
+          "Italian Neorealism",
+          "Post-war Italian movement using real locations, non-professional actors and stories of ordinary hardship."
+        ],
+        [
+          "French New Wave",
+          "Late 1950s and 1960s movement known for jump cuts, handheld camera, location shooting and breaking rules."
+        ],
+        [
+          "Point-by-point comparison",
+          "Organising by idea so each section discusses both films, instead of one film after the other."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how context could account for a difference between two films studied in a comparative study.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Identifies a relevant context, such as cultural, historical, political or industrial",
+              "keywords": [
+                "cultur",
+                "historic",
+                "politic",
+                "industr",
+                "economic",
+                "social"
+              ]
+            },
+            {
+              "point": "Links the context to a specific film choice or technique",
+              "keywords": [
+                "location",
+                "lighting",
+                "camera",
+                "editing",
+                "sound",
+                "budget",
+                "actor",
+                "style"
+              ]
+            },
+            {
+              "point": "Uses comparative language to set the two films against each other",
+              "keywords": [
+                "whereas",
+                "while",
+                "contrast",
+                "both",
+                "differ",
+                "similar",
+                "unlike"
+              ]
+            }
+          ],
+          "modelAnswer": "Post-war economic hardship in Italy meant some film-makers shot on real streets with non-professional actors. A Hollywood studio film of the same period, by contrast, used built sets and stars. So the industrial context explains why one film feels raw and documentary-like, whereas the other is polished and controlled."
+        }
+      ]
+    },
+    {
+      "name": "Film portfolio",
+      "summary": "The internally assessed film portfolio (SL 40%, HL 25%): practical work in three film production roles, shown in portfolio pages and a film reel.",
+      "notes": [
+        "Students take on three different roles from the five film production roles: screenwriter, director, cinematographer, editor and sound.",
+        "The submission has portfolio pages (up to 9 pages) and a film reel (up to 9 minutes), shared evenly across the three roles, plus a list of sources.",
+        "For each role, research film-makers known for that role, then show how that research shaped your own exercises and experiments.",
+        "Portfolio pages explain intentions, skills learned, challenges and reflection, with screenshots, diagrams or script extracts as evidence.",
+        "Pick roles that show range and plan the year so each role gets enough time, footage and reflection.",
+        "The portfolio is marked by the teacher and moderated by the IB, so clear labels and organisation help the reader find evidence for each role."
+      ],
+      "definitions": [
+        [
+          "Film reel",
+          "An edited video compilation of practical work, showing each production role in action."
+        ],
+        [
+          "Portfolio pages",
+          "Written and visual pages that document research, intentions, process and reflection for each role."
+        ],
+        [
+          "Internal assessment",
+          "Work marked by the teacher using IB criteria, then checked by an IB moderator on a sample."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "How many film production roles must a student cover in the film portfolio?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Five"
+          ],
+          "answer": 2,
+          "explanation": "The film portfolio covers three different film production roles."
+        },
+        {
+          "q": "Which pair of items makes up the main film portfolio submission?",
+          "options": [
+            "Portfolio pages and a film reel",
+            "An essay and an exam paper",
+            "A screenplay only",
+            "A recorded presentation and a report"
+          ],
+          "answer": 0,
+          "explanation": "The portfolio is submitted as portfolio pages and a film reel, plus sources."
+        },
+        {
+          "q": "A student researching the cinematographer role studies a well-known film's lighting. What should they do next?",
+          "options": [
+            "Copy the film shot for shot without comment",
+            "Move on to a different role",
+            "Write a biography of the cinematographer",
+            "Apply ideas from that lighting in their own exercise and reflect on the result"
+          ],
+          "answer": 3,
+          "explanation": "Research should feed into practice, with reflection on what was learned."
+        },
+        {
+          "q": "How is the film portfolio assessed?",
+          "options": [
+            "By an external examiner only",
+            "By the teacher, then moderated by the IB",
+            "By peer vote",
+            "It is not assessed"
+          ],
+          "answer": 1,
+          "explanation": "The film portfolio is internal assessment: teacher-marked and moderated by the IB."
+        }
+      ],
+      "flashcards": [
+        [
+          "Film portfolio: weighting",
+          "Internal; SL 40%, HL 25%."
+        ],
+        [
+          "Film portfolio: contents",
+          "Up to 9 portfolio pages and a film reel of up to 9 minutes, across three roles, plus sources."
+        ],
+        [
+          "Research in the portfolio",
+          "Study film-makers known for each role, then show how that research shaped your own work."
+        ],
+        [
+          "Moderation",
+          "An IB check of a sample of teacher-marked work to keep standards consistent across schools."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe how a student could show development in the sound role in their film portfolio.",
+          "marks": 3,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Refers to research into sound design or a sound practitioner",
+              "keywords": [
+                "research",
+                "sound designer",
+                "studied",
+                "inspired",
+                "practitioner"
+              ]
+            },
+            {
+              "point": "Describes practical sound work, such as Foley, ambience, recording or mixing",
+              "keywords": [
+                "foley",
+                "ambien",
+                "record",
+                "mix",
+                "atmos",
+                "dialogue",
+                "score"
+              ]
+            },
+            {
+              "point": "Shows reflection on progress or improvement",
+              "keywords": [
+                "reflect",
+                "improv",
+                "learn",
+                "develop",
+                "next time",
+                "progress"
+              ]
+            }
+          ],
+          "modelAnswer": "The student could research a sound designer known for layered ambience and note techniques used. They could then record Foley and room tone for a short scene and mix them under the dialogue, showing a before and after on the reel. In the pages they reflect on what improved, such as clearer dialogue, and what they would develop next."
+        }
+      ]
+    },
+    {
+      "name": "Production roles and the collaborative film project",
+      "summary": "How films are made: the production phases and the five film production roles, applied by HL students in the collaborative film project (HL 35%).",
+      "notes": [
+        "The guide names five film production roles: screenwriter, director, cinematographer, editor and sound.",
+        "Filmmaking moves through pre-production (script, storyboard, shot list, casting, location scouting), production (the shoot) and post-production (editing, sound design, colour grading).",
+        "In the HL collaborative film project, students work in a core production team, each taking a production role, to plan and make an original completed film of up to 7 minutes.",
+        "The team should agree its intention, audience and genre at the start, so every later choice in each role serves the same aim.",
+        "Keep clear records of planning documents, test shoots and decisions, since the process and each student's contribution are assessed as well as the final film.",
+        "Use original or properly licensed music and get consent from actors and location owners, as copyright and ethics matter in student production."
+      ],
+      "definitions": [
+        [
+          "Storyboard",
+          "A sequence of drawings or images showing planned shots in order, with notes on framing, movement and sound."
+        ],
+        [
+          "Shot list",
+          "A practical list of every shot needed for a scene, with shot size, angle, movement and equipment, used to plan the shoot."
+        ],
+        [
+          "Colour grading",
+          "Adjusting the colour, contrast and brightness of footage in post-production to create a consistent look or mood."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which of these is NOT one of the five film production roles named in the DP Film guide?",
+          "options": [
+            "Editor",
+            "Producer",
+            "Cinematographer",
+            "Sound"
+          ],
+          "answer": 1,
+          "explanation": "The five roles are screenwriter, director, cinematographer, editor and sound. Producer is not one of them."
+        },
+        {
+          "q": "Which task belongs to pre-production?",
+          "options": [
+            "Colour grading",
+            "Mixing the final soundtrack",
+            "Writing a shot list",
+            "Exporting the final cut"
+          ],
+          "answer": 2,
+          "explanation": "A shot list is made before the shoot. The other tasks happen in post-production."
+        },
+        {
+          "q": "What is the maximum running time of the completed film in the HL collaborative film project?",
+          "options": [
+            "7 minutes",
+            "3 minutes",
+            "5 minutes",
+            "12 minutes"
+          ],
+          "answer": 0,
+          "explanation": "The collaborative film project produces an original completed film of up to 7 minutes."
+        },
+        {
+          "q": "A cinematographer lights a night scene with one hard light from the side. Which effect is most likely?",
+          "options": [
+            "Flat, even lighting with few shadows",
+            "Strong contrast and deep shadows that suggest mystery",
+            "A bright, cheerful high-key look",
+            "No need for any colour grading"
+          ],
+          "answer": 1,
+          "explanation": "A single hard side light creates high contrast and shadow, a low-key look linked to mystery or threat."
+        }
+      ],
+      "flashcards": [
+        [
+          "The three phases of production",
+          "Pre-production, production and post-production."
+        ],
+        [
+          "The five film production roles",
+          "Screenwriter, director, cinematographer, editor and sound."
+        ],
+        [
+          "Collaborative film project (HL)",
+          "A core production team makes an original film of up to 7 minutes; each student also writes a project report."
+        ],
+        [
+          "Coverage",
+          "Shooting a scene from several angles and shot sizes so the editor has choices in post-production."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how careful pre-production can improve a short film made by a student team.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Names a pre-production document or task such as a storyboard, shot list, script or location scout",
+              "keywords": [
+                "storyboard",
+                "shot list",
+                "script",
+                "schedul",
+                "location",
+                "recce",
+                "casting"
+              ]
+            },
+            {
+              "point": "Explains a practical benefit on set, such as saving time or avoiding problems",
+              "keywords": [
+                "time",
+                "efficien",
+                "problem",
+                "organis",
+                "organiz",
+                "avoid"
+              ]
+            },
+            {
+              "point": "Links planning to the film's creative intention or consistency",
+              "keywords": [
+                "intention",
+                "vision",
+                "consisten",
+                "continuity",
+                "audience",
+                "mood"
+              ]
+            }
+          ],
+          "modelAnswer": "A storyboard and shot list let the team plan every set-up before the shoot. This saves time on set and avoids missing shots that cannot be filmed again. Planning also keeps framing and lighting consistent with the team's intention, so the final film has a clear mood."
+        }
+      ]
+    },
+    {
+      "name": "Evaluating your filmmaking",
+      "summary": "Evaluating your own filmmaking against your intentions, assessed in the HL collaborative film project report and in the reflective parts of the film portfolio pages.",
+      "notes": [
+        "Reflection means judging how well choices achieved the intention, using evidence from the film, not only describing what was done.",
+        "In the collaborative film project, each student writes a project report of up to 2,000 words covering intentions, their production role and an evaluation of the finished film.",
+        "Useful evidence includes test footage, audience or peer feedback, storyboard frames set beside final shots, and screenshots with timecodes.",
+        "Good evaluation names both strengths and weaknesses, then explains what would be done differently and why.",
+        "Reflect on collaboration too: how decisions were shared, how problems were solved and how your role affected the work of others."
+      ],
+      "definitions": [
+        [
+          "Intention",
+          "What a film-maker aims to make the audience think or feel, and the effect a choice is meant to create."
+        ],
+        [
+          "Evaluation",
+          "A judgement of how successful work is, weighing strengths and weaknesses with evidence."
+        ],
+        [
+          "Test shoot",
+          "A short trial filming used to check lighting, framing, performance or equipment before the main shoot."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which sentence is the strongest piece of evaluation?",
+          "options": [
+            "We filmed the chase scene on Saturday.",
+            "The handheld camera made the chase feel urgent, but the shake made the action hard to follow, so a gimbal would help.",
+            "I really enjoyed working on the film.",
+            "The film is seven minutes long."
+          ],
+          "answer": 1,
+          "explanation": "It names a choice, judges its effect, identifies a weakness and suggests an improvement."
+        },
+        {
+          "q": "What is the maximum length of the HL collaborative film project report?",
+          "options": [
+            "1,000 words",
+            "1,750 words",
+            "2,000 words",
+            "3,000 words"
+          ],
+          "answer": 2,
+          "explanation": "The project report is up to 2,000 words."
+        },
+        {
+          "q": "Why is audience feedback useful when reflecting on a finished film?",
+          "options": [
+            "It tests whether the intended effect actually reached viewers",
+            "It replaces the need for planning",
+            "It is the only thing examiners mark",
+            "It proves the film has no weaknesses"
+          ],
+          "answer": 0,
+          "explanation": "Feedback is evidence of how the film was received, which can be compared with the team's intentions."
+        },
+        {
+          "q": "A student only lists the tasks they did each week. What is missing?",
+          "options": [
+            "More dates",
+            "A longer list",
+            "Photos of the crew",
+            "Judgement of how well choices worked and why"
+          ],
+          "answer": 3,
+          "explanation": "A list of tasks is description. Reflection needs evaluation of effect and reasons."
+        }
+      ],
+      "flashcards": [
+        [
+          "Description vs evaluation",
+          "Description says what was done; evaluation judges how well it worked and why."
+        ],
+        [
+          "Collaborative film project report (HL)",
+          "Up to 2,000 words on intentions, role and evaluation of the finished film."
+        ],
+        [
+          "What makes reflection strong",
+          "Evidence, honest weaknesses, reasons and a clear next step."
+        ],
+        [
+          "Evidence for reflection",
+          "Test footage, feedback, storyboard-to-screen comparisons and timecoded stills."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Evaluate how a student editor could reflect on the success of a scene they cut for a team film.",
+          "marks": 4,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "States the intended effect of the scene",
+              "keywords": [
+                "intend",
+                "intention",
+                "aim",
+                "wanted",
+                "goal"
+              ]
+            },
+            {
+              "point": "Refers to an editing choice such as pace, cut type or shot order",
+              "keywords": [
+                "pace",
+                "cut",
+                "transition",
+                "rhythm",
+                "shot order",
+                "montage",
+                "continuity"
+              ]
+            },
+            {
+              "point": "Uses evidence such as audience feedback or comparison with plans",
+              "keywords": [
+                "feedback",
+                "audience",
+                "storyboard",
+                "test",
+                "evidence",
+                "viewer"
+              ]
+            },
+            {
+              "point": "Identifies a weakness and an improvement",
+              "keywords": [
+                "weakness",
+                "improve",
+                "differently",
+                "next time",
+                "would change",
+                "however"
+              ]
+            }
+          ],
+          "modelAnswer": "The editor should start with the intention, for example making the argument scene feel claustrophobic. They can explain that they used tight close-ups and faster cuts as the argument grew. Audience feedback showed most viewers felt the tension, which suggests the pace worked. However, some found one jump in time confusing, so next time a clearer transition would improve continuity."
+        }
+      ]
+    },
+    {
+      "name": "L1 Cinematography",
+      "summary": "Shot size, angle, movement, focus and light.",
+      "notes": [
+        "Shot sizes run from extreme long shot to extreme close-up. Wide shots show place; close-ups show feeling.",
+        "Angle: a low angle can give power, a high angle can make a person look weak, and a tilted (Dutch) angle can feel wrong.",
+        "Movement: pan, tilt, tracking, crane, handheld and zoom. A zoom changes the lens and not the place of the camera.",
+        "Depth of field: shallow focus picks out one plane; deep focus keeps all sharp.",
+        "Lighting: high-key is bright with few shadows, low-key is dark with strong contrast. Three-point light uses key, fill and back lights.",
+        "Colour and aspect ratio also carry meaning.",
+        "These are tendencies, not rules. Always read the shot in context."
+      ],
+      "definitions": [
+        [
+          "Depth of field",
+          "The range of distance that is in sharp focus."
+        ],
+        [
+          "Low-key lighting",
+          "Lighting with strong shadows and contrast."
+        ],
+        [
+          "Tracking shot",
+          "A shot in which the camera itself moves with or through the scene."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which shot best shows a tear on a cheek?",
+          "options": [
+            "Long shot",
+            "Extreme close-up",
+            "Establishing shot",
+            "High wide shot"
+          ],
+          "answer": 1,
+          "explanation": "It fills the frame with detail."
+        },
+        {
+          "q": "What is the difference between a zoom and a tracking shot?",
+          "options": [
+            "In a zoom the camera stays in place",
+            "A zoom is louder",
+            "Tracking changes the lens",
+            "There is none"
+          ],
+          "answer": 0,
+          "explanation": "Tracking moves the camera."
+        },
+        {
+          "q": "Film noir is known for which lighting?",
+          "options": [
+            "High-key",
+            "Flat",
+            "Natural daylight only",
+            "Low-key"
+          ],
+          "answer": 3,
+          "explanation": "Shadows suggest danger and doubt."
+        },
+        {
+          "q": "Which light separates a person from the background?",
+          "options": [
+            "Key light",
+            "Fill light",
+            "Back light",
+            "Red light"
+          ],
+          "answer": 2,
+          "explanation": "It draws an edge of light."
+        },
+        {
+          "q": "What can handheld camera suggest?",
+          "options": [
+            "Perfect calm",
+            "Urgency or realism",
+            "A drawing",
+            "A map"
+          ],
+          "answer": 1,
+          "explanation": "It often feels like being there."
+        },
+        {
+          "q": "Everything from the near flower to the far hill is sharp. What is this?",
+          "options": [
+            "Deep focus",
+            "Shallow focus",
+            "Soft focus",
+            "Rack focus"
+          ],
+          "answer": 0,
+          "explanation": "The viewer can choose where to look."
+        }
+      ],
+      "flashcards": [
+        [
+          "Three-point lighting",
+          "Key, fill and back light."
+        ],
+        [
+          "Dutch angle",
+          "A tilted camera that makes the image feel unstable."
+        ],
+        [
+          "Rack focus",
+          "Moving focus from one plane to another during a shot."
+        ],
+        [
+          "Establishing shot",
+          "A wide shot that shows where a scene takes place."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how shot size can change the way an audience feels about a character.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Wide",
+              "keywords": [
+                "wide",
+                "long shot"
+              ]
+            },
+            {
+              "point": "Close",
+              "keywords": [
+                "close-up"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "audience"
+              ]
+            }
+          ],
+          "modelAnswer": "A long shot of a small figure in an empty street makes the character look alone. A close-up brings the audience near to the face, so they share the fear or doubt."
+        },
+        {
+          "q": "Describe how you would light an interrogation scene.",
+          "marks": 3,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Key",
+              "keywords": [
+                "key light",
+                "lamp"
+              ]
+            },
+            {
+              "point": "Shadow",
+              "keywords": [
+                "shadow"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "tense",
+                "power"
+              ]
+            }
+          ],
+          "modelAnswer": "I would use one hard lamp above the table as the key light and little fill, so that half of each face is in shadow. The officer's face stays dark, which gives power and keeps the scene tense."
+        },
+        {
+          "q": "Discuss whether a low angle always makes a character look powerful.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Often",
+              "keywords": [
+                "often"
+              ]
+            },
+            {
+              "point": "Context",
+              "keywords": [
+                "child",
+                "context"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "It often makes a person look tall and strong. But in some films low angles show a child's view or make a man look absurd. I conclude that context, face and sound decide the meaning."
+        }
+      ],
+      "syllabus": "Film elements: what the camera does."
+    },
+    {
+      "name": "L2 Editing and sound",
+      "summary": "Cuts, rhythm, continuity, montage and sound design.",
+      "notes": [
+        "Continuity editing hides the cuts. It uses the 180-degree rule, matches on action, eyeline matches and shot/reverse shot.",
+        "Cross-cutting shows actions in different places at the same time.",
+        "Montage can compress time. Soviet filmmakers such as Eisenstein used the clash of shots to make ideas.",
+        "The Kuleshov effect: viewers find meaning in the link between two shots.",
+        "Transitions: cut, dissolve, fade, wipe and jump cut.",
+        "Diegetic sound belongs to the world of the film. Non-diegetic sound is added for the audience.",
+        "A sound bridge joins two scenes. Silence draws attention."
+      ],
+      "definitions": [
+        [
+          "Continuity editing",
+          "Editing that makes time and space seem smooth and clear."
+        ],
+        [
+          "Cross-cutting",
+          "Moving between actions that happen in different places."
+        ],
+        [
+          "Kuleshov effect",
+          "The way meaning comes from the order of shots."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What does the 180-degree rule protect?",
+          "options": [
+            "The camera's battery",
+            "The actors' voices",
+            "Clear direction between characters",
+            "The film's length"
+          ],
+          "answer": 2,
+          "explanation": "Crossing the line may confuse viewers."
+        },
+        {
+          "q": "A bomb ticks while a family eats next door. Which technique links the two?",
+          "options": [
+            "Dissolve",
+            "Cross-cutting",
+            "Voice-over",
+            "Zoom"
+          ],
+          "answer": 1,
+          "explanation": "It builds suspense."
+        },
+        {
+          "q": "The sound of a train begins before we see the station. What is this?",
+          "options": [
+            "A jump cut",
+            "A wipe",
+            "A sound bridge",
+            "A montage of attractions"
+          ],
+          "answer": 2,
+          "explanation": "Sound leads into the next scene."
+        },
+        {
+          "q": "What does a jump cut do?",
+          "options": [
+            "Hides the edit",
+            "Breaks smooth time within a shot",
+            "Fades to black",
+            "Adds music"
+          ],
+          "answer": 1,
+          "explanation": "Breathless by Godard is known for it."
+        },
+        {
+          "q": "Which sound is diegetic?",
+          "options": [
+            "A phone rings in the character's room",
+            "A film score",
+            "A narrator from outside the story",
+            "Trailer music"
+          ],
+          "answer": 0,
+          "explanation": "Characters can hear it."
+        },
+        {
+          "q": "What does a long dissolve often suggest?",
+          "options": [
+            "A sudden shock",
+            "Loud noise",
+            "The end credits only",
+            "Time passing"
+          ],
+          "answer": 3,
+          "explanation": "It blends two images."
+        }
+      ],
+      "flashcards": [
+        [
+          "Shot/reverse shot",
+          "Cutting between two people in a conversation."
+        ],
+        [
+          "Match cut",
+          "A cut that joins two shots by similar shape or movement."
+        ],
+        [
+          "Eisenstein",
+          "Soviet director of Battleship Potemkin and a theorist of montage."
+        ],
+        [
+          "Foley",
+          "Everyday sounds made and recorded for a film."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how editing can create suspense.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Cross-cut",
+              "keywords": [
+                "cross-cut"
+              ]
+            },
+            {
+              "point": "Pace",
+              "keywords": [
+                "short",
+                "faster"
+              ]
+            },
+            {
+              "point": "Knowledge",
+              "keywords": [
+                "audience knows"
+              ]
+            }
+          ],
+          "modelAnswer": "Cross-cutting between a thief and a returning owner lets us feel time running out. The audience knows more than the characters. Shots become short as the two come closer."
+        },
+        {
+          "q": "Compare continuity editing with Soviet montage.",
+          "marks": 3,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Continuity",
+              "keywords": [
+                "smooth",
+                "hide"
+              ]
+            },
+            {
+              "point": "Montage",
+              "keywords": [
+                "clash",
+                "idea"
+              ]
+            },
+            {
+              "point": "Viewer",
+              "keywords": [
+                "viewer"
+              ]
+            }
+          ],
+          "modelAnswer": "Continuity editing hides the cut so that the story feels smooth. Soviet montage uses the clash of shots to create an idea, and the viewer has to make the link."
+        },
+        {
+          "q": "Describe the sound design for a scene in which a character is lost in a forest.",
+          "marks": 3,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Diegetic",
+              "keywords": [
+                "wind",
+                "branch"
+              ]
+            },
+            {
+              "point": "Off-screen",
+              "keywords": [
+                "off-screen"
+              ]
+            },
+            {
+              "point": "Silence or music",
+              "keywords": [
+                "silence",
+                "drone"
+              ]
+            }
+          ],
+          "modelAnswer": "Wind and the crack of a branch are the only close sounds. An off-screen call that we cannot place makes the space seem large. Then all sound stops, and the silence shows that something is near."
+        }
+      ],
+      "syllabus": "Film elements: how shots and sounds are joined."
+    },
+    {
+      "name": "L3 Mise-en-scène, story and genre",
+      "summary": "Everything in the frame, and how stories are built.",
+      "notes": [
+        "Mise-en-scène is all that is placed in the frame: setting, props, costume, make-up, light, colour, acting and position.",
+        "Story is all events in order. Plot is how the film arranges them.",
+        "Three-act structure: set-up, confrontation and resolution. Other forms include circular and multi-strand stories.",
+        "Genre is a set of shared expectations, such as in the western, horror or musical. Films repeat, mix and break them.",
+        "Point of view may be limited to one person or know everything.",
+        "Films also carry ideas on class, gender and nation, whether planned or not.",
+        "Non-fiction films also choose and arrange. No documentary is a clear window."
+      ],
+      "definitions": [
+        [
+          "Mise-en-scène",
+          "Everything that is arranged in front of the camera."
+        ],
+        [
+          "Genre",
+          "A type of film with shared conventions."
+        ],
+        [
+          "Plot",
+          "The order and way in which story events are shown."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is part of mise-en-scène?",
+          "options": [
+            "A cut",
+            "A broken clock on the wall",
+            "A voice-over",
+            "A dissolve"
+          ],
+          "answer": 1,
+          "explanation": "It is a prop in the frame."
+        },
+        {
+          "q": "A film begins with the ending and then goes back. What differs?",
+          "options": [
+            "Plot order and story order",
+            "Genre and sound",
+            "Lens and light",
+            "Costume and set"
+          ],
+          "answer": 0,
+          "explanation": "The events are rearranged."
+        },
+        {
+          "q": "What does a genre give the audience?",
+          "options": [
+            "A free ticket",
+            "The ending in every case",
+            "A script",
+            "Expectations"
+          ],
+          "answer": 3,
+          "explanation": "Films can play with them."
+        },
+        {
+          "q": "Why is a documentary not neutral?",
+          "options": [
+            "It has no camera",
+            "It is always false",
+            "The maker chooses, films and arranges material",
+            "It uses actors only"
+          ],
+          "answer": 2,
+          "explanation": "Selection shapes meaning."
+        },
+        {
+          "q": "A character slowly wears darker clothes. What does the costume show?",
+          "options": [
+            "A mistake",
+            "A change in the character",
+            "The weather only",
+            "The budget"
+          ],
+          "answer": 1,
+          "explanation": "Costume can carry a character arc."
+        },
+        {
+          "q": "Which describes the second act in a three-act film?",
+          "options": [
+            "Obstacles grow",
+            "The world is introduced",
+            "All is solved",
+            "The credits roll"
+          ],
+          "answer": 0,
+          "explanation": "It is the longest part."
+        }
+      ],
+      "flashcards": [
+        [
+          "Three-act structure",
+          "Set-up, confrontation and resolution."
+        ],
+        [
+          "Subverting a genre",
+          "Breaking its expected rules for effect."
+        ],
+        [
+          "Character arc",
+          "How a character changes through a story."
+        ],
+        [
+          "Motif",
+          "An image, sound or idea that returns."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how mise-en-scène can show the distance between two characters.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Space",
+              "keywords": [
+                "table",
+                "space"
+              ]
+            },
+            {
+              "point": "Colour or prop",
+              "keywords": [
+                "colour",
+                "prop",
+                "door"
+              ]
+            },
+            {
+              "point": "Meaning",
+              "keywords": [
+                "shows",
+                "cold"
+              ]
+            }
+          ],
+          "modelAnswer": "The couple sits at both ends of a long table with a large empty space between them. A door frame cuts the image in two. The cold blue colour on one side and warm light on the other shows that they no longer share a life."
+        },
+        {
+          "q": "Compare how two genres might show a dark house.",
+          "marks": 3,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Horror",
+              "keywords": [
+                "horror"
+              ]
+            },
+            {
+              "point": "Comedy",
+              "keywords": [
+                "comedy"
+              ]
+            },
+            {
+              "point": "Expectation",
+              "keywords": [
+                "expect"
+              ]
+            }
+          ],
+          "modelAnswer": "In a horror film the audience expects danger, so slow movement and shadow build fear. In a comedy the same house sets up a joke: we expect a fright, and a cat appears."
+        },
+        {
+          "q": "Discuss whether films shape or reflect society.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Reflect",
+              "keywords": [
+                "reflect"
+              ]
+            },
+            {
+              "point": "Shape",
+              "keywords": [
+                "shape"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "both"
+              ]
+            }
+          ],
+          "modelAnswer": "Films reflect their time, as monster films of the 1950s reflect fear of nuclear war. They also shape ideas about beauty or heroes, because millions see them. Both happen at once, and audiences also read films in different ways."
+        }
+      ],
+      "syllabus": "Film elements and structure."
+    },
+    {
+      "name": "C1 Film movements and contexts",
+      "summary": "Cinema across time and culture.",
+      "notes": [
+        "Context includes history, economy, politics, technology and culture.",
+        "German Expressionism (1920s): distorted sets and shadows. Italian neorealism (1940s): real streets, ordinary people.",
+        "French New Wave (from the late 1950s): jump cuts, real places and personal films.",
+        "Japanese masters such as Ozu, with low still shots, and Kurosawa, with weather and movement.",
+        "Third Cinema in Latin America used film against colonial power. African film grew with Sembène.",
+        "Bollywood mixes song, drama and romance. Nollywood in Nigeria makes many films at low cost.",
+        "Auteur theory sees the director as author. Critics point to teamwork and industry."
+      ],
+      "definitions": [
+        [
+          "Neorealism",
+          "An Italian style with real places and ordinary people after the Second World War."
+        ],
+        [
+          "Auteur",
+          "A director seen as the author of a film."
+        ],
+        [
+          "Third Cinema",
+          "A movement that used film as a tool of liberation."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which film movement used painted, crooked sets?",
+          "options": [
+            "Neorealism",
+            "French New Wave",
+            "German Expressionism",
+            "Dogme 95"
+          ],
+          "answer": 2,
+          "explanation": "The Cabinet of Dr. Caligari is an example."
+        },
+        {
+          "q": "Why did neorealist directors film in the streets?",
+          "options": [
+            "It was the law",
+            "Studios were damaged and they wanted real life",
+            "Actors refused studios",
+            "Colour film needed sun"
+          ],
+          "answer": 1,
+          "explanation": "Bicycle Thieves is a key film."
+        },
+        {
+          "q": "Who is called a father of African cinema?",
+          "options": [
+            "Ousmane Sembène",
+            "Yasujirō Ozu",
+            "Fritz Lang",
+            "Agnès Varda"
+          ],
+          "answer": 0,
+          "explanation": "He worked in Senegal."
+        },
+        {
+          "q": "What is a criticism of auteur theory?",
+          "options": [
+            "Directors do not exist",
+            "Films have no style",
+            "It counts actors only",
+            "Films are made by many people"
+          ],
+          "answer": 3,
+          "explanation": "Writers, editors and studios matter."
+        },
+        {
+          "q": "Which feature is typical of the French New Wave?",
+          "options": [
+            "Only studio sets",
+            "Silent acting",
+            "Jump cuts and filming in real places",
+            "Hidden cuts only"
+          ],
+          "answer": 2,
+          "explanation": "It broke classic rules."
+        },
+        {
+          "q": "Which question is about economic context?",
+          "options": [
+            "What colour is the car?",
+            "Who paid for the film and why?",
+            "Who plays the hero?",
+            "How long is the title?"
+          ],
+          "answer": 1,
+          "explanation": "Money affects what can be made."
+        }
+      ],
+      "flashcards": [
+        [
+          "Ozu's style",
+          "Still, low camera and quiet family stories."
+        ],
+        [
+          "Nollywood",
+          "Nigeria's large film industry."
+        ],
+        [
+          "Agnès Varda",
+          "A director linked with the French New Wave."
+        ],
+        [
+          "Dogme 95",
+          "A Danish movement with strict rules, such as handheld camera and real places."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how historical context shaped Italian neorealism.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Context",
+              "keywords": [
+                "war",
+                "poverty"
+              ]
+            },
+            {
+              "point": "Style",
+              "keywords": [
+                "street",
+                "non-professional"
+              ]
+            },
+            {
+              "point": "Aim",
+              "keywords": [
+                "real"
+              ]
+            }
+          ],
+          "modelAnswer": "After the war Italy had poverty and damaged studios. Directors filmed in the street, often with non-professional actors. They wanted to show real life in place of the glossy films made under Fascism."
+        },
+        {
+          "q": "Compare how two movements used location.",
+          "marks": 3,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Expressionism",
+              "keywords": [
+                "studio"
+              ]
+            },
+            {
+              "point": "Neorealism",
+              "keywords": [
+                "street",
+                "real"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "mind",
+                "society"
+              ]
+            }
+          ],
+          "modelAnswer": "Expressionism built strange studio sets to show the mind of a character. Neorealism used real streets to show society as it was."
+        },
+        {
+          "q": "Discuss the claim that the director is the author of a film.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "style"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "team",
+                "studio"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Some directors have a clear style across many films, such as Ozu's low camera. But a film needs a team, and a studio may change the ending. I conclude that author is a useful idea for study, not a full description of how films are made."
+        }
+      ],
+      "syllabus": "Contextualizing film."
+    },
+    {
+      "name": "P1 Production roles",
+      "summary": "From idea to finished film.",
+      "notes": [
+        "Stages: development, pre-production, production, post-production and distribution.",
+        "Roles in the course: cinematographer, director, editor, screenwriter and sound. Portfolio students explore three roles.",
+        "Pre-production papers: script, storyboard, shot list, schedule and risk assessment.",
+        "Write clear filmmaker intentions first, then choose techniques to meet them.",
+        "On set: check exposure, focus, sound levels and continuity. Record room tone.",
+        "In the edit: assembly, rough cut, fine cut, sound mix, colour and titles.",
+        "Use only music and images that you made or may use."
+      ],
+      "definitions": [
+        [
+          "Filmmaker intentions",
+          "What the maker wants to express and the effect they want."
+        ],
+        [
+          "Storyboard",
+          "Drawings that plan each shot."
+        ],
+        [
+          "Room tone",
+          "The quiet background sound of a place, recorded to smooth the edit."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "When is a storyboard made?",
+          "options": [
+            "Post-production",
+            "Distribution",
+            "After release",
+            "Pre-production"
+          ],
+          "answer": 3,
+          "explanation": "It helps to plan shots."
+        },
+        {
+          "q": "Why record room tone?",
+          "options": [
+            "To test the lights",
+            "To warm the room",
+            "To fill gaps between edits of sound",
+            "To write the script"
+          ],
+          "answer": 2,
+          "explanation": "Sudden silence sounds wrong."
+        },
+        {
+          "q": "Which sentence shows a good intention for an editor?",
+          "options": [
+            "I will edit the film",
+            "I want short shots to make her panic felt",
+            "I like the software",
+            "The film is 3 minutes"
+          ],
+          "answer": 1,
+          "explanation": "It joins technique and effect."
+        },
+        {
+          "q": "How many roles does the film portfolio cover?",
+          "options": [
+            "Three",
+            "One",
+            "Five",
+            "Ten"
+          ],
+          "answer": 0,
+          "explanation": "One reel for each role."
+        },
+        {
+          "q": "What is a continuity error?",
+          "options": [
+            "A slow scene",
+            "A loud song",
+            "A long title",
+            "A glass is full, then empty, then full again"
+          ],
+          "answer": 3,
+          "explanation": "Shots do not match."
+        },
+        {
+          "q": "Who decides on lens and lighting with the director?",
+          "options": [
+            "Editor",
+            "Screenwriter",
+            "Cinematographer",
+            "Distributor"
+          ],
+          "answer": 2,
+          "explanation": "This role is about the image."
+        }
+      ],
+      "flashcards": [
+        [
+          "Five stages of filmmaking",
+          "Development, pre-production, production, post-production and distribution."
+        ],
+        [
+          "Five roles in the course",
+          "Cinematographer, director, editor, screenwriter and sound."
+        ],
+        [
+          "Rough cut",
+          "An early version of the whole film."
+        ],
+        [
+          "Copyright-cleared",
+          "Allowed for use by the owner or law."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write filmmaker intentions for a one-minute scene on waiting.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Feeling",
+              "keywords": [
+                "feel"
+              ]
+            },
+            {
+              "point": "Technique",
+              "keywords": [
+                "long take",
+                "sound",
+                "close-up"
+              ]
+            },
+            {
+              "point": "Link",
+              "keywords": [
+                "so that",
+                "to make"
+              ]
+            }
+          ],
+          "modelAnswer": "I want the audience to feel each second. I will use one long take of a woman at a window and raise the sound of a clock so that time becomes heavy."
+        },
+        {
+          "q": "Explain why planning saves time in production.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Plan",
+              "keywords": [
+                "shot list",
+                "storyboard"
+              ]
+            },
+            {
+              "point": "Time",
+              "keywords": [
+                "time"
+              ]
+            },
+            {
+              "point": "Problem",
+              "keywords": [
+                "light",
+                "miss"
+              ]
+            }
+          ],
+          "modelAnswer": "A shot list tells the crew what to film and in which order. They lose no time in deciding on set, and do not miss a shot before the light changes."
+        },
+        {
+          "q": "Outline how to solve a disagreement between director and editor.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Intention",
+              "keywords": [
+                "intention"
+              ]
+            },
+            {
+              "point": "Test",
+              "keywords": [
+                "two versions",
+                "test"
+              ]
+            },
+            {
+              "point": "Decide",
+              "keywords": [
+                "audience",
+                "decide"
+              ]
+            }
+          ],
+          "modelAnswer": "Go back to the shared intention. Cut two versions and test them with a small audience. Then decide with the evidence."
+        }
+      ],
+      "syllabus": "Exploring film production roles, and the HL collaborative project."
+    },
+    {
+      "name": "S1 The film assessments",
+      "summary": "Textual analysis, comparative study, portfolio and HL project.",
+      "notes": [
+        "Textual analysis (SL 30, HL 20 per cent): up to 1,750 words on an extract of up to 5 minutes from a film chosen from the IB list.",
+        "Comparative study (SL 30, HL 20): a recorded essay of up to 10 minutes on two films from different cultural contexts, through one area of film focus.",
+        "Film portfolio (internal, SL 40, HL 25): a reel of up to 9 minutes and pages for three roles.",
+        "HL collaborative project (35): a completed film of up to 7 minutes and a report of up to 2,000 words.",
+        "Areas of film focus include theory, genre or style, movement, and film elements.",
+        "In analysis, name the time, the technique, the effect and the link with context.",
+        "Cite all films and sources."
+      ],
+      "definitions": [
+        [
+          "Extract",
+          "A chosen part of a longer work."
+        ],
+        [
+          "Area of film focus",
+          "The theory, genre, movement or element used as a lens."
+        ],
+        [
+          "Film reel",
+          "Selected footage that shows a student's work in a role."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the word limit of the textual analysis?",
+          "options": [
+            "500 words",
+            "4,000 words",
+            "10,000 words",
+            "1,750 words"
+          ],
+          "answer": 3,
+          "explanation": "It is on one extract."
+        },
+        {
+          "q": "What must be different in the two films of the comparative study?",
+          "options": [
+            "Their length",
+            "Their colour",
+            "Their cultural context",
+            "Their language only"
+          ],
+          "answer": 2,
+          "explanation": "The comparison should reach across cultures."
+        },
+        {
+          "q": "Which topic is best for a comparative study?",
+          "options": [
+            "Why films are good",
+            "How two horror films from Japan and Mexico use sound to suggest ghosts",
+            "The life of two actors",
+            "All horror films"
+          ],
+          "answer": 1,
+          "explanation": "It has one focus and two clear films."
+        },
+        {
+          "q": "Which task is only for HL?",
+          "options": [
+            "Collaborative film project",
+            "Film portfolio",
+            "Textual analysis",
+            "Comparative study"
+          ],
+          "answer": 0,
+          "explanation": "It counts for 35 per cent."
+        },
+        {
+          "q": "Which note is best evidence in textual analysis?",
+          "options": [
+            "The camera moves",
+            "It is scary",
+            "The actor is good",
+            "At 02:14 a slow track towards the door hides the figure behind her"
+          ],
+          "answer": 3,
+          "explanation": "It is exact and leads to effect."
+        },
+        {
+          "q": "How much does the portfolio count at SL?",
+          "options": [
+            "10 per cent",
+            "25 per cent",
+            "40 per cent",
+            "60 per cent"
+          ],
+          "answer": 2,
+          "explanation": "At HL it is 25 per cent."
+        }
+      ],
+      "flashcards": [
+        [
+          "Four parts of an analytical point",
+          "Time, technique, effect and context."
+        ],
+        [
+          "Comparative study length",
+          "Up to 10 minutes."
+        ],
+        [
+          "Portfolio reel length",
+          "Up to 9 minutes, 3 for each role."
+        ],
+        [
+          "HL film length",
+          "Up to 7 minutes."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write one analytical sentence on a shot in which a child walks through a huge empty hall.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Technique",
+              "keywords": [
+                "long shot",
+                "wide",
+                "high angle"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "small",
+                "alone"
+              ]
+            },
+            {
+              "point": "Meaning",
+              "keywords": [
+                "power",
+                "institution",
+                "school"
+              ]
+            }
+          ],
+          "modelAnswer": "The wide high-angle shot makes the child small and alone in the hall, which suggests the power of the school over him."
+        },
+        {
+          "q": "Outline a structure for a comparative study video.",
+          "marks": 4,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Focus",
+              "keywords": [
+                "focus"
+              ]
+            },
+            {
+              "point": "Points",
+              "keywords": [
+                "point"
+              ]
+            },
+            {
+              "point": "Evidence",
+              "keywords": [
+                "clip"
+              ]
+            },
+            {
+              "point": "Conclusion",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Begin with the films, their contexts and the focus. Make three points, each with a clip from both films side by side. Compare in each point. End with a conclusion that answers the question."
+        },
+        {
+          "q": "Explain why context is needed in textual analysis.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Meaning",
+              "keywords": [
+                "meaning"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "war",
+                "censor",
+                "example"
+              ]
+            }
+          ],
+          "modelAnswer": "The same image can have a different meaning in another time. For example, an empty chair in a film made under censorship may stand for a person who was taken away, which a viewer without context would miss."
+        }
+      ],
+      "syllabus": "Assessment, from the guide first assessed in 2019."
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "slug": "pre-dp-intro-to-cas",
+  "name": "Intro to CAS",
+  "description": "What Creativity, Activity, Service asks of DP students: the three strands, the seven learning outcomes, the CAS project, reflection and how to plan a balanced programme before the diploma begins.",
+  "level": "Pre-DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/creativity-activity-and-service/",
+  "topics": [
+    {
+      "name": "Creativity",
+      "summary": "The CAS strand about exploring and extending ideas to make an original or interpretive product or performance.",
+      "syllabus": "Extra foundation topic. It isn't one of the school units, but DP courses build on it.",
+      "notes": [
+        "CAS (Creativity, Activity, Service) is one of the three parts of the DP core, along with TOK and the extended essay; it is not graded, but completing it is a requirement for the diploma.",
+        "Creativity means exploring and extending ideas that lead to an original or interpretive product or performance, such as composing music, designing a website, writing a play or learning a new art form.",
+        "A creativity experience should involve a real challenge: a student who has played piano for ten years could start composing or learn jazz improvisation rather than simply continue the same lessons.",
+        "Creativity can be individual or group based, and the process (trying ideas, failing, improving) matters as much as the final product.",
+        "Work that is assessed as part of a DP subject, for example the artwork for a Visual Arts course, should not also be counted as a CAS experience.",
+        "Good creativity experiences can show several learning outcomes at once, such as identifying strengths and areas for growth (LO1) and undertaking a new challenge (LO2)."
+      ],
+      "definitions": [
+        ["CAS", "Creativity, Activity, Service: the DP core component in which students take part in a balanced range of experiences over at least 18 months, alongside their academic studies."],
+        ["Creativity (CAS strand)", "Exploring and extending ideas leading to an original or interpretive product or performance."],
+        ["CAS experience", "A specific event or series of events in which a student takes part in one or more of the three CAS strands."]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which of these is the strongest creativity experience for a student who already paints well?",
+          "options": ["Painting the same style of landscape every week", "Teaching themselves digital animation and producing a short film", "Watching art tutorials online", "Buying new paint brushes"],
+          "answer": 1,
+          "explanation": "Learning a new medium and producing a finished piece is a genuine challenge that extends their ideas and skills. Repeating a mastered skill offers little growth."
+        },
+        {
+          "q": "Which of these would NOT normally count as a creativity experience for CAS?",
+          "options": ["Writing and performing an original song with friends", "Designing costumes for the school play", "Creating a recipe book of dishes from your family's culture", "Producing the artwork that is assessed for DP Visual Arts"],
+          "answer": 3,
+          "explanation": "Work that is part of a DP subject's assessment is already credited there, so it should not also be counted as a CAS experience."
+        },
+        {
+          "q": "Which three components make up the DP core?",
+          "options": ["TOK, the extended essay and CAS", "TOK, CAS and the personal project", "The extended essay, CAS and internal assessment", "Language A, TOK and CAS"],
+          "answer": 0,
+          "explanation": "The DP core is Theory of Knowledge, the extended essay, and Creativity, Activity, Service. The personal project belongs to the MYP."
+        },
+        {
+          "q": "In a creativity experience, why does the process matter as much as the final product?",
+          "options": ["Because the product is graded by the IB", "Because only finished products can go in a portfolio", "Because experimenting, failing and improving is where much of the learning happens", "Because creativity experiences must last exactly one month"],
+          "answer": 2,
+          "explanation": "CAS is about growth, so the attempts, setbacks and improvements, recorded through reflection, show learning even if the final product is imperfect."
+        }
+      ],
+      "flashcards": [
+        ["Is CAS graded?", "No. It is not given a grade, but completing it is a requirement to be awarded the IB Diploma."],
+        ["What makes a creativity experience challenging?", "It pushes you beyond what you can already do, for example a new medium, a new style, or creating original work instead of copying."],
+        ["Give three examples of creativity experiences.", "Any three of: composing music, writing a short story, coding an app, choreographing a dance, designing a mural, directing a short film, starting a photography project."],
+        ["How long does a DP student's CAS programme last?", "At least 18 months, with regular engagement across the two years of the diploma."]
+      ],
+      "free": [
+        {
+          "q": "A student has danced ballet for eight years and wants to count weekly ballet classes as a creativity experience. Suggest how they could make this a stronger creativity experience, and explain why.",
+          "marks": 3,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            { "point": "Suggests a new challenge, such as choreographing an original piece or learning a new dance style", "keywords": ["choreograph", "new style", "original", "contemporary", "hip hop", "hip-hop", "create", "compose"] },
+            { "point": "Explains that this extends ideas or skills beyond what they can already do", "keywords": ["challenge", "extend", "beyond", "new skill", "comfort zone", "growth", "develop"] },
+            { "point": "Links to an original or interpretive product or performance, or to a learning outcome", "keywords": ["perform", "product", "show", "learning outcome", "lo2", "lo1"] }
+          ],
+          "modelAnswer": "Instead of continuing the same classes, the student could choreograph an original contemporary piece and perform it at a school showcase. This is a stronger creativity experience because it takes them beyond skills they have already mastered and makes them generate and develop their own ideas. It also leads to a clear performance and shows LO2, undertaking a new challenge and developing new skills."
+        }
+      ]
+    },
+    {
+      "name": "Activity",
+      "summary": "The CAS strand about physical exertion that contributes to a healthy lifestyle and balances academic work.",
+      "syllabus": "Extra foundation topic. It isn't one of the school units, but DP courses build on it.",
+      "notes": [
+        "Activity means physical exertion contributing to a healthy lifestyle, such as team sports, running, swimming, dance, climbing, hiking or regular gym training.",
+        "Activity is meant to complement academic study across the DP, so regular commitment over time (for example weekly training) is valued more than a single event.",
+        "Students at any fitness level can take part: what matters is setting personal goals and making progress, not being elite.",
+        "An activity experience becomes more valuable with a clear goal, such as running 5 km without stopping by the end of term, or learning a new sport.",
+        "Activity often shows learning outcomes such as commitment and perseverance (LO4) and collaboration (LO5) in team sports.",
+        "Some experiences cover more than one strand: organising a charity fun run for a local hospital can involve activity, service and creativity together."
+      ],
+      "definitions": [
+        ["Activity (CAS strand)", "Physical exertion contributing to a healthy lifestyle."],
+        ["LO4", "The learning outcome about showing commitment to and perseverance in CAS experiences."],
+        ["LO5", "The learning outcome about demonstrating the skills and recognising the benefits of working collaboratively."]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which of these is the clearest example of the activity strand?",
+          "options": ["Playing chess in a weekly club", "Training twice a week with the school basketball team", "Watching football matches on TV", "Writing a blog about healthy eating"],
+          "answer": 1,
+          "explanation": "Activity requires physical exertion that supports a healthy lifestyle. Basketball training does; chess, watching sport and blogging do not."
+        },
+        {
+          "q": "A student who has never run before sets a goal to complete a 5 km race in three months. Which learning outcome is most clearly shown if they keep training through setbacks?",
+          "options": ["LO6: engagement with issues of global significance", "LO7: ethics of choices and actions", "LO4: commitment and perseverance", "LO3: initiating and planning a CAS experience only"],
+          "answer": 2,
+          "explanation": "Continuing to train regularly despite setbacks is a clear example of commitment to and perseverance in a CAS experience."
+        },
+        {
+          "q": "Why is regular weekly training generally valued more than a single sports day?",
+          "options": ["CAS values ongoing commitment and growth over time", "Single events are not allowed in CAS", "CAS requires 150 hours of sport", "Only team sports count"],
+          "answer": 0,
+          "explanation": "CAS emphasises sustained engagement. Single events can count, but regular commitment gives more chance to grow and show learning outcomes. CAS does not count hours."
+        },
+        {
+          "q": "Which experience combines activity and service?",
+          "options": ["Swimming lengths alone for fitness", "Painting a mural", "Tutoring a younger student in maths", "Coaching a weekly football session for children at a local community centre"],
+          "answer": 3,
+          "explanation": "Coaching involves physical exertion (activity) and meets a community need by giving children a free sports session (service)."
+        }
+      ],
+      "flashcards": [
+        ["Define the activity strand.", "Physical exertion contributing to a healthy lifestyle."],
+        ["Do you need to be good at sport for activity?", "No. Any fitness level works; what counts is setting personal goals and showing progress and commitment."],
+        ["Does CAS require a set number of hours?", "No. The current CAS programme focuses on learning outcomes and regular engagement, not on counting hours."],
+        ["Which learning outcome do team sports often show?", "LO5: working collaboratively, as well as LO4: commitment and perseverance."]
+      ],
+      "free": [
+        {
+          "q": "Explain how a student could use a new sport as a CAS activity experience that shows at least two learning outcomes.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "Identifies a relevant physical activity with a clear personal goal", "keywords": ["goal", "target", "aim", "by the end", "improve"] },
+            { "point": "Links to one learning outcome with a reason (for example LO2 new challenge, or LO4 perseverance)", "keywords": ["lo2", "lo4", "challenge", "persever", "commitment", "new skill"] },
+            { "point": "Links to a second learning outcome with a reason (for example LO1 strengths and growth, or LO5 collaboration)", "keywords": ["lo1", "lo5", "strength", "area for growth", "areas for growth", "collaborat", "team"] },
+            { "point": "Mentions regular commitment over time or recording evidence and reflection", "keywords": ["regular", "weekly", "over time", "reflect", "evidence", "portfolio"] }
+          ],
+          "modelAnswer": "A student who has never played volleyball could join the school team and set the goal of serving consistently over the net by the end of term. Learning a sport from scratch is a genuine new challenge that develops new skills, showing LO2. Playing in a team means communicating and supporting teammates in matches, showing LO5, collaboration. By training every week, even after losing early games, and recording progress and reflections in their CAS portfolio, they can also show LO4, commitment and perseverance."
+        }
+      ]
+    },
+    {
+      "name": "Service",
+      "summary": "The CAS strand about unpaid, collaborative and reciprocal work with a community that meets a real, identified need.",
+      "syllabus": "Extra foundation topic. It isn't one of the school units, but DP courses build on it.",
+      "notes": [
+        "Service is collaborative and reciprocal engagement with the community in response to an authentic need, so students should find out what the community actually needs before acting.",
+        "Service must be unpaid, and it should respect the dignity and choices of the people involved rather than treating them as passive recipients of charity.",
+        "There are four types of service action: direct service (working face to face with people, animals or the environment), indirect service (work that helps without direct contact), advocacy (raising awareness of an issue) and research (gathering information to inform action).",
+        "Service often shows LO6 (engagement with issues of global significance) and LO7 (recognising and considering the ethics of choices and actions).",
+        "Good service links local action to wider issues: a beach clean-up connects to the global problem of plastic pollution.",
+        "Students should think about the ethics of service, for example whether a short trip abroad really helps a community or mainly benefits the visitors."
+      ],
+      "definitions": [
+        ["Service (CAS strand)", "Collaborative and reciprocal engagement with the community in response to an authentic need."],
+        ["Reciprocity", "A relationship in which both the students and the community give and gain something, rather than help flowing in only one direction."],
+        ["Advocacy", "A type of service action that speaks for a cause or raises public awareness of an issue, such as a campaign on mental health."]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A student designs posters and runs an assembly to raise awareness of food waste. Which type of service action is this?",
+          "options": ["Direct service", "Indirect service", "Research", "Advocacy"],
+          "answer": 3,
+          "explanation": "Raising awareness of an issue is advocacy. There is no direct contact with those in need and no data-gathering project."
+        },
+        {
+          "q": "Which of these would NOT count as service?",
+          "options": ["Volunteering weekly at a food bank", "A paid job serving customers at a café", "Reading with children at a local primary school", "Building a website for a small local charity free of charge"],
+          "answer": 1,
+          "explanation": "Service must be unpaid. A paid job, however useful, is not a CAS service experience."
+        },
+        {
+          "q": "Before starting a service project at a care home, what should students do first?",
+          "options": ["Find out from staff and residents what they actually need", "Decide on an activity they would enjoy and tell the care home", "Raise money without asking how it will be used", "Post on social media about their plans"],
+          "answer": 0,
+          "explanation": "Service responds to an authentic need, so the first step is investigating and consulting the community, which is the investigation stage."
+        },
+        {
+          "q": "Which learning outcome is best shown by a student who questions whether a planned overseas volunteering trip helps the community more than it helps the volunteers?",
+          "options": ["LO1: strengths and areas for growth", "LO5: collaboration", "LO7: the ethics of choices and actions", "LO3: initiating and planning"],
+          "answer": 2,
+          "explanation": "Weighing who really benefits from a choice and whether it is right to go ahead is recognising and considering the ethics of choices and actions."
+        }
+      ],
+      "flashcards": [
+        ["Name the four types of service action.", "Direct service, indirect service, advocacy and research."],
+        ["Give an example of indirect service.", "For example, sorting donations at a charity warehouse or building a website for a charity, where you help without meeting the people who benefit."],
+        ["Why must service meet an 'authentic need'?", "So that the work actually helps the community, rather than being what students assume is needed or what looks good on a CV."],
+        ["Can service be paid?", "No. CAS service must be unpaid."]
+      ],
+      "free": [
+        {
+          "q": "A group of students plans to collect old clothes for a local shelter. Evaluate this as a CAS service experience and suggest one improvement.",
+          "marks": 4,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            { "point": "Strength: it is unpaid and helps the community or meets a possible need", "keywords": ["unpaid", "help", "community", "need", "benefit"] },
+            { "point": "Limitation: they need to check with the shelter what is actually needed (authentic need)", "keywords": ["check", "ask", "consult", "authentic", "actual need", "real need", "investigat"] },
+            { "point": "Identifies the type of service (for example indirect service) or a relevant learning outcome", "keywords": ["indirect", "direct", "lo6", "lo7", "lo5", "lo3", "learning outcome"] },
+            { "point": "Suggests a valid improvement (for example sorting and delivering with shelter staff, regular involvement, or adding an advocacy element)", "keywords": ["regular", "weekly", "ongoing", "advoca", "awareness", "volunteer at", "work with", "deliver", "sort", "reflect"] }
+          ],
+          "modelAnswer": "The collection is unpaid and could meet a real need, so it has the basis of a service experience; it is mainly indirect service because the students do not work face to face with residents. Its weakness is that the students have not checked what the shelter actually needs: it may already have plenty of clothes but lack toiletries or winter coats. To improve it, they should first meet shelter staff to confirm the need, then run regular collections of the requested items and help sort them at the shelter, which makes the service more authentic and sustained."
+        },
+        {
+          "q": "Distinguish between direct service and advocacy, giving an example of each.",
+          "marks": 4,
+          "commandTerm": "Distinguish",
+          "markScheme": [
+            { "point": "Direct service involves face-to-face or hands-on interaction with the people, animals or environment being helped", "keywords": ["face to face", "face-to-face", "hands-on", "hands on", "directly", "in person", "interact"] },
+            { "point": "Valid example of direct service", "keywords": ["tutor", "care home", "animal shelter", "clean-up", "clean up", "coach", "read with", "food bank"] },
+            { "point": "Advocacy involves speaking for a cause or raising awareness of an issue", "keywords": ["awareness", "campaign", "speak", "promote", "petition", "inform"] },
+            { "point": "Valid example of advocacy", "keywords": ["poster", "assembly", "social media", "petition", "campaign", "video", "talk"] }
+          ],
+          "modelAnswer": "Direct service involves hands-on, face-to-face interaction with the people, animals or environment that benefit, for example tutoring younger students in reading every week. Advocacy involves speaking up for a cause or raising awareness of an issue without necessarily working directly with those affected, for example running a social media campaign and school assembly about mental health support for teenagers."
+        }
+      ]
+    },
+    {
+      "name": "Reflection",
+      "summary": "Thinking honestly about CAS experiences to understand what you learned and how you changed, the key evidence for the seven learning outcomes.",
+      "syllabus": "Extra foundation topic. It isn't one of the school units, but DP courses build on it.",
+      "notes": [
+        "Reflection is at the centre of CAS: it is how you show what you learned, and it is the main way to give evidence of the seven learning outcomes in your CAS portfolio.",
+        "Good reflection goes beyond describing what happened: it also expresses feelings, generates ideas, and asks questions about what you would do differently and why.",
+        "Reflection can take many forms, including writing, a video diary, photographs with captions, a blog, a drawing, a podcast or a conversation with your CAS adviser.",
+        "Quality matters more than quantity: you do not need to reflect on every single session, but you should reflect at meaningful moments, such as after a setback, a success or a turning point.",
+        "Honest reflection includes what went badly; a reflection that admits a mistake and what you learned from it shows more growth than one that only lists achievements.",
+        "Students have three formal documented interviews with their CAS coordinator or adviser (at the start, during and at the end of the programme), which are a chance to reflect on progress and plan next steps."
+      ],
+      "definitions": [
+        ["Reflection (CAS)", "A purposeful, honest process of thinking about experiences to understand what was learned, how you have changed and what you will do next."],
+        ["CAS portfolio", "A collection of evidence, including reflections, plans and photos, that shows a student's CAS experiences and progress towards the learning outcomes."],
+        ["Learning outcomes (CAS)", "The seven statements of what students should be able to show by the end of CAS; each must be evidenced at least once."]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which of these is the most reflective portfolio entry?",
+          "options": ["'Today I went to the animal shelter from 3 pm to 5 pm.'", "'Today was fun.'", "'I was nervous with the dogs at first, but by asking the staff for advice I felt more confident. Next time I want to take on walking the larger dogs.'", "'I walked four dogs and cleaned two cages.'"],
+          "answer": 2,
+          "explanation": "It describes the experience, expresses feelings, shows what was learned and sets a next step. The others only describe events."
+        },
+        {
+          "q": "How many CAS learning outcomes must a student show evidence of?",
+          "options": ["Seven", "Three", "Five", "Ten"],
+          "answer": 0,
+          "explanation": "There are seven CAS learning outcomes, and students must show evidence of achieving each of them at least once."
+        },
+        {
+          "q": "Which statement about CAS reflection is correct?",
+          "options": ["Reflections must always be written essays", "Every single CAS session must have a written reflection", "Reflections should only describe successes", "Reflection can be in many forms, such as video, photos with captions or a conversation"],
+          "answer": 3,
+          "explanation": "The IB encourages varied forms of reflection. It values quality and honesty over quantity, and reflecting on setbacks is important."
+        },
+        {
+          "q": "How many formal documented CAS interviews do students normally have with their CAS coordinator or adviser?",
+          "options": ["One", "Three", "Five", "None"],
+          "answer": 1,
+          "explanation": "There are three formal documented interviews: one at the start, one during and one at the end of the CAS programme."
+        }
+      ],
+      "flashcards": [
+        ["List the seven CAS learning outcomes in short form.", "LO1 strengths and areas for growth; LO2 challenges and new skills; LO3 initiating and planning; LO4 commitment and perseverance; LO5 collaboration; LO6 issues of global significance; LO7 ethics of choices and actions."],
+        ["Name four elements of a strong reflection.", "Describing what happened, expressing feelings, generating ideas or insights, and asking questions about what to do next."],
+        ["When are the three CAS interviews held?", "At the beginning, during (usually around the middle) and at the end of the CAS programme."],
+        ["Why reflect on a setback?", "It shows honest learning and growth, which is better evidence for the learning outcomes than listing only achievements."]
+      ],
+      "free": [
+        {
+          "q": "Write a short CAS reflection (four to six sentences) on a first session teaching younger students to code. Your reflection should go beyond description.",
+          "marks": 4,
+          "commandTerm": "Construct",
+          "markScheme": [
+            { "point": "Briefly describes what happened", "keywords": ["today", "session", "taught", "teach", "we", "students"] },
+            { "point": "Expresses feelings honestly, including any difficulty", "keywords": ["felt", "nervous", "frustrat", "worried", "proud", "confident", "difficult", "hard"] },
+            { "point": "Identifies what was learned about self or others", "keywords": ["learned", "learnt", "realis", "realiz", "understood", "noticed"] },
+            { "point": "Sets a next step or asks a question about improving, or links to a learning outcome", "keywords": ["next time", "will", "plan to", "should", "how can", "lo"] }
+          ],
+          "modelAnswer": "Today I ran my first coding session for Year 5 students, using a simple game in Scratch. I felt nervous at the start, and I was frustrated when half the group could not follow my instructions. I realised I had explained too quickly and used words like 'variable' that they did not know. When I switched to showing each step on the screen, they started to succeed, and I felt proud seeing them play their own games. Next time I will prepare a picture guide and check understanding every few minutes, which is helping me grow in LO1, recognising my strengths and areas for growth."
+        },
+        {
+          "q": "Explain why reflection is important in CAS.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "Provides evidence of the learning outcomes", "keywords": ["learning outcome", "evidence", "portfolio"] },
+            { "point": "Helps the student understand what they learned or how they have grown", "keywords": ["learn", "grow", "growth", "develop", "understand", "self-aware", "self aware"] },
+            { "point": "Helps plan improvements or next steps for future experiences", "keywords": ["next", "improve", "future", "plan", "differently"] }
+          ],
+          "modelAnswer": "Reflection is the main evidence in the CAS portfolio that a student has met the seven learning outcomes. It also helps the student understand what they learned from an experience and how they have grown, for example in confidence or teamwork. Finally, by thinking about what went well and badly, the student can plan improvements and set goals for future CAS experiences."
+        }
+      ]
+    },
+    {
+      "name": "Planning",
+      "summary": "Designing a balanced CAS programme and a CAS project using the five CAS stages, clear goals and regular check-ins.",
+      "syllabus": "Extra foundation topic. It isn't one of the school units, but DP courses build on it.",
+      "notes": [
+        "A CAS programme lasts at least 18 months, should include regular engagement and a reasonable balance between creativity, activity and service, and must give evidence of all seven learning outcomes.",
+        "The five CAS stages give a framework for planning: investigation (find interests, skills and needs), preparation (plan roles, resources and timeline), action, reflection, and demonstration (share what you did and learned).",
+        "Every student must complete at least one CAS project: a collaborative, well-considered series of experiences lasting at least one month, involving one or more strands and showing initiative and perseverance.",
+        "SMART goals (specific, measurable, achievable, relevant, time-bound) turn a vague idea such as 'help the environment' into a plan you can act on and check.",
+        "Planning should include practical matters: a supervisor where needed, a simple risk assessment for safety, permissions, budget and how you will record evidence in your portfolio.",
+        "Starting with existing interests and community links makes a CAS programme more sustainable, and Pre-DP is a good time to try ideas and build contacts before the diploma begins."
+      ],
+      "definitions": [
+        ["CAS project", "A collaborative series of sequential CAS experiences lasting at least one month that challenges students to show initiative and perseverance, using one or more strands."],
+        ["CAS stages", "The five-part framework for CAS experiences and projects: investigation, preparation, action, reflection and demonstration."],
+        ["LO3", "The learning outcome about demonstrating how to initiate and plan a CAS experience."]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the correct sequence of the five CAS stages?",
+          "options": ["Preparation, investigation, action, demonstration, reflection", "Investigation, preparation, action, reflection, demonstration", "Action, reflection, investigation, preparation, demonstration", "Investigation, action, preparation, demonstration, reflection"],
+          "answer": 1,
+          "explanation": "You first investigate interests and needs, then prepare a plan, act, reflect and finally demonstrate what you did and learned. Reflection also happens throughout."
+        },
+        {
+          "q": "Which of these meets the requirements of a CAS project?",
+          "options": ["A student trains alone for a marathon over six months", "A group helps at a one-off bake sale for one afternoon", "A group of students plans and runs a weekly sports club for refugee children for three months", "A student completes a two-week online course on their own"],
+          "answer": 2,
+          "explanation": "A CAS project must be collaborative and last at least one month. The sports club involves a group, runs for three months and combines activity and service."
+        },
+        {
+          "q": "What is the minimum length of a student's whole CAS programme?",
+          "options": ["18 months", "6 months", "One month", "Three years"],
+          "answer": 0,
+          "explanation": "CAS runs for at least 18 months, across the two years of the Diploma Programme."
+        },
+        {
+          "q": "Which goal is the best example of a SMART goal for a CAS service project?",
+          "options": ["Help the environment", "Do some volunteering this year", "Be more kind", "Remove litter from 500 m of riverbank with six classmates by 30 March and record the amount collected"],
+          "answer": 3,
+          "explanation": "It is specific (riverbank litter), measurable (500 m, amount collected), achievable, relevant to service and time-bound (30 March)."
+        }
+      ],
+      "flashcards": [
+        ["What are the requirements of a CAS project?", "Collaborative, at least one month long, involving one or more CAS strands, planned with the CAS stages and showing initiative and perseverance."],
+        ["What happens in the investigation stage?", "You identify your interests, skills and talents and research an authentic need or opportunity to act on."],
+        ["What is the demonstration stage?", "Sharing what you did and learned with others, for example through a presentation, display, video or blog."],
+        ["Why include a risk assessment in CAS planning?", "To identify possible hazards and plan how to keep participants safe before the experience begins."]
+      ],
+      "free": [
+        {
+          "q": "Design a plan for a CAS project that addresses at least two strands, using the five CAS stages.",
+          "marks": 6,
+          "commandTerm": "Design",
+          "markScheme": [
+            { "point": "Describes a collaborative project lasting at least one month that involves at least two strands", "keywords": ["group", "team", "collaborat", "classmates", "with friends", "together"] },
+            { "point": "Investigation: identifies an authentic need or researches interests", "keywords": ["investigat", "research", "need", "survey", "ask", "consult"] },
+            { "point": "Preparation: plans roles, timeline, resources or risk assessment", "keywords": ["prepar", "role", "timeline", "schedule", "resource", "risk", "budget"] },
+            { "point": "Action: describes what will be done, regularly, over time", "keywords": ["action", "weekly", "every", "run", "carry out", "deliver"] },
+            { "point": "Reflection: explains how and when the group will reflect", "keywords": ["reflect", "journal", "diary", "blog", "discuss"] },
+            { "point": "Demonstration: explains how the project will be shared or evidenced", "keywords": ["demonstrat", "present", "share", "display", "exhibition", "assembly", "showcase"] }
+          ],
+          "modelAnswer": "Project: four classmates and I will run a weekly dance and fitness club for children at a local community centre for ten weeks, covering activity and service, and creativity through our own choreography. Investigation: we will meet the centre manager to confirm that families want a free after-school activity and survey the children's interests. Preparation: we will split roles (planning, music, safety, communication), write a ten-week timeline, get parental permission and complete a risk assessment with our supervisor. Action: each Wednesday we will lead a one-hour session, teaching a routine we choreograph ourselves. Reflection: each of us will write or record a short reflection after key sessions and the group will discuss what to change every two weeks. Demonstration: the project will end with a performance for parents and a short presentation and video at a school assembly."
+        },
+        {
+          "q": "Explain why a student should aim for balance between the three CAS strands.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "CAS expects engagement across creativity, activity and service", "keywords": ["creativity", "activity", "service", "three strands", "all strands", "each strand"] },
+            { "point": "Balance gives wider personal growth or new skills", "keywords": ["growth", "develop", "skill", "well-rounded", "well rounded", "holistic"] },
+            { "point": "Balance makes it more likely all seven learning outcomes can be evidenced", "keywords": ["learning outcome", "seven", "all lo", "evidence"] }
+          ],
+          "modelAnswer": "CAS is designed around three strands, creativity, activity and service, so students are expected to engage with each rather than only doing what they already enjoy. A balanced programme leads to wider personal growth, such as developing creative skills, physical health and a sense of responsibility to the community. It also makes it much easier to show evidence of all seven learning outcomes, since some, like LO6 and LO7, often come from service while others come from creativity or activity."
+        }
+      ]
+    }
+  ]
+}

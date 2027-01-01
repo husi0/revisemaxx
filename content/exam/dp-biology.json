@@ -1,0 +1,539 @@
+{
+ "also": [],
+ "questions": [
+  {
+   "topic": "B2.1 Membranes and membrane transport",
+   "title": "Potato pieces in sucrose solutions",
+   "context": "Pieces of potato, each with a mass of 2.0 g, were left in different sucrose solutions for two hours. They were then dried with a paper towel and weighed again.",
+   "table": {
+    "head": [
+     "Sucrose (mol dm⁻³)",
+     "Final mass (g)"
+    ],
+    "rows": [
+     [
+      "0.0",
+      "2.6"
+     ],
+     [
+      "0.2",
+      "2.2"
+     ],
+     [
+      "0.4",
+      "1.8"
+     ],
+     [
+      "0.6",
+      "1.6"
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "q": "Calculate the percentage change in mass for the 0.0 mol dm⁻³ solution and for the 0.6 mol dm⁻³ solution.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "+30% for 0.0 mol dm⁻³",
+      "−20% for 0.6 mol dm⁻³, with the minus sign or the word loss"
+     ],
+     "modelAnswer": "0.0 mol dm⁻³: (2.6 − 2.0) ÷ 2.0 × 100 = +30%. 0.6 mol dm⁻³: (1.6 − 2.0) ÷ 2.0 × 100 = −20%."
+    },
+    {
+     "q": "Explain, using the idea of water potential or solute concentration, why the pieces in the 0.0 mol dm⁻³ solution gained mass.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The cells have a higher solute concentration (a lower water potential) than the solution",
+      "Water moves into the cells by osmosis",
+      "It moves through a partially permeable membrane, from lower to higher solute concentration (from higher to lower water potential)",
+      "It moves through aquaporins as well as directly through the bilayer"
+     ],
+     "modelAnswer": "The cytoplasm contains dissolved solutes, so its water potential is lower than that of pure water. There is a net movement of water into the cells by osmosis, across the partially permeable plasma membrane and partly through aquaporins, so the pieces get heavier."
+    },
+    {
+     "q": "Estimate the sucrose concentration at which there would be no change in mass.",
+     "marks": 1,
+     "commandTerm": "Estimate",
+     "points": [
+      "A value between 0.2 and 0.4 mol dm⁻³, such as 0.3"
+     ],
+     "modelAnswer": "The mass rises at 0.2 mol dm⁻³ and falls at 0.4 mol dm⁻³ by the same amount, so about 0.3 mol dm⁻³."
+    },
+    {
+     "q": "Compare and contrast facilitated diffusion and active transport.",
+     "marks": 4,
+     "commandTerm": "Compare and contrast",
+     "points": [
+      "Both use membrane proteins",
+      "Both are specific, moving particular ions or molecules",
+      "Facilitated diffusion goes down a concentration gradient, while active transport goes against it",
+      "Facilitated diffusion is passive, while active transport needs energy from ATP",
+      "Facilitated diffusion can use channel proteins, while active transport uses pump proteins"
+     ],
+     "modelAnswer": "Both processes move specific particles across a membrane with the help of proteins. Facilitated diffusion is passive and moves particles down their concentration gradient, often through channel proteins. Active transport uses energy from ATP to move particles against their gradient through pump proteins."
+    }
+   ]
+  },
+  {
+   "topic": "C1.1 Enzymes and metabolism",
+   "title": "How temperature changes an enzyme",
+   "context": "The rate of a reaction controlled by a human enzyme was measured at six temperatures.",
+   "table": {
+    "head": [
+     "Temperature (°C)",
+     "Rate (arbitrary units)"
+    ],
+    "rows": [
+     [
+      "10",
+      "2"
+     ],
+     [
+      "20",
+      "4"
+     ],
+     [
+      "30",
+      "9"
+     ],
+     [
+      "40",
+      "16"
+     ],
+     [
+      "50",
+      "7"
+     ],
+     [
+      "60",
+      "1"
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "q": "Describe the effect of temperature on the rate of the reaction.",
+     "marks": 2,
+     "commandTerm": "Describe",
+     "points": [
+      "The rate rises from 10 °C to 40 °C",
+      "The rate falls above 40 °C, and is close to zero at 60 °C"
+     ],
+     "modelAnswer": "The rate increases from 2 to 16 units as the temperature goes from 10 °C to 40 °C. Above 40 °C it falls sharply, to 1 unit at 60 °C."
+    },
+    {
+     "q": "Explain the change in rate between 10 °C and 40 °C, and the change between 40 °C and 60 °C.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "At higher temperatures the molecules have more kinetic energy and move faster",
+      "There are more frequent collisions between substrate and active site, so more enzyme-substrate complexes form",
+      "Above the optimum, bonds or interactions in the enzyme break",
+      "The active site changes shape (the enzyme denatures) so the substrate no longer binds"
+     ],
+     "modelAnswer": "From 10 °C to 40 °C the enzyme and substrate molecules gain kinetic energy, so they collide more often and more enzyme-substrate complexes form each second. Above 40 °C the interactions that hold the enzyme in shape break. The enzyme denatures, its active site changes shape and the substrate no longer binds."
+    },
+    {
+     "q": "Suggest two variables that should have been kept the same in this experiment.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "pH",
+      "Enzyme concentration (or volume)",
+      "Substrate concentration (or volume)",
+      "Time left at each temperature before mixing"
+     ],
+     "modelAnswer": "The pH, kept constant with a buffer, and the concentration of the substrate."
+    },
+    {
+     "q": "Outline how an enzyme makes a reaction faster.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "It lowers the activation energy",
+      "The substrate binds to the active site, which puts strain on its bonds or brings the substrates together",
+      "The enzyme isn't used up"
+     ],
+     "modelAnswer": "The substrate binds to the active site, which strains its bonds. This lowers the activation energy, so more of the molecules have enough energy to react."
+    }
+   ]
+  },
+  {
+   "topic": "C1.3 Photosynthesis",
+   "title": "What limits the rate of photosynthesis",
+   "context": "The rate of photosynthesis of a crop was measured at two concentrations of carbon dioxide. The temperature was 25 °C throughout.",
+   "table": {
+    "head": [
+     "Light intensity (arbitrary units)",
+     "Rate at 0.04% CO₂",
+     "Rate at 0.10% CO₂"
+    ],
+    "rows": [
+     [
+      "100",
+      "5",
+      "6"
+     ],
+     [
+      "200",
+      "9",
+      "12"
+     ],
+     [
+      "300",
+      "11",
+      "17"
+     ],
+     [
+      "400",
+      "11",
+      "19"
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "q": "Describe how the rate changes with light intensity at 0.04% carbon dioxide.",
+     "marks": 2,
+     "commandTerm": "Describe",
+     "points": [
+      "The rate rises as light intensity rises, at first",
+      "It levels off at 11 units, from a light intensity of about 300"
+     ],
+     "modelAnswer": "The rate rises from 5 to 11 units as light intensity goes from 100 to 300. After that it stays at 11 units."
+    },
+    {
+     "q": "Deduce, with a reason, the limiting factor at 0.04% carbon dioxide when the light intensity is 400.",
+     "marks": 2,
+     "commandTerm": "Deduce",
+     "points": [
+      "Carbon dioxide concentration",
+      "More light doesn't raise the rate, but more carbon dioxide does"
+     ],
+     "modelAnswer": "Carbon dioxide. At a light intensity of 400 the rate no longer rises with more light, but it goes from 11 to 19 units when the carbon dioxide is raised to 0.10%."
+    },
+    {
+     "q": "Explain how the light-dependent reactions provide what is needed to turn carbon dioxide into carbohydrate.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Light excites electrons in chlorophyll (photosystems)",
+      "ATP is made",
+      "Reduced NADP (NADPH) is made",
+      "ATP and reduced NADP are used in the Calvin cycle to turn carbon compounds into carbohydrate"
+     ],
+     "modelAnswer": "Chlorophyll absorbs light and its electrons are excited. The energy is used to make ATP, and the electrons reduce NADP. The Calvin cycle in the stroma then uses the ATP and the reduced NADP to turn fixed carbon into carbohydrate."
+    },
+    {
+     "q": "Suggest why a grower may choose not to raise the carbon dioxide in a greenhouse on a dull day.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Light is likely to be the limiting factor",
+      "So extra carbon dioxide would raise the rate very little, and it costs money"
+     ],
+     "modelAnswer": "On a dull day light limits the rate. The table shows that at a light intensity of 100 extra carbon dioxide raises the rate only from 5 to 6 units, so the cost isn't worth it."
+    }
+   ]
+  },
+  {
+   "topic": "C3.2 Defence against disease",
+   "title": "Antibodies after two infections",
+   "context": "A person was infected twice by the same virus, a year apart. The table shows the antibody concentration in the blood, in arbitrary units, in the days after each infection.",
+   "table": {
+    "head": [
+     "Day after infection",
+     "First infection",
+     "Second infection"
+    ],
+    "rows": [
+     [
+      "0",
+      "0",
+      "2"
+     ],
+     [
+      "7",
+      "3",
+      "90"
+     ],
+     [
+      "14",
+      "10",
+      "80"
+     ],
+     [
+      "28",
+      "4",
+      "60"
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "q": "Compare and contrast the first and the second response to the pathogen.",
+     "marks": 3,
+     "commandTerm": "Compare and contrast",
+     "points": [
+      "In both, the antibody concentration rises and then falls",
+      "The second response is faster",
+      "The second response reaches a higher concentration",
+      "The concentration stays higher for longer after the second infection"
+     ],
+     "modelAnswer": "In both cases the concentration of antibodies rises to a peak and then drops. The second response peaks sooner (day 7 instead of day 14) and its peak is much higher (90 units instead of 10)."
+    },
+    {
+     "q": "Explain how the first infection leads to the difference in the second response.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Antigens on the pathogen are recognized by specific lymphocytes",
+      "Helper T-cells activate the matching B-cells",
+      "Activated B-cells divide by mitosis to form a clone",
+      "Some become plasma cells, which secrete antibodies",
+      "Some become memory cells, which stay in the body",
+      "Memory cells respond quickly when the same antigen returns"
+     ],
+     "modelAnswer": "During the first infection B-cells with receptors that match the antigen are activated with the help of helper T-cells. They divide to form a clone. Many become plasma cells that secrete antibodies, but some become memory cells that survive for a long time. When the same pathogen returns, there are many matching memory cells, so plasma cells and antibodies are made sooner and in larger numbers."
+    },
+    {
+     "q": "Explain why antibiotics would not help against a viral infection.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Antibiotics block processes in bacteria, such as making cell walls or proteins on 70S ribosomes",
+      "Viruses have no metabolism (or no cell walls or ribosomes) of their own, and use the host cell"
+     ],
+     "modelAnswer": "Antibiotics work by blocking processes in bacterial cells, such as building the cell wall. Viruses don't have these structures or their own metabolism, so there is nothing for the antibiotic to act on."
+    }
+   ]
+  },
+  {
+   "topic": "D1.2 Protein synthesis",
+   "title": "From gene to polypeptide",
+   "context": "Part of the template strand of a gene reads TAC CGT AAG ATT.",
+   "parts": [
+    {
+     "q": "Determine the base sequence of the mRNA made from this template strand, and state how many amino acids it codes for, counting any start codon and no stop codon.",
+     "marks": 2,
+     "commandTerm": "Determine",
+     "points": [
+      "AUG GCA UUC UAA",
+      "3 amino acids, because UAA is a stop codon"
+     ],
+     "modelAnswer": "The mRNA is AUG GCA UUC UAA. UAA is a stop codon, so it codes for 3 amino acids."
+    },
+    {
+     "q": "Describe what happens at the ribosome during translation.",
+     "marks": 5,
+     "commandTerm": "Describe",
+     "points": [
+      "mRNA binds to the small subunit of the ribosome",
+      "Translation starts at the start codon, AUG",
+      "Each tRNA carries a specific amino acid",
+      "The anticodon on a tRNA pairs with the codon on the mRNA",
+      "A peptide bond forms between neighbouring amino acids",
+      "The ribosome moves along the mRNA one codon at a time",
+      "It stops at a stop codon and the polypeptide is released"
+     ],
+     "modelAnswer": "The mRNA binds to the small subunit of the ribosome, and translation starts at the codon AUG. A tRNA with the matching anticodon brings its amino acid, and pairs with the codon. The next tRNA pairs with the next codon, and a peptide bond joins the two amino acids. The ribosome moves along one codon and the process repeats. At a stop codon the polypeptide is released."
+    },
+    {
+     "q": "A mutation changes one base in a gene. Explain why this sometimes has no effect on the protein.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The mutation changes one codon in the mRNA",
+      "The genetic code is degenerate: more than one codon can code for the same amino acid",
+      "So the amino acid sequence, and the shape of the protein, can stay the same",
+      "Or the change is in a part of the protein that doesn't affect its function"
+     ],
+     "modelAnswer": "A single base change alters one codon. The genetic code is degenerate, so several codons code for the same amino acid. If the new codon codes for the same amino acid as the old one, the sequence of the polypeptide stays the same and the protein folds and works as before."
+    }
+   ]
+  },
+  {
+   "topic": "D3.2 Inheritance",
+   "title": "Fur colour in guinea pigs",
+   "context": "In guinea pigs, the allele for black fur (B) is dominant to the allele for white fur (b). Two black guinea pigs, each with one white parent, are crossed.",
+   "parts": [
+    {
+     "q": "State the genotypes of the two parents.",
+     "marks": 1,
+     "commandTerm": "State",
+     "points": [
+      "Both Bb"
+     ],
+     "modelAnswer": "Both parents are Bb."
+    },
+    {
+     "q": "Use a Punnett grid to predict the ratio of phenotypes among the offspring.",
+     "marks": 3,
+     "commandTerm": "Predict",
+     "points": [
+      "Gametes B and b shown for both parents",
+      "Offspring BB, Bb, Bb, bb",
+      "3 black to 1 white"
+     ],
+     "modelAnswer": "Each parent makes gametes B and b. The grid gives BB, Bb, Bb and bb, so the expected ratio is 3 black to 1 white."
+    },
+    {
+     "q": "The pair had 8 offspring, and 4 of them were white. Suggest why this isn't the predicted ratio.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Fertilization is random, so each offspring has a 1 in 4 chance whatever the others are",
+      "The sample is small, so chance has a big effect"
+     ],
+     "modelAnswer": "Each offspring has a 1 in 4 chance of being white, whatever happened before. With only 8 offspring, chance can easily give 4 white ones instead of 2."
+    },
+    {
+     "q": "Explain how a breeder could find out whether a black guinea pig is BB or Bb.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Cross it with a white guinea pig, which is bb",
+      "If any offspring are white, the black parent is Bb",
+      "If all of a large number of offspring are black, it's very likely to be BB"
+     ],
+     "modelAnswer": "The breeder crosses it with a white guinea pig, which must be bb. If the black parent is Bb, about half of the offspring will be white, so even one white offspring shows that it's Bb. If many offspring are born and all are black, the parent is almost certainly BB."
+    }
+   ]
+  },
+  {
+   "topic": "D4.1 Natural selection",
+   "title": "Bacteria and an antibiotic",
+   "context": "A hospital tested samples of one species of bacteria for resistance to an antibiotic.",
+   "table": {
+    "head": [
+     "Year",
+     "Resistant samples (%)"
+    ],
+    "rows": [
+     [
+      "2005",
+      "2"
+     ],
+     [
+      "2010",
+      "9"
+     ],
+     [
+      "2015",
+      "21"
+     ],
+     [
+      "2020",
+      "38"
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "q": "Calculate the increase in the percentage of resistant samples between 2005 and 2020.",
+     "marks": 1,
+     "commandTerm": "Calculate",
+     "points": [
+      "36 percentage points"
+     ],
+     "modelAnswer": "38 − 2 = 36 percentage points."
+    },
+    {
+     "q": "Explain how natural selection could have caused the change shown in the table.",
+     "marks": 5,
+     "commandTerm": "Explain",
+     "points": [
+      "There is variation: some bacteria are resistant and others aren't",
+      "Resistance comes from a mutation, or a gene passed from another bacterium",
+      "The antibiotic is a selection pressure that kills bacteria without resistance",
+      "Resistant bacteria survive and reproduce",
+      "They pass on the resistance gene",
+      "The frequency of the resistance gene in the population rises over generations"
+     ],
+     "modelAnswer": "In any population of bacteria there is variation, and by mutation or gene transfer a few carry a gene for resistance. When the antibiotic is used, bacteria without the gene die, while resistant ones survive and reproduce. They pass the gene to their offspring. Over many generations the resistance gene becomes more common, so more samples are resistant."
+    },
+    {
+     "q": "A student says: \"The bacteria became resistant because they needed to.\" Evaluate this statement.",
+     "marks": 3,
+     "commandTerm": "Evaluate",
+     "points": [
+      "The statement is wrong: mutations are random and don't happen because they are needed",
+      "The antibiotic selects bacteria that already have the resistance gene",
+      "It's true that resistance helps them survive when the antibiotic is there, or that the population changes, not the individual"
+     ],
+     "modelAnswer": "The statement is wrong about the cause. Mutations are random and don't appear because an organism needs them. The antibiotic only selects bacteria that already carry resistance. The student is right that resistance is an advantage when the antibiotic is present, but it's the population that changes over generations, not a single bacterium deciding to adapt."
+    }
+   ]
+  },
+  {
+   "topic": "C4.2 Transfers of energy and matter",
+   "title": "Energy in a grassland",
+   "context": "The table shows the energy in each trophic level of a grassland in one year.",
+   "table": {
+    "head": [
+     "Trophic level",
+     "Energy (kJ m⁻² year⁻¹)"
+    ],
+    "rows": [
+     [
+      "Grass",
+      "20 000"
+     ],
+     [
+      "Herbivores",
+      "1 800"
+     ],
+     [
+      "Carnivores",
+      "150"
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "q": "Calculate the percentage of the energy in the grass that is passed on to the herbivores.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "1 800 ÷ 20 000 × 100",
+      "9%"
+     ],
+     "modelAnswer": "1 800 ÷ 20 000 × 100 = 9%."
+    },
+    {
+     "q": "Explain why so little of the energy in one trophic level reaches the next.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Energy is lost as heat from cell respiration",
+      "Some organisms or parts aren't eaten",
+      "Some of the food isn't digested and leaves in faeces",
+      "Some energy goes to decomposers in dead matter"
+     ],
+     "modelAnswer": "Much of the energy is released in cell respiration and lost as heat. Some of the plants aren't eaten, and some of what is eaten isn't digested and leaves in faeces. That energy goes to decomposers instead of the next trophic level."
+    },
+    {
+     "q": "Suggest why this grassland is unlikely to support a fourth level of large predators.",
+     "marks": 1,
+     "commandTerm": "Suggest",
+     "points": [
+      "There is too little energy left after the carnivores"
+     ],
+     "modelAnswer": "Only 150 units reach the carnivores, and about a tenth of that would be passed on, which is too little to support a population of large predators."
+    },
+    {
+     "q": "Distinguish between the movement of energy and the movement of carbon in an ecosystem.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Energy flows through, enters as light and is lost as heat",
+      "Carbon is recycled between organisms and the environment"
+     ],
+     "modelAnswer": "Energy enters the ecosystem as light and leaves it as heat, so it has to be supplied all the time. Carbon is recycled: it's taken in as carbon dioxide in photosynthesis and returned by respiration and decomposition."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "also": [
+  "dp-math-aa-hl"
+ ],
+ "questions": [
+  {
+   "topic": "2.6 Quadratic functions and equations",
+   "title": "A quadratic and a line",
+   "context": "Let \\(f(x)=x^2-6x+5\\).",
+   "parts": [
+    {
+     "q": "Express \\(f(x)\\) in the form \\((x-h)^2+k\\).",
+     "marks": 2,
+     "commandTerm": "Express",
+     "points": [
+      "\\((x-3)^2\\)",
+      "\\(-4\\)"
+     ],
+     "modelAnswer": "\\(x^2-6x+5=(x-3)^2-9+5=(x-3)^2-4\\)."
+    },
+    {
+     "q": "Write down the coordinates of the vertex and the equation of the axis of symmetry.",
+     "marks": 2,
+     "commandTerm": "Write down",
+     "points": [
+      "\\((3,-4)\\)",
+      "\\(x=3\\)"
+     ],
+     "modelAnswer": "The vertex is \\((3,-4)\\) and the axis of symmetry is \\(x=3\\)."
+    },
+    {
+     "q": "Solve \\(f(x)=0\\).",
+     "marks": 2,
+     "commandTerm": "Solve",
+     "points": [
+      "\\((x-1)(x-5)=0\\)",
+      "\\(x=1\\) and \\(x=5\\)"
+     ],
+     "modelAnswer": "\\(x^2-6x+5=(x-1)(x-5)=0\\), so \\(x=1\\) or \\(x=5\\)."
+    },
+    {
+     "q": "The line \\(y=2x+c\\) is a tangent to the graph of \\(f\\). Find the value of \\(c\\).",
+     "marks": 4,
+     "commandTerm": "Find",
+     "points": [
+      "\\(x^2-6x+5=2x+c\\)",
+      "\\(x^2-8x+5-c=0\\)",
+      "Discriminant is zero: \\(64-4(5-c)=0\\)",
+      "\\(c=-11\\)"
+     ],
+     "modelAnswer": "\\(x^2-6x+5=2x+c\\) gives \\(x^2-8x+(5-c)=0\\). A tangent meets the curve once, so the discriminant is zero: \\(64-4(5-c)=0\\), so \\(5-c=16\\) and \\(c=-11\\)."
+    }
+   ]
+  },
+  {
+   "topic": "4.11 Conditional probability and independence",
+   "title": "Rain and a late bus",
+   "context": "It rains on 30% of days. When it rains, the probability that the bus is late is 0.8. When it doesn't rain, the probability is 0.4.",
+   "parts": [
+    {
+     "q": "Find the probability that the bus is late on a day chosen at random.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(0.3\\times0.8\\)",
+      "\\(0.7\\times0.4\\)",
+      "0.52"
+     ],
+     "modelAnswer": "\\(P(L)=0.3\\times0.8+0.7\\times0.4=0.24+0.28=0.52\\)."
+    },
+    {
+     "q": "Given that the bus is late, find the probability that it is raining.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(P(R\\mid L)=\\dfrac{P(R\\cap L)}{P(L)}\\)",
+      "\\(\\dfrac{0.24}{0.52}\\)",
+      "0.462 (or \\(\\frac{6}{13}\\))"
+     ],
+     "modelAnswer": "\\(P(R\\mid L)=\\dfrac{0.24}{0.52}=\\dfrac{6}{13}=0.462\\)."
+    },
+    {
+     "q": "Determine whether rain and a late bus are independent events.",
+     "marks": 2,
+     "commandTerm": "Determine",
+     "points": [
+      "Compares \\(P(L\\mid R)=0.8\\) with \\(P(L)=0.52\\), or \\(P(R\\cap L)=0.24\\) with \\(0.3\\times0.52=0.156\\)",
+      "They aren't equal, so the events aren't independent"
+     ],
+     "modelAnswer": "\\(P(L\\mid R)=0.8\\) but \\(P(L)=0.52\\). They aren't equal, so the events aren't independent."
+    }
+   ]
+  },
+  {
+   "topic": "5.7 Second derivative and optimization",
+   "title": "The largest open box",
+   "context": "A square piece of card has sides of 24 cm. A square of side \\(x\\) cm is cut from each corner and the sides are folded up to make an open box.",
+   "parts": [
+    {
+     "q": "Show that the volume of the box is \\(V=4x^3-96x^2+576x\\).",
+     "marks": 2,
+     "commandTerm": "Show that",
+     "points": [
+      "\\(V=x(24-2x)^2\\)",
+      "Expands correctly"
+     ],
+     "modelAnswer": "The base is a square with side \\(24-2x\\) and the height is \\(x\\). \\(V=x(24-2x)^2=x(576-96x+4x^2)=4x^3-96x^2+576x\\)."
+    },
+    {
+     "q": "Find \\(\\dfrac{dV}{dx}\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(12x^2\\) and \\(576\\)",
+      "\\(-192x\\)"
+     ],
+     "modelAnswer": "\\(\\dfrac{dV}{dx}=12x^2-192x+576\\)."
+    },
+    {
+     "q": "Find the value of \\(x\\) that gives the greatest volume.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(12x^2-192x+576=0\\)",
+      "\\(x=4\\) or \\(x=12\\)",
+      "Rejects \\(x=12\\), so \\(x=4\\)"
+     ],
+     "modelAnswer": "\\(12(x^2-16x+48)=0\\), so \\((x-4)(x-12)=0\\). When \\(x=12\\) nothing is left for the base, so \\(x=4\\)."
+    },
+    {
+     "q": "Use the second derivative to justify that this is a maximum, and find the greatest volume.",
+     "marks": 3,
+     "commandTerm": "Justify",
+     "points": [
+      "\\(\\dfrac{d^2V}{dx^2}=24x-192\\)",
+      "At \\(x=4\\) it's \\(-96\\), which is negative, so this is a maximum",
+      "\\(1\\,024\\text{ cm}^3\\)"
+     ],
+     "modelAnswer": "\\(\\dfrac{d^2V}{dx^2}=24x-192\\). At \\(x=4\\) this is \\(-96<0\\), so the volume is a maximum. \\(V=4(24-8)^2=1\\,024\\text{ cm}^3\\)."
+    }
+   ]
+  },
+  {
+   "topic": "5.9 Kinematics",
+   "title": "A particle on a line",
+   "context": "A particle moves in a straight line. Its displacement in metres after \\(t\\) seconds is \\(s=t^3-6t^2+9t\\), for \\(0\\le t\\le4\\).",
+   "parts": [
+    {
+     "q": "Find an expression for the velocity \\(v(t)\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Differentiates \\(s\\)",
+      "\\(v=3t^2-12t+9\\)"
+     ],
+     "modelAnswer": "\\(v=\\dfrac{ds}{dt}=3t^2-12t+9\\)."
+    },
+    {
+     "q": "Find the times when the particle is at rest.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(3(t-1)(t-3)=0\\)",
+      "\\(t=1\\) and \\(t=3\\)"
+     ],
+     "modelAnswer": "\\(3t^2-12t+9=3(t-1)(t-3)=0\\), so \\(t=1\\) s and \\(t=3\\) s."
+    },
+    {
+     "q": "Find the total distance travelled in the first 4 seconds.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Finds the position at the turning points: \\(s(1)=4\\), \\(s(3)=0\\), \\(s(4)=4\\)",
+      "Adds the lengths, or uses \\(\\int_0^4|v|\\,dt\\)",
+      "12 m"
+     ],
+     "modelAnswer": "\\(s(0)=0\\), \\(s(1)=4\\), \\(s(3)=0\\) and \\(s(4)=4\\). The particle moves 4 m forward, 4 m back and 4 m forward again, so the total distance is 12 m."
+    },
+    {
+     "q": "Find the time when the acceleration is zero.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(a=6t-12\\)",
+      "\\(t=2\\)"
+     ],
+     "modelAnswer": "\\(a=\\dfrac{dv}{dt}=6t-12=0\\), so \\(t=2\\) s."
+    }
+   ]
+  },
+  {
+   "topic": "5.11 Definite integrals and areas",
+   "title": "The area between a curve and a line",
+   "context": "The curve is \\(y=4x-x^2\\) and the line is \\(y=x\\).",
+   "parts": [
+    {
+     "q": "Find the coordinates of the points where the curve and the line meet.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(4x-x^2=x\\)",
+      "\\(x=0\\) and \\(x=3\\)",
+      "\\((0,0)\\) and \\((3,3)\\)"
+     ],
+     "modelAnswer": "\\(4x-x^2=x\\) gives \\(x(3-x)=0\\), so \\(x=0\\) or \\(x=3\\). The points are \\((0,0)\\) and \\((3,3)\\)."
+    },
+    {
+     "q": "Find the exact area of the region between the curve and the line.",
+     "marks": 4,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\int_0^3\\left((4x-x^2)-x\\right)dx\\)",
+      "\\(\\left[\\frac{3x^2}{2}-\\frac{x^3}{3}\\right]_0^3\\)",
+      "Substitutes the limits: \\(\\frac{27}{2}-9\\)",
+      "\\(\\frac92\\)"
+     ],
+     "modelAnswer": "\\(\\int_0^3(3x-x^2)\\,dx=\\left[\\frac{3x^2}{2}-\\frac{x^3}{3}\\right]_0^3=\\frac{27}{2}-9=\\frac92\\)."
+    },
+    {
+     "q": "The region between the curve and the \\(x\\)-axis is cut into two parts by the line. Find the exact area of the other part.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\int_0^4(4x-x^2)\\,dx=\\frac{32}{3}\\)",
+      "Subtracts \\(\\frac92\\)",
+      "\\(\\frac{37}{6}\\)"
+     ],
+     "modelAnswer": "The area between the curve and the \\(x\\)-axis is \\(\\int_0^4(4x-x^2)\\,dx=32-\\frac{64}{3}=\\frac{32}{3}\\). The other part is \\(\\frac{32}{3}-\\frac92=\\frac{37}{6}\\)."
+    }
+   ]
+  }
+ ]
+}

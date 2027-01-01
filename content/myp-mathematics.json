@@ -1,0 +1,4869 @@
+{
+  "slug": "myp-mathematics",
+  "name": "MYP Mathematics",
+  "description": "MYP mathematics from MYP 1 to MYP 5: number, algebra, geometry and trigonometry, and statistics and probability, with standard and extended routes in MYP 4 and 5. It also covers the four assessment criteria and how each one is marked.",
+  "level": "MYP",
+  "officialUrl": "https://www.ibo.org/programmes/middle-years-programme/curriculum/mathematics/",
+  "topics": [
+    {
+      "name": "MYP 1: Unit overview",
+      "summary": "A typical MYP 1 mathematics year (age 11 to 12) builds number sense, first algebra, basic geometry and simple statistics; schools write their own units, so this is a typical example.",
+      "notes": [
+        "Number work covers integers, factors, multiples, primes, the highest common factor (HCF) and lowest common multiple (LCM), and moving between fractions, decimals and percentages.",
+        "First algebra means using letters for unknown numbers, writing simple expressions such as 3n + 2 and solving one-step and two-step equations.",
+        "Geometry covers naming and measuring angles, angles on a straight line (180°) and around a point (360°), and the perimeter and area of rectangles and triangles.",
+        "Statistics starts with collecting data, drawing bar charts and pictograms, and finding the mean, median, mode and range.",
+        "A typical unit might be 'Numbers through time', comparing Roman, Mayan and Hindu-Arabic number systems, with key concept form, related concepts quantity and representation, and global context orientation in space and time.",
+        "The MYP key concepts for mathematics are form, logic and relationships, and every unit is linked to one of the six global contexts."
+      ],
+      "definitions": [
+        [
+          "Prime number",
+          "A whole number greater than 1 with exactly two factors, 1 and itself, such as 2, 3, 5, 7 and 11."
+        ],
+        [
+          "Highest common factor (HCF)",
+          "The largest number that divides exactly into two or more numbers, for example the HCF of 12 and 18 is 6."
+        ],
+        [
+          "Mean",
+          "The total of all the values divided by how many values there are."
+        ]
+      ],
+      "formulas": [
+        "Area of a rectangle = length × width",
+        "Area of a triangle = ½ × base × perpendicular height",
+        "Perimeter = total distance around the outside of a shape",
+        "Mean = sum of values ÷ number of values",
+        "Range = largest value − smallest value"
+      ],
+      "mcq": [
+        {
+          "q": "What is the highest common factor of 24 and 36?",
+          "options": [
+            "6",
+            "12",
+            "18",
+            "72"
+          ],
+          "answer": 1,
+          "explanation": "Factors of 24 are 1, 2, 3, 4, 6, 8, 12, 24 and factors of 36 include 12 but not 24, so the largest shared factor is 12. 72 is the LCM."
+        },
+        {
+          "q": "What is ¾ written as a percentage?",
+          "options": [
+            "34%",
+            "0.75%",
+            "75%",
+            "7.5%"
+          ],
+          "answer": 2,
+          "explanation": "¾ = 0.75, and 0.75 × 100 = 75%."
+        },
+        {
+          "q": "Find the mean of 4, 7, 9 and 12.",
+          "options": [
+            "8",
+            "7",
+            "9",
+            "32"
+          ],
+          "answer": 0,
+          "explanation": "The sum is 4 + 7 + 9 + 12 = 32, and 32 ÷ 4 = 8."
+        },
+        {
+          "q": "Solve x + 9 = 15.",
+          "options": [
+            "24",
+            "9",
+            "15",
+            "6"
+          ],
+          "answer": 3,
+          "explanation": "Subtract 9 from both sides: x = 15 − 9 = 6."
+        }
+      ],
+      "flashcards": [
+        [
+          "Angles on a straight line add up to?",
+          "180°"
+        ],
+        [
+          "Angles around a point add up to?",
+          "360°"
+        ],
+        [
+          "What are the three MYP mathematics key concepts?",
+          "Form, logic and relationships."
+        ],
+        [
+          "How do you turn a fraction into a decimal?",
+          "Divide the numerator by the denominator, for example 3 ÷ 8 = 0.375."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A garden is made of a rectangle 8 m long and 5 m wide, with a triangle on top whose base is the 8 m side and whose perpendicular height is 3 m. Calculate the total area of the garden. Show your working.",
+          "marks": 3,
+          "commandTerm": "Calculate",
+          "markScheme": [
+            {
+              "point": "Area of rectangle = 8 × 5 = 40 m²",
+              "keywords": [
+                "40"
+              ]
+            },
+            {
+              "point": "Area of triangle = ½ × 8 × 3 = 12 m²",
+              "keywords": [
+                "12"
+              ]
+            },
+            {
+              "point": "Total area = 52 m²",
+              "keywords": [
+                "52"
+              ]
+            }
+          ],
+          "modelAnswer": "The rectangle has area 8 × 5 = 40 m². The triangle has area ½ × 8 × 3 = 12 m². The total area is 40 + 12 = 52 m²."
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: Factors, multiples and primes",
+      "summary": "How whole numbers are built from primes, and how to find the HCF and LCM of two numbers.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A factor divides into a number exactly. The factors of 18 are 1, 2, 3, 6, 9 and 18.",
+        "A multiple is in the number's times table. Multiples of 6 are 6, 12, 18, 24 and so on.",
+        "A prime number has exactly two factors, 1 and itself. The first primes are 2, 3, 5, 7, 11 and 13. The number 1 is not prime because it has only one factor.",
+        "Every whole number above 1 can be written as a product of primes in one way only. For example 60 = 2² × 3 × 5.",
+        "For the HCF, multiply the primes the two numbers share. For the LCM, multiply every prime that appears, using the highest power of each."
+      ],
+      "definitions": [
+        [
+          "Prime number",
+          "A whole number with exactly two factors: 1 and itself."
+        ],
+        [
+          "Highest common factor (HCF)",
+          "The largest number that divides exactly into two or more numbers."
+        ],
+        [
+          "Lowest common multiple (LCM)",
+          "The smallest number that is a multiple of two or more numbers."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which number is prime?",
+          "options": [
+            "29",
+            "27",
+            "33",
+            "39"
+          ],
+          "answer": 0,
+          "explanation": "27 = 3 × 9, 33 = 3 × 11 and 39 = 3 × 13. Only 29 has no factors except 1 and itself."
+        },
+        {
+          "q": "What is the HCF of 24 and 36?",
+          "options": [
+            "6",
+            "72",
+            "4",
+            "12"
+          ],
+          "answer": 3,
+          "explanation": "24 = 2³ × 3 and 36 = 2² × 3². They share 2² × 3 = 12."
+        },
+        {
+          "q": "Write 84 as a product of primes.",
+          "options": [
+            "2 × 3 × 7",
+            "4 × 21",
+            "2² × 3 × 7",
+            "2 × 6 × 7"
+          ],
+          "answer": 2,
+          "explanation": "84 = 2 × 42 = 2 × 2 × 21 = 2² × 3 × 7. The other forms are wrong or contain numbers that are not prime."
+        },
+        {
+          "q": "Two buses leave together. One returns every 8 minutes, the other every 12. After how many minutes are they next together?",
+          "options": [
+            "20",
+            "24",
+            "96",
+            "4"
+          ],
+          "answer": 1,
+          "explanation": "This is the LCM of 8 and 12, which is 24."
+        }
+      ],
+      "flashcards": [
+        [
+          "Is 1 a prime number?",
+          "No. It has only one factor."
+        ],
+        [
+          "What is the only even prime number?",
+          "2, because every other even number can be divided by 2."
+        ],
+        [
+          "When do you use the LCM in a word problem?",
+          "When repeating events must happen together again."
+        ],
+        [
+          "When do you use the HCF in a word problem?",
+          "When you split things into the largest possible equal groups."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Find the HCF and LCM of 18 and 30. Show the prime factors.",
+          "marks": 3,
+          "commandTerm": "Find",
+          "markScheme": [
+            {
+              "point": "Writes 18 as 2 × 3²",
+              "keywords": [
+                "2 × 3²",
+                "2 × 3 × 3"
+              ]
+            },
+            {
+              "point": "Finds HCF = 6",
+              "keywords": [
+                "hcf is 6",
+                "hcf = 6"
+              ]
+            },
+            {
+              "point": "Finds LCM = 90",
+              "keywords": [
+                "90"
+              ]
+            }
+          ],
+          "modelAnswer": "18 = 2 × 3² and 30 = 2 × 3 × 5. They share 2 × 3, so the HCF is 6. The LCM uses the highest powers: 2 × 3² × 5 = 90."
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: Fractions, decimals and percentages",
+      "summary": "Three ways to write the same part of a whole, and how to move between them.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Equivalent fractions have the same value. Multiply or divide the top and bottom by the same number: 3/4 = 6/8 = 75/100.",
+        "To add or subtract fractions, first give them a common denominator, then add or subtract the numerators only.",
+        "To multiply fractions, multiply the tops and multiply the bottoms. To divide, multiply by the reciprocal of the second fraction.",
+        "A percentage is a fraction out of 100, so 35% = 35/100 = 0.35.",
+        "To find a percentage of an amount, change it to a decimal and multiply: 15% of 80 is 0.15 × 80 = 12."
+      ],
+      "definitions": [
+        [
+          "Numerator",
+          "The top number of a fraction. It counts how many parts you have."
+        ],
+        [
+          "Denominator",
+          "The bottom number of a fraction. It says how many equal parts make one whole."
+        ],
+        [
+          "Equivalent fractions",
+          "Fractions that look different but have the same value."
+        ]
+      ],
+      "formulas": [
+        "Fraction to percentage: (numerator ÷ denominator) × 100%",
+        "a/b × c/d = ac/bd",
+        "a/b ÷ c/d = a/b × d/c"
+      ],
+      "mcq": [
+        {
+          "q": "Calculate 1/3 + 1/4.",
+          "options": [
+            "2/7",
+            "1/12",
+            "7/12",
+            "5/12"
+          ],
+          "answer": 2,
+          "explanation": "1/3 = 4/12 and 1/4 = 3/12, so the sum is 7/12."
+        },
+        {
+          "q": "Write 0.45 as a fraction in its simplest form.",
+          "options": [
+            "45/10",
+            "9/20",
+            "4/5",
+            "9/25"
+          ],
+          "answer": 1,
+          "explanation": "0.45 = 45/100. Divide both by 5 to get 9/20."
+        },
+        {
+          "q": "What is 30% of 250?",
+          "options": [
+            "75",
+            "30",
+            "83",
+            "750"
+          ],
+          "answer": 0,
+          "explanation": "0.30 × 250 = 75."
+        },
+        {
+          "q": "Which list is in order, smallest first?",
+          "options": [
+            "1/3, 0.3, 35%",
+            "35%, 0.3, 1/3",
+            "0.3, 35%, 1/3",
+            "0.3, 1/3, 35%"
+          ],
+          "answer": 3,
+          "explanation": "As decimals: 0.3, 0.333... and 0.35."
+        }
+      ],
+      "flashcards": [
+        [
+          "How do you turn a fraction into a decimal?",
+          "Divide the numerator by the denominator."
+        ],
+        [
+          "What is 1/8 as a percentage?",
+          "12.5%"
+        ],
+        [
+          "How do you divide by a fraction?",
+          "Multiply by its reciprocal (flip the second fraction)."
+        ],
+        [
+          "Why is 1/2 + 1/3 not 2/5?",
+          "The parts are different sizes, so you need a common denominator first: 5/6."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A class has 30 students. 2/5 walk to school and 30% come by bus. How many students do neither?",
+          "marks": 3,
+          "commandTerm": "Calculate",
+          "markScheme": [
+            {
+              "point": "Finds 12 students walk",
+              "keywords": [
+                "12"
+              ]
+            },
+            {
+              "point": "Finds 9 students take the bus",
+              "keywords": [
+                "9 "
+              ]
+            },
+            {
+              "point": "Subtracts to get 9 left over",
+              "keywords": [
+                "30 − 12 − 9 = 9"
+              ]
+            }
+          ],
+          "modelAnswer": "2/5 of 30 is 12, so 12 walk. 30% of 30 is 9 by bus. That leaves 30 − 12 − 9 = 9 students who do neither."
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: Expressions and simple equations",
+      "summary": "Using letters for numbers, writing expressions and solving one-step and two-step equations.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A letter, called a variable, stands for a number. 3n means 3 × n, and n/2 means n ÷ 2.",
+        "An expression has no equals sign, such as 3n + 2. An equation has one, such as 3n + 2 = 14.",
+        "To substitute, replace the letter with its value. When n = 5, 3n + 2 = 15 + 2 = 17.",
+        "Solve an equation by doing the same thing to both sides. Undo the operations in reverse order: deal with + and − first, then × and ÷.",
+        "Check your answer by putting it back into the original equation."
+      ],
+      "definitions": [
+        [
+          "Variable",
+          "A letter that stands for a number that can change or is not yet known."
+        ],
+        [
+          "Expression",
+          "Numbers, letters and operations written together without an equals sign."
+        ],
+        [
+          "Equation",
+          "A statement that two expressions are equal, which can be solved to find the unknown."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Solve 4x + 3 = 23.",
+          "options": [
+            "x = 6.5",
+            "x = 20",
+            "x = 80",
+            "x = 5"
+          ],
+          "answer": 3,
+          "explanation": "Subtract 3 to get 4x = 20, then divide by 4: x = 5."
+        },
+        {
+          "q": "Find the value of 5a − 2 when a = 4.",
+          "options": [
+            "7",
+            "52",
+            "18",
+            "22"
+          ],
+          "answer": 2,
+          "explanation": "5 × 4 = 20 and 20 − 2 = 18. 5a means 5 times a, not 54."
+        },
+        {
+          "q": "Pens cost p dollars each. Which expression gives the cost of 6 pens and a 2 dollar ruler?",
+          "options": [
+            "8p",
+            "6p + 2",
+            "6 + p + 2",
+            "2p + 6"
+          ],
+          "answer": 1,
+          "explanation": "Six pens cost 6p, and the ruler adds 2."
+        },
+        {
+          "q": "Solve x/3 = 7.",
+          "options": [
+            "x = 21",
+            "x = 10",
+            "x = 4",
+            "x = 7/3"
+          ],
+          "answer": 0,
+          "explanation": "Multiply both sides by 3 to undo the division."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does 7k mean?",
+          "7 multiplied by k."
+        ],
+        [
+          "What is the difference between an expression and an equation?",
+          "An equation has an equals sign and can be solved. An expression cannot."
+        ],
+        [
+          "What undoes 'subtract 9'?",
+          "Add 9."
+        ],
+        [
+          "Write 'three less than double n' in algebra.",
+          "2n − 3"
+        ]
+      ],
+      "free": [
+        {
+          "q": "I think of a number, multiply it by 3 and add 7. The result is 34. Write an equation and find the number.",
+          "marks": 3,
+          "commandTerm": "Solve",
+          "markScheme": [
+            {
+              "point": "Writes 3n + 7 = 34",
+              "keywords": [
+                "3n + 7 = 34"
+              ]
+            },
+            {
+              "point": "Subtracts 7 to get 3n = 27",
+              "keywords": [
+                "3n = 27"
+              ]
+            },
+            {
+              "point": "Finds the number is 9",
+              "keywords": [
+                "n = 9"
+              ]
+            }
+          ],
+          "modelAnswer": "Let the number be n. Then 3n + 7 = 34. Subtracting 7 gives 3n = 27, so n = 9. Check: 3 × 9 + 7 = 34."
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: Angles, perimeter and area",
+      "summary": "Angle facts, the names of angles, and the perimeter and area of rectangles and triangles.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "An acute angle is less than 90°, a right angle is 90°, an obtuse angle is between 90° and 180°, and a reflex angle is more than 180°.",
+        "Angles on a straight line add up to 180°. Angles around a point add up to 360°. Vertically opposite angles are equal.",
+        "The angles in a triangle add up to 180°, and the angles in a quadrilateral add up to 360°.",
+        "Perimeter is the distance around a shape, measured in units such as cm. Area is the space inside, measured in square units such as cm².",
+        "The height used for the area of a triangle must be at right angles to the base."
+      ],
+      "definitions": [
+        [
+          "Perimeter",
+          "The total distance around the outside of a flat shape."
+        ],
+        [
+          "Area",
+          "The amount of flat space inside a shape, measured in square units."
+        ],
+        [
+          "Obtuse angle",
+          "An angle greater than 90° but less than 180°."
+        ]
+      ],
+      "formulas": [
+        "Area of a rectangle = length × width",
+        "Area of a triangle = 1/2 × base × height",
+        "Perimeter of a rectangle = 2 × (length + width)"
+      ],
+      "mcq": [
+        {
+          "q": "Two angles of a triangle are 48° and 67°. What is the third?",
+          "options": [
+            "115°",
+            "65°",
+            "75°",
+            "245°"
+          ],
+          "answer": 1,
+          "explanation": "180 − 48 − 67 = 65."
+        },
+        {
+          "q": "A triangle has base 10 cm and height 6 cm. What is its area?",
+          "options": [
+            "30 cm²",
+            "60 cm²",
+            "16 cm²",
+            "30 cm"
+          ],
+          "answer": 0,
+          "explanation": "Area = 1/2 × 10 × 6 = 30, and area is in square units."
+        },
+        {
+          "q": "A rectangle has area 48 cm² and width 6 cm. What is its perimeter?",
+          "options": [
+            "14 cm",
+            "54 cm",
+            "36 cm",
+            "28 cm"
+          ],
+          "answer": 3,
+          "explanation": "The length is 48 ÷ 6 = 8 cm. The perimeter is 2 × (8 + 6) = 28 cm."
+        },
+        {
+          "q": "What type of angle is 200°?",
+          "options": [
+            "Obtuse",
+            "Acute",
+            "Reflex",
+            "Straight"
+          ],
+          "answer": 2,
+          "explanation": "A reflex angle is between 180° and 360°."
+        }
+      ],
+      "flashcards": [
+        [
+          "What do angles around a point add up to?",
+          "360°"
+        ],
+        [
+          "What do vertically opposite angles have in common?",
+          "They are equal."
+        ],
+        [
+          "What is the area of a rectangle?",
+          "Length × width"
+        ],
+        [
+          "Why is the area of a triangle half of base × height?",
+          "A triangle is half of a rectangle (or parallelogram) with the same base and height."
+        ]
+      ],
+      "free": [
+        {
+          "q": "An L-shaped room is a 6 m by 5 m rectangle with a 2 m by 3 m corner removed. Find its area and explain your method.",
+          "marks": 3,
+          "commandTerm": "Find",
+          "markScheme": [
+            {
+              "point": "Finds the full rectangle, 30 m²",
+              "keywords": [
+                "30"
+              ]
+            },
+            {
+              "point": "Finds the missing corner, 6 m²",
+              "keywords": [
+                "= 6"
+              ]
+            },
+            {
+              "point": "Subtracts to get 24 m²",
+              "keywords": [
+                "24 m²"
+              ]
+            }
+          ],
+          "modelAnswer": "The full rectangle is 6 × 5 = 30 m². The missing corner is 2 × 3 = 6 m². Subtracting gives an area of 24 m²."
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: Averages and charts",
+      "summary": "Collecting data, choosing a chart, and finding the mean, median, mode and range.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "The mean is the total divided by how many values there are. The median is the middle value once the data is in order. The mode is the most common value.",
+        "With an even number of values, the median is halfway between the two middle ones.",
+        "The range is the largest value minus the smallest. It measures spread and is not an average.",
+        "A bar chart shows separate categories with gaps between equal-width bars. A pictogram uses symbols and needs a key.",
+        "One very large or small value can pull the mean a long way, so the median is often fairer for data like that."
+      ],
+      "definitions": [
+        [
+          "Mean",
+          "The sum of all the values divided by the number of values."
+        ],
+        [
+          "Median",
+          "The middle value when the data is written in order."
+        ],
+        [
+          "Range",
+          "The difference between the largest and smallest values."
+        ]
+      ],
+      "formulas": [
+        "Mean = total of the values ÷ number of values",
+        "Range = largest value − smallest value"
+      ],
+      "mcq": [
+        {
+          "q": "Find the median of 7, 3, 9, 4, 12.",
+          "options": [
+            "7",
+            "9",
+            "4",
+            "12"
+          ],
+          "answer": 0,
+          "explanation": "In order: 3, 4, 7, 9, 12. The middle value is 7. Taking the middle of the unsorted list gives 9, which is wrong."
+        },
+        {
+          "q": "The mean of four numbers is 6. Three of them are 5, 8 and 4. What is the fourth?",
+          "options": [
+            "6",
+            "7",
+            "24",
+            "17"
+          ],
+          "answer": 1,
+          "explanation": "The total must be 4 × 6 = 24, and 24 − 17 = 7."
+        },
+        {
+          "q": "Which measure shows how spread out data is?",
+          "options": [
+            "Mean",
+            "Mode",
+            "Median",
+            "Range"
+          ],
+          "answer": 3,
+          "explanation": "The other three are averages, which describe a typical value."
+        },
+        {
+          "q": "Salaries are 20, 22, 21, 23 and 200 thousand. Which average best shows a typical salary?",
+          "options": [
+            "Mean",
+            "Range",
+            "The highest value",
+            "Median"
+          ],
+          "answer": 3,
+          "explanation": "The 200 pulls the mean up to 57.2, but the median stays at 22."
+        }
+      ],
+      "flashcards": [
+        [
+          "How do you find the mode?",
+          "Look for the value that appears most often."
+        ],
+        [
+          "What must a pictogram always have?",
+          "A key that says what one symbol stands for."
+        ],
+        [
+          "Find the median of 2, 4, 6, 10.",
+          "5, halfway between 4 and 6."
+        ],
+        [
+          "What is the mean of 3, 5 and 10?",
+          "18 ÷ 3 = 6"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Ten students scored 4, 5, 5, 6, 6, 6, 7, 8, 8 and 9. Find the mean, the median and the range.",
+          "marks": 3,
+          "commandTerm": "Find",
+          "markScheme": [
+            {
+              "point": "Mean is 6.4",
+              "keywords": [
+                "6.4"
+              ]
+            },
+            {
+              "point": "Median is 6",
+              "keywords": [
+                "median is 6"
+              ]
+            },
+            {
+              "point": "Range is 5",
+              "keywords": [
+                "range is 9 − 4 = 5"
+              ]
+            }
+          ],
+          "modelAnswer": "The total is 64, so the mean is 64 ÷ 10 = 6.4. The fifth and sixth values are both 6, so the median is 6. The range is 9 − 4 = 5."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Unit overview",
+      "summary": "A typical MYP 2 mathematics year (age 12 to 13) extends into negative numbers, ratio, expanding and simplifying, linear equations, angle rules, circles and basic probability; schools set their own units, so this is a typical example.",
+      "notes": [
+        "Number work adds calculating with negative numbers, ratio and proportion (sharing in a ratio, best-buy problems) and percentages of amounts.",
+        "Algebra moves on to collecting like terms, expanding single brackets such as 3(x + 4) and solving equations with the unknown on both sides.",
+        "Geometry includes angles in parallel lines (alternate, corresponding and co-interior), the interior angle sum of polygons, and the circumference and area of circles.",
+        "Probability is introduced on a scale from 0 to 1, using equally likely outcomes, and data is shown with pie charts and stem-and-leaf diagrams.",
+        "A typical unit might be 'Fair shares', using ratio to split money or resources, with key concept relationships, related concepts equivalence and quantity, and global context fairness and development."
+      ],
+      "definitions": [
+        [
+          "Ratio",
+          "A comparison of two or more quantities, written like 2 : 3, showing how many parts of one there are for each part of the other."
+        ],
+        [
+          "Like terms",
+          "Terms with exactly the same letters and powers, such as 4x and −7x, which can be added or subtracted."
+        ],
+        [
+          "Probability",
+          "A number from 0 (impossible) to 1 (certain) that measures how likely an event is."
+        ]
+      ],
+      "formulas": [
+        "Interior angle sum of an n-sided polygon = (n − 2) × 180°",
+        "Circumference of a circle C = 2πr = πd",
+        "Area of a circle A = πr²",
+        "P(event) = number of favourable outcomes ÷ total number of equally likely outcomes"
+      ],
+      "mcq": [
+        {
+          "q": "Share 60 euros in the ratio 2 : 3.",
+          "options": [
+            "20 and 40",
+            "24 and 36",
+            "30 and 30",
+            "12 and 48"
+          ],
+          "answer": 1,
+          "explanation": "There are 2 + 3 = 5 parts, each worth 60 ÷ 5 = 12, so the shares are 2 × 12 = 24 and 3 × 12 = 36."
+        },
+        {
+          "q": "Simplify 3(x + 4) − 2x.",
+          "options": [
+            "5x + 12",
+            "x + 4",
+            "x + 7",
+            "x + 12"
+          ],
+          "answer": 3,
+          "explanation": "Expanding gives 3x + 12 − 2x, and collecting like terms gives x + 12."
+        },
+        {
+          "q": "What is the sum of the interior angles of a hexagon?",
+          "options": [
+            "720°",
+            "540°",
+            "1080°",
+            "360°"
+          ],
+          "answer": 0,
+          "explanation": "A hexagon has 6 sides, so the sum is (6 − 2) × 180° = 720°."
+        },
+        {
+          "q": "A fair six-sided dice is rolled. What is the probability of getting a number greater than 4?",
+          "options": [
+            "1/6",
+            "1/2",
+            "1/3",
+            "2/3"
+          ],
+          "answer": 2,
+          "explanation": "Only 5 and 6 are greater than 4, so the probability is 2/6 = 1/3."
+        }
+      ],
+      "flashcards": [
+        [
+          "Alternate angles in parallel lines are...",
+          "Equal (they form a Z shape)."
+        ],
+        [
+          "Co-interior angles in parallel lines add up to...",
+          "180° (they form a C or U shape)."
+        ],
+        [
+          "What is −3 − (−5)?",
+          "2, because subtracting a negative is the same as adding."
+        ],
+        [
+          "Formula for the area of a circle?",
+          "A = πr²"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Solve the equation 5x − 7 = 2x + 8. Show each step.",
+          "marks": 2,
+          "commandTerm": "Solve",
+          "markScheme": [
+            {
+              "point": "Collects the x terms and numbers correctly to get 3x = 15",
+              "keywords": [
+                "3x"
+              ]
+            },
+            {
+              "point": "Correct answer x = 5",
+              "keywords": [
+                "x = 5",
+                "x=5"
+              ]
+            }
+          ],
+          "modelAnswer": "Subtract 2x from both sides to get 3x − 7 = 8. Add 7 to both sides to get 3x = 15. Divide by 3, so x = 5."
+        },
+        {
+          "q": "A circular pond has a radius of 4 m. Calculate its area, giving your answer to 3 significant figures.",
+          "marks": 2,
+          "commandTerm": "Calculate",
+          "markScheme": [
+            {
+              "point": "Uses A = πr² with r = 4, giving 16π",
+              "keywords": [
+                "16π",
+                "π × 16",
+                "16 × π",
+                "π×16",
+                "pi"
+              ]
+            },
+            {
+              "point": "Correct answer 50.3 m²",
+              "keywords": [
+                "50.3"
+              ]
+            }
+          ],
+          "modelAnswer": "A = πr² = π × 4² = 16π = 50.265..., so the area is 50.3 m² to 3 significant figures."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Negative numbers and order of operations",
+      "summary": "Calculating with numbers below zero and doing the steps of a calculation in the right order.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Adding a negative number is the same as subtracting: 5 + (−3) = 2. Subtracting a negative number is the same as adding: 5 − (−3) = 8.",
+        "When you multiply or divide, two numbers with the same sign give a positive answer and different signs give a negative answer.",
+        "The order is brackets, powers, then multiplication and division from left to right, then addition and subtraction from left to right.",
+        "Squaring needs care: (−4)² = 16, but −4² = −16 because the power is done before the minus sign.",
+        "A number line helps: moving right adds, moving left subtracts."
+      ],
+      "definitions": [
+        [
+          "Integer",
+          "A whole number that can be positive, negative or zero."
+        ],
+        [
+          "Order of operations",
+          "The agreed order for the steps of a calculation: brackets, powers, × and ÷, then + and −."
+        ],
+        [
+          "Absolute value",
+          "The distance of a number from zero, which is never negative."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Calculate −7 − (−4).",
+          "options": [
+            "−11",
+            "3",
+            "11",
+            "−3"
+          ],
+          "answer": 3,
+          "explanation": "Subtracting −4 is the same as adding 4: −7 + 4 = −3."
+        },
+        {
+          "q": "Calculate 20 − 2 × (3 + 4).",
+          "options": [
+            "126",
+            "6",
+            "18",
+            "42"
+          ],
+          "answer": 1,
+          "explanation": "Brackets first: 7. Then 2 × 7 = 14. Then 20 − 14 = 6."
+        },
+        {
+          "q": "Calculate (−3) × (−5) × (−2).",
+          "options": [
+            "30",
+            "−10",
+            "−30",
+            "−16"
+          ],
+          "answer": 2,
+          "explanation": "(−3) × (−5) = 15, and 15 × (−2) = −30."
+        },
+        {
+          "q": "At 6 am it was −8 °C. By noon it had risen by 13 degrees. What was the temperature at noon?",
+          "options": [
+            "−21 °C",
+            "21 °C",
+            "−5 °C",
+            "5 °C"
+          ],
+          "answer": 3,
+          "explanation": "−8 + 13 = 5."
+        }
+      ],
+      "flashcards": [
+        [
+          "What sign do you get from negative ÷ negative?",
+          "Positive"
+        ],
+        [
+          "What is (−5)²?",
+          "25, because −5 × −5 is positive."
+        ],
+        [
+          "Which comes first, division or multiplication?",
+          "Neither. Work from left to right."
+        ],
+        [
+          "Calculate −2 + (−6).",
+          "−2 − 6 = −8"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Calculate 3 × (−4)² ÷ 6 − 10. Show each step.",
+          "marks": 3,
+          "commandTerm": "Calculate",
+          "markScheme": [
+            {
+              "point": "Squares first to get 16",
+              "keywords": [
+                "16"
+              ]
+            },
+            {
+              "point": "Multiplies and divides to get 8",
+              "keywords": [
+                "8"
+              ]
+            },
+            {
+              "point": "Finds −2",
+              "keywords": [
+                "−2"
+              ]
+            }
+          ],
+          "modelAnswer": "The power comes first: (−4)² = 16. Then 3 × 16 = 48 and 48 ÷ 6 = 8. Finally 8 − 10 = −2."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Ratio and proportion",
+      "summary": "Comparing amounts with ratios, sharing in a ratio, and solving best-buy and recipe problems.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A ratio compares amounts of the same kind. Simplify it like a fraction: 12 : 18 = 2 : 3.",
+        "To share in a ratio, add the parts, find the value of one part, then multiply. Sharing 40 in the ratio 3 : 5 gives 8 parts of 5, so 15 and 25.",
+        "Two quantities are in direct proportion when they grow at the same rate, so doubling one doubles the other.",
+        "The unitary method finds the value of one item first, then scales up.",
+        "For a best buy, compare the price for the same amount, such as the price per 100 g."
+      ],
+      "definitions": [
+        [
+          "Ratio",
+          "A comparison of the sizes of two or more amounts, written with a colon."
+        ],
+        [
+          "Direct proportion",
+          "A relationship in which two quantities increase or decrease at the same rate."
+        ],
+        [
+          "Unitary method",
+          "Solving a proportion problem by finding the value of one unit first."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Share 60 dollars in the ratio 2 : 3. What is the larger share?",
+          "options": [
+            "24 dollars",
+            "36 dollars",
+            "30 dollars",
+            "20 dollars"
+          ],
+          "answer": 1,
+          "explanation": "There are 5 parts, each worth 12. The larger share is 3 × 12 = 36."
+        },
+        {
+          "q": "Five notebooks cost 8 dollars. How much do 12 cost at the same rate?",
+          "options": [
+            "15 dollars",
+            "20 dollars",
+            "19.20 dollars",
+            "96 dollars"
+          ],
+          "answer": 2,
+          "explanation": "One costs 8 ÷ 5 = 1.60, and 12 × 1.60 = 19.20."
+        },
+        {
+          "q": "Simplify the ratio 45 : 60.",
+          "options": [
+            "3 : 4",
+            "4 : 3",
+            "9 : 10",
+            "15 : 20"
+          ],
+          "answer": 0,
+          "explanation": "Divide both numbers by 15."
+        },
+        {
+          "q": "Boys and girls are in the ratio 4 : 5. There are 20 boys. How many students are there?",
+          "options": [
+            "25",
+            "36",
+            "45",
+            "20"
+          ],
+          "answer": 2,
+          "explanation": "One part is 20 ÷ 4 = 5. There are 9 parts, so 9 × 5 = 45."
+        }
+      ],
+      "flashcards": [
+        [
+          "In the ratio 1 : 3, what fraction is the first part?",
+          "1/4, because there are 4 parts in total."
+        ],
+        [
+          "What is the first step when sharing in a ratio?",
+          "Add the parts together."
+        ],
+        [
+          "A recipe for 4 uses 200 g of rice. How much for 6?",
+          "300 g"
+        ],
+        [
+          "What must you check before writing a ratio of two lengths?",
+          "That both use the same unit."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A 400 g pack costs 3.20 dollars and a 250 g pack costs 2.25 dollars. Which is better value? Justify your answer.",
+          "marks": 3,
+          "commandTerm": "Justify",
+          "markScheme": [
+            {
+              "point": "Finds 0.80 dollars per 100 g for the large pack",
+              "keywords": [
+                "0.80"
+              ]
+            },
+            {
+              "point": "Finds 0.90 dollars per 100 g for the small pack",
+              "keywords": [
+                "0.90"
+              ]
+            },
+            {
+              "point": "Concludes the 400 g pack is better value",
+              "keywords": [
+                "400 g pack is better"
+              ]
+            }
+          ],
+          "modelAnswer": "The large pack costs 3.20 ÷ 4 = 0.80 dollars per 100 g. The small pack costs 2.25 ÷ 2.5 = 0.90 dollars per 100 g. So the 400 g pack is better value."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Like terms, brackets and linear equations",
+      "summary": "Collecting like terms, expanding single brackets and solving equations with the unknown on both sides.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Like terms have the same letters and powers. 3x and 5x are like terms, but 3x and 3x² are not.",
+        "To expand a bracket, multiply every term inside by the number outside: 3(x + 4) = 3x + 12.",
+        "Factorising is the reverse: take out the highest common factor, so 6x + 9 = 3(2x + 3).",
+        "If the unknown is on both sides, first remove the smaller x term from both sides, then solve as usual.",
+        "Take care with a negative outside the bracket: −2(x − 5) = −2x + 10."
+      ],
+      "definitions": [
+        [
+          "Like terms",
+          "Terms with exactly the same letters and powers, which can be added together."
+        ],
+        [
+          "Expand",
+          "To multiply out a bracket so that it is removed."
+        ],
+        [
+          "Factorise",
+          "To write an expression as a product, usually by taking out a common factor."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Simplify 5a + 3b − 2a + 4b.",
+          "options": [
+            "10ab",
+            "7a + 7b",
+            "3a + b",
+            "3a + 7b"
+          ],
+          "answer": 3,
+          "explanation": "5a − 2a = 3a and 3b + 4b = 7b."
+        },
+        {
+          "q": "Expand 4(2x − 3).",
+          "options": [
+            "8x − 12",
+            "8x − 3",
+            "6x − 12",
+            "8x + 12"
+          ],
+          "answer": 0,
+          "explanation": "Multiply both terms: 4 × 2x = 8x and 4 × (−3) = −12."
+        },
+        {
+          "q": "Solve 5x − 4 = 2x + 11.",
+          "options": [
+            "x = 1",
+            "x = 5",
+            "x = 15/7",
+            "x = 7/3"
+          ],
+          "answer": 1,
+          "explanation": "Subtract 2x: 3x − 4 = 11. Add 4: 3x = 15, so x = 5."
+        },
+        {
+          "q": "Factorise 12y + 18.",
+          "options": [
+            "6(2y + 3)",
+            "6(2y + 12)",
+            "3(4y + 18)",
+            "12(y + 6)"
+          ],
+          "answer": 0,
+          "explanation": "The HCF of 12 and 18 is 6, and 6 × 2y + 6 × 3 = 12y + 18."
+        }
+      ],
+      "flashcards": [
+        [
+          "Can you simplify 4x + 3?",
+          "No. 4x and 3 are not like terms."
+        ],
+        [
+          "Expand −3(x − 2).",
+          "−3x + 6"
+        ],
+        [
+          "How do you check a factorised answer?",
+          "Expand it and see if you get the original back."
+        ],
+        [
+          "What is the first step for 7x = 3x + 12?",
+          "Subtract 3x from both sides."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Solve 3(x + 2) = x + 14.",
+          "marks": 3,
+          "commandTerm": "Solve",
+          "markScheme": [
+            {
+              "point": "Expands to 3x + 6",
+              "keywords": [
+                "3x + 6"
+              ]
+            },
+            {
+              "point": "Collects terms to get 2x = 8",
+              "keywords": [
+                "2x = 8"
+              ]
+            },
+            {
+              "point": "Finds x = 4",
+              "keywords": [
+                "x = 4"
+              ]
+            }
+          ],
+          "modelAnswer": "Expanding gives 3x + 6 = x + 14. Subtracting x and 6 gives 2x = 8, so x = 4. Check: 3 × 6 = 18 and 4 + 14 = 18."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Parallel lines, polygons and circles",
+      "summary": "Angles made by parallel lines, angle sums in polygons, and the circumference and area of a circle.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "When a line crosses two parallel lines, alternate angles are equal, corresponding angles are equal, and co-interior angles add up to 180°.",
+        "The interior angles of a polygon with n sides add up to (n − 2) × 180°, because it splits into n − 2 triangles.",
+        "The exterior angles of any convex polygon add up to 360°.",
+        "The diameter is twice the radius. The circumference is π times the diameter.",
+        "Area uses the radius squared. A common mistake is to use the diameter, or to double instead of square."
+      ],
+      "definitions": [
+        [
+          "Alternate angles",
+          "Equal angles on opposite sides of a line that crosses two parallel lines, forming a Z shape."
+        ],
+        [
+          "Regular polygon",
+          "A polygon with all sides equal and all angles equal."
+        ],
+        [
+          "Circumference",
+          "The distance around the outside of a circle."
+        ]
+      ],
+      "formulas": [
+        "Sum of interior angles = (n − 2) × 180°",
+        "Circumference = πd = 2πr",
+        "Area of a circle = πr²"
+      ],
+      "mcq": [
+        {
+          "q": "What is the sum of the interior angles of a hexagon?",
+          "options": [
+            "360°",
+            "1080°",
+            "540°",
+            "720°"
+          ],
+          "answer": 3,
+          "explanation": "(6 − 2) × 180 = 720."
+        },
+        {
+          "q": "Two co-interior angles lie between parallel lines. One is 72°. What is the other?",
+          "options": [
+            "72°",
+            "18°",
+            "288°",
+            "108°"
+          ],
+          "answer": 3,
+          "explanation": "Co-interior angles add up to 180°."
+        },
+        {
+          "q": "A circle has radius 5 cm. What is its area, to 1 decimal place?",
+          "options": [
+            "78.5 cm²",
+            "31.4 cm²",
+            "15.7 cm²",
+            "314.2 cm²"
+          ],
+          "answer": 0,
+          "explanation": "π × 5² = 25π ≈ 78.5. The value 31.4 is the circumference."
+        },
+        {
+          "q": "Each exterior angle of a regular polygon is 40°. How many sides does it have?",
+          "options": [
+            "8",
+            "9",
+            "10",
+            "7"
+          ],
+          "answer": 1,
+          "explanation": "360 ÷ 40 = 9."
+        }
+      ],
+      "flashcards": [
+        [
+          "Which letter shape shows corresponding angles?",
+          "An F shape"
+        ],
+        [
+          "What is each interior angle of a regular pentagon?",
+          "540 ÷ 5 = 108°"
+        ],
+        [
+          "What is the circumference of a circle with diameter 10 cm?",
+          "10π ≈ 31.4 cm"
+        ],
+        [
+          "How do you find the radius from the circumference?",
+          "Divide the circumference by 2π."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A circular pond has diameter 6 m. Find its circumference and area to 1 decimal place.",
+          "marks": 3,
+          "commandTerm": "Find",
+          "markScheme": [
+            {
+              "point": "Uses radius 3 m",
+              "keywords": [
+                "radius is 3"
+              ]
+            },
+            {
+              "point": "Circumference 18.8 m",
+              "keywords": [
+                "18.8"
+              ]
+            },
+            {
+              "point": "Area 28.3 m²",
+              "keywords": [
+                "28.3"
+              ]
+            }
+          ],
+          "modelAnswer": "The radius is 3 m. The circumference is π × 6 ≈ 18.8 m. The area is π × 3² ≈ 28.3 m²."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Introducing probability",
+      "summary": "Measuring chance from 0 to 1 with equally likely outcomes, and comparing it with real results.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Probability runs from 0 (impossible) to 1 (certain). It can be written as a fraction, a decimal or a percentage.",
+        "When all outcomes are equally likely, the probability is the number of successful outcomes divided by the total number of outcomes.",
+        "The probabilities of all possible outcomes add up to 1, so P(not A) = 1 − P(A).",
+        "Experimental probability comes from trials. With more trials it usually gets closer to the theoretical value.",
+        "A sample space diagram lists every outcome of two events, such as the 36 results of rolling two dice."
+      ],
+      "definitions": [
+        [
+          "Outcome",
+          "One possible result of an experiment, such as rolling a 4."
+        ],
+        [
+          "Sample space",
+          "The set of all possible outcomes."
+        ],
+        [
+          "Experimental probability",
+          "An estimate of probability found by doing trials: successes divided by trials."
+        ]
+      ],
+      "formulas": [
+        "P(event) = number of successful outcomes ÷ total number of outcomes",
+        "P(not A) = 1 − P(A)"
+      ],
+      "mcq": [
+        {
+          "q": "A fair dice is rolled. What is the probability of a prime number?",
+          "options": [
+            "2/3",
+            "1/3",
+            "1/6",
+            "1/2"
+          ],
+          "answer": 3,
+          "explanation": "The primes are 2, 3 and 5, so 3 out of 6. The number 1 is not prime."
+        },
+        {
+          "q": "The probability of rain is 0.35. What is the probability of no rain?",
+          "options": [
+            "0.35",
+            "0.65",
+            "0.75",
+            "1.35"
+          ],
+          "answer": 1,
+          "explanation": "1 − 0.35 = 0.65."
+        },
+        {
+          "q": "Two fair coins are tossed. What is the probability of exactly one head?",
+          "options": [
+            "1/4",
+            "1/3",
+            "3/4",
+            "1/2"
+          ],
+          "answer": 3,
+          "explanation": "The outcomes are HH, HT, TH and TT. Two of the four have exactly one head."
+        },
+        {
+          "q": "A spinner lands on red 18 times in 60 spins. What is the experimental probability of red?",
+          "options": [
+            "0.3",
+            "0.18",
+            "0.6",
+            "0.42"
+          ],
+          "answer": 0,
+          "explanation": "18 ÷ 60 = 0.3."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does a probability of 0 mean?",
+          "The event is impossible."
+        ],
+        [
+          "How many outcomes are there when two dice are rolled?",
+          "6 × 6 = 36"
+        ],
+        [
+          "How do you find the expected number of successes?",
+          "Multiply the probability by the number of trials."
+        ],
+        [
+          "Can a probability be 1.2?",
+          "No. The largest value is 1, which means certain."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Two fair dice are rolled and the scores are added. Find the probability of a total of 7.",
+          "marks": 3,
+          "commandTerm": "Find",
+          "markScheme": [
+            {
+              "point": "States there are 36 outcomes",
+              "keywords": [
+                "36"
+              ]
+            },
+            {
+              "point": "Finds 6 ways to make 7",
+              "keywords": [
+                "6 ways",
+                "six ways"
+              ]
+            },
+            {
+              "point": "Simplifies to 1/6",
+              "keywords": [
+                "1/6"
+              ]
+            }
+          ],
+          "modelAnswer": "There are 36 equally likely outcomes. There are 6 ways to make 7: 1+6, 2+5, 3+4, 4+3, 5+2 and 6+1. The probability is 6/36 = 1/6."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Unit overview",
+      "summary": "A typical MYP 3 mathematics year (age 13 to 14) covers indices and standard form, straight-line graphs, simultaneous equations, Pythagoras' theorem, volume and percentage change; schools set their own units, so this is a typical example.",
+      "notes": [
+        "Number work covers the laws of indices, standard form for very large and very small numbers, and percentage increase and decrease.",
+        "Algebra covers straight-line graphs in the form y = mx + c, finding the gradient from two points, and solving pairs of simultaneous linear equations by elimination, substitution or graphs.",
+        "Geometry includes Pythagoras' theorem for right-angled triangles, and the surface area and volume of prisms and cylinders.",
+        "Statistics covers scatter graphs, positive and negative correlation, and lines of best fit used to make predictions.",
+        "A typical unit might be 'Choosing a phone plan', modelling costs with linear functions, with key concept relationships, related concepts model, change and representation, and global context globalization and sustainability."
+      ],
+      "definitions": [
+        [
+          "Gradient",
+          "The steepness of a line: the change in y divided by the change in x between two points on it."
+        ],
+        [
+          "Standard form",
+          "A way of writing a number as a × 10ⁿ, where 1 ≤ a < 10 and n is an integer, for example 45 000 = 4.5 × 10⁴."
+        ],
+        [
+          "Hypotenuse",
+          "The longest side of a right-angled triangle, opposite the right angle."
+        ]
+      ],
+      "formulas": [
+        "y = mx + c, where m is the gradient and c is the y-intercept",
+        "Gradient m = (y₂ − y₁) ÷ (x₂ − x₁)",
+        "Pythagoras: a² + b² = c², where c is the hypotenuse",
+        "aᵐ × aⁿ = aᵐ⁺ⁿ, aᵐ ÷ aⁿ = aᵐ⁻ⁿ, (aᵐ)ⁿ = aᵐⁿ, a⁰ = 1",
+        "Percentage change = (change ÷ original value) × 100%",
+        "Volume of a prism = area of cross-section × length; volume of a cylinder = πr²h"
+      ],
+      "mcq": [
+        {
+          "q": "Find the gradient of the line through (1, 3) and (4, 12).",
+          "options": [
+            "3",
+            "9",
+            "1/3",
+            "4"
+          ],
+          "answer": 0,
+          "explanation": "m = (12 − 3) ÷ (4 − 1) = 9 ÷ 3 = 3."
+        },
+        {
+          "q": "A right-angled triangle has shorter sides 6 cm and 8 cm. How long is the hypotenuse?",
+          "options": [
+            "14 cm",
+            "48 cm",
+            "10 cm",
+            "100 cm"
+          ],
+          "answer": 2,
+          "explanation": "c² = 6² + 8² = 36 + 64 = 100, so c = √100 = 10 cm."
+        },
+        {
+          "q": "Calculate (3.2 × 10⁴) × (2 × 10³) in standard form.",
+          "options": [
+            "6.4 × 10¹²",
+            "6.4 × 10⁷",
+            "5.2 × 10⁷",
+            "6.4 × 10⁶"
+          ],
+          "answer": 1,
+          "explanation": "Multiply the numbers: 3.2 × 2 = 6.4. Add the powers: 10⁴ × 10³ = 10⁷. So the answer is 6.4 × 10⁷."
+        },
+        {
+          "q": "A price rises from 80 dollars to 92 dollars. What is the percentage increase?",
+          "options": [
+            "12%",
+            "13%",
+            "92%",
+            "15%"
+          ],
+          "answer": 3,
+          "explanation": "The increase is 12, and 12 ÷ 80 × 100% = 15%."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does c represent in y = mx + c?",
+          "The y-intercept: where the line crosses the y-axis."
+        ],
+        [
+          "What is 5⁰?",
+          "1. Any non-zero number to the power 0 equals 1."
+        ],
+        [
+          "Write 0.00072 in standard form.",
+          "7.2 × 10⁻⁴"
+        ],
+        [
+          "What does a positive correlation mean?",
+          "As one variable increases, the other tends to increase too."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Solve the simultaneous equations x + y = 10 and x − y = 4.",
+          "marks": 3,
+          "commandTerm": "Solve",
+          "markScheme": [
+            {
+              "point": "Adds the equations to eliminate y, giving 2x = 14",
+              "keywords": [
+                "2x = 14",
+                "2x=14"
+              ]
+            },
+            {
+              "point": "Finds x = 7",
+              "keywords": [
+                "x = 7",
+                "x=7"
+              ]
+            },
+            {
+              "point": "Finds y = 3",
+              "keywords": [
+                "y = 3",
+                "y=3"
+              ]
+            }
+          ],
+          "modelAnswer": "Adding the two equations eliminates y: 2x = 14, so x = 7. Substituting into x + y = 10 gives 7 + y = 10, so y = 3. Check: 7 − 3 = 4, which is correct."
+        },
+        {
+          "q": "A phone plan costs C = 15 + 0.1m dollars per month, where m is the number of minutes used. Find m when the bill is 27 dollars, and state what 0.1 represents.",
+          "marks": 2,
+          "commandTerm": "Find",
+          "markScheme": [
+            {
+              "point": "Solves 0.1m = 12 to get m = 120 minutes",
+              "keywords": [
+                "120"
+              ]
+            },
+            {
+              "point": "States that 0.1 is the cost per minute (the gradient)",
+              "keywords": [
+                "per minute",
+                "each minute",
+                "gradient",
+                "rate"
+              ]
+            }
+          ],
+          "modelAnswer": "27 = 15 + 0.1m, so 0.1m = 12 and m = 120 minutes. The 0.1 is the gradient of the model: each extra minute costs 0.1 dollars."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Indices and standard form",
+      "summary": "The laws of indices, zero and negative powers, and writing very large and very small numbers.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "To multiply powers of the same base, add the indices. To divide, subtract them. To raise a power to a power, multiply them.",
+        "Any number except 0 to the power 0 is 1. A negative power means a reciprocal: 2⁻³ = 1/2³ = 1/8.",
+        "The laws only work when the bases are the same, so 2³ × 5² cannot be combined.",
+        "Standard form is a × 10ⁿ with 1 ≤ a < 10. Large numbers have a positive n and numbers below 1 have a negative n.",
+        "To multiply in standard form, multiply the front numbers and add the powers, then adjust if the front number is 10 or more."
+      ],
+      "definitions": [
+        [
+          "Index (power)",
+          "The small raised number that says how many times the base is multiplied by itself."
+        ],
+        [
+          "Base",
+          "The number that is being raised to a power."
+        ],
+        [
+          "Reciprocal",
+          "1 divided by a number. The reciprocal of 5 is 1/5."
+        ]
+      ],
+      "formulas": [
+        "aᵐ × aⁿ = aᵐ⁺ⁿ",
+        "aᵐ ÷ aⁿ = aᵐ⁻ⁿ",
+        "(aᵐ)ⁿ = aᵐⁿ",
+        "a⁻ⁿ = 1/aⁿ"
+      ],
+      "mcq": [
+        {
+          "q": "Simplify x⁵ × x³.",
+          "options": [
+            "x¹⁵",
+            "x⁸",
+            "2x⁸",
+            "x²"
+          ],
+          "answer": 1,
+          "explanation": "Add the indices: 5 + 3 = 8."
+        },
+        {
+          "q": "What is the value of 4⁻²?",
+          "options": [
+            "1/16",
+            "−16",
+            "−8",
+            "1/8"
+          ],
+          "answer": 0,
+          "explanation": "4⁻² = 1/4² = 1/16. A negative power does not make the answer negative."
+        },
+        {
+          "q": "Write 0.00036 in standard form.",
+          "options": [
+            "3.6 × 10⁴",
+            "3.6 × 10⁻⁴",
+            "36 × 10⁻⁵",
+            "3.6 × 10⁻³"
+          ],
+          "answer": 1,
+          "explanation": "Move the point 4 places to get 3.6. The number is less than 1, so the power is −4."
+        },
+        {
+          "q": "Calculate (4 × 10⁵) × (5 × 10³) in standard form.",
+          "options": [
+            "20 × 10⁸",
+            "2 × 10⁸",
+            "2 × 10⁹",
+            "9 × 10⁸"
+          ],
+          "answer": 2,
+          "explanation": "4 × 5 = 20 and 10⁵ × 10³ = 10⁸, so 20 × 10⁸ = 2 × 10⁹."
+        }
+      ],
+      "flashcards": [
+        [
+          "Simplify (y³)⁴.",
+          "y¹²"
+        ],
+        [
+          "Simplify a⁷ ÷ a².",
+          "a⁵, because 7 − 2 = 5."
+        ],
+        [
+          "What is 9⁰?",
+          "1, like any number except 0 to the power 0."
+        ],
+        [
+          "Is 12 × 10³ in standard form?",
+          "No. The front number must be less than 10: 1.2 × 10⁴."
+        ]
+      ],
+      "free": [
+        {
+          "q": "The Sun is 1.5 × 10⁸ km away and light travels 3 × 10⁵ km each second. How many seconds does sunlight take to reach Earth?",
+          "marks": 3,
+          "commandTerm": "Calculate",
+          "markScheme": [
+            {
+              "point": "Divides distance by speed",
+              "keywords": [
+                "(1.5 × 10⁸) ÷ (3 × 10⁵)"
+              ]
+            },
+            {
+              "point": "Gets 0.5 × 10³",
+              "keywords": [
+                "0.5 × 10³"
+              ]
+            },
+            {
+              "point": "Finds 500 seconds",
+              "keywords": [
+                "500"
+              ]
+            }
+          ],
+          "modelAnswer": "Time = distance ÷ speed = (1.5 × 10⁸) ÷ (3 × 10⁵). That gives 0.5 × 10³ = 500 seconds, or a little over 8 minutes."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Percentage change",
+      "summary": "Percentage increase and decrease, multipliers, and working back to an original amount.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Percentage change = change ÷ original × 100%. Always divide by the original amount, not the new one.",
+        "A multiplier does it in one step. An increase of 12% is × 1.12 and a decrease of 12% is × 0.88.",
+        "For two changes in a row, multiply the multipliers. Up 10% then down 10% is 1.1 × 0.9 = 0.99, a fall of 1%.",
+        "To find the original amount, divide the new amount by the multiplier.",
+        "Percentage points are different from percent. A rise from 40% to 50% is 10 percentage points, but a 25% increase."
+      ],
+      "definitions": [
+        [
+          "Multiplier",
+          "The decimal you multiply by to increase or decrease an amount by a percentage."
+        ],
+        [
+          "Percentage change",
+          "The change divided by the original amount, written as a percentage."
+        ],
+        [
+          "Reverse percentage",
+          "Finding the original amount when you know the amount after a percentage change."
+        ]
+      ],
+      "formulas": [
+        "Percentage change = (change ÷ original) × 100%",
+        "New amount = original × multiplier"
+      ],
+      "mcq": [
+        {
+          "q": "A 250 dollar bike is reduced by 18%. What is the new price?",
+          "options": [
+            "232 dollars",
+            "45 dollars",
+            "295 dollars",
+            "205 dollars"
+          ],
+          "answer": 3,
+          "explanation": "250 × 0.82 = 205."
+        },
+        {
+          "q": "A town grows from 8000 to 9200 people. What is the percentage increase?",
+          "options": [
+            "13%",
+            "12%",
+            "15%",
+            "115%"
+          ],
+          "answer": 2,
+          "explanation": "The change is 1200, and 1200 ÷ 8000 = 0.15."
+        },
+        {
+          "q": "After a 20% increase a price is 96 dollars. What was it before?",
+          "options": [
+            "76.80 dollars",
+            "80 dollars",
+            "76 dollars",
+            "115.20 dollars"
+          ],
+          "answer": 1,
+          "explanation": "96 ÷ 1.2 = 80. Taking 20% off 96 is a common mistake."
+        },
+        {
+          "q": "A value rises by 50% and then falls by 50%. What is the overall change?",
+          "options": [
+            "A 25% decrease",
+            "No change",
+            "A 25% increase",
+            "A 50% decrease"
+          ],
+          "answer": 0,
+          "explanation": "1.5 × 0.5 = 0.75, so 25% has been lost."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is the multiplier for a 7% decrease?",
+          "0.93"
+        ],
+        [
+          "What is the multiplier for a 3.5% increase?",
+          "1.035"
+        ],
+        [
+          "Which amount goes on the bottom in percentage change?",
+          "The original amount."
+        ],
+        [
+          "How do you undo a 30% decrease?",
+          "Divide by 0.7."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A phone costs 420 dollars after a 30% discount. Find the original price and the amount saved.",
+          "marks": 3,
+          "commandTerm": "Find",
+          "markScheme": [
+            {
+              "point": "Uses the multiplier 0.7",
+              "keywords": [
+                "0.7"
+              ]
+            },
+            {
+              "point": "Finds the original price, 600 dollars",
+              "keywords": [
+                "600"
+              ]
+            },
+            {
+              "point": "Finds the saving, 180 dollars",
+              "keywords": [
+                "180"
+              ]
+            }
+          ],
+          "modelAnswer": "A 30% discount leaves 70%, so the multiplier is 0.7. The original price was 420 ÷ 0.7 = 600 dollars. The saving is 600 − 420 = 180 dollars."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Straight-line graphs",
+      "summary": "Gradient, intercepts and the equation y = mx + c, including parallel lines and real-life graphs.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "In y = mx + c, m is the gradient and c is where the line crosses the y-axis.",
+        "The gradient is the change in y divided by the change in x between two points. A line that falls from left to right has a negative gradient.",
+        "Parallel lines have equal gradients. For example y = 2x + 1 and y = 2x − 5 never meet.",
+        "To find an equation from two points, work out m, then substitute one point to find c.",
+        "In real graphs the gradient is a rate, such as cost per kilometre, and the intercept is a starting value, such as a fixed fee."
+      ],
+      "definitions": [
+        [
+          "Gradient",
+          "How steep a line is: the change in y divided by the change in x."
+        ],
+        [
+          "y-intercept",
+          "The point where a graph crosses the y-axis, where x = 0."
+        ],
+        [
+          "Linear function",
+          "A function whose graph is a straight line, such as y = 3x − 2."
+        ]
+      ],
+      "formulas": [
+        "y = mx + c",
+        "m = (y₂ − y₁) ÷ (x₂ − x₁)"
+      ],
+      "mcq": [
+        {
+          "q": "What is the gradient of the line 2y = 6x + 8?",
+          "options": [
+            "3",
+            "6",
+            "2",
+            "4"
+          ],
+          "answer": 0,
+          "explanation": "Divide by 2 first: y = 3x + 4, so the gradient is 3."
+        },
+        {
+          "q": "Which line is parallel to y = 4x − 1?",
+          "options": [
+            "y = −4x − 1",
+            "y = x/4 − 1",
+            "y = 3x − 1",
+            "y = 4x + 7"
+          ],
+          "answer": 3,
+          "explanation": "Parallel lines have the same gradient, here 4."
+        },
+        {
+          "q": "Find the equation of the line through (0, 5) and (2, 1).",
+          "options": [
+            "y = 2x + 5",
+            "y = −2x + 5",
+            "y = −2x + 1",
+            "y = −4x + 5"
+          ],
+          "answer": 1,
+          "explanation": "The gradient is (1 − 5) ÷ (2 − 0) = −2 and the intercept is 5."
+        },
+        {
+          "q": "Which point lies on y = 3x − 4?",
+          "options": [
+            "(5, 3)",
+            "(2, 3)",
+            "(0, 4)",
+            "(3, 5)"
+          ],
+          "answer": 3,
+          "explanation": "3 × 3 − 4 = 5, so (3, 5) fits."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is the gradient of a horizontal line?",
+          "0, because the line does not rise."
+        ],
+        [
+          "What is the equation of the vertical line through (4, 0)?",
+          "x = 4"
+        ],
+        [
+          "Where does y = 5x − 3 cross the y-axis?",
+          "At (0, −3)"
+        ],
+        [
+          "What does a steeper line mean on a distance-time graph?",
+          "A faster speed."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A line passes through (1, 7) and (4, 16). Find its equation.",
+          "marks": 3,
+          "commandTerm": "Find",
+          "markScheme": [
+            {
+              "point": "Finds the gradient, 3",
+              "keywords": [
+                "= 3"
+              ]
+            },
+            {
+              "point": "Substitutes a point to find c",
+              "keywords": [
+                "7 = 3 × 1 + c"
+              ]
+            },
+            {
+              "point": "States y = 3x + 4",
+              "keywords": [
+                "y = 3x + 4"
+              ]
+            }
+          ],
+          "modelAnswer": "The gradient is (16 − 7) ÷ (4 − 1) = 3. Using (1, 7): 7 = 3 × 1 + c, so c = 4. The equation is y = 3x + 4. Check: 3 × 4 + 4 = 16."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Simultaneous equations",
+      "summary": "Finding the pair of values that fits two equations at once, by elimination, substitution or a graph.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Two linear equations with two unknowns usually have one solution: a pair of values that makes both true.",
+        "Elimination: make the number in front of one letter the same in both equations, then add or subtract to remove it.",
+        "Substitution: rearrange one equation to make a letter the subject, then put it into the other. This is quickest when one equation already says y = something.",
+        "On a graph, the solution is the point where the two lines cross. Parallel lines never cross, so there is no solution.",
+        "Check the answer in the equation you used least."
+      ],
+      "definitions": [
+        [
+          "Simultaneous equations",
+          "Two or more equations that must be true at the same time."
+        ],
+        [
+          "Elimination",
+          "Removing one unknown by adding or subtracting the equations."
+        ],
+        [
+          "Substitution",
+          "Replacing a letter in one equation with an expression from the other."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Solve y = 2x and x + y = 12.",
+          "options": [
+            "x = 6, y = 6",
+            "x = 4, y = 8",
+            "x = 8, y = 4",
+            "x = 3, y = 6"
+          ],
+          "answer": 1,
+          "explanation": "Substitute: x + 2x = 12, so x = 4 and y = 8."
+        },
+        {
+          "q": "Solve 3x + y = 17 and x + y = 7.",
+          "options": [
+            "x = 5, y = 2",
+            "x = 2, y = 5",
+            "x = 6, y = 1",
+            "x = 5, y = −2"
+          ],
+          "answer": 0,
+          "explanation": "Subtract: 2x = 10, so x = 5. Then y = 7 − 5 = 2."
+        },
+        {
+          "q": "How many solutions do y = 3x + 1 and y = 3x − 4 have?",
+          "options": [
+            "One",
+            "Two",
+            "Infinitely many",
+            "None"
+          ],
+          "answer": 3,
+          "explanation": "The lines have the same gradient and different intercepts, so they are parallel."
+        },
+        {
+          "q": "Two adult and one child ticket cost 25 dollars. One adult and one child ticket cost 16. What does a child ticket cost?",
+          "options": [
+            "9 dollars",
+            "8 dollars",
+            "7 dollars",
+            "5 dollars"
+          ],
+          "answer": 2,
+          "explanation": "Subtracting gives one adult = 9, so a child ticket is 16 − 9 = 7."
+        }
+      ],
+      "flashcards": [
+        [
+          "When do you add the equations in elimination?",
+          "When the matching terms have opposite signs."
+        ],
+        [
+          "When do you subtract?",
+          "When the matching terms have the same sign."
+        ],
+        [
+          "What does the crossing point of two lines show?",
+          "The solution of both equations."
+        ],
+        [
+          "What should you do to 2x + y = 9 to match a 3y in the other equation?",
+          "Multiply the whole equation by 3: 6x + 3y = 27."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Solve 2x + 3y = 16 and 5x − 3y = 19.",
+          "marks": 3,
+          "commandTerm": "Solve",
+          "markScheme": [
+            {
+              "point": "Adds to get 7x = 35",
+              "keywords": [
+                "7x = 35"
+              ]
+            },
+            {
+              "point": "Finds x = 5",
+              "keywords": [
+                "x = 5"
+              ]
+            },
+            {
+              "point": "Finds y = 2",
+              "keywords": [
+                "y = 2"
+              ]
+            }
+          ],
+          "modelAnswer": "Adding the equations removes y: 7x = 35, so x = 5. Then 10 + 3y = 16, so 3y = 6 and y = 2. Check: 25 − 6 = 19."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Pythagoras' theorem",
+      "summary": "Finding missing sides in right-angled triangles and testing whether a triangle has a right angle.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "In a right-angled triangle, the square of the hypotenuse equals the sum of the squares of the other two sides.",
+        "The hypotenuse is always opposite the right angle and is always the longest side.",
+        "To find the hypotenuse, add the squares and take the square root. To find a shorter side, subtract the squares.",
+        "The converse is also true: if a² + b² = c² for the sides of a triangle, it has a right angle.",
+        "The distance between two points on a grid comes from a right-angled triangle drawn between them."
+      ],
+      "definitions": [
+        [
+          "Hypotenuse",
+          "The longest side of a right-angled triangle, opposite the right angle."
+        ],
+        [
+          "Pythagorean triple",
+          "Three whole numbers that fit a² + b² = c², such as 3, 4, 5."
+        ],
+        [
+          "Converse",
+          "A statement turned round, such as: if a² + b² = c², then the triangle is right-angled."
+        ]
+      ],
+      "formulas": [
+        "a² + b² = c², where c is the hypotenuse",
+        "Distance between two points = √((x₂ − x₁)² + (y₂ − y₁)²)"
+      ],
+      "mcq": [
+        {
+          "q": "The hypotenuse is 13 cm and one side is 5 cm. How long is the third side?",
+          "options": [
+            "8 cm",
+            "18 cm",
+            "12 cm",
+            "13.9 cm"
+          ],
+          "answer": 2,
+          "explanation": "13² − 5² = 169 − 25 = 144, and √144 = 12."
+        },
+        {
+          "q": "Which set of lengths makes a right-angled triangle?",
+          "options": [
+            "5, 6, 8",
+            "8, 15, 17",
+            "4, 5, 6",
+            "9, 10, 14"
+          ],
+          "answer": 1,
+          "explanation": "8² + 15² = 64 + 225 = 289 = 17²."
+        },
+        {
+          "q": "What is the distance between (1, 2) and (7, 10)?",
+          "options": [
+            "10",
+            "14",
+            "100",
+            "8"
+          ],
+          "answer": 0,
+          "explanation": "The differences are 6 and 8, and √(36 + 64) = 10."
+        },
+        {
+          "q": "A 6 m ladder leans on a wall with its foot 2 m from the wall. How high does it reach?",
+          "options": [
+            "6.32 m",
+            "4 m",
+            "8 m",
+            "5.66 m"
+          ],
+          "answer": 3,
+          "explanation": "The ladder is the hypotenuse: √(36 − 4) = √32 ≈ 5.66."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name three Pythagorean triples.",
+          "3, 4, 5; 5, 12, 13; 8, 15, 17"
+        ],
+        [
+          "Do you add or subtract the squares to find a shorter side?",
+          "Subtract."
+        ],
+        [
+          "Does Pythagoras work in every triangle?",
+          "No, only in right-angled triangles."
+        ],
+        [
+          "What is the diagonal of a 1 by 1 square?",
+          "√2 ≈ 1.41"
+        ]
+      ],
+      "free": [
+        {
+          "q": "A boat sails 9 km east and then 12 km north. Find its distance from the start and the total distance sailed.",
+          "marks": 3,
+          "commandTerm": "Find",
+          "markScheme": [
+            {
+              "point": "Writes 9² + 12² = 225",
+              "keywords": [
+                "225"
+              ]
+            },
+            {
+              "point": "Finds 15 km",
+              "keywords": [
+                "15 km"
+              ]
+            },
+            {
+              "point": "Finds the total distance, 21 km",
+              "keywords": [
+                "21"
+              ]
+            }
+          ],
+          "modelAnswer": "The two legs form a right angle, so d² = 9² + 12² = 225 and d = 15 km. The total distance sailed is 9 + 12 = 21 km."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Volume, surface area and scatter graphs",
+      "summary": "Volume and surface area of prisms and cylinders, and reading correlation from a scatter graph.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A prism has the same cross-section all the way through. Its volume is the area of that cross-section times its length.",
+        "A cylinder is a circular prism, so its volume is πr²h. Its curved surface opens out into a rectangle 2πr long and h high.",
+        "Surface area is the total area of all the faces, in square units. Volume is in cubic units.",
+        "A scatter graph plots two measurements for each person or thing. If one rises as the other rises, the correlation is positive. If one falls, it is negative.",
+        "A line of best fit follows the trend with points on both sides. Predictions inside the data range are more reliable than ones outside it.",
+        "Correlation does not prove that one thing causes the other."
+      ],
+      "definitions": [
+        [
+          "Prism",
+          "A solid with the same cross-section along its whole length."
+        ],
+        [
+          "Correlation",
+          "A link between two measured quantities, shown by the pattern on a scatter graph."
+        ],
+        [
+          "Line of best fit",
+          "A straight line drawn through the middle of the points to show the trend."
+        ]
+      ],
+      "formulas": [
+        "Volume of a prism = area of cross-section × length",
+        "Volume of a cylinder = πr²h",
+        "Surface area of a closed cylinder = 2πr² + 2πrh"
+      ],
+      "mcq": [
+        {
+          "q": "A cylinder has radius 3 cm and height 10 cm. What is its volume, to the nearest cm³?",
+          "options": [
+            "94 cm³",
+            "188 cm³",
+            "283 cm³",
+            "942 cm³"
+          ],
+          "answer": 2,
+          "explanation": "π × 3² × 10 = 90π ≈ 282.7."
+        },
+        {
+          "q": "A triangular prism has a cross-section of 12 cm² and length 15 cm. What is its volume?",
+          "options": [
+            "90 cm³",
+            "27 cm³",
+            "360 cm³",
+            "180 cm³"
+          ],
+          "answer": 3,
+          "explanation": "12 × 15 = 180. The triangle's area is already given, so do not halve again."
+        },
+        {
+          "q": "Outdoor temperature rises and heating bills fall. What type of correlation is this?",
+          "options": [
+            "Positive",
+            "None",
+            "Perfect positive",
+            "Negative"
+          ],
+          "answer": 3,
+          "explanation": "One goes up while the other goes down."
+        },
+        {
+          "q": "What is the surface area of a cube with side 4 cm?",
+          "options": [
+            "64 cm²",
+            "96 cm²",
+            "16 cm²",
+            "48 cm²"
+          ],
+          "answer": 1,
+          "explanation": "Six faces of 16 cm² make 96 cm². The volume is 64 cm³."
+        }
+      ],
+      "flashcards": [
+        [
+          "How many cm³ are in 1 litre?",
+          "1000"
+        ],
+        [
+          "What shape is the curved surface of a cylinder when opened out?",
+          "A rectangle, 2πr by h."
+        ],
+        [
+          "Why are predictions far outside the data risky?",
+          "The trend may not continue there."
+        ],
+        [
+          "Ice cream sales and sunburn both rise in summer. Does one cause the other?",
+          "No. Hot weather is behind both."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A closed cylinder has radius 4 cm and height 9 cm. Calculate its total surface area to the nearest cm².",
+          "marks": 3,
+          "commandTerm": "Calculate",
+          "markScheme": [
+            {
+              "point": "Finds the two circles, 32π",
+              "keywords": [
+                "32π"
+              ]
+            },
+            {
+              "point": "Finds the curved surface, 72π",
+              "keywords": [
+                "72π"
+              ]
+            },
+            {
+              "point": "Adds to get 327 cm²",
+              "keywords": [
+                "327"
+              ]
+            }
+          ],
+          "modelAnswer": "The two circles have area 2 × π × 4² = 32π. The curved surface is 2 × π × 4 × 9 = 72π. The total is 104π ≈ 327 cm²."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Unit overview",
+      "summary": "A typical MYP 4 mathematics year (age 14 to 15) splits into standard and extended routes, covering quadratics, right-angled trigonometry, compound interest, probability trees and box plots, with surds and the quadratic formula for extended students; this is a typical example, as schools set their own units.",
+      "notes": [
+        "Standard mathematics covers expanding double brackets, factorising quadratics, right-angled trigonometry (sine, cosine, tangent), compound interest, Venn diagrams, tree diagrams, quartiles and box plots, and linear inequalities.",
+        "Extended mathematics adds harder algebra such as surds, the quadratic formula, completing the square, function notation f(x) and more formal proof, to prepare for DP Analysis and Approaches.",
+        "Students learn to choose a method for a quadratic: factorising when it factorises neatly, the formula or completing the square when it does not.",
+        "Trigonometry uses SOH CAH TOA to find missing sides and angles in right-angled triangles, including angles of elevation and depression.",
+        "A typical unit might be 'Projectiles', modelling the path of a thrown ball with a quadratic, with key concept form, related concepts model and generalization, and global context scientific and technical innovation."
+      ],
+      "definitions": [
+        [
+          "Quadratic expression",
+          "An expression where the highest power of the variable is 2, such as x² + 5x + 6."
+        ],
+        [
+          "Surd",
+          "A root that cannot be simplified to a whole number or fraction, such as √2 or 3√5."
+        ],
+        [
+          "Compound interest",
+          "Interest calculated on the original amount plus any interest already added, so the amount grows by the same percentage each period."
+        ]
+      ],
+      "formulas": [
+        "sin θ = opposite ÷ hypotenuse, cos θ = adjacent ÷ hypotenuse, tan θ = opposite ÷ adjacent",
+        "Compound interest: A = P(1 + r/100)ⁿ",
+        "Quadratic formula (extended): \\(x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\\) for ax² + bx + c = 0",
+        "(a + b)² = a² + 2ab + b²; a² − b² = (a + b)(a − b)",
+        "√(ab) = √a × √b"
+      ],
+      "mcq": [
+        {
+          "q": "Factorise x² + 5x + 6.",
+          "options": [
+            "(x + 1)(x + 6)",
+            "(x + 2)(x + 3)",
+            "(x − 2)(x − 3)",
+            "(x + 5)(x + 1)"
+          ],
+          "answer": 1,
+          "explanation": "You need two numbers that multiply to 6 and add to 5: 2 and 3. So x² + 5x + 6 = (x + 2)(x + 3)."
+        },
+        {
+          "q": "In a right-angled triangle the side opposite angle θ is 5 cm and the hypotenuse is 10 cm. Find θ.",
+          "options": [
+            "60°",
+            "45°",
+            "26.6°",
+            "30°"
+          ],
+          "answer": 3,
+          "explanation": "sin θ = 5 ÷ 10 = 0.5, so θ = sin⁻¹(0.5) = 30°. 26.6° comes from wrongly using tan."
+        },
+        {
+          "q": "1000 dollars is invested at 5% compound interest per year. What is it worth after 2 years?",
+          "options": [
+            "1102.50 dollars",
+            "1100.00 dollars",
+            "1105.00 dollars",
+            "1050.00 dollars"
+          ],
+          "answer": 0,
+          "explanation": "A = 1000 × 1.05² = 1000 × 1.1025 = 1102.50 dollars. 1100 would be simple interest."
+        },
+        {
+          "q": "Extended: simplify √50.",
+          "options": [
+            "25√2",
+            "2√5",
+            "5√2",
+            "10√5"
+          ],
+          "answer": 2,
+          "explanation": "√50 = √(25 × 2) = √25 × √2 = 5√2."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does SOH CAH TOA stand for?",
+          "Sin = Opposite/Hypotenuse, Cos = Adjacent/Hypotenuse, Tan = Opposite/Adjacent."
+        ],
+        [
+          "What is the interquartile range?",
+          "Upper quartile minus lower quartile; it measures the spread of the middle 50% of the data."
+        ],
+        [
+          "Expand (x + 3)(x − 5).",
+          "x² − 2x − 15"
+        ],
+        [
+          "What is the main difference between standard and extended MYP mathematics?",
+          "Extended adds more abstract algebra and functions (surds, quadratic formula, proof) to prepare for DP Analysis and Approaches."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Solve x² − x − 12 = 0 by factorising.",
+          "marks": 3,
+          "commandTerm": "Solve",
+          "markScheme": [
+            {
+              "point": "Factorises correctly as (x − 4)(x + 3) = 0",
+              "keywords": [
+                "x − 4",
+                "x - 4",
+                "x-4"
+              ]
+            },
+            {
+              "point": "Gives x = 4",
+              "keywords": [
+                "x = 4",
+                "x=4"
+              ]
+            },
+            {
+              "point": "Gives x = −3",
+              "keywords": [
+                "−3",
+                "-3"
+              ]
+            }
+          ],
+          "modelAnswer": "Two numbers that multiply to −12 and add to −1 are −4 and 3, so (x − 4)(x + 3) = 0. Either x − 4 = 0, giving x = 4, or x + 3 = 0, giving x = −3."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Expanding and factorising quadratics",
+      "summary": "Multiplying out double brackets, factorising quadratics and solving quadratic equations by factorising.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "To expand (x + 3)(x + 5), multiply every term in the first bracket by every term in the second: x² + 5x + 3x + 15 = x² + 8x + 15.",
+        "To factorise x² + bx + c, find two numbers that multiply to c and add to b.",
+        "The difference of two squares has a pattern: a² − b² = (a + b)(a − b). There is no middle term.",
+        "To solve a quadratic equation, first make one side 0, then factorise. If two brackets multiply to 0, one of them must be 0.",
+        "(x + 4)² is not x² + 16. It is (x + 4)(x + 4) = x² + 8x + 16."
+      ],
+      "definitions": [
+        [
+          "Quadratic expression",
+          "An expression whose highest power is 2, such as x² + 5x + 6."
+        ],
+        [
+          "Difference of two squares",
+          "An expression of the form a² − b², which factorises to (a + b)(a − b)."
+        ],
+        [
+          "Root",
+          "A value of x that makes an expression equal to zero."
+        ]
+      ],
+      "formulas": [
+        "(x + a)(x + b) = x² + (a + b)x + ab",
+        "a² − b² = (a + b)(a − b)"
+      ],
+      "mcq": [
+        {
+          "q": "Expand (x + 6)(x − 2).",
+          "options": [
+            "x² + 8x − 12",
+            "x² − 12",
+            "x² − 4x − 12",
+            "x² + 4x − 12"
+          ],
+          "answer": 3,
+          "explanation": "x² − 2x + 6x − 12 = x² + 4x − 12."
+        },
+        {
+          "q": "Factorise x² − 7x + 12.",
+          "options": [
+            "(x + 3)(x + 4)",
+            "(x − 2)(x − 6)",
+            "(x − 3)(x − 4)",
+            "(x − 1)(x − 12)"
+          ],
+          "answer": 2,
+          "explanation": "−3 and −4 multiply to 12 and add to −7."
+        },
+        {
+          "q": "Factorise x² − 49.",
+          "options": [
+            "(x − 7)²",
+            "(x + 7)(x − 7)",
+            "(x + 7)²",
+            "x(x − 49)"
+          ],
+          "answer": 1,
+          "explanation": "This is a difference of two squares, x² − 7²."
+        },
+        {
+          "q": "Solve x² + 3x − 10 = 0.",
+          "options": [
+            "x = 2 or x = −5",
+            "x = −2 or x = 5",
+            "x = 2 or x = 5",
+            "x = 10 or x = −1"
+          ],
+          "answer": 0,
+          "explanation": "(x + 5)(x − 2) = 0, so x = −5 or x = 2."
+        }
+      ],
+      "flashcards": [
+        [
+          "Expand (x − 5)².",
+          "x² − 10x + 25"
+        ],
+        [
+          "Factorise x² + 6x.",
+          "x(x + 6)"
+        ],
+        [
+          "What must you do before factorising x² = 5x?",
+          "Move everything to one side: x² − 5x = 0. Do not divide by x, or you lose x = 0."
+        ],
+        [
+          "Two numbers multiply to −6 and add to 1. What are they?",
+          "3 and −2"
+        ]
+      ],
+      "free": [
+        {
+          "q": "A rectangle is 3 cm longer than it is wide and has area 40 cm². Find its width.",
+          "marks": 3,
+          "commandTerm": "Find",
+          "markScheme": [
+            {
+              "point": "Writes w(w + 3) = 40",
+              "keywords": [
+                "w(w + 3) = 40"
+              ]
+            },
+            {
+              "point": "Factorises to (w + 8)(w − 5) = 0",
+              "keywords": [
+                "(w + 8)(w − 5)"
+              ]
+            },
+            {
+              "point": "Rejects −8 and gives 5 cm",
+              "keywords": [
+                "5 cm"
+              ]
+            }
+          ],
+          "modelAnswer": "Let the width be w. Then w(w + 3) = 40, so w² + 3w − 40 = 0 and (w + 8)(w − 5) = 0. A width cannot be negative, so it is 5 cm."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Linear inequalities",
+      "summary": "Solving inequalities, showing them on a number line and listing whole-number solutions.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "The signs are < (less than), > (greater than), ≤ (less than or equal to) and ≥ (greater than or equal to).",
+        "Solve an inequality like an equation, but turn the sign round when you multiply or divide by a negative number.",
+        "On a number line, an open circle means the end value is not included and a filled circle means it is.",
+        "A double inequality such as −1 < 2x + 3 ≤ 9 can be solved by doing the same thing to all three parts.",
+        "On a graph, an inequality such as y > 2x + 1 is a region. The border is dashed for < and >, and solid for ≤ and ≥."
+      ],
+      "definitions": [
+        [
+          "Inequality",
+          "A statement that compares two expressions using <, >, ≤ or ≥."
+        ],
+        [
+          "Solution set",
+          "All the values that make an inequality true."
+        ],
+        [
+          "Integer solutions",
+          "The whole numbers, positive, negative or zero, that fit the inequality."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Solve 3x − 4 < 11.",
+          "options": [
+            "x < 5",
+            "x > 5",
+            "x < 7/3",
+            "x < 45"
+          ],
+          "answer": 0,
+          "explanation": "Add 4: 3x < 15. Divide by 3: x < 5."
+        },
+        {
+          "q": "Solve −2x ≥ 8.",
+          "options": [
+            "x ≥ −4",
+            "x ≤ 4",
+            "x ≥ 4",
+            "x ≤ −4"
+          ],
+          "answer": 3,
+          "explanation": "Dividing by −2 turns the sign round."
+        },
+        {
+          "q": "How many integers satisfy −2 < x ≤ 3?",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "3"
+          ],
+          "answer": 1,
+          "explanation": "They are −1, 0, 1, 2 and 3."
+        },
+        {
+          "q": "How is x ≥ 2 shown on a number line?",
+          "options": [
+            "An open circle at 2 with an arrow to the right",
+            "A filled circle at 2 with an arrow to the left",
+            "An open circle at 2 with an arrow to the left",
+            "A filled circle at 2 with an arrow to the right"
+          ],
+          "answer": 3,
+          "explanation": "2 is included, so the circle is filled, and larger numbers are to the right."
+        }
+      ],
+      "flashcards": [
+        [
+          "When does an inequality sign turn round?",
+          "When you multiply or divide both sides by a negative number."
+        ],
+        [
+          "What does an open circle mean?",
+          "The value is not included."
+        ],
+        [
+          "List the integers with 1 ≤ x < 4.",
+          "1, 2, 3"
+        ],
+        [
+          "Is x = 5 a solution of x < 5?",
+          "No. 5 is not less than 5."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Solve −1 < 2x + 3 ≤ 9 and list the integer solutions.",
+          "marks": 3,
+          "commandTerm": "Solve",
+          "markScheme": [
+            {
+              "point": "Subtracts 3 to get −4 < 2x ≤ 6",
+              "keywords": [
+                "−4 < 2x ≤ 6"
+              ]
+            },
+            {
+              "point": "Finds −2 < x ≤ 3",
+              "keywords": [
+                "−2 < x ≤ 3"
+              ]
+            },
+            {
+              "point": "Lists −1, 0, 1, 2, 3",
+              "keywords": [
+                "−1, 0, 1, 2"
+              ]
+            }
+          ],
+          "modelAnswer": "Subtracting 3 from each part gives −4 < 2x ≤ 6. Dividing by 2 gives −2 < x ≤ 3. The integers are −1, 0, 1, 2 and 3."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Right-angled trigonometry",
+      "summary": "Using sine, cosine and tangent to find sides and angles, including elevation and depression.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Label the sides from the angle you are using: the hypotenuse is opposite the right angle, the opposite is across from the angle, and the adjacent is next to it.",
+        "SOH CAH TOA helps you choose: sin θ = O/H, cos θ = A/H and tan θ = O/A.",
+        "To find a side, substitute and rearrange. To find an angle, use the inverse function, such as sin⁻¹.",
+        "An angle of elevation is measured up from the horizontal. An angle of depression is measured down from the horizontal.",
+        "Make sure the calculator is in degree mode, and keep the full value until the last step before rounding."
+      ],
+      "definitions": [
+        [
+          "Opposite side",
+          "The side across from the angle you are working with."
+        ],
+        [
+          "Adjacent side",
+          "The side next to the angle that is not the hypotenuse."
+        ],
+        [
+          "Angle of elevation",
+          "The angle measured upwards from the horizontal to an object."
+        ]
+      ],
+      "formulas": [
+        "sin θ = opposite ÷ hypotenuse",
+        "cos θ = adjacent ÷ hypotenuse",
+        "tan θ = opposite ÷ adjacent"
+      ],
+      "mcq": [
+        {
+          "q": "The hypotenuse is 12 cm and an angle is 30°. How long is the opposite side?",
+          "options": [
+            "10.4 cm",
+            "24 cm",
+            "6.9 cm",
+            "6 cm"
+          ],
+          "answer": 3,
+          "explanation": "sin 30° = 0.5, and 12 × 0.5 = 6."
+        },
+        {
+          "q": "The opposite side is 7 and the adjacent side is 10. What is the angle, to the nearest degree?",
+          "options": [
+            "35°",
+            "44°",
+            "46°",
+            "55°"
+          ],
+          "answer": 0,
+          "explanation": "tan⁻¹(0.7) ≈ 35.0°."
+        },
+        {
+          "q": "You know the adjacent side and want the hypotenuse. Which ratio do you use?",
+          "options": [
+            "Sine",
+            "Cosine",
+            "Tangent",
+            "Pythagoras only"
+          ],
+          "answer": 1,
+          "explanation": "cos θ = adjacent ÷ hypotenuse."
+        },
+        {
+          "q": "From 50 m away, the top of a tower has an angle of elevation of 40°. How tall is the tower, to the nearest metre?",
+          "options": [
+            "32 m",
+            "38 m",
+            "42 m",
+            "60 m"
+          ],
+          "answer": 2,
+          "explanation": "50 × tan 40° ≈ 41.95."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does SOH stand for?",
+          "Sine = Opposite ÷ Hypotenuse"
+        ],
+        [
+          "What is tan 45°?",
+          "1, because the opposite and adjacent sides are equal."
+        ],
+        [
+          "Which button finds an angle from a ratio?",
+          "The inverse function: sin⁻¹, cos⁻¹ or tan⁻¹."
+        ],
+        [
+          "How are the angles of elevation and depression between two points related?",
+          "They are equal, because they are alternate angles."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A 5 m ramp rises 0.6 m. Find the angle it makes with the ground, to 1 decimal place, and say if it meets a rule of at most 5°.",
+          "marks": 3,
+          "commandTerm": "Find",
+          "markScheme": [
+            {
+              "point": "Uses sine with 0.6 and 5",
+              "keywords": [
+                "sin θ = 0.6 ÷ 5"
+              ]
+            },
+            {
+              "point": "Finds 6.9°",
+              "keywords": [
+                "6.9°"
+              ]
+            },
+            {
+              "point": "Says it is too steep",
+              "keywords": [
+                "too steep"
+              ]
+            }
+          ],
+          "modelAnswer": "The ramp is the hypotenuse, so sin θ = 0.6 ÷ 5 = 0.12. The angle is sin⁻¹(0.12) ≈ 6.9°. That is more than 5°, so the ramp is too steep."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Simple and compound interest",
+      "summary": "How savings and loans grow, and why compound interest beats simple interest over time.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Simple interest is worked out on the starting amount only, so it adds the same amount each year.",
+        "Compound interest is worked out on the current balance, so each year's interest is larger than the last.",
+        "The compound formula is A = P(1 + r/100)ⁿ, where P is the starting amount, r is the rate per period and n is the number of periods.",
+        "If interest is added monthly, divide the yearly rate by 12 and multiply the years by 12.",
+        "Depreciation uses the same idea with a minus sign: a car that loses 15% a year is multiplied by 0.85 each year."
+      ],
+      "definitions": [
+        [
+          "Principal",
+          "The amount of money saved or borrowed at the start."
+        ],
+        [
+          "Compound interest",
+          "Interest worked out on the starting amount and on the interest already added."
+        ],
+        [
+          "Depreciation",
+          "The loss of value of something over time."
+        ]
+      ],
+      "formulas": [
+        "Simple interest = P × r × t ÷ 100",
+        "Compound amount: A = P(1 + r/100)ⁿ"
+      ],
+      "mcq": [
+        {
+          "q": "400 dollars earns 5% simple interest a year. How much interest is earned in 3 years?",
+          "options": [
+            "20 dollars",
+            "63.05 dollars",
+            "460 dollars",
+            "60 dollars"
+          ],
+          "answer": 3,
+          "explanation": "5% of 400 is 20 dollars a year, and 3 × 20 = 60."
+        },
+        {
+          "q": "2000 dollars earns 3% compound interest a year. What is it worth after 2 years?",
+          "options": [
+            "2120 dollars",
+            "2121.80 dollars",
+            "2060 dollars",
+            "2180 dollars"
+          ],
+          "answer": 1,
+          "explanation": "2000 × 1.03² = 2121.80."
+        },
+        {
+          "q": "A 10 000 dollar car loses 20% of its value each year. What is it worth after 2 years?",
+          "options": [
+            "6000 dollars",
+            "8000 dollars",
+            "6400 dollars",
+            "9600 dollars"
+          ],
+          "answer": 2,
+          "explanation": "10 000 × 0.8² = 6400."
+        },
+        {
+          "q": "What multiplier is used for one month at 6% a year, added monthly?",
+          "options": [
+            "1.06",
+            "1.5",
+            "1.005",
+            "1.05"
+          ],
+          "answer": 2,
+          "explanation": "6 ÷ 12 = 0.5% a month, which is × 1.005."
+        }
+      ],
+      "flashcards": [
+        [
+          "Which grows faster over many years, simple or compound interest?",
+          "Compound, because interest earns interest."
+        ],
+        [
+          "What does n stand for in the compound formula?",
+          "The number of times interest is added."
+        ],
+        [
+          "What is the yearly multiplier for 8% depreciation?",
+          "0.92"
+        ],
+        [
+          "How do you find the interest only?",
+          "Subtract the principal from the final amount."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Compare 1000 dollars at 6% simple interest with 1000 dollars at 5.5% compound interest, both for 5 years.",
+          "marks": 3,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Finds 1300 dollars for simple interest",
+              "keywords": [
+                "1300"
+              ]
+            },
+            {
+              "point": "Finds about 1306.96 dollars for compound interest",
+              "keywords": [
+                "1306.96"
+              ]
+            },
+            {
+              "point": "Concludes compound is slightly better",
+              "keywords": [
+                "compound account is better"
+              ]
+            }
+          ],
+          "modelAnswer": "Simple interest gives 1000 + 5 × 60 = 1300 dollars. Compound interest gives 1000 × 1.055⁵ ≈ 1306.96 dollars. After 5 years the compound account is better by about 7 dollars, even though its rate is lower."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Venn diagrams and tree diagrams",
+      "summary": "Sorting outcomes into sets and finding the probability of two events in a row.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "In a Venn diagram, the overlap is A ∩ B (in both). The whole of both circles is A ∪ B (in A or B or both).",
+        "Fill in the overlap first, then take it away from each total to find the parts that belong to one set only.",
+        "On a tree diagram, multiply along the branches and add between the routes that give what you want.",
+        "Events are independent if one does not change the probability of the other. Picking without putting back makes events dependent.",
+        "The branches from each point must add up to 1, which is a quick way to check."
+      ],
+      "definitions": [
+        [
+          "Intersection (A ∩ B)",
+          "The outcomes that are in both sets."
+        ],
+        [
+          "Union (A ∪ B)",
+          "The outcomes that are in at least one of the sets."
+        ],
+        [
+          "Independent events",
+          "Events where the result of one does not affect the probability of the other."
+        ]
+      ],
+      "formulas": [
+        "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+        "Independent events: P(A and B) = P(A) × P(B)"
+      ],
+      "mcq": [
+        {
+          "q": "In a class of 30, 18 play football, 12 play chess and 5 play both. How many play neither?",
+          "options": [
+            "0",
+            "10",
+            "25",
+            "5"
+          ],
+          "answer": 3,
+          "explanation": "18 + 12 − 5 = 25 play at least one, so 30 − 25 = 5."
+        },
+        {
+          "q": "A bag has 3 red and 2 blue balls. Two are taken without replacement. What is P(both red)?",
+          "options": [
+            "9/25",
+            "6/25",
+            "3/10",
+            "3/5"
+          ],
+          "answer": 2,
+          "explanation": "3/5 × 2/4 = 6/20 = 3/10."
+        },
+        {
+          "q": "P(A) = 0.4 and P(B) = 0.5, and they are independent. What is P(A and B)?",
+          "options": [
+            "0.2",
+            "0.9",
+            "0.1",
+            "0.45"
+          ],
+          "answer": 0,
+          "explanation": "Multiply for independent events: 0.4 × 0.5 = 0.2."
+        },
+        {
+          "q": "Which words describe A ∪ B?",
+          "options": [
+            "In A and B",
+            "In A but not B",
+            "In A or B or both",
+            "In neither"
+          ],
+          "answer": 2,
+          "explanation": "Union means at least one of the sets."
+        }
+      ],
+      "flashcards": [
+        [
+          "What do you do along the branches of a tree?",
+          "Multiply."
+        ],
+        [
+          "What do you do between separate routes?",
+          "Add."
+        ],
+        [
+          "Give the rule for P(A ∪ B).",
+          "P(A) + P(B) − P(A ∩ B)"
+        ],
+        [
+          "What does 'without replacement' change?",
+          "The total and one of the counts for the second pick."
+        ]
+      ],
+      "free": [
+        {
+          "q": "The probability a bus is late is 0.2 each day, and the days are independent. Find the probability it is late exactly once in two days.",
+          "marks": 3,
+          "commandTerm": "Find",
+          "markScheme": [
+            {
+              "point": "Finds late then on time, 0.16",
+              "keywords": [
+                "0.2 × 0.8 = 0.16"
+              ]
+            },
+            {
+              "point": "Includes the other order",
+              "keywords": [
+                "on time then late"
+              ]
+            },
+            {
+              "point": "Adds to get 0.32",
+              "keywords": [
+                "0.32"
+              ]
+            }
+          ],
+          "modelAnswer": "Late then on time is 0.2 × 0.8 = 0.16. The other order, on time then late, is also 0.16. Adding the two routes gives 0.32."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Quartiles and box plots",
+      "summary": "Measuring spread with quartiles and comparing two sets of data with box plots.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Quartiles split ordered data into four equal parts. The lower quartile Q1 is the median of the lower half, and the upper quartile Q3 is the median of the upper half.",
+        "The interquartile range is Q3 − Q1. It covers the middle 50% of the data and ignores extreme values.",
+        "A box plot shows five numbers: minimum, Q1, median, Q3 and maximum.",
+        "A common rule treats a value as an outlier if it is more than 1.5 × IQR below Q1 or above Q3.",
+        "To compare two sets, make one comment about the averages and one about the spread, and put both in the context of the data.",
+        "Calculators and textbooks can use slightly different rules for quartiles, so small differences are normal."
+      ],
+      "definitions": [
+        [
+          "Interquartile range (IQR)",
+          "The upper quartile minus the lower quartile, which measures the spread of the middle half."
+        ],
+        [
+          "Outlier",
+          "A value that lies far away from the rest of the data."
+        ],
+        [
+          "Box plot",
+          "A diagram that shows the minimum, quartiles, median and maximum of a data set."
+        ]
+      ],
+      "formulas": [
+        "IQR = Q3 − Q1"
+      ],
+      "mcq": [
+        {
+          "q": "Data: 2, 4, 5, 7, 8, 10, 13. What is the lower quartile?",
+          "options": [
+            "2",
+            "5",
+            "4",
+            "4.5"
+          ],
+          "answer": 2,
+          "explanation": "The median is 7. The lower half is 2, 4, 5, and its median is 4."
+        },
+        {
+          "q": "Q1 = 12 and Q3 = 20. Above what value is a point an outlier by the 1.5 × IQR rule?",
+          "options": [
+            "28",
+            "32",
+            "24",
+            "30"
+          ],
+          "answer": 1,
+          "explanation": "The IQR is 8 and 1.5 × 8 = 12, so the limit is 20 + 12 = 32."
+        },
+        {
+          "q": "What percentage of the data lies inside the box of a box plot?",
+          "options": [
+            "50%",
+            "25%",
+            "75%",
+            "100%"
+          ],
+          "answer": 0,
+          "explanation": "The box runs from Q1 to Q3, the middle half."
+        },
+        {
+          "q": "Class A has median 62 and IQR 8. Class B has median 58 and IQR 20. Which statement is true?",
+          "options": [
+            "Class B scored higher on average",
+            "Class A was less consistent",
+            "Both classes were equally consistent",
+            "Class A scored higher on average and was more consistent"
+          ],
+          "answer": 3,
+          "explanation": "A higher median means better typical scores, and a smaller IQR means more consistent results."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name the five numbers in a box plot.",
+          "Minimum, Q1, median, Q3, maximum"
+        ],
+        [
+          "Why is the IQR often better than the range?",
+          "It is not affected by extreme values."
+        ],
+        [
+          "What does a long box mean?",
+          "The middle half of the data is spread out."
+        ],
+        [
+          "What must you do before finding quartiles?",
+          "Put the data in order."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Find the median, both quartiles and the IQR of 3, 5, 6, 8, 9, 11, 12, 15, 18, 20, 21.",
+          "marks": 3,
+          "commandTerm": "Find",
+          "markScheme": [
+            {
+              "point": "Median 11",
+              "keywords": [
+                "median is the sixth value, 11"
+              ]
+            },
+            {
+              "point": "Q1 = 6 and Q3 = 18",
+              "keywords": [
+                "Q3 is 18"
+              ]
+            },
+            {
+              "point": "IQR = 12",
+              "keywords": [
+                "= 12"
+              ]
+            }
+          ],
+          "modelAnswer": "There are 11 values, so the median is the sixth value, 11. The lower half is 3, 5, 6, 8, 9, so Q1 is 6. The upper half is 12, 15, 18, 20, 21, so Q3 is 18. The IQR is 18 − 6 = 12."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Surds and the quadratic formula",
+      "summary": "Extended topic: working with exact roots and solving quadratics that do not factorise.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A surd is a root that cannot be written as an exact fraction or a decimal that ends, such as √2. Leaving it as √2 keeps the answer exact.",
+        "√a × √b = √(ab), so √50 = √25 × √2 = 5√2. Look for the largest square number that divides in.",
+        "Only like surds can be added: 3√2 + 4√2 = 7√2, but √2 + √3 cannot be simplified.",
+        "To rationalise 6/√3, multiply top and bottom by √3 to get 6√3/3 = 2√3.",
+        "The quadratic formula works for every quadratic ax² + bx + c = 0. The part under the root, b² − 4ac, is called the discriminant.",
+        "If the discriminant is positive there are two real solutions, if it is 0 there is one, and if it is negative there are none."
+      ],
+      "definitions": [
+        [
+          "Surd",
+          "A root that is irrational and is left in root form to keep it exact."
+        ],
+        [
+          "Discriminant",
+          "The value b² − 4ac, which tells you how many real solutions a quadratic has."
+        ],
+        [
+          "Rationalise",
+          "To rewrite a fraction so that there is no surd in the denominator."
+        ]
+      ],
+      "formulas": [
+        "\\(x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\\)",
+        "√a × √b = √(ab)"
+      ],
+      "mcq": [
+        {
+          "q": "Simplify √72.",
+          "options": [
+            "2√6",
+            "8√3",
+            "36√2",
+            "6√2"
+          ],
+          "answer": 3,
+          "explanation": "72 = 36 × 2, so √72 = 6√2."
+        },
+        {
+          "q": "How many real solutions does x² + 2x + 5 = 0 have?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "None"
+          ],
+          "answer": 3,
+          "explanation": "The discriminant is 4 − 20 = −16, which is negative."
+        },
+        {
+          "q": "Rationalise 10/√5.",
+          "options": [
+            "10√5",
+            "√5/2",
+            "2√5",
+            "50"
+          ],
+          "answer": 2,
+          "explanation": "10√5/5 = 2√5."
+        },
+        {
+          "q": "Solve x² − 4x + 1 = 0 exactly.",
+          "options": [
+            "x = 4 ± √3",
+            "x = 2 ± √3",
+            "x = −2 ± √3",
+            "x = 2 ± √12"
+          ],
+          "answer": 1,
+          "explanation": "x = (4 ± √12)/2 = (4 ± 2√3)/2 = 2 ± √3."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is (√7)²?",
+          "7, because squaring undoes the square root."
+        ],
+        [
+          "Simplify √12 + √27.",
+          "2√3 + 3√3 = 5√3"
+        ],
+        [
+          "Which method solves any quadratic?",
+          "The quadratic formula (or completing the square)."
+        ],
+        [
+          "What does a discriminant of 0 tell you?",
+          "There is one repeated solution."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Solve 2x² + 3x − 4 = 0, giving answers to 2 decimal places.",
+          "marks": 3,
+          "commandTerm": "Solve",
+          "markScheme": [
+            {
+              "point": "Finds the discriminant, 41",
+              "keywords": [
+                "41"
+              ]
+            },
+            {
+              "point": "Finds x = 0.85",
+              "keywords": [
+                "0.85"
+              ]
+            },
+            {
+              "point": "Finds x = −2.35",
+              "keywords": [
+                "−2.35"
+              ]
+            }
+          ],
+          "modelAnswer": "Here a = 2, b = 3 and c = −4. The discriminant is 9 + 32 = 41. So x = (−3 ± √41)/4, which gives x ≈ 0.85 or x ≈ −2.35."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Unit overview",
+      "summary": "A typical MYP 5 mathematics year (age 15 to 16) covers quadratic graphs, non-right-angled trigonometry, exponential growth and decay, conditional probability and statistics, with logarithms, functions and transformations for extended students; schools set their own units, so this is a typical example.",
+      "notes": [
+        "Standard mathematics covers quadratic functions and their graphs (vertex, roots, axis of symmetry), the sine rule, cosine rule and area formula, similarity, exponential models, conditional probability and comparing data sets.",
+        "Extended mathematics adds logarithms, composite and inverse functions, transformations of graphs, trigonometric graphs, rational functions and sequences, giving a strong base for DP Analysis and Approaches.",
+        "Many schools prepare students for the optional MYP on-screen examination in mathematics, which assesses all four criteria in a two-hour exam.",
+        "Exponential models use y = a × bˣ: growth when b > 1 and decay when 0 < b < 1, for example population growth, depreciation and half-life.",
+        "A typical unit might be 'Population and resources', modelling growth with exponential functions, with key concept relationships, related concepts change, model and justification, and global context globalization and sustainability."
+      ],
+      "definitions": [
+        [
+          "Vertex",
+          "The turning point of a parabola, its minimum or maximum point."
+        ],
+        [
+          "Exponential decay",
+          "A decrease by the same percentage in each time period, modelled by y = a × bᵗ with 0 < b < 1."
+        ],
+        [
+          "Logarithm",
+          "The power a base must be raised to in order to give a number: log_b(x) = y means bʸ = x."
+        ]
+      ],
+      "formulas": [
+        "Vertex form: y = a(x − h)² + k has vertex (h, k)",
+        "Sine rule: \\(\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C}\\)",
+        "Cosine rule: c² = a² + b² − 2ab cos C",
+        "Area of a triangle = ½ab sin C",
+        "Exponential model: y = a × bᵗ (growth by r% per period: b = 1 + r/100; decay: b = 1 − r/100)",
+        "Conditional probability: P(A | B) = P(A ∩ B) ÷ P(B)"
+      ],
+      "mcq": [
+        {
+          "q": "What is the vertex of y = (x − 3)² + 2?",
+          "options": [
+            "(−3, 2)",
+            "(3, −2)",
+            "(3, 2)",
+            "(2, 3)"
+          ],
+          "answer": 2,
+          "explanation": "In vertex form y = a(x − h)² + k the vertex is (h, k), so it is (3, 2)."
+        },
+        {
+          "q": "A triangle has sides a = 5 cm and b = 7 cm with an angle of 60° between them. Find the third side c.",
+          "options": [
+            "6.24 cm",
+            "8.60 cm",
+            "39 cm",
+            "3.61 cm"
+          ],
+          "answer": 0,
+          "explanation": "c² = 25 + 49 − 2 × 5 × 7 × cos 60° = 74 − 35 = 39, so c = √39 ≈ 6.24 cm."
+        },
+        {
+          "q": "A car worth 2000 dollars loses 10% of its value each year. What is it worth after 3 years?",
+          "options": [
+            "1400 dollars",
+            "1458 dollars",
+            "1620 dollars",
+            "1500 dollars"
+          ],
+          "answer": 1,
+          "explanation": "2000 × 0.9³ = 2000 × 0.729 = 1458 dollars. 1620 is the value after only 2 years."
+        },
+        {
+          "q": "Extended: evaluate log₂ 32.",
+          "options": [
+            "16",
+            "6",
+            "4",
+            "5"
+          ],
+          "answer": 3,
+          "explanation": "2⁵ = 32, so log₂ 32 = 5."
+        }
+      ],
+      "flashcards": [
+        [
+          "When do you use the cosine rule to find a side?",
+          "When you know two sides and the angle between them."
+        ],
+        [
+          "How do you find the roots of a quadratic from its graph?",
+          "Read off where the curve crosses the x-axis (where y = 0)."
+        ],
+        [
+          "What is the multiplier for a 3% increase?",
+          "1.03"
+        ],
+        [
+          "What is the MYP on-screen exam in mathematics?",
+          "An optional two-hour MYP 5 exam, marked by the IB, that assesses all four criteria."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A town's population is modelled by P = 500 × 1.2ᵗ, where t is the time in years. Calculate the population after 3 years and state the yearly percentage growth rate.",
+          "marks": 3,
+          "commandTerm": "Calculate",
+          "markScheme": [
+            {
+              "point": "Works out 1.2³ = 1.728",
+              "keywords": [
+                "1.728"
+              ]
+            },
+            {
+              "point": "Population = 864",
+              "keywords": [
+                "864"
+              ]
+            },
+            {
+              "point": "States the growth rate is 20% per year",
+              "keywords": [
+                "20%",
+                "20 %",
+                "20 percent"
+              ]
+            }
+          ],
+          "modelAnswer": "P = 500 × 1.2³ = 500 × 1.728 = 864 people. The multiplier 1.2 means the population grows by 20% each year."
+        },
+        {
+          "q": "Find the area of a triangle with sides 8 cm and 10 cm and an included angle of 30°.",
+          "marks": 2,
+          "commandTerm": "Find",
+          "markScheme": [
+            {
+              "point": "Uses area = ½ab sin C with the correct values",
+              "keywords": [
+                "sin 30",
+                "sin30",
+                "½ × 8 × 10",
+                "0.5 × 8 × 10",
+                "40"
+              ]
+            },
+            {
+              "point": "Correct answer 20 cm²",
+              "keywords": [
+                "20"
+              ]
+            }
+          ],
+          "modelAnswer": "Area = ½ × 8 × 10 × sin 30° = 40 × 0.5 = 20 cm²."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Quadratic graphs",
+      "summary": "The shape of a parabola, its vertex, roots and line of symmetry, and quadratic models.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "The graph of y = ax² + bx + c is a parabola. It opens upwards when a > 0 and downwards when a < 0.",
+        "The roots are where the graph crosses the x-axis, and c is where it crosses the y-axis.",
+        "The axis of symmetry is x = −b/(2a). It passes through the vertex and lies halfway between the roots.",
+        "Completing the square gives y = a(x − h)² + k, which shows the vertex (h, k) directly.",
+        "In a model such as the height of a ball, the vertex gives the greatest height and a root gives the time it lands."
+      ],
+      "definitions": [
+        [
+          "Parabola",
+          "The U-shaped curve of a quadratic function."
+        ],
+        [
+          "Vertex",
+          "The turning point of a parabola, where it is highest or lowest."
+        ],
+        [
+          "Axis of symmetry",
+          "The vertical line that divides a parabola into two mirror halves."
+        ]
+      ],
+      "formulas": [
+        "Axis of symmetry: x = −b/(2a)",
+        "Vertex form: y = a(x − h)² + k"
+      ],
+      "mcq": [
+        {
+          "q": "What is the axis of symmetry of y = x² − 6x + 5?",
+          "options": [
+            "x = −3",
+            "x = 6",
+            "x = 5",
+            "x = 3"
+          ],
+          "answer": 3,
+          "explanation": "x = −(−6)/(2 × 1) = 3."
+        },
+        {
+          "q": "What is the vertex of y = (x + 2)² − 7?",
+          "options": [
+            "(2, −7)",
+            "(−2, 7)",
+            "(−2, −7)",
+            "(2, 7)"
+          ],
+          "answer": 2,
+          "explanation": "In a(x − h)² + k, x + 2 means h = −2, and k = −7."
+        },
+        {
+          "q": "Which graph opens downwards?",
+          "options": [
+            "y = x² − 4",
+            "y = 4 − x²",
+            "y = 3x² + 1",
+            "y = (x − 1)²"
+          ],
+          "answer": 1,
+          "explanation": "The number in front of x² is negative."
+        },
+        {
+          "q": "Where does y = x² − x − 6 cross the x-axis?",
+          "options": [
+            "x = 3 and x = −2",
+            "x = −3 and x = 2",
+            "x = 6 and x = −1",
+            "x = 1 and x = 6"
+          ],
+          "answer": 0,
+          "explanation": "(x − 3)(x + 2) = 0."
+        }
+      ],
+      "flashcards": [
+        [
+          "Where does y = 2x² − 5x + 3 cross the y-axis?",
+          "At (0, 3)"
+        ],
+        [
+          "The roots are 1 and 7. What is the axis of symmetry?",
+          "x = 4"
+        ],
+        [
+          "Write x² + 8x in completed square form.",
+          "(x + 4)² − 16"
+        ],
+        [
+          "What does the vertex mean for the path of a ball?",
+          "Its greatest height and the time it gets there."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A ball's height is h = −5t² + 20t metres after t seconds. Find when it lands and its greatest height.",
+          "marks": 3,
+          "commandTerm": "Find",
+          "markScheme": [
+            {
+              "point": "Solves h = 0 to get t = 4",
+              "keywords": [
+                "t = 4"
+              ]
+            },
+            {
+              "point": "Finds the vertex at t = 2",
+              "keywords": [
+                "t = 2"
+              ]
+            },
+            {
+              "point": "Finds the height, 20 m",
+              "keywords": [
+                "20 m"
+              ]
+            }
+          ],
+          "modelAnswer": "Setting h = 0 gives −5t(t − 4) = 0, so it lands at t = 4 seconds. By symmetry the vertex is at t = 2. Then h = −5 × 4 + 40 = 20 m, its greatest height."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Similar shapes",
+      "summary": "Scale factors for length, area and volume, and proving that triangles are similar.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Similar shapes have the same angles, and matching sides are in the same ratio. Congruent shapes are the same size as well.",
+        "Two triangles are similar if two pairs of angles are equal, because the third pair must then be equal too.",
+        "To find a missing side, find the length scale factor from a pair of matching sides, then multiply or divide.",
+        "If lengths are multiplied by k, areas are multiplied by k² and volumes by k³.",
+        "If you are given an area ratio, take the square root to get the length scale factor. For a volume ratio, take the cube root."
+      ],
+      "definitions": [
+        [
+          "Similar",
+          "Having the same shape but not always the same size, with equal angles and sides in proportion."
+        ],
+        [
+          "Congruent",
+          "Exactly the same shape and size."
+        ],
+        [
+          "Scale factor",
+          "The number that lengths are multiplied by to go from one shape to a similar one."
+        ]
+      ],
+      "formulas": [
+        "Length factor k, area factor k², volume factor k³"
+      ],
+      "mcq": [
+        {
+          "q": "Two similar triangles have matching sides 4 cm and 10 cm. Another side of the small one is 6 cm. How long is the matching side?",
+          "options": [
+            "15 cm",
+            "12 cm",
+            "24 cm",
+            "16 cm"
+          ],
+          "answer": 0,
+          "explanation": "The scale factor is 10 ÷ 4 = 2.5, and 6 × 2.5 = 15."
+        },
+        {
+          "q": "A model is built at a length scale of 1 : 20. The model has surface area 50 cm². What is the real surface area?",
+          "options": [
+            "1000 cm²",
+            "400 000 cm²",
+            "2500 cm²",
+            "20 000 cm²"
+          ],
+          "answer": 3,
+          "explanation": "Area scales by 20² = 400, and 50 × 400 = 20 000."
+        },
+        {
+          "q": "Two similar bottles have volumes 27 ml and 125 ml. What is the ratio of their heights?",
+          "options": [
+            "27 : 125",
+            "3 : 5",
+            "9 : 25",
+            "1 : 5"
+          ],
+          "answer": 1,
+          "explanation": "Take cube roots: 3 and 5."
+        },
+        {
+          "q": "What is enough to prove two triangles are similar?",
+          "options": [
+            "Two pairs of equal angles",
+            "One pair of equal angles",
+            "One pair of equal sides",
+            "Equal areas"
+          ],
+          "answer": 0,
+          "explanation": "The third angles must then match because each triangle adds up to 180°."
+        }
+      ],
+      "flashcards": [
+        [
+          "Lengths double. What happens to the volume?",
+          "It becomes 8 times larger."
+        ],
+        [
+          "Areas are in the ratio 9 : 16. What is the length ratio?",
+          "3 : 4"
+        ],
+        [
+          "Are all squares similar?",
+          "Yes. All angles are 90° and the sides are always in proportion."
+        ],
+        [
+          "Are all rectangles similar?",
+          "No. The ratio of length to width can differ."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A 1.6 m tall student has a 2 m shadow. At the same time a tree has a 15 m shadow. Find the height of the tree and explain why the method works.",
+          "marks": 3,
+          "commandTerm": "Find",
+          "markScheme": [
+            {
+              "point": "Says the triangles are similar because the Sun's angle is the same",
+              "keywords": [
+                "similar"
+              ]
+            },
+            {
+              "point": "Finds the scale factor 7.5",
+              "keywords": [
+                "7.5"
+              ]
+            },
+            {
+              "point": "Finds the height, 12 m",
+              "keywords": [
+                "12 m"
+              ]
+            }
+          ],
+          "modelAnswer": "The Sun's rays make the same angle for both, and both stand at right angles to the ground, so the triangles are similar. The scale factor is 15 ÷ 2 = 7.5. The tree is 1.6 × 7.5 = 12 m tall."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Sine rule, cosine rule and area",
+      "summary": "Trigonometry in triangles without a right angle, and how to choose the right rule.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Label the sides a, b and c opposite the angles A, B and C.",
+        "Use the sine rule when you know a side and its opposite angle, plus one more side or angle.",
+        "Use the cosine rule when you know two sides and the angle between them, or all three sides.",
+        "The area of any triangle is 1/2 ab sin C, where C is the angle between sides a and b.",
+        "When you use the sine rule to find an angle there can be two answers, θ and 180° − θ. Check whether both fit in the triangle."
+      ],
+      "definitions": [
+        [
+          "Included angle",
+          "The angle between two known sides."
+        ],
+        [
+          "Sine rule",
+          "The rule that a/sin A = b/sin B = c/sin C in any triangle."
+        ],
+        [
+          "Cosine rule",
+          "The rule a² = b² + c² − 2bc cos A, which works in any triangle."
+        ]
+      ],
+      "formulas": [
+        "a/sin A = b/sin B = c/sin C",
+        "a² = b² + c² − 2bc cos A",
+        "Area = 1/2 ab sin C"
+      ],
+      "mcq": [
+        {
+          "q": "You know all three sides and want an angle. Which rule do you use?",
+          "options": [
+            "Cosine rule",
+            "Sine rule",
+            "Pythagoras",
+            "Area formula"
+          ],
+          "answer": 0,
+          "explanation": "There is no known angle, so the sine rule cannot start."
+        },
+        {
+          "q": "Two sides are 8 cm and 5 cm and the angle between them is 60°. Find the third side.",
+          "options": [
+            "7 cm",
+            "9.4 cm",
+            "49 cm",
+            "6.2 cm"
+          ],
+          "answer": 0,
+          "explanation": "64 + 25 − 2 × 8 × 5 × cos 60° = 89 − 40 = 49, and √49 = 7."
+        },
+        {
+          "q": "Find the area of a triangle with sides 10 cm and 6 cm and an included angle of 30°.",
+          "options": [
+            "30 cm²",
+            "26 cm²",
+            "60 cm²",
+            "15 cm²"
+          ],
+          "answer": 3,
+          "explanation": "1/2 × 10 × 6 × sin 30° = 15."
+        },
+        {
+          "q": "In triangle ABC, a = 9, A = 40° and B = 75°. What is b, to 1 decimal place?",
+          "options": [
+            "6.0",
+            "16.9",
+            "13.5",
+            "12.7"
+          ],
+          "answer": 2,
+          "explanation": "b = 9 × sin 75° ÷ sin 40° ≈ 13.5."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does the cosine rule become when A = 90°?",
+          "Pythagoras' theorem, because cos 90° = 0."
+        ],
+        [
+          "Which angle goes in the area formula?",
+          "The one between the two sides you use."
+        ],
+        [
+          "Rearrange the cosine rule for cos A.",
+          "cos A = (b² + c² − a²) ÷ (2bc)"
+        ],
+        [
+          "sin θ = 0.5. Give two angles below 180°.",
+          "30° and 150°"
+        ]
+      ],
+      "free": [
+        {
+          "q": "A triangle has sides 7 cm, 8 cm and 9 cm. Find the largest angle to 1 decimal place.",
+          "marks": 3,
+          "commandTerm": "Find",
+          "markScheme": [
+            {
+              "point": "Chooses the angle opposite 9 cm",
+              "keywords": [
+                "opposite the longest side"
+              ]
+            },
+            {
+              "point": "Substitutes to get 2/7",
+              "keywords": [
+                "32/112",
+                "2/7"
+              ]
+            },
+            {
+              "point": "Finds 73.4°",
+              "keywords": [
+                "73.4"
+              ]
+            }
+          ],
+          "modelAnswer": "The largest angle is opposite the longest side, 9 cm. By the cosine rule, cos θ = (49 + 64 − 81) ÷ (2 × 7 × 8) = 32/112 = 2/7. So θ ≈ 73.4°."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Exponential models",
+      "summary": "Growth and decay with y = a × bˣ, including population, depreciation and half-life.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "In y = a × bˣ, a is the starting value and b is the multiplier for each step. It is growth if b > 1 and decay if 0 < b < 1.",
+        "A 4% increase each year gives b = 1.04. A 4% decrease gives b = 0.96.",
+        "The graph crosses the y-axis at a. It gets closer and closer to the x-axis on one side without touching it, so the x-axis is an asymptote.",
+        "Linear growth adds the same amount each step. Exponential growth multiplies by the same amount each step, so it always overtakes linear growth in the end.",
+        "Half-life is the time for a quantity to halve. After n half-lives the fraction left is (1/2)ⁿ.",
+        "Models have limits. A population cannot grow exponentially for ever, because food and space run out."
+      ],
+      "definitions": [
+        [
+          "Exponential growth",
+          "Growth in which a quantity is multiplied by the same number greater than 1 in each equal time step."
+        ],
+        [
+          "Asymptote",
+          "A line that a graph gets closer and closer to without reaching."
+        ],
+        [
+          "Half-life",
+          "The time taken for a quantity to fall to half its value."
+        ]
+      ],
+      "formulas": [
+        "y = a × bˣ",
+        "Amount left after n half-lives = starting amount × (1/2)ⁿ"
+      ],
+      "mcq": [
+        {
+          "q": "A population of 500 grows by 6% a year. Which model fits after t years?",
+          "options": [
+            "500 × 1.06ᵗ",
+            "500 × 0.06ᵗ",
+            "500 + 1.06t",
+            "500 × 1.6ᵗ"
+          ],
+          "answer": 0,
+          "explanation": "An increase of 6% means multiplying by 1.06 each year."
+        },
+        {
+          "q": "A sample of 80 g has a half-life of 3 days. How much is left after 12 days?",
+          "options": [
+            "20 g",
+            "10 g",
+            "6.7 g",
+            "5 g"
+          ],
+          "answer": 3,
+          "explanation": "12 days is 4 half-lives: 80, 40, 20, 10, 5."
+        },
+        {
+          "q": "In y = 7 × 0.8ˣ, what happens each time x goes up by 1?",
+          "options": [
+            "y falls by 80%",
+            "y falls by 0.8",
+            "y falls by 20%",
+            "y rises by 8%"
+          ],
+          "answer": 2,
+          "explanation": "Multiplying by 0.8 leaves 80%, so 20% is lost."
+        },
+        {
+          "q": "Where does y = 3 × 2ˣ cross the y-axis?",
+          "options": [
+            "(0, 6)",
+            "(0, 3)",
+            "(0, 2)",
+            "(0, 1)"
+          ],
+          "answer": 1,
+          "explanation": "When x = 0, 2⁰ = 1, so y = 3."
+        }
+      ],
+      "flashcards": [
+        [
+          "How do you spot exponential data in a table?",
+          "The ratio between neighbouring values is constant."
+        ],
+        [
+          "What is b for a 12% yearly decrease?",
+          "0.88"
+        ],
+        [
+          "What fraction is left after 3 half-lives?",
+          "1/8"
+        ],
+        [
+          "Why can't bacteria grow exponentially for ever?",
+          "Food and space run out, and waste builds up."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A 24 000 dollar car loses 15% of its value each year. Write a model and find its value after 4 years, to the nearest dollar.",
+          "marks": 3,
+          "commandTerm": "Find",
+          "markScheme": [
+            {
+              "point": "Uses the multiplier 0.85",
+              "keywords": [
+                "0.85"
+              ]
+            },
+            {
+              "point": "Writes V = 24 000 × 0.85ᵗ",
+              "keywords": [
+                "24 000 × 0.85"
+              ]
+            },
+            {
+              "point": "Finds 12 528 dollars",
+              "keywords": [
+                "12 528"
+              ]
+            }
+          ],
+          "modelAnswer": "Losing 15% leaves 85%, so the multiplier is 0.85. The model is V = 24 000 × 0.85ᵗ. After 4 years V = 24 000 × 0.85⁴ ≈ 12 528 dollars."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Conditional probability",
+      "summary": "How the probability of an event changes when you already know something about the outcome.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "P(A | B) means the probability of A given that B has happened. The | is read as 'given'.",
+        "Knowing B shrinks the sample space to the outcomes in B, so P(A | B) = P(A ∩ B) ÷ P(B).",
+        "In a two-way table, use the row or column total of the given condition as the denominator.",
+        "The order matters. P(A | B) and P(B | A) are usually different.",
+        "A and B are independent if P(A | B) = P(A), so knowing B makes no difference."
+      ],
+      "definitions": [
+        [
+          "Conditional probability",
+          "The probability of an event when another event is known to have happened."
+        ],
+        [
+          "Two-way table",
+          "A table that sorts data by two categories at once."
+        ],
+        [
+          "Dependent events",
+          "Events where the result of one changes the probability of the other."
+        ]
+      ],
+      "formulas": [
+        "P(A | B) = P(A ∩ B) ÷ P(B)"
+      ],
+      "mcq": [
+        {
+          "q": "P(A ∩ B) = 0.12 and P(B) = 0.4. What is P(A | B)?",
+          "options": [
+            "0.048",
+            "0.52",
+            "0.28",
+            "0.3"
+          ],
+          "answer": 3,
+          "explanation": "0.12 ÷ 0.4 = 0.3."
+        },
+        {
+          "q": "Of 50 students, 20 study art and 8 of those also study music. An art student is chosen. What is P(music)?",
+          "options": [
+            "8/50",
+            "20/50",
+            "8/20",
+            "8/28"
+          ],
+          "answer": 2,
+          "explanation": "The condition is art, so the total is 20."
+        },
+        {
+          "q": "A fair dice shows an even number. What is the probability that it is a 6?",
+          "options": [
+            "1/6",
+            "1/3",
+            "1/2",
+            "2/3"
+          ],
+          "answer": 1,
+          "explanation": "The outcomes are now 2, 4 and 6."
+        },
+        {
+          "q": "P(A) = 0.5 and P(A | B) = 0.5. What does this show?",
+          "options": [
+            "A and B cannot both happen",
+            "A causes B",
+            "A and B are independent",
+            "B is certain"
+          ],
+          "answer": 2,
+          "explanation": "Knowing B has not changed the probability of A."
+        }
+      ],
+      "flashcards": [
+        [
+          "How do you read P(X | Y)?",
+          "The probability of X given Y."
+        ],
+        [
+          "Is P(A | B) always equal to P(B | A)?",
+          "No."
+        ],
+        [
+          "Where does the denominator come from in a two-way table?",
+          "The total of the group you are told about."
+        ],
+        [
+          "If A and B cannot happen together, what is P(A | B)?",
+          "0, because if B has happened then A cannot."
+        ]
+      ],
+      "free": [
+        {
+          "q": "60 students were asked about breakfast. Of 24 boys, 15 ate it. Of 36 girls, 27 ate it. A student who ate breakfast is chosen. Find the probability that the student is a girl.",
+          "marks": 3,
+          "commandTerm": "Find",
+          "markScheme": [
+            {
+              "point": "Finds 42 ate breakfast",
+              "keywords": [
+                "42"
+              ]
+            },
+            {
+              "point": "Uses 27 out of 42",
+              "keywords": [
+                "27/42"
+              ]
+            },
+            {
+              "point": "Simplifies to 9/14",
+              "keywords": [
+                "9/14"
+              ]
+            }
+          ],
+          "modelAnswer": "The number who ate breakfast is 15 + 27 = 42. Of these, 27 are girls. The probability is 27/42 = 9/14, or about 0.64."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Functions, inverses and transformations",
+      "summary": "Extended topic: function notation, domain and range, composite and inverse functions, and moving graphs.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A function gives exactly one output for each input. f(3) means the output of f when the input is 3.",
+        "The domain is the set of allowed inputs. The range is the set of outputs you can get.",
+        "A composite function does one function after another. fg(x) means do g first, then f.",
+        "The inverse f⁻¹ undoes f. To find it, write y = f(x), swap x and y, then make y the subject. Its graph is the reflection of f in the line y = x.",
+        "y = f(x) + a moves the graph up by a. y = f(x − a) moves it right by a. y = −f(x) reflects it in the x-axis."
+      ],
+      "definitions": [
+        [
+          "Domain",
+          "The set of all inputs that a function can take."
+        ],
+        [
+          "Range (of a function)",
+          "The set of all outputs that a function gives."
+        ],
+        [
+          "Inverse function",
+          "The function that reverses another, taking each output back to its input."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "f(x) = 2x + 1 and g(x) = x². What is fg(3)?",
+          "options": [
+            "49",
+            "19",
+            "13",
+            "10"
+          ],
+          "answer": 1,
+          "explanation": "g first: 3² = 9. Then f(9) = 19. Doing f first gives 49, which is gf(3)."
+        },
+        {
+          "q": "Find the inverse of f(x) = 3x − 5.",
+          "options": [
+            "f⁻¹(x) = 5 − 3x",
+            "f⁻¹(x) = x/3 + 5",
+            "f⁻¹(x) = 1/(3x − 5)",
+            "f⁻¹(x) = (x + 5)/3"
+          ],
+          "answer": 3,
+          "explanation": "Swap to get x = 3y − 5, so y = (x + 5)/3."
+        },
+        {
+          "q": "How does the graph of y = (x − 4)² compare with y = x²?",
+          "options": [
+            "Moved 4 to the left",
+            "Moved 4 up",
+            "Moved 4 down",
+            "Moved 4 to the right"
+          ],
+          "answer": 3,
+          "explanation": "f(x − 4) moves a graph right by 4."
+        },
+        {
+          "q": "Which input is not in the domain of f(x) = 1/(x − 2)?",
+          "options": [
+            "2",
+            "0",
+            "−2",
+            "1"
+          ],
+          "answer": 0,
+          "explanation": "When x = 2 the denominator is 0, and you cannot divide by 0."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does f(0) tell you about a graph?",
+          "Where it crosses the y-axis."
+        ],
+        [
+          "What is f⁻¹(f(x))?",
+          "It is x, because the inverse undoes the function."
+        ],
+        [
+          "What is the range of y = x²?",
+          "y ≥ 0"
+        ],
+        [
+          "What does y = f(x) − 3 do to a graph?",
+          "Moves it down by 3."
+        ]
+      ],
+      "free": [
+        {
+          "q": "f(x) = 4x − 3. Find f(2), f⁻¹(x), and show that f⁻¹(f(2)) = 2.",
+          "marks": 3,
+          "commandTerm": "Find",
+          "markScheme": [
+            {
+              "point": "Finds f(2) = 5",
+              "keywords": [
+                "f(2) = 5"
+              ]
+            },
+            {
+              "point": "Finds the inverse (x + 3)/4",
+              "keywords": [
+                "(x + 3)/4"
+              ]
+            },
+            {
+              "point": "Shows f⁻¹(5) = 2",
+              "keywords": [
+                "8/4 = 2"
+              ]
+            }
+          ],
+          "modelAnswer": "f(2) = 5, because 4 × 2 − 3 = 5. Swapping x and y gives x = 4y − 3, so f⁻¹(x) = (x + 3)/4. Then f⁻¹(5) = 8/4 = 2, which is the input we started with."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Logarithms",
+      "summary": "Extended topic: logarithms as the reverse of powers, their laws, and solving exponential equations.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "log_b(x) asks which power of b gives x. Since 2⁵ = 32, log₂ 32 = 5.",
+        "If no base is written, this site means base 10, so log 1000 = 3.",
+        "The laws come from the laws of indices: log a + log b = log(ab), log a − log b = log(a/b) and log aⁿ = n log a.",
+        "You can only take the logarithm of a positive number.",
+        "To solve 3ˣ = 20, take logs of both sides: x = log 20 ÷ log 3 ≈ 2.73.",
+        "Log scales turn repeated multiplying into equal steps. On the pH scale, a drop of 1 means ten times more hydrogen ions."
+      ],
+      "definitions": [
+        [
+          "Logarithm",
+          "The power to which a base must be raised to give a number."
+        ],
+        [
+          "Base (of a logarithm)",
+          "The number that is raised to a power, such as 2 in log₂ 8."
+        ],
+        [
+          "Exponential equation",
+          "An equation in which the unknown is in the power, such as 3ˣ = 20."
+        ]
+      ],
+      "formulas": [
+        "log a + log b = log(ab)",
+        "log a − log b = log(a/b)",
+        "log aⁿ = n log a"
+      ],
+      "mcq": [
+        {
+          "q": "What is log₃ 81?",
+          "options": [
+            "27",
+            "4",
+            "3",
+            "9"
+          ],
+          "answer": 1,
+          "explanation": "3⁴ = 81."
+        },
+        {
+          "q": "Write log 5 + log 4 as a single logarithm.",
+          "options": [
+            "log 9",
+            "log 1.25",
+            "log 20",
+            "log 54"
+          ],
+          "answer": 2,
+          "explanation": "Adding logs multiplies the numbers."
+        },
+        {
+          "q": "Solve 2ˣ = 10, to 2 decimal places.",
+          "options": [
+            "5.0",
+            "3.17",
+            "3.32",
+            "0.3"
+          ],
+          "answer": 2,
+          "explanation": "x = log 10 ÷ log 2 ≈ 3.32."
+        },
+        {
+          "q": "What is log 0.01?",
+          "options": [
+            "2",
+            "−1",
+            "0.1",
+            "−2"
+          ],
+          "answer": 3,
+          "explanation": "10⁻² = 0.01."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is log_b(1) for any base b?",
+          "0, because b⁰ = 1."
+        ],
+        [
+          "Write 10³ = 1000 as a logarithm.",
+          "log 1000 = 3"
+        ],
+        [
+          "Simplify log 8 in terms of log 2.",
+          "3 log 2, because 8 = 2³."
+        ],
+        [
+          "Can you find log(−5)?",
+          "No. No power of 10 is negative."
+        ]
+      ],
+      "free": [
+        {
+          "q": "500 dollars grows by 4% a year. After how many full years is it first worth more than 800 dollars?",
+          "marks": 3,
+          "commandTerm": "Find",
+          "markScheme": [
+            {
+              "point": "Writes 500 × 1.04ᵗ = 800",
+              "keywords": [
+                "1.04ᵗ = 1.6"
+              ]
+            },
+            {
+              "point": "Uses logs to get about 11.98",
+              "keywords": [
+                "11.98"
+              ]
+            },
+            {
+              "point": "Rounds up to 12 years",
+              "keywords": [
+                "12 years"
+              ]
+            }
+          ],
+          "modelAnswer": "We need 500 × 1.04ᵗ > 800, and 1.04ᵗ = 1.6 at the limit. Taking logs, t = log 1.6 ÷ log 1.04 ≈ 11.98. So it takes 12 years."
+        }
+      ]
+    },
+    {
+      "name": "Criterion A",
+      "summary": "Criterion A, Knowing and understanding, assesses how well you select and apply mathematics to solve problems in familiar and unfamiliar situations, usually in tests and exams.",
+      "notes": [
+        "In MYP 5 the three strands are: select appropriate mathematics when solving problems in familiar and unfamiliar situations; apply the selected mathematics successfully; and solve problems correctly in a variety of contexts.",
+        "Band 1 to 2: you can select and apply mathematics to solve simple problems in familiar situations. Band 3 to 4: more complex problems in familiar situations.",
+        "Band 5 to 6: you solve challenging problems in familiar situations. Band 7 to 8: you solve challenging problems in both familiar and unfamiliar situations and generally reach correct solutions across a variety of contexts.",
+        "Criterion A is normally assessed through end-of-unit tests, so the test usually has sections of rising difficulty that match the bands.",
+        "To score highly, attempt the unfamiliar questions at the end, show every step so method marks are possible, and check answers by substituting back or estimating.",
+        "Each criterion is marked out of 8; the four criterion levels are added to a total out of 32, which the school converts to an MYP grade from 1 to 7 using the IB grade boundaries."
+      ],
+      "definitions": [
+        [
+          "Familiar situation",
+          "A problem in a style you have practised in class, where the method is recognisable."
+        ],
+        [
+          "Unfamiliar situation",
+          "A problem in a new setting or form where you must decide which mathematics to use, often combining several topics."
+        ],
+        [
+          "Achievement level",
+          "The band (0, 1 to 2, 3 to 4, 5 to 6, 7 to 8) that best fits your work against the criterion descriptors."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the title of MYP mathematics Criterion A?",
+          "options": [
+            "Investigating patterns",
+            "Knowing and understanding",
+            "Communicating",
+            "Applying mathematics in real-life contexts"
+          ],
+          "answer": 1,
+          "explanation": "Criterion A is Knowing and understanding. B is Investigating patterns, C is Communicating and D is Applying mathematics in real-life contexts."
+        },
+        {
+          "q": "Which description best matches the 7 to 8 band in Criterion A?",
+          "options": [
+            "Solves simple problems in familiar situations",
+            "Solves more complex problems in familiar situations",
+            "Solves challenging problems in familiar and unfamiliar situations",
+            "Uses correct notation throughout"
+          ],
+          "answer": 2,
+          "explanation": "The top band needs challenging problems solved in both familiar and unfamiliar situations. Notation is Criterion C."
+        },
+        {
+          "q": "How is Criterion A most often assessed?",
+          "options": [
+            "End-of-unit tests or exams",
+            "A written investigation report",
+            "A real-life modelling project",
+            "An oral presentation only"
+          ],
+          "answer": 0,
+          "explanation": "Criterion A is usually tested in timed tests. Investigations are used for B and real-life projects for D."
+        },
+        {
+          "q": "What is the maximum level for any one MYP criterion?",
+          "options": [
+            "7",
+            "10",
+            "32",
+            "8"
+          ],
+          "answer": 3,
+          "explanation": "Each criterion has a maximum of 8. The four criteria add up to 32, which converts to a final grade from 1 to 7."
+        }
+      ],
+      "flashcards": [
+        [
+          "Three strands of Criterion A?",
+          "Select appropriate mathematics, apply it successfully, and solve problems correctly in a variety of contexts."
+        ],
+        [
+          "Key word that separates band 7 to 8 from band 5 to 6 in Criterion A?",
+          "Unfamiliar: top-band students solve challenging problems in unfamiliar situations too."
+        ],
+        [
+          "Best habit for gaining method credit in a Criterion A test?",
+          "Show every step of working, not just the answer."
+        ],
+        [
+          "How is a final MYP grade worked out?",
+          "The four criterion levels (each out of 8) are added to make a total out of 32, then grade boundaries convert this to 1 to 7."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain what a student who usually reaches band 5 to 6 in Criterion A tests should do to reach band 7 to 8.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States that the top band needs success with unfamiliar problems",
+              "keywords": [
+                "unfamiliar",
+                "new situation",
+                "new context"
+              ]
+            },
+            {
+              "point": "Suggests practising challenging or mixed problems that combine topics",
+              "keywords": [
+                "challenging",
+                "mixed",
+                "combine",
+                "harder"
+              ]
+            },
+            {
+              "point": "Mentions showing working or checking answers so solutions are correct",
+              "keywords": [
+                "working",
+                "check",
+                "substitut",
+                "correct"
+              ]
+            }
+          ],
+          "modelAnswer": "Band 5 to 6 means the student solves challenging problems in familiar situations, but band 7 to 8 also needs unfamiliar situations. The student should practise challenging, mixed problems that combine topics in new contexts, so they learn to choose the method themselves. They should also show full working and check answers, for example by substituting back, so their solutions are generally correct."
+        }
+      ]
+    },
+    {
+      "name": "Criterion B",
+      "summary": "Criterion B, Investigating patterns, assesses how well you use problem-solving techniques to find patterns, describe them as general rules and then verify or prove those rules.",
+      "notes": [
+        "In MYP 5 the strands are: select and apply mathematical problem-solving techniques to discover complex patterns; describe patterns as general rules consistent with findings; and prove, or verify and justify, these general rules.",
+        "Band 1 to 2: with teacher support you find simple patterns and state predictions. Band 3 to 4: you find simple patterns and suggest general rules.",
+        "Band 5 to 6: you discover complex patterns, describe them as general rules and verify those rules. Band 7 to 8: you also justify or prove the rules, and the findings are correct.",
+        "A typical task is an investigation report: organise results in a table, spot the pattern, write it algebraically, test it on a new case, then explain why it works.",
+        "Verifying means testing the rule on a value you did not use to find it; justifying or proving means explaining why the rule must always work, for example with algebra or the structure of the diagram.",
+        "Criterion B is usually assessed with Criterion C, since an investigation is also a piece of written communication."
+      ],
+      "definitions": [
+        [
+          "General rule",
+          "A statement, usually algebraic, that describes a pattern for every case, such as Tₙ = 4n + 2."
+        ],
+        [
+          "Verify",
+          "Check that a general rule gives the right result for a case not used to create it."
+        ],
+        [
+          "Proof",
+          "A logical argument showing that a rule must be true for all cases, not just the ones tested."
+        ]
+      ],
+      "formulas": [
+        "Linear sequence nth term: Tₙ = dn + (a − d), where a is the first term and d is the common difference",
+        "Sum of the first n odd numbers: 1 + 3 + 5 + ... + (2n − 1) = n²",
+        "Sum of the first n whole numbers: \\(\\frac{n(n+1)}{2}\\)"
+      ],
+      "mcq": [
+        {
+          "q": "What is the nth term of the sequence 5, 8, 11, 14, ...?",
+          "options": [
+            "3n + 5",
+            "3n + 2",
+            "5n + 3",
+            "n + 3"
+          ],
+          "answer": 1,
+          "explanation": "The common difference is 3, so start with 3n. When n = 1, 3n = 3, and you need 5, so add 2: 3n + 2."
+        },
+        {
+          "q": "A student finds the rule Tₙ = 4n − 1 from the first four terms, then checks that T₅ = 19 by drawing the fifth diagram. What has the student done?",
+          "options": [
+            "Proved the rule",
+            "Stated a prediction only",
+            "Verified the rule",
+            "Described the pattern in words"
+          ],
+          "answer": 2,
+          "explanation": "Testing the rule on a new case is verification. A proof would explain why the rule works for every n."
+        },
+        {
+          "q": "Which is needed for the 7 to 8 band of Criterion B that is not needed for 5 to 6?",
+          "options": [
+            "Prove, or verify and justify, the general rule",
+            "Use a table",
+            "Find a simple pattern",
+            "Make a prediction"
+          ],
+          "answer": 0,
+          "explanation": "Band 5 to 6 verifies rules; band 7 to 8 also justifies or proves them."
+        },
+        {
+          "q": "The sum of the first n odd numbers equals n². What is 1 + 3 + 5 + ... + 19?",
+          "options": [
+            "19",
+            "190",
+            "361",
+            "100"
+          ],
+          "answer": 3,
+          "explanation": "19 is the 10th odd number (2 × 10 − 1 = 19), so the sum is 10² = 100."
+        }
+      ],
+      "flashcards": [
+        [
+          "Three strands of Criterion B?",
+          "Discover patterns with problem-solving techniques, describe them as general rules, then prove or verify and justify the rules."
+        ],
+        [
+          "Difference between verifying and proving?",
+          "Verifying tests a rule on a new case; proving shows why it must work for all cases."
+        ],
+        [
+          "Good first step in a pattern investigation?",
+          "Work systematically and record results in an organised table."
+        ],
+        [
+          "Which criterion is usually assessed alongside B?",
+          "Criterion C, Communicating."
+        ]
+      ],
+      "free": [
+        {
+          "q": "In a tile pattern, pattern 1 uses 6 tiles, pattern 2 uses 10 tiles and pattern 3 uses 14 tiles. Find a general rule for the number of tiles in pattern n, verify it, and use it to predict the number of tiles in pattern 20.",
+          "marks": 3,
+          "commandTerm": "Find",
+          "markScheme": [
+            {
+              "point": "General rule T = 4n + 2",
+              "keywords": [
+                "4n + 2",
+                "4n+2"
+              ]
+            },
+            {
+              "point": "Verifies the rule with a further case, such as pattern 4 needing 18 tiles",
+              "keywords": [
+                "18",
+                "verif",
+                "check"
+              ]
+            },
+            {
+              "point": "Predicts 82 tiles for pattern 20",
+              "keywords": [
+                "82"
+              ]
+            }
+          ],
+          "modelAnswer": "The number of tiles goes up by 4 each time, so the rule starts with 4n. When n = 1, 4n = 4 but there are 6 tiles, so T = 4n + 2. To verify, pattern 4 should have 4 × 4 + 2 = 18 tiles, which matches adding another 4 to 14. Pattern 20 needs 4 × 20 + 2 = 82 tiles."
+        }
+      ]
+    },
+    {
+      "name": "Criterion C",
+      "summary": "Criterion C, Communicating, assesses how clearly you use mathematical language and representations and how well you organise a complete, logical line of reasoning.",
+      "notes": [
+        "In MYP 5 the strands are: use appropriate mathematical language (notation, symbols and terminology); use appropriate forms of representation; move between different forms of representation; communicate complete, coherent and concise lines of reasoning; and organise information using a logical structure.",
+        "Band 1 to 2: limited language and representations, and reasoning that is hard to follow. Band 3 to 4: some appropriate language and representations, and reasoning that can be followed but is not always clear.",
+        "Band 5 to 6: usually appropriate language, adequate movement between forms such as tables, graphs and equations, and complete reasoning with a mostly logical structure.",
+        "Band 7 to 8: consistently appropriate language, effective movement between forms, and complete, coherent and concise reasoning in a well organised structure.",
+        "To score highly: define your variables, label graph axes with units, title every table and graph, write one equals sign per line, and finish with a clear conclusion in words.",
+        "Criterion C is normally assessed through a report for a Criterion B investigation or a Criterion D real-life task, not on its own."
+      ],
+      "definitions": [
+        [
+          "Form of representation",
+          "A way of showing mathematical information, such as a table, graph, diagram, equation or words."
+        ],
+        [
+          "Line of reasoning",
+          "The chain of steps that leads from the question to the conclusion, each following from the last."
+        ],
+        [
+          "Notation",
+          "The agreed symbols used in mathematics, such as f(x), Σ, ≤ and √."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which strand belongs to Criterion C?",
+          "options": [
+            "Justify the degree of accuracy of a solution",
+            "Move between different forms of mathematical representation",
+            "Prove or verify general rules",
+            "Solve problems in unfamiliar situations"
+          ],
+          "answer": 1,
+          "explanation": "Moving between representations is a Criterion C strand. Accuracy is D, proof is B and unfamiliar problems are A."
+        },
+        {
+          "q": "A student writes 3 × 4 = 12 + 5 = 17 on one line. Why would this lose credit in Criterion C?",
+          "options": [
+            "The answer is wrong",
+            "It uses too many numbers",
+            "It is too short",
+            "It misuses the equals sign, because 3 × 4 does not equal 17"
+          ],
+          "answer": 3,
+          "explanation": "Each equals sign must join equal quantities. Correct notation is 3 × 4 = 12, then 12 + 5 = 17."
+        },
+        {
+          "q": "Which phrase describes reasoning in the 7 to 8 band?",
+          "options": [
+            "Complete, coherent and concise",
+            "Difficult to interpret",
+            "Able to be understood but not always clear",
+            "Limited"
+          ],
+          "answer": 0,
+          "explanation": "The top band asks for complete, coherent and concise lines of reasoning."
+        },
+        {
+          "q": "Which of these would best improve the communication in a graph?",
+          "options": [
+            "Using more colours",
+            "Removing the scale",
+            "Adding a title and labelling both axes with units",
+            "Drawing it smaller"
+          ],
+          "answer": 2,
+          "explanation": "Titles and labelled axes with units make the representation clear and correct."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name three forms of mathematical representation.",
+          "Any three of: tables, graphs, diagrams, equations, words."
+        ],
+        [
+          "What should you do before using a letter in an equation?",
+          "Define it, for example 'let n be the pattern number'."
+        ],
+        [
+          "What makes reasoning concise?",
+          "It includes every needed step but no repetition or irrelevant material."
+        ],
+        [
+          "Is Criterion C usually assessed on its own?",
+          "No. It is normally assessed through the report for a B or D task."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline three things a student could do to improve the communication in an investigation report.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Define variables or use correct notation and terminology",
+              "keywords": [
+                "defin",
+                "notation",
+                "terminolog",
+                "symbol"
+              ]
+            },
+            {
+              "point": "Label graphs and tables with titles, axes and units",
+              "keywords": [
+                "label",
+                "title",
+                "axes",
+                "units"
+              ]
+            },
+            {
+              "point": "Use a logical structure with a clear conclusion or headings",
+              "keywords": [
+                "structure",
+                "conclusion",
+                "heading",
+                "logical",
+                "order"
+              ]
+            }
+          ],
+          "modelAnswer": "First, the student should define every variable and use correct notation, such as one equals sign per line. Second, each table and graph should have a title, labelled axes and units. Third, the report should follow a logical structure with headings, moving from results to the general rule, and end with a clear conclusion in words."
+        }
+      ]
+    },
+    {
+      "name": "Criterion D",
+      "summary": "Criterion D, Applying mathematics in real-life contexts, assesses how well you model an authentic situation, solve it, and judge whether your answer is accurate and makes sense.",
+      "notes": [
+        "In MYP 5 the strands are: identify relevant elements of authentic real-life situations; select appropriate mathematical strategies; apply the selected strategies successfully to reach a solution; justify the degree of accuracy of the solution; and justify whether the solution makes sense in the context.",
+        "Band 1 to 2: you identify some elements of the situation and apply strategies with limited success. Band 3 to 4: you select adequate strategies with some success and explain whether the solution makes sense.",
+        "Band 5 to 6: you select adequate strategies, apply them to reach a valid solution, and explain the accuracy and whether the answer makes sense.",
+        "Band 7 to 8: you select appropriate strategies, reach a correct solution, and justify both the degree of accuracy and whether it makes sense in context.",
+        "Typical tasks include choosing the cheapest phone plan, designing packaging to minimise material, or modelling data; state your assumptions and say how they affect the answer.",
+        "Accuracy matters in context: tins of paint, buses and people must be whole numbers, and money is usually rounded to 2 decimal places."
+      ],
+      "definitions": [
+        [
+          "Authentic real-life situation",
+          "A genuine problem from the real world, often with messy data, rather than a made-up textbook exercise."
+        ],
+        [
+          "Assumption",
+          "Something you decide to treat as true to make the problem solvable, such as ignoring the thickness of cardboard."
+        ],
+        [
+          "Degree of accuracy",
+          "How precise an answer is, such as the number of decimal places or significant figures, chosen to suit the context."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A wall has an area of 34 m². One litre of paint covers 10 m² and paint is sold in 2.5 litre tins. How many tins are needed?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "1.36"
+          ],
+          "answer": 1,
+          "explanation": "34 ÷ 10 = 3.4 litres. 3.4 ÷ 2.5 = 1.36 tins, and you cannot buy part of a tin, so round up to 2."
+        },
+        {
+          "q": "Which strand is part of Criterion D?",
+          "options": [
+            "Prove general rules",
+            "Use mathematical notation",
+            "Solve problems in unfamiliar situations",
+            "Justify whether a solution makes sense in context"
+          ],
+          "answer": 3,
+          "explanation": "Checking that the solution makes sense in context is a Criterion D strand."
+        },
+        {
+          "q": "A model predicts 37.6 buses are needed for a trip. What is the sensible answer?",
+          "options": [
+            "38 buses",
+            "37 buses",
+            "37.6 buses",
+            "40 buses"
+          ],
+          "answer": 0,
+          "explanation": "Buses come in whole numbers and 37 would leave some people behind, so round up to 38."
+        },
+        {
+          "q": "What separates the 7 to 8 band from the 5 to 6 band in Criterion D?",
+          "options": [
+            "Using a table",
+            "Identifying some elements",
+            "Justifying accuracy and whether the answer makes sense, rather than only explaining",
+            "Writing more pages"
+          ],
+          "answer": 2,
+          "explanation": "Band 5 to 6 explains accuracy and sense; band 7 to 8 justifies them with reasons linked to the context."
+        }
+      ],
+      "flashcards": [
+        [
+          "Five strands of Criterion D?",
+          "Identify relevant elements, select strategies, apply them to reach a solution, justify the accuracy, and justify whether it makes sense in context."
+        ],
+        [
+          "Why state assumptions in a Criterion D task?",
+          "They show what you simplified and let you discuss how they affect the accuracy of the answer."
+        ],
+        [
+          "When should you round up rather than to the nearest?",
+          "When the answer counts whole items you must have enough of, such as tins, buses or boxes."
+        ],
+        [
+          "What does 'authentic' mean in Criterion D?",
+          "The situation comes from real life, not an artificial exercise."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Plan A charges 20 dollars per month plus 0.05 dollars per minute. Plan B charges 0.15 dollars per minute with no monthly fee. Determine the number of minutes for which the plans cost the same, and justify which plan a person using 150 minutes a month should choose.",
+          "marks": 4,
+          "commandTerm": "Determine",
+          "markScheme": [
+            {
+              "point": "Sets up 20 + 0.05m = 0.15m",
+              "keywords": [
+                "0.05m",
+                "0.15m",
+                "0.1m",
+                "0.10m"
+              ]
+            },
+            {
+              "point": "Finds the break-even point of 200 minutes",
+              "keywords": [
+                "200"
+              ]
+            },
+            {
+              "point": "Calculates the costs at 150 minutes: A = 27.50, B = 22.50",
+              "keywords": [
+                "27.5",
+                "22.5"
+              ]
+            },
+            {
+              "point": "Justifies choosing Plan B because it is cheaper below 200 minutes",
+              "keywords": [
+                "plan b",
+                "cheaper"
+              ]
+            }
+          ],
+          "modelAnswer": "The plans cost the same when 20 + 0.05m = 0.15m, so 0.1m = 20 and m = 200 minutes. At 150 minutes, Plan A costs 20 + 0.05 × 150 = 27.50 dollars and Plan B costs 0.15 × 150 = 22.50 dollars. Plan B is cheaper for anyone using fewer than 200 minutes, so this person should choose Plan B, as long as their usage stays well below 200 minutes."
+        }
+      ]
+    }
+  ]
+}

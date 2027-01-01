@@ -1,0 +1,319 @@
+{
+  "slug": "pre-dp-science-foundations",
+  "name": "Science foundations",
+  "description": "The core biology, chemistry and physics ideas, practical skills and data handling that every DP science course, and its scientific investigation, assumes you already know.",
+  "level": "Pre-DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/",
+  "topics": [
+    {
+      "name": "Biology basics",
+      "summary": "Cells and organelles, movement across membranes, enzymes, DNA and the energy reactions of respiration and photosynthesis, the ideas DP Biology builds on.",
+      "syllabus": "Extra foundation topic. It isn't one of the school units, but DP courses build on it.",
+      "notes": [
+        "All living things are made of cells: prokaryotic cells such as bacteria have no nucleus or membrane-bound organelles, while eukaryotic cells in plants, animals and fungi do.",
+        "The nucleus holds the DNA, mitochondria carry out aerobic respiration and ribosomes make proteins; plant cells also have chloroplasts for photosynthesis and a cellulose cell wall for support.",
+        "Diffusion is the net movement of particles from a higher to a lower concentration, osmosis is the diffusion of water across a partially permeable membrane, and active transport moves substances against a concentration gradient using energy from ATP.",
+        "Enzymes are protein catalysts whose active site is complementary in shape to a specific substrate; high temperatures or extreme pH change the shape of the active site and denature the enzyme.",
+        "DNA is a double helix made of nucleotides, with complementary base pairs A with T and C with G, and a gene is a section of DNA that codes for a specific protein.",
+        "Aerobic respiration releases energy from glucose in every living cell, while photosynthesis in plants and algae stores light energy as chemical energy in glucose."
+      ],
+      "definitions": [
+        ["Osmosis", "The net movement of water molecules across a partially permeable membrane from a dilute solution (high water potential) to a more concentrated solution."],
+        ["Denaturation", "A permanent change in the shape of a protein, such as an enzyme's active site, caused by high temperature or extreme pH, so it can no longer function."],
+        ["Gene", "A section of DNA on a chromosome that carries the code for a specific protein."]
+      ],
+      "formulas": [
+        "Aerobic respiration: glucose + oxygen → carbon dioxide + water (energy released)",
+        "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O",
+        "Photosynthesis: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (needs light energy and chlorophyll)",
+        "Magnification = image size ÷ actual size (both in the same units)",
+        "1 mm = 1000 μm"
+      ],
+      "mcq": [
+        { "q": "Which structure is found in plant cells but not in animal cells?", "options": ["Ribosome", "Cell membrane", "Mitochondrion", "Cell wall"], "answer": 3, "explanation": "Plant cells have a cellulose cell wall. Ribosomes, a cell membrane and mitochondria are found in both plant and animal cells." },
+        { "q": "In a drawing, a cell measures 40 mm across. The real cell is 20 μm across. What is the magnification?", "options": ["×2", "×200", "×2000", "×20 000"], "answer": 2, "explanation": "Convert to the same units: 40 mm = 40 000 μm. Magnification = 40 000 ÷ 20 = ×2000." },
+        { "q": "A cylinder of potato loses mass after 30 minutes in a concentrated salt solution. Why?", "options": ["Water left the potato cells by osmosis", "Salt entered the potato cells by active transport", "The cell walls dissolved in the salt solution", "Water entered the cells by diffusion"], "answer": 0, "explanation": "The solution outside is more concentrated than the cytoplasm, so water moves out of the cells across their partially permeable membranes, and the potato loses mass." },
+        { "q": "One strand of DNA has the base sequence ATGC. What is the sequence on the complementary strand?", "options": ["ATGC", "TACG", "UACG", "GCAT"], "answer": 1, "explanation": "A pairs with T and C pairs with G, so A→T, T→A, G→C, C→G gives TACG. Uracil (U) is found in RNA, not DNA." }
+      ],
+      "flashcards": [
+        ["Function of mitochondria?", "Site of aerobic respiration, releasing energy for the cell."],
+        ["Prokaryotic vs eukaryotic cell?", "Prokaryotic cells have no nucleus or membrane-bound organelles; eukaryotic cells have both."],
+        ["What does active transport need that diffusion does not?", "Energy from respiration (ATP) and carrier proteins in the membrane."],
+        ["Word equation for photosynthesis?", "Carbon dioxide + water → glucose + oxygen, using light energy."]
+      ],
+      "free": [
+        {
+          "q": "Explain why the rate of an enzyme-controlled reaction falls sharply when the temperature rises above the enzyme's optimum.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "High temperature makes the enzyme vibrate and breaks the bonds that hold its shape", "keywords": ["bond", "vibrat"] },
+            { "point": "The active site changes shape and the enzyme is denatured", "keywords": ["active site", "denatur"] },
+            { "point": "The substrate no longer fits, so fewer enzyme-substrate complexes form", "keywords": ["no longer fit", "cannot fit", "can't fit", "cannot bind", "can't bind", "enzyme-substrate complex", "complementary", "fewer collisions"] }
+          ],
+          "modelAnswer": "Above the optimum, the extra energy makes the enzyme molecule vibrate so much that the bonds holding its three-dimensional shape break. The shape of the active site changes and the enzyme is denatured. The substrate no longer fits the active site, so fewer enzyme-substrate complexes form and the rate drops quickly."
+        },
+        {
+          "q": "Distinguish between diffusion and active transport.",
+          "marks": 3,
+          "commandTerm": "Distinguish",
+          "markScheme": [
+            { "point": "Diffusion moves particles from a higher to a lower concentration (down the gradient)", "keywords": ["high to low", "higher to lower", "higher concentration to a lower", "down the", "down a"] },
+            { "point": "Active transport moves particles from a lower to a higher concentration (against the gradient)", "keywords": ["against", "low to high", "lower to higher", "lower concentration to a higher"] },
+            { "point": "Active transport needs energy from ATP and carrier proteins, whereas diffusion is passive", "keywords": ["atp", "energy", "passive", "carrier", "pump"] }
+          ],
+          "modelAnswer": "Diffusion is the net movement of particles from a region of higher concentration to a region of lower concentration, down a concentration gradient. Active transport moves particles from a lower to a higher concentration, against the gradient. Diffusion is passive and needs no energy from the cell, but active transport uses energy from ATP and carrier proteins in the membrane."
+        }
+      ]
+    },
+    {
+      "name": "Chemistry basics",
+      "summary": "Atomic structure, the periodic table, ionic and covalent bonding, balanced equations and the mole, the quantitative base of DP Chemistry.",
+      "syllabus": "Extra foundation topic. It isn't one of the school units, but DP courses build on it.",
+      "notes": [
+        "An atom has a tiny nucleus of protons and neutrons surrounded by electrons in shells; the atomic number is the number of protons and the mass number is protons plus neutrons.",
+        "Isotopes are atoms of the same element with the same number of protons but different numbers of neutrons, so they have the same chemical properties but different masses.",
+        "Elements in the same group of the periodic table have the same number of outer-shell electrons, which is why they react in similar ways.",
+        "Ionic bonding is the electrostatic attraction between oppositely charged ions formed by electron transfer, usually metal with non-metal; a covalent bond is a shared pair of electrons between non-metal atoms.",
+        "A balanced equation has the same number of each type of atom on both sides; balance it by changing the coefficients in front of formulas, never the subscripts inside them.",
+        "The mole links mass to number of particles: one mole contains 6.02 × 10²³ particles, and the amount in moles is n = m / M."
+      ],
+      "definitions": [
+        ["Isotope", "An atom of an element with the same number of protons but a different number of neutrons, for example carbon-12 and carbon-14."],
+        ["Mole", "The amount of substance that contains 6.02 × 10²³ particles (the Avogadro constant), whether atoms, molecules or ions."],
+        ["Relative formula mass (Mr)", "The sum of the relative atomic masses of all the atoms in a formula; its value in grams is the mass of one mole of the substance."]
+      ],
+      "formulas": [
+        "n = m / M, where n in mol, m in g, M in g mol⁻¹",
+        "Number of particles N = n × N_A, with N_A = 6.02 × 10²³ mol⁻¹",
+        "c = n / V, where c in mol dm⁻³, V in dm³",
+        "Mass number = protons + neutrons; atomic number = protons",
+        "1 dm³ = 1000 cm³"
+      ],
+      "mcq": [
+        { "q": "Chlorine has atomic number 17. How many neutrons are there in an atom of chlorine-35?", "options": ["17", "18", "35", "52"], "answer": 1, "explanation": "Neutrons = mass number − atomic number = 35 − 17 = 18." },
+        { "q": "Which coefficients balance the equation __H₂ + __O₂ → __H₂O?", "options": ["1, 1, 1", "2, 1, 1", "2, 1, 2", "1, 2, 2"], "answer": 2, "explanation": "2H₂ + O₂ → 2H₂O gives 4 hydrogen atoms and 2 oxygen atoms on each side." },
+        { "q": "How many moles are there in 8.8 g of carbon dioxide (M = 44 g mol⁻¹)?", "options": ["0.20 mol", "0.50 mol", "5.0 mol", "387 mol"], "answer": 0, "explanation": "n = m / M = 8.8 ÷ 44 = 0.20 mol. Multiplying instead of dividing gives the wrong answer of about 387." },
+        { "q": "Which of these substances has ionic bonding?", "options": ["Water, H₂O", "Methane, CH₄", "Carbon dioxide, CO₂", "Sodium chloride, NaCl"], "answer": 3, "explanation": "Sodium chloride forms from a metal and a non-metal, so electrons are transferred to make Na⁺ and Cl⁻ ions. The others are covalent compounds of non-metals." }
+      ],
+      "flashcards": [
+        ["Charge and relative mass of a proton, neutron and electron?", "Proton +1, mass 1; neutron 0, mass 1; electron −1, mass about 1/1840."],
+        ["Calculate Mr of H₂SO₄ (H = 1, S = 32, O = 16).", "2(1) + 32 + 4(16) = 98"],
+        ["What can you change when balancing an equation?", "Only the coefficients in front of formulas, never the subscripts."],
+        ["Why do group 1 metals react in similar ways?", "They all have one electron in their outer shell, which they lose to form 1+ ions."]
+      ],
+      "free": [
+        {
+          "q": "Magnesium burns in oxygen: 2Mg + O₂ → 2MgO. Calculate the mass of magnesium oxide formed when 4.8 g of magnesium burns completely. (Ar: Mg = 24, O = 16)",
+          "marks": 3,
+          "commandTerm": "Calculate",
+          "markScheme": [
+            { "point": "Moles of Mg = 4.8 ÷ 24 = 0.20 mol", "keywords": ["0.2", "4.8 ÷ 24", "4.8/24", "4.8 / 24"] },
+            { "point": "Uses the 1 : 1 mole ratio of Mg to MgO and Mr(MgO) = 40", "keywords": ["1:1", "1 : 1", "ratio", "40"] },
+            { "point": "Mass of MgO = 0.20 × 40 = 8.0 g", "keywords": ["= 8.0", "8.0 g", "8.0g", "= 8 g", "= 8g", "is 8 g"] }
+          ],
+          "modelAnswer": "Moles of magnesium = 4.8 ÷ 24 = 0.20 mol. The equation shows 2 mol Mg gives 2 mol MgO, a 1 : 1 ratio, so 0.20 mol of MgO forms. Mr(MgO) = 24 + 16 = 40, so the mass = 0.20 × 40 = 8.0 g."
+        },
+        {
+          "q": "Explain why sodium chloride has a high melting point.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "Sodium chloride has a giant ionic lattice structure", "keywords": ["lattice", "giant"] },
+            { "point": "There are strong electrostatic attractions between oppositely charged ions", "keywords": ["electrostatic", "oppositely charged", "strong attraction", "strong forces", "strong bonds"] },
+            { "point": "A large amount of energy is needed to overcome these attractions", "keywords": ["energy", "overcome", "break"] }
+          ],
+          "modelAnswer": "Sodium chloride is a giant ionic lattice of Na⁺ and Cl⁻ ions. Each ion is held by strong electrostatic attractions to the oppositely charged ions around it, in every direction. A large amount of energy is needed to overcome these many strong attractions, so the melting point is high (about 801 °C)."
+        }
+      ]
+    },
+    {
+      "name": "Physics basics",
+      "summary": "Motion, forces, energy, waves and electric circuits, using SI units and the core equations DP Physics expects you to apply fluently.",
+      "syllabus": "Extra foundation topic. It isn't one of the school units, but DP courses build on it.",
+      "notes": [
+        "Speed and distance are scalars, while velocity, displacement, acceleration and force are vectors, so they have a direction as well as a size.",
+        "Newton's first law: an object stays at rest or at constant velocity unless a resultant force acts; second law: F = ma; third law: forces come in equal and opposite pairs acting on different objects.",
+        "Weight is the gravitational force on a mass, W = mg, with g ≈ 9.8 N kg⁻¹ near Earth's surface; mass in kg is the same everywhere, but weight changes with the gravitational field.",
+        "Energy is conserved: it is transferred between stores such as kinetic, gravitational potential, thermal and chemical, and efficiency compares the useful output with the total input.",
+        "Waves transfer energy without transferring matter and all obey v = fλ; transverse waves such as light oscillate at right angles to the direction of travel, while longitudinal waves such as sound oscillate parallel to it.",
+        "In a series circuit the current is the same everywhere and the voltages add up to the supply; in a parallel circuit each branch gets the full supply voltage and the branch currents add up."
+      ],
+      "definitions": [
+        ["Vector quantity", "A quantity that has both magnitude and direction, such as velocity, acceleration or force."],
+        ["Resultant force", "The single force that has the same effect as all the forces acting on an object combined."],
+        ["Power", "The rate at which energy is transferred or work is done, measured in watts (1 W = 1 J s⁻¹)."]
+      ],
+      "formulas": [
+        "v = s / t, speed in m s⁻¹, distance in m, time in s",
+        "a = (v − u) / t, acceleration in m s⁻²",
+        "F = ma, F in N, m in kg, a in m s⁻²",
+        "W = mg, g ≈ 9.8 N kg⁻¹",
+        "Eₖ = ½mv², Eₚ = mgΔh, energies in J",
+        "P = E / t, power in W",
+        "v = fλ, f in Hz, λ in m",
+        "V = IR, V in V, I in A, R in Ω",
+        "Efficiency = useful energy output ÷ total energy input × 100%"
+      ],
+      "mcq": [
+        { "q": "A car speeds up from 5 m s⁻¹ to 25 m s⁻¹ in 4 s. What is its acceleration?", "options": ["4 m s⁻²", "5 m s⁻²", "6.25 m s⁻²", "7.5 m s⁻²"], "answer": 1, "explanation": "a = (v − u) / t = (25 − 5) / 4 = 20 / 4 = 5 m s⁻²." },
+        { "q": "A 2.0 kg ball moves at 3.0 m s⁻¹. What is its kinetic energy?", "options": ["3.0 J", "6.0 J", "18 J", "9.0 J"], "answer": 3, "explanation": "Eₖ = ½mv² = ½ × 2.0 × 3.0² = ½ × 2.0 × 9.0 = 9.0 J. Forgetting to square v gives 3.0 J, and forgetting the ½ gives 18 J." },
+        { "q": "A sound wave has a frequency of 680 Hz and travels at 340 m s⁻¹. What is its wavelength?", "options": ["0.50 m", "2.0 m", "1020 m", "231 200 m"], "answer": 0, "explanation": "λ = v / f = 340 ÷ 680 = 0.50 m." },
+        { "q": "A 12 V supply is connected across a 4.0 Ω resistor. What current flows?", "options": ["48 A", "0.33 A", "3.0 A", "16 A"], "answer": 2, "explanation": "I = V / R = 12 ÷ 4.0 = 3.0 A." }
+      ],
+      "flashcards": [
+        ["State Newton's second law as an equation.", "F = ma: resultant force (N) = mass (kg) × acceleration (m s⁻²)."],
+        ["Mass vs weight?", "Mass is the amount of matter in kg and does not change; weight is the gravitational force in N, W = mg."],
+        ["Transverse vs longitudinal wave?", "Transverse: oscillations at right angles to the direction of travel (light). Longitudinal: oscillations parallel to it (sound)."],
+        ["Current in a series circuit?", "The same at every point in the circuit."]
+      ],
+      "free": [
+        {
+          "q": "A 60 kg student climbs a staircase with a vertical height of 4.0 m in 8.0 s. Calculate (a) the gain in gravitational potential energy and (b) the useful power the student develops. Use g = 9.8 N kg⁻¹.",
+          "marks": 4,
+          "commandTerm": "Calculate",
+          "markScheme": [
+            { "point": "Uses Eₚ = mgΔh with correct substitution 60 × 9.8 × 4.0", "keywords": ["60 × 9.8", "60 x 9.8", "60*9.8", "mgh", "mgδh"] },
+            { "point": "Gets Eₚ = 2352 J (about 2400 J)", "keywords": ["2352", "2350", "2400", "2.35 ×", "2.4 ×"] },
+            { "point": "Uses P = E / t, dividing the energy by 8.0 s", "keywords": ["e / t", "e/t", "÷ 8", "/ 8", "/8"] },
+            { "point": "Gets P = 294 W (about 290 W)", "keywords": ["294", "290 w", "290w", "2.9 ×"] }
+          ],
+          "modelAnswer": "(a) Eₚ = mgΔh = 60 × 9.8 × 4.0 = 2352 J, about 2400 J to 2 significant figures. (b) P = E / t = 2352 ÷ 8.0 = 294 W, about 290 W."
+        },
+        {
+          "q": "A skydiver jumps from a plane. Explain, using Newton's laws, why she eventually falls at a constant (terminal) velocity.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "As her speed increases, air resistance (drag) increases", "keywords": ["air resistance", "drag"] },
+            { "point": "Eventually air resistance equals her weight, so the forces are balanced", "keywords": ["equal", "balance"] },
+            { "point": "The resultant force is zero so, by Newton's first law (or F = ma), there is no acceleration and the velocity stays constant", "keywords": ["resultant force is zero", "zero resultant", "no resultant", "resultant force of zero", "net force is zero", "no acceleration", "acceleration is zero", "zero acceleration", "first law"] }
+          ],
+          "modelAnswer": "At first her weight is much larger than the air resistance, so there is a downward resultant force and she accelerates. As her speed increases, air resistance increases until it equals her weight and the forces are balanced. The resultant force is then zero, so by Newton's first law (a = F/m = 0) she stops accelerating and falls at a constant terminal velocity."
+        }
+      ]
+    },
+    {
+      "name": "Lab skills",
+      "summary": "Planning fair investigations, using equipment safely and precisely, and recording measurements with units and uncertainties, as preparation for the DP scientific investigation.",
+      "syllabus": "Extra foundation topic. It isn't one of the school units, but DP courses build on it.",
+      "notes": [
+        "The independent variable is the one you deliberately change, the dependent variable is the one you measure, and control variables are kept the same so the test is fair.",
+        "A focused research question names both variables and the system, for example: \"How does water temperature (20 to 60 °C) affect the time taken for 1.0 g of sugar to dissolve?\"",
+        "Read scales at eye level to avoid parallax error, and read a liquid's meniscus from the bottom of the curve for water-based solutions.",
+        "Record the uncertainty of each instrument: usually ± half the smallest division for an analogue scale and ± one unit in the last digit for a digital reading.",
+        "Repeating trials lets you spot anomalous results and calculate a mean, which reduces the effect of random errors but does nothing to remove systematic errors.",
+        "Complete a risk assessment before practical work by identifying each hazard (such as corrosive acid or hot glassware), the risk it poses, and the control measure (goggles, tongs, a fume cupboard)."
+      ],
+      "definitions": [
+        ["Control variable", "A variable kept constant during an investigation so that it cannot affect the dependent variable."],
+        ["Random error", "Unpredictable variation that scatters readings either side of the true value; its effect is reduced by taking repeats and calculating a mean."],
+        ["Systematic error", "An error that shifts every reading by the same amount or in the same direction, for example from a badly zeroed balance; repeats do not reduce it."]
+      ],
+      "formulas": [
+        "Analogue uncertainty ≈ ± ½ smallest division (ruler marked in mm: ± 0.5 mm)",
+        "Digital uncertainty = ± 1 in the last digit (balance reading 12.34 g: ± 0.01 g)",
+        "Percentage uncertainty = (absolute uncertainty ÷ measured value) × 100%",
+        "Mean = sum of repeat readings ÷ number of readings (leave out anomalies)"
+      ],
+      "mcq": [
+        { "q": "A student shines a lamp at pondweed from different distances and counts the bubbles of gas released per minute. What is the dependent variable?", "options": ["Distance of the lamp from the pondweed", "Number of bubbles per minute", "Temperature of the water", "Type of pondweed"], "answer": 1, "explanation": "The bubble count is what the student measures, so it is the dependent variable. Distance is the independent variable, and temperature and type of pondweed should be controlled." },
+        { "q": "A thermometer always reads 2 °C higher than the true temperature. What type of error is this?", "options": ["Random error", "Anomalous error", "Systematic error", "Human counting error"], "answer": 2, "explanation": "Every reading is shifted by the same amount in the same direction, which is a systematic error." },
+        { "q": "A digital balance shows 25.40 g. What is the uncertainty of this reading?", "options": ["± 0.01 g", "± 0.1 g", "± 0.05 g", "± 1 g"], "answer": 0, "explanation": "For a digital instrument the uncertainty is usually ± 1 in the last digit shown, which here is the hundredths place." },
+        { "q": "What does repeating a measurement and calculating a mean help to reduce?", "options": ["Systematic error from a badly calibrated instrument", "Zero error on a balance", "Error from using the wrong method", "The effect of random errors"], "answer": 3, "explanation": "Random errors scatter readings above and below the true value, so averaging repeats reduces their effect. Systematic errors shift every reading the same way, so the mean keeps the same error." }
+      ],
+      "flashcards": [
+        ["Independent vs dependent variable?", "Independent: the variable you change. Dependent: the variable you measure."],
+        ["How do you avoid parallax error?", "Read the scale with your eye level and perpendicular to the mark."],
+        ["Percentage uncertainty of 20.0 ± 0.5 cm?", "(0.5 ÷ 20.0) × 100% = 2.5%"],
+        ["Three parts of a risk assessment?", "The hazard, the risk it poses and the control measure to reduce it."]
+      ],
+      "free": [
+        {
+          "q": "A student investigates how the concentration of hydrochloric acid affects the rate of its reaction with magnesium ribbon. Identify the independent and dependent variables and state three suitable control variables.",
+          "marks": 5,
+          "commandTerm": "Identify",
+          "markScheme": [
+            { "point": "Independent variable: concentration of the hydrochloric acid", "keywords": ["concentration"] },
+            { "point": "Dependent variable: rate of reaction, measured as time for the magnesium to disappear or volume of gas produced in a set time", "keywords": ["time", "volume of gas", "gas produced", "hydrogen produced", "rate"] },
+            { "point": "Control variable: temperature of the acid", "keywords": ["temperature"] },
+            { "point": "Control variable: length, mass or surface area of the magnesium ribbon", "keywords": ["length", "mass of magnesium", "mass of mg", "mass of the magnesium", "surface area"] },
+            { "point": "Control variable: volume of acid used", "keywords": ["volume of acid", "volume of hcl", "volume of hydrochloric", "volume of the acid"] }
+          ],
+          "modelAnswer": "The independent variable is the concentration of the hydrochloric acid. The dependent variable is the rate of reaction, measured as the time taken for the magnesium to disappear or the volume of hydrogen gas produced in 60 s. Three control variables are the temperature of the acid, the length (and so the mass and surface area) of magnesium ribbon, and the volume of acid used."
+        },
+        {
+          "q": "Explain the difference between the accuracy and the precision of a set of measurements.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "Accuracy describes how close a measurement is to the true or accepted value", "keywords": ["true value", "actual value", "accepted value", "correct value", "real value", "literature value"] },
+            { "point": "Precision describes how close repeated measurements are to each other (small spread)", "keywords": ["close to each other", "close together", "close to one another", "consistent", "repeatab", "small spread", "little spread", "agree"] }
+          ],
+          "modelAnswer": "Accuracy is how close a measurement, or the mean of several, is to the true or accepted value. Precision is how close repeated measurements are to each other, so precise data have a small spread even if they are all wrong by the same amount because of a systematic error."
+        }
+      ]
+    },
+    {
+      "name": "Data analysis",
+      "summary": "Processing raw data, drawing and reading graphs, calculating means, percentage change and gradients, and writing conclusions that the evidence actually supports.",
+      "syllabus": "Extra foundation topic. It isn't one of the school units, but DP courses build on it.",
+      "notes": [
+        "In a results table, put the independent variable in the first column, give units only in the column headings (for example \"Time / s\"), and record values to a consistent number of decimal places that matches the instrument.",
+        "Choose the graph for the data: a scatter graph with a line of best fit for two continuous variables, and a bar chart when the independent variable is in categories.",
+        "Put the independent variable on the x-axis, label both axes with quantity and unit, choose scales that use at least half the grid, and plot points as small neat crosses.",
+        "A line of best fit may be straight or a smooth curve, with points spread evenly on both sides; only force it through the origin if theory says it must pass through it.",
+        "The gradient of a straight line is Δy ÷ Δx, found from a large triangle, and it has units: the gradient of a distance-time graph is the speed in m s⁻¹.",
+        "Correlation does not prove causation, so a good conclusion describes the trend, quotes data, and comments on reliability using anomalies, uncertainties and the number of repeats."
+      ],
+      "definitions": [
+        ["Correlation", "A relationship between two variables in which one tends to change as the other changes; it can be positive, negative or absent."],
+        ["Anomalous result", "A reading that does not fit the pattern of the other results, usually left out of the mean and investigated or repeated."],
+        ["Gradient", "The steepness of a line, equal to the change in y divided by the change in x, often representing a rate."]
+      ],
+      "formulas": [
+        "Mean x̄ = Σx ÷ n",
+        "Percentage change = (new value − original value) ÷ original value × 100%",
+        "Gradient = Δy ÷ Δx = (y₂ − y₁) ÷ (x₂ − x₁)",
+        "Straight line: y = mx + c, where m is the gradient and c the y-intercept",
+        "Range = maximum value − minimum value"
+      ],
+      "mcq": [
+        { "q": "Four repeat timings are 12.1 s, 12.5 s, 15.8 s and 12.3 s. What is the best value for the mean?", "options": ["13.2 s", "12.3 s", "12.5 s", "15.8 s"], "answer": 1, "explanation": "15.8 s is anomalous, so leave it out: (12.1 + 12.5 + 12.3) ÷ 3 = 36.9 ÷ 3 = 12.3 s. Including it would give 13.2 s, which is pulled up by one bad reading." },
+        { "q": "The mass of a plant increases from 40 g to 50 g. What is the percentage change?", "options": ["20%", "10%", "25%", "125%"], "answer": 2, "explanation": "Percentage change = (50 − 40) ÷ 40 × 100% = 25%. Dividing by the new value (50) instead gives the wrong answer of 20%." },
+        { "q": "A distance-time graph is a straight line from (0 s, 0 m) to (8 s, 40 m). What does its gradient show?", "options": ["5 m s⁻¹, the speed", "320 m s, the speed", "0.2 s m⁻¹, the acceleration", "5 m s⁻², the acceleration"], "answer": 0, "explanation": "Gradient = Δy ÷ Δx = 40 m ÷ 8 s = 5 m s⁻¹. On a distance-time graph the gradient is the speed." },
+        { "q": "Over a year, ice cream sales and cases of sunburn rise and fall together. Which conclusion is best supported?", "options": ["Eating ice cream causes sunburn", "Sunburn makes people buy ice cream", "The data must contain anomalies", "The two are positively correlated, probably because both depend on sunny weather"], "answer": 3, "explanation": "The data show a correlation only. A third factor, sunny weather, can explain both, so neither variable has been shown to cause the other." }
+      ],
+      "flashcards": [
+        ["Which variable goes on the x-axis?", "The independent variable."],
+        ["How should units appear in a table?", "In the column heading only, for example \"Mass / g\", not after every value."],
+        ["Gradient of a velocity-time graph?", "The acceleration, in m s⁻²."],
+        ["Does a strong correlation prove that one variable causes the other?", "No. A third variable or chance could explain it; causation needs a controlled experiment and a mechanism."]
+      ],
+      "free": [
+        {
+          "q": "Water is heated and its temperature recorded: 0 min, 20 °C; 2 min, 32 °C; 4 min, 44 °C; 6 min, 56 °C. Calculate the rate of temperature increase and give its unit.",
+          "marks": 3,
+          "commandTerm": "Calculate",
+          "markScheme": [
+            { "point": "Finds the change in temperature, 56 − 20 = 36 °C", "keywords": ["36"] },
+            { "point": "Divides by the change in time, 6 minutes (or uses any two points correctly)", "keywords": ["÷ 6", "/ 6", "/6", "6 min", "6 minutes", "÷ 2", "/ 2", "/2"] },
+            { "point": "Gives the rate as 6 °C per minute with a correct unit", "keywords": ["°c per min", "°c/min", "°c min⁻¹", "°c min-1", "degrees per minute", "degrees celsius per minute"] }
+          ],
+          "modelAnswer": "The rate is the gradient of the temperature-time graph. Change in temperature = 56 − 20 = 36 °C and change in time = 6 − 0 = 6 min, so the rate = 36 ÷ 6 = 6 °C per minute (6 °C min⁻¹). The rise is the same, 12 °C, every 2 minutes, so the rate is constant."
+        },
+        {
+          "q": "A survey finds that students who exercise more hours per week tend to get higher test marks. A student concludes: \"Exercise causes higher marks.\" Evaluate this conclusion.",
+          "marks": 3,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            { "point": "Recognises that the data show a positive correlation between exercise and marks", "keywords": ["positive correlation", "correlat", "relationship", "trend"] },
+            { "point": "States that correlation does not prove causation", "keywords": ["causation", "does not prove", "doesn't prove", "not necessarily cause", "does not mean", "doesn't mean"] },
+            { "point": "Suggests another factor or a limitation, such as sleep, motivation, sample size or a need for a controlled experiment", "keywords": ["other factor", "third", "confounding", "another variable", "sleep", "motivation", "sample size", "controlled experiment"] }
+          ],
+          "modelAnswer": "The survey supports a positive correlation: students who exercise more tend to score higher. However, correlation does not prove causation, so the conclusion goes too far. A third factor, such as better sleep, motivation or time management, could cause both, and the result may depend on the sample size. A controlled experiment that changes only exercise would be needed to test whether it causes higher marks."
+        }
+      ]
+    }
+  ]
+}

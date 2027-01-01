@@ -1,0 +1,1006 @@
+{
+ "also": [],
+ "questions": [
+  {
+   "topic": "1.10 Counting and the extended binomial theorem (HL)",
+   "title": "Choosing a committee",
+   "parts": [
+    {
+     "q": "Find how many different committees are possible.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\dbinom{14}{5}\\)",
+      "2002"
+     ],
+     "modelAnswer": "\\(\\dbinom{14}{5} = 2002\\)."
+    },
+    {
+     "q": "Find how many committees have at least one teacher and at least one student.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Subtracts the committees with only teachers, \\(\\dbinom{6}{5} = 6\\)",
+      "Subtracts the committees with only students, \\(\\dbinom{8}{5} = 56\\)",
+      "1940"
+     ],
+     "modelAnswer": "\\(2002 - 6 - 56 = 1940\\)."
+    },
+    {
+     "q": "Find the first three terms, in ascending powers of \\(x\\), of \\((1 + 4x)^{\\frac{1}{2}}\\), and state the values of \\(x\\) for which the expansion is valid.",
+     "marks": 4,
+     "commandTerm": "Find",
+     "points": [
+      "\\(1 + 2x\\)",
+      "\\(\\dfrac{\\frac{1}{2}\\left(-\\frac{1}{2}\\right)}{2!}(4x)^2\\)",
+      "\\(1 + 2x - 2x^2\\)",
+      "\\(|x| < \\dfrac{1}{4}\\)"
+     ],
+     "modelAnswer": "\\(1 + \\dfrac{1}{2}(4x) + \\dfrac{\\frac{1}{2}(-\\frac{1}{2})}{2}(16x^2) = 1 + 2x - 2x^2 + \\ldots\\), valid for \\(|4x| < 1\\), which is \\(|x| < \\dfrac{1}{4}\\)."
+    }
+   ],
+   "context": "A committee of 5 people is chosen from 6 teachers and 8 students."
+  },
+  {
+   "topic": "1.11 Partial fractions (HL)",
+   "title": "Splitting a fraction",
+   "parts": [
+    {
+     "q": "Express \\(\\dfrac{7x - 1}{(x + 1)(x - 3)}\\) in partial fractions.",
+     "marks": 4,
+     "commandTerm": "Express",
+     "points": [
+      "Writes \\(\\dfrac{A}{x + 1} + \\dfrac{B}{x - 3}\\)",
+      "\\(7x - 1 = A(x - 3) + B(x + 1)\\)",
+      "\\(A = 2\\)",
+      "\\(B = 5\\)"
+     ],
+     "modelAnswer": "\\(7x - 1 = A(x - 3) + B(x + 1)\\). \\(x = -1\\): \\(-8 = -4A\\), so \\(A = 2\\). \\(x = 3\\): \\(20 = 4B\\), so \\(B = 5\\). The result is \\(\\dfrac{2}{x + 1} + \\dfrac{5}{x - 3}\\)."
+    },
+    {
+     "q": "Hence find the exact value of \\(\\displaystyle\\int_4^5 \\dfrac{7x - 1}{(x + 1)(x - 3)}\\,dx\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(2\\ln|x + 1| + 5\\ln|x - 3|\\)",
+      "Substitutes both limits",
+      "\\(2\\ln\\dfrac{6}{5} + 5\\ln 2\\), or an equivalent form"
+     ],
+     "modelAnswer": "\\(\\left[2\\ln|x + 1| + 5\\ln|x - 3|\\right]_4^5 = 2\\ln 6 + 5\\ln 2 - 2\\ln 5 - 5\\ln 1 = 2\\ln\\dfrac{6}{5} + 5\\ln 2\\)."
+    }
+   ]
+  },
+  {
+   "topic": "1.13 Polar and exponential form (HL)",
+   "title": "Multiplying complex numbers",
+   "parts": [
+    {
+     "q": "Express \\(z\\) in the form \\(re^{i\\theta}\\), with \\(-\\pi < \\theta \\le \\pi\\).",
+     "marks": 3,
+     "commandTerm": "Express",
+     "points": [
+      "\\(r = 2\\)",
+      "\\(\\theta = \\dfrac{\\pi}{3}\\)",
+      "\\(2e^{i\\pi/3}\\)"
+     ],
+     "modelAnswer": "\\(|z| = \\sqrt{1 + 3} = 2\\) and \\(\\arg z = \\tan^{-1}\\sqrt{3} = \\dfrac{\\pi}{3}\\), so \\(z = 2e^{i\\pi/3}\\)."
+    },
+    {
+     "q": "Find \\(\\dfrac{z}{w}\\) in the form \\(a + bi\\), with exact values.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Divides the moduli to get 1",
+      "Subtracts the arguments to get \\(\\dfrac{\\pi}{4}\\)",
+      "\\(\\dfrac{\\sqrt{2}}{2} + \\dfrac{\\sqrt{2}}{2}i\\)"
+     ],
+     "modelAnswer": "\\(\\dfrac{z}{w} = \\dfrac{2}{2}e^{i(\\pi/3 - \\pi/12)} = e^{i\\pi/4} = \\dfrac{\\sqrt{2}}{2} + \\dfrac{\\sqrt{2}}{2}i\\)."
+    },
+    {
+     "q": "Describe the effect on the Argand diagram of multiplying a complex number by \\(w\\).",
+     "marks": 2,
+     "commandTerm": "Describe",
+     "points": [
+      "A rotation about the origin through \\(\\dfrac{\\pi}{12}\\) anticlockwise",
+      "An enlargement by a scale factor of 2, centre the origin"
+     ],
+     "modelAnswer": "The point is rotated by \\(\\dfrac{\\pi}{12}\\) anticlockwise about the origin, and its distance from the origin is doubled."
+    }
+   ],
+   "context": "\\(z = 1 + \\sqrt{3}\\,i\\) and \\(w = 2\\left(\\cos\\dfrac{\\pi}{12} + i\\sin\\dfrac{\\pi}{12}\\right)\\)."
+  },
+  {
+   "topic": "1.14 Complex roots and De Moivre’s theorem (HL)",
+   "title": "Powers and roots",
+   "parts": [
+    {
+     "q": "Use De Moivre's theorem to find \\((1 + i)^{10}\\) in the form \\(a + bi\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(1 + i = \\sqrt{2}e^{i\\pi/4}\\)",
+      "\\(32e^{i5\\pi/2}\\)",
+      "\\(32i\\)"
+     ],
+     "modelAnswer": "\\((\\sqrt{2})^{10}e^{i10\\pi/4} = 32e^{i5\\pi/2} = 32i\\)."
+    },
+    {
+     "q": "Solve \\(z^3 = -8\\), giving all the roots in the form \\(a + bi\\).",
+     "marks": 4,
+     "commandTerm": "Solve",
+     "points": [
+      "\\(-8 = 8e^{i\\pi}\\)",
+      "Modulus 2, with arguments \\(\\dfrac{\\pi}{3}\\), \\(\\pi\\) and \\(-\\dfrac{\\pi}{3}\\)",
+      "\\(z = -2\\)",
+      "\\(z = 1 \\pm \\sqrt{3}\\,i\\)"
+     ],
+     "modelAnswer": "\\(z = 2e^{i(\\pi + 2k\\pi)/3}\\), which gives \\(1 + \\sqrt{3}\\,i\\), \\(-2\\) and \\(1 - \\sqrt{3}\\,i\\)."
+    },
+    {
+     "q": "The polynomial \\(z^3 - 5z^2 + 9z - 5\\) has the root \\(2 + i\\). Find the other two roots.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(2 - i\\), as the coefficients are real",
+      "Uses the sum of the roots, 5 (or divides by \\(z^2 - 4z + 5\\))",
+      "1"
+     ],
+     "modelAnswer": "The coefficients are real, so \\(2 - i\\) is a root. The roots add up to 5, so the third is \\(5 - 4 = 1\\)."
+    }
+   ]
+  },
+  {
+   "topic": "1.15 Proof by induction and contradiction (HL)",
+   "title": "Two kinds of proof",
+   "parts": [
+    {
+     "q": "Use mathematical induction to prove that \\(7^n - 1\\) is divisible by 6 for all \\(n \\in \\mathbb{Z}^+\\).",
+     "marks": 6,
+     "commandTerm": "Prove",
+     "points": [
+      "Shows it for \\(n = 1\\): \\(7 - 1 = 6\\)",
+      "Assumes that \\(7^k - 1 = 6m\\) for some integer \\(m\\)",
+      "Looks at \\(7^{k+1} - 1 = 7 \\times 7^k - 1\\)",
+      "Uses the assumption: \\(7(6m + 1) - 1\\)",
+      "\\(= 6(7m + 1)\\), which is divisible by 6",
+      "Says that it is true for \\(n = 1\\), and true for \\(k + 1\\) when true for \\(k\\), so it is true for all \\(n \\in \\mathbb{Z}^+\\)"
+     ],
+     "modelAnswer": "For \\(n = 1\\), \\(7 - 1 = 6\\), which is divisible by 6. Assume \\(7^k - 1 = 6m\\), \\(m \\in \\mathbb{Z}\\). Then \\(7^{k+1} - 1 = 7(6m + 1) - 1 = 42m + 6 = 6(7m + 1)\\), which is divisible by 6. It is true for \\(n = 1\\), and if it is true for \\(n = k\\) it is true for \\(n = k + 1\\). So it is true for all \\(n \\in \\mathbb{Z}^+\\)."
+    },
+    {
+     "q": "Prove by contradiction that if \\(n^2\\) is even, where \\(n\\) is an integer, then \\(n\\) is even.",
+     "marks": 4,
+     "commandTerm": "Prove",
+     "points": [
+      "Assumes that \\(n^2\\) is even and \\(n\\) is odd",
+      "Writes \\(n = 2k + 1\\)",
+      "\\(n^2 = 2(2k^2 + 2k) + 1\\), which is odd",
+      "States the contradiction, so \\(n\\) must be even"
+     ],
+     "modelAnswer": "Assume that \\(n^2\\) is even but \\(n\\) is odd, so \\(n = 2k + 1\\). Then \\(n^2 = 4k^2 + 4k + 1 = 2(2k^2 + 2k) + 1\\) is odd. This contradicts that \\(n^2\\) is even, so \\(n\\) is even."
+    }
+   ]
+  },
+  {
+   "topic": "1.16 Systems of linear equations (HL)",
+   "title": "Three equations",
+   "parts": [
+    {
+     "q": "Find the value of \\(k\\) for which the system has solutions.",
+     "marks": 4,
+     "commandTerm": "Find",
+     "points": [
+      "Eliminates a variable, for example \\(-3y - z = -5\\)",
+      "\\(-3y - z = k - 16\\)",
+      "Compares the two equations",
+      "\\(k = 11\\)"
+     ],
+     "modelAnswer": "Row 2 − 2 × row 1: \\(-3y - z = -5\\). Row 3 − 4 × row 1: \\(-3y - z = k - 16\\). These agree only if \\(k - 16 = -5\\), so \\(k = 11\\)."
+    },
+    {
+     "q": "For this value of \\(k\\), find the general solution.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Uses a parameter, for example \\(y = t\\)",
+      "\\(z = 5 - 3t\\)",
+      "\\(x = 2t - 1\\)"
+     ],
+     "modelAnswer": "Let \\(y = t\\). Then \\(z = 5 - 3t\\) and \\(x = 4 - t - (5 - 3t) = 2t - 1\\)."
+    },
+    {
+     "q": "Describe what the two cases, \\(k = 11\\) and \\(k \\ne 11\\), mean for the three planes.",
+     "marks": 2,
+     "commandTerm": "Describe",
+     "points": [
+      "\\(k = 11\\): the planes meet in a line",
+      "\\(k \\ne 11\\): the three planes have no common point (they form a prism)"
+     ],
+     "modelAnswer": "If \\(k = 11\\) the three planes meet in one line. If \\(k \\ne 11\\) there is no point on all three planes, and they form a triangular prism."
+    }
+   ],
+   "context": "Consider the system \\(x + y + z = 4\\), \\(2x - y + z = 3\\) and \\(4x + y + 3z = k\\)."
+  },
+  {
+   "topic": "2.12 Polynomials (HL)",
+   "title": "A cubic with a known factor",
+   "parts": [
+    {
+     "q": "Find the value of \\(a\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(p(2) = 0\\)",
+      "\\(a = 1\\)"
+     ],
+     "modelAnswer": "\\(p(2) = 16 + 4a - 26 + 6 = 0\\), so \\(4a = 4\\) and \\(a = 1\\)."
+    },
+    {
+     "q": "Factorize \\(p(x)\\) fully.",
+     "marks": 3,
+     "commandTerm": "Factorize",
+     "points": [
+      "Divides by \\(x - 2\\)",
+      "\\(2x^2 + 5x - 3\\)",
+      "\\((x - 2)(2x - 1)(x + 3)\\)"
+     ],
+     "modelAnswer": "\\(p(x) = (x - 2)(2x^2 + 5x - 3) = (x - 2)(2x - 1)(x + 3)\\)."
+    },
+    {
+     "q": "Find the remainder when \\(p(x)\\) is divided by \\(x + 1\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Uses \\(p(-1)\\)",
+      "18"
+     ],
+     "modelAnswer": "\\(p(-1) = -2 + 1 + 13 + 6 = 18\\)."
+    },
+    {
+     "q": "Write down the sum and the product of the roots of \\(p(x) = 0\\).",
+     "marks": 2,
+     "commandTerm": "Write down",
+     "points": [
+      "Sum \\(-\\dfrac{1}{2}\\)",
+      "Product \\(-3\\)"
+     ],
+     "modelAnswer": "Sum \\(= -\\dfrac{a}{2} = -\\dfrac{1}{2}\\). Product \\(= -\\dfrac{6}{2} = -3\\). (Check: \\(2 + \\dfrac{1}{2} - 3 = -\\dfrac{1}{2}\\).)"
+    }
+   ],
+   "context": "\\(p(x) = 2x^3 + ax^2 - 13x + 6\\), and \\((x - 2)\\) is a factor of \\(p(x)\\)."
+  },
+  {
+   "topic": "2.13 Rational functions with quadratics (HL)",
+   "title": "A slanted asymptote",
+   "parts": [
+    {
+     "q": "Find where the graph crosses the \\(x\\)-axis.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\((x + 3)(x - 1) = 0\\)",
+      "(−3, 0) and (1, 0)"
+     ],
+     "modelAnswer": "\\(x^2 + 2x - 3 = (x + 3)(x - 1) = 0\\), so the graph crosses at (−3, 0) and (1, 0)."
+    },
+    {
+     "q": "Find the equations of the asymptotes.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(x = 2\\)",
+      "Divides to get \\(x + 4 + \\dfrac{5}{x - 2}\\)",
+      "\\(y = x + 4\\)"
+     ],
+     "modelAnswer": "\\(\\dfrac{x^2 + 2x - 3}{x - 2} = x + 4 + \\dfrac{5}{x - 2}\\), so the asymptotes are \\(x = 2\\) and \\(y = x + 4\\)."
+    },
+    {
+     "q": "Find the \\(x\\)-coordinates of the points where the gradient is zero.",
+     "marks": 4,
+     "commandTerm": "Find",
+     "points": [
+      "\\(f'(x) = 1 - \\dfrac{5}{(x - 2)^2}\\)",
+      "Sets \\(f'(x) = 0\\)",
+      "\\((x - 2)^2 = 5\\)",
+      "\\(x = 2 \\pm \\sqrt{5}\\)"
+     ],
+     "modelAnswer": "\\(1 - \\dfrac{5}{(x - 2)^2} = 0\\) gives \\((x - 2)^2 = 5\\), so \\(x = 2 \\pm \\sqrt{5}\\)."
+    }
+   ],
+   "context": "\\(f(x) = \\dfrac{x^2 + 2x - 3}{x - 2}\\), \\(x \\ne 2\\)."
+  },
+  {
+   "topic": "2.14 Symmetry, modulus and inequalities (HL)",
+   "title": "Modulus and symmetry",
+   "parts": [
+    {
+     "q": "Determine whether \\(f(x) = x^3 - \\sin x\\) is even, odd or neither.",
+     "marks": 3,
+     "commandTerm": "Determine",
+     "points": [
+      "Finds \\(f(-x) = (-x)^3 - \\sin(-x)\\)",
+      "\\(= -x^3 + \\sin x = -f(x)\\)",
+      "Odd"
+     ],
+     "modelAnswer": "\\(f(-x) = -x^3 + \\sin x = -(x^3 - \\sin x) = -f(x)\\), so \\(f\\) is odd."
+    },
+    {
+     "q": "Solve \\(|2x - 5| < x + 1\\).",
+     "marks": 4,
+     "commandTerm": "Solve",
+     "points": [
+      "Solves \\(2x - 5 = x + 1\\) to get \\(x = 6\\)",
+      "Solves \\(-(2x - 5) = x + 1\\)",
+      "\\(x = \\dfrac{4}{3}\\)",
+      "\\(\\dfrac{4}{3} < x < 6\\)"
+     ],
+     "modelAnswer": "The graphs meet where \\(2x - 5 = x + 1\\), at \\(x = 6\\), and where \\(5 - 2x = x + 1\\), at \\(x = \\dfrac{4}{3}\\). The V lies below the line between them, so \\(\\dfrac{4}{3} < x < 6\\)."
+    },
+    {
+     "q": "Solve \\(\\dfrac{x - 4}{x + 2} \\ge 0\\).",
+     "marks": 3,
+     "commandTerm": "Solve",
+     "points": [
+      "The critical values are 4 and −2",
+      "\\(x < -2\\)",
+      "\\(x \\ge 4\\)"
+     ],
+     "modelAnswer": "The sign changes at \\(x = -2\\) and \\(x = 4\\). The fraction is positive outside these values, and zero at \\(x = 4\\). So \\(x < -2\\) or \\(x \\ge 4\\)."
+    }
+   ]
+  },
+  {
+   "topic": "3.9 Reciprocal and inverse trigonometric functions (HL)",
+   "title": "Secants and inverse functions",
+   "parts": [
+    {
+     "q": "Prove that \\(\\sec^2 x - \\tan^2 x \\equiv 1\\), starting from \\(\\sin^2 x + \\cos^2 x = 1\\).",
+     "marks": 3,
+     "commandTerm": "Prove",
+     "points": [
+      "Divides every term by \\(\\cos^2 x\\)",
+      "\\(\\tan^2 x + 1 = \\sec^2 x\\)",
+      "Rearranges"
+     ],
+     "modelAnswer": "Dividing by \\(\\cos^2 x\\) gives \\(\\dfrac{\\sin^2 x}{\\cos^2 x} + 1 = \\dfrac{1}{\\cos^2 x}\\), so \\(\\tan^2 x + 1 = \\sec^2 x\\) and \\(\\sec^2 x - \\tan^2 x = 1\\)."
+    },
+    {
+     "q": "Solve \\(2\\tan^2 x - \\sec x = 1\\) for \\(0 \\le x \\le \\pi\\).",
+     "marks": 4,
+     "commandTerm": "Solve",
+     "points": [
+      "Uses \\(\\tan^2 x = \\sec^2 x - 1\\)",
+      "\\(2\\sec^2 x - \\sec x - 3 = 0\\)",
+      "\\(\\sec x = \\dfrac{3}{2}\\) or \\(\\sec x = -1\\)",
+      "\\(x = 0.841\\) and \\(x = \\pi\\)"
+     ],
+     "modelAnswer": "\\((2\\sec x - 3)(\\sec x + 1) = 0\\). \\(\\cos x = \\dfrac{2}{3}\\) gives \\(x = 0.841\\), and \\(\\cos x = -1\\) gives \\(x = \\pi\\)."
+    },
+    {
+     "q": "Find the exact value of \\(\\cos\\left(\\arcsin\\dfrac{5}{13}\\right)\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Uses a right-angled triangle or \\(\\sin^2 + \\cos^2 = 1\\)",
+      "\\(\\dfrac{12}{13}\\)"
+     ],
+     "modelAnswer": "If \\(\\sin\\theta = \\dfrac{5}{13}\\) and \\(-\\dfrac{\\pi}{2} \\le \\theta \\le \\dfrac{\\pi}{2}\\), then \\(\\cos\\theta = \\sqrt{1 - \\dfrac{25}{169}} = \\dfrac{12}{13}\\)."
+    }
+   ]
+  },
+  {
+   "topic": "3.10 Compound angle identities (HL)",
+   "title": "Exact values from compound angles",
+   "parts": [
+    {
+     "q": "Find the exact value of \\(\\sin 75°\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\sin(45° + 30°)\\)",
+      "Uses \\(\\sin A\\cos B + \\cos A\\sin B\\)",
+      "\\(\\dfrac{\\sqrt{6} + \\sqrt{2}}{4}\\)"
+     ],
+     "modelAnswer": "\\(\\sin 45°\\cos 30° + \\cos 45°\\sin 30° = \\dfrac{\\sqrt{6}}{4} + \\dfrac{\\sqrt{2}}{4} = \\dfrac{\\sqrt{6} + \\sqrt{2}}{4}\\)."
+    },
+    {
+     "q": "\\(\\tan A = 2\\) and \\(\\tan B = 3\\), where \\(A\\) and \\(B\\) are acute. Find \\(A + B\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\tan(A + B) = \\dfrac{2 + 3}{1 - 6}\\)",
+      "\\(-1\\)",
+      "\\(\\dfrac{3\\pi}{4}\\) (135°)"
+     ],
+     "modelAnswer": "\\(\\tan(A + B) = \\dfrac{5}{-5} = -1\\). \\(A + B\\) is between 0 and \\(\\pi\\), so \\(A + B = \\dfrac{3\\pi}{4}\\)."
+    },
+    {
+     "q": "Prove that \\(\\cos 3x \\equiv 4\\cos^3 x - 3\\cos x\\).",
+     "marks": 4,
+     "commandTerm": "Prove",
+     "points": [
+      "\\(\\cos(2x + x) = \\cos 2x\\cos x - \\sin 2x\\sin x\\)",
+      "Uses \\(\\cos 2x = 2\\cos^2 x - 1\\) and \\(\\sin 2x = 2\\sin x\\cos x\\)",
+      "Uses \\(\\sin^2 x = 1 - \\cos^2 x\\)",
+      "Simplifies to \\(4\\cos^3 x - 3\\cos x\\)"
+     ],
+     "modelAnswer": "\\(\\cos 3x = (2\\cos^2 x - 1)\\cos x - 2\\sin^2 x\\cos x = 2\\cos^3 x - \\cos x - 2\\cos x + 2\\cos^3 x = 4\\cos^3 x - 3\\cos x\\)."
+    }
+   ]
+  },
+  {
+   "topic": "3.12 Vectors and the scalar product (HL)",
+   "title": "Vectors in a triangle",
+   "parts": [
+    {
+     "q": "Find \\(\\overrightarrow{AB}\\) and \\(\\overrightarrow{AC}\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\begin{pmatrix}2\\\\1\\\\2\\end{pmatrix}\\)",
+      "\\(\\begin{pmatrix}1\\\\4\\\\-1\\end{pmatrix}\\)"
+     ],
+     "modelAnswer": "\\(\\overrightarrow{AB} = \\begin{pmatrix}2\\\\1\\\\2\\end{pmatrix}\\) and \\(\\overrightarrow{AC} = \\begin{pmatrix}1\\\\4\\\\-1\\end{pmatrix}\\)."
+    },
+    {
+     "q": "Find angle BAC.",
+     "marks": 4,
+     "commandTerm": "Find",
+     "points": [
+      "Scalar product \\(2 + 4 - 2 = 4\\)",
+      "Lengths 3 and \\(\\sqrt{18}\\)",
+      "\\(\\cos A = \\dfrac{4}{3\\sqrt{18}}\\)",
+      "71.7° (1.25 radians)"
+     ],
+     "modelAnswer": "\\(\\cos A = \\dfrac{4}{3 \\times \\sqrt{18}} = 0.314\\), so \\(A = 71.7°\\)."
+    },
+    {
+     "q": "Find the value of \\(t\\) for which \\(\\begin{pmatrix}t\\\\3\\\\-2\\end{pmatrix}\\) is perpendicular to \\(\\overrightarrow{AB}\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(2t + 3 - 4 = 0\\)",
+      "\\(t = \\dfrac{1}{2}\\)"
+     ],
+     "modelAnswer": "\\(2t + 3 - 4 = 0\\), so \\(t = \\dfrac{1}{2}\\)."
+    }
+   ],
+   "context": "The points A(1, 0, 2), B(3, 1, 4) and C(2, 4, 1) are given."
+  },
+  {
+   "topic": "3.14 Lines in three dimensions (HL)",
+   "title": "Do the lines meet?",
+   "parts": [
+    {
+     "q": "Explain why the lines are not parallel.",
+     "marks": 1,
+     "commandTerm": "Explain",
+     "points": [
+      "Neither direction vector is a multiple of the other"
+     ],
+     "modelAnswer": "\\(\\dfrac{2}{1} \\ne \\dfrac{-1}{-2}\\), so the direction vectors aren't multiples of each other."
+    },
+    {
+     "q": "Determine whether the lines meet.",
+     "marks": 5,
+     "commandTerm": "Determine",
+     "points": [
+      "\\(1 + 2s = 4 + t\\) and \\(2 - s = 3 - 2t\\)",
+      "Solves two of the equations: \\(s = \\dfrac{7}{3}\\)",
+      "\\(t = \\dfrac{5}{3}\\)",
+      "Tests the third equation: \\(3s = 7\\), but \\(4 + 2t = \\dfrac{22}{3}\\)",
+      "They don't meet, so they are skew"
+     ],
+     "modelAnswer": "From the first two equations \\(t = 2s - 3\\) and \\(s = 2t - 1\\), so \\(s = \\dfrac{7}{3}\\) and \\(t = \\dfrac{5}{3}\\). The third equation gives \\(3s = 7\\) and \\(4 + 2t = \\dfrac{22}{3}\\). These aren't equal, so the lines don't meet. They aren't parallel either, so they are skew."
+    },
+    {
+     "q": "Find the acute angle between the lines.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Scalar product of the directions, \\(2 + 2 + 6 = 10\\)",
+      "\\(\\cos\\theta = \\dfrac{10}{\\sqrt{14} \\times 3}\\)",
+      "27.0° (0.471 radians)"
+     ],
+     "modelAnswer": "\\(\\cos\\theta = \\dfrac{10}{3\\sqrt{14}} = 0.891\\), so \\(\\theta = 27.0°\\)."
+    }
+   ],
+   "context": "Line \\(L_1\\) is \\(\\mathbf{r} = \\begin{pmatrix}1\\\\2\\\\0\\end{pmatrix} + s\\begin{pmatrix}2\\\\-1\\\\3\\end{pmatrix}\\). Line \\(L_2\\) is \\(\\mathbf{r} = \\begin{pmatrix}4\\\\3\\\\4\\end{pmatrix} + t\\begin{pmatrix}1\\\\-2\\\\2\\end{pmatrix}\\)."
+  },
+  {
+   "topic": "3.16 Vector product (HL)",
+   "title": "The area of a triangle in space",
+   "parts": [
+    {
+     "q": "Find \\(\\mathbf{a} \\times \\mathbf{b}\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "First component −9",
+      "Second component 4",
+      "Third component 7"
+     ],
+     "modelAnswer": "\\(\\begin{pmatrix}1(-1) - 2(4)\\\\2(1) - 2(-1)\\\\2(4) - 1(1)\\end{pmatrix} = \\begin{pmatrix}-9\\\\4\\\\7\\end{pmatrix}\\)."
+    },
+    {
+     "q": "Find the area of the triangle with sides \\(\\mathbf{a}\\) and \\(\\mathbf{b}\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\dfrac{1}{2}|\\mathbf{a} \\times \\mathbf{b}|\\)",
+      "6.04 (\\(\\dfrac{1}{2}\\sqrt{146}\\))"
+     ],
+     "modelAnswer": "\\(\\dfrac{1}{2}\\sqrt{81 + 16 + 49} = \\dfrac{1}{2}\\sqrt{146} = 6.04\\)."
+    },
+    {
+     "q": "Verify that \\(\\mathbf{a} \\times \\mathbf{b}\\) is perpendicular to both vectors.",
+     "marks": 2,
+     "commandTerm": "Verify",
+     "points": [
+      "\\(-18 + 4 + 14 = 0\\)",
+      "\\(-9 + 16 - 7 = 0\\)"
+     ],
+     "modelAnswer": "The scalar product with \\(\\mathbf{a}\\) is \\(-18 + 4 + 14 = 0\\), and with \\(\\mathbf{b}\\) it is \\(-9 + 16 - 7 = 0\\)."
+    }
+   ],
+   "context": "\\(\\mathbf{a} = \\begin{pmatrix}2\\\\1\\\\2\\end{pmatrix}\\) and \\(\\mathbf{b} = \\begin{pmatrix}1\\\\4\\\\-1\\end{pmatrix}\\)."
+  },
+  {
+   "topic": "3.17 Planes and intersections (HL)",
+   "title": "A plane and a line",
+   "parts": [
+    {
+     "q": "Find the Cartesian equation of \\(\\Pi\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Uses \\(-9x + 4y + 7z = d\\)",
+      "Substitutes one of the points",
+      "\\(-9x + 4y + 7z = 5\\)"
+     ],
+     "modelAnswer": "At A: \\(-9 + 0 + 14 = 5\\), so \\(-9x + 4y + 7z = 5\\)."
+    },
+    {
+     "q": "The line \\(\\mathbf{r} = \\begin{pmatrix}0\\\\0\\\\1\\end{pmatrix} + t\\begin{pmatrix}1\\\\2\\\\1\\end{pmatrix}\\) meets \\(\\Pi\\) at P. Find the coordinates of P.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Substitutes \\((t, 2t, 1 + t)\\) into the plane",
+      "\\(6t + 7 = 5\\), so \\(t = -\\dfrac{1}{3}\\)",
+      "\\(\\left(-\\dfrac{1}{3}, -\\dfrac{2}{3}, \\dfrac{2}{3}\\right)\\)"
+     ],
+     "modelAnswer": "\\(-9t + 8t + 7 + 7t = 5\\) gives \\(6t = -2\\) and \\(t = -\\dfrac{1}{3}\\). So P is \\(\\left(-\\dfrac{1}{3}, -\\dfrac{2}{3}, \\dfrac{2}{3}\\right)\\)."
+    },
+    {
+     "q": "Find the angle between the line and the plane.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Scalar product of the direction and the normal, 6",
+      "\\(\\sin\\theta = \\dfrac{6}{\\sqrt{6}\\sqrt{146}}\\)",
+      "11.7° (0.204 radians)"
+     ],
+     "modelAnswer": "\\(\\sin\\theta = \\dfrac{6}{\\sqrt{6}\\sqrt{146}} = 0.203\\), so \\(\\theta = 11.7°\\)."
+    }
+   ],
+   "context": "A plane \\(\\Pi\\) contains the points A(1, 0, 2), B(3, 1, 4) and C(2, 4, 1). You may use \\(\\overrightarrow{AB} \\times \\overrightarrow{AC} = \\begin{pmatrix}-9\\\\4\\\\7\\end{pmatrix}\\)."
+  },
+  {
+   "topic": "4.13 Bayes’ theorem (HL)",
+   "title": "A test for a disease",
+   "parts": [
+    {
+     "q": "Find the probability that a person chosen at random tests positive.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(0.02 \\times 0.95\\)",
+      "\\(0.98 \\times 0.04\\)",
+      "0.0582"
+     ],
+     "modelAnswer": "\\(0.019 + 0.0392 = 0.0582\\)."
+    },
+    {
+     "q": "A person tests positive. Find the probability that this person has the disease.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\dfrac{0.019}{0.0582}\\)",
+      "0.326"
+     ],
+     "modelAnswer": "\\(P(D \\mid +) = \\dfrac{0.02 \\times 0.95}{0.0582} = 0.326\\)."
+    },
+    {
+     "q": "Explain why this probability is so low, although the test is right for 95% of people with the disease.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Very few people have the disease",
+      "So the 4% of healthy people who test positive are more than the true positives"
+     ],
+     "modelAnswer": "Only 2% have the disease. In 10 000 people, 190 are true positives but 392 healthy people also test positive, so most positive results are wrong."
+    },
+    {
+     "q": "The person takes a second, independent test, which is also positive. Find the new probability that they have the disease.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Uses 0.326 as the new starting probability, or squares both rates",
+      "\\(\\dfrac{0.02 \\times 0.95^2}{0.02 \\times 0.95^2 + 0.98 \\times 0.04^2}\\)",
+      "0.920"
+     ],
+     "modelAnswer": "\\(\\dfrac{0.01805}{0.01805 + 0.001568} = 0.920\\)."
+    }
+   ],
+   "context": "2% of a population has a disease. A test is positive for 95% of people who have it, and for 4% of people who don't."
+  },
+  {
+   "topic": "4.14 Continuous random variables (HL)",
+   "title": "A continuous random variable",
+   "parts": [
+    {
+     "q": "Show that \\(k = \\dfrac{3}{32}\\).",
+     "marks": 3,
+     "commandTerm": "Show that",
+     "points": [
+      "Sets \\(\\displaystyle\\int_0^4 kx(4 - x)\\,dx = 1\\)",
+      "\\(k\\left[2x^2 - \\dfrac{x^3}{3}\\right]_0^4\\)",
+      "\\(\\dfrac{32k}{3} = 1\\)"
+     ],
+     "modelAnswer": "\\(k\\left(32 - \\dfrac{64}{3}\\right) = \\dfrac{32k}{3} = 1\\), so \\(k = \\dfrac{3}{32}\\)."
+    },
+    {
+     "q": "State the mean and the median of \\(X\\), with a reason.",
+     "marks": 2,
+     "commandTerm": "State",
+     "points": [
+      "Both are 2",
+      "The graph of \\(f\\) is symmetrical about \\(x = 2\\)"
+     ],
+     "modelAnswer": "The density is symmetrical about \\(x = 2\\), so the mean and the median are both 2."
+    },
+    {
+     "q": "Find \\(\\text{Var}(X)\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(E(X^2) = \\displaystyle\\int_0^4 \\dfrac{3}{32}x^3(4 - x)\\,dx\\)",
+      "\\(E(X^2) = 4.8\\)",
+      "0.8"
+     ],
+     "modelAnswer": "\\(E(X^2) = \\dfrac{3}{32}\\left[x^4 - \\dfrac{x^5}{5}\\right]_0^4 = \\dfrac{3}{32} \\times 51.2 = 4.8\\). \\(\\text{Var}(X) = 4.8 - 2^2 = 0.8\\)."
+    },
+    {
+     "q": "Find \\(P(X < 1)\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\dfrac{3}{32}\\left(2 - \\dfrac{1}{3}\\right)\\)",
+      "\\(\\dfrac{5}{32}\\) (0.156)"
+     ],
+     "modelAnswer": "\\(\\dfrac{3}{32}\\left[2x^2 - \\dfrac{x^3}{3}\\right]_0^1 = \\dfrac{3}{32} \\times \\dfrac{5}{3} = \\dfrac{5}{32}\\)."
+    }
+   ],
+   "context": "\\(X\\) has the probability density function \\(f(x) = kx(4 - x)\\) for \\(0 \\le x \\le 4\\), and 0 otherwise."
+  },
+  {
+   "topic": "5.12 Limits, continuity and first principles (HL)",
+   "title": "From first principles",
+   "parts": [
+    {
+     "q": "Use first principles to find the derivative of \\(f(x) = x^2 + 3x\\).",
+     "marks": 5,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\displaystyle\\lim_{h \\to 0}\\dfrac{f(x + h) - f(x)}{h}\\)",
+      "\\((x + h)^2 + 3(x + h) - x^2 - 3x\\)",
+      "\\(\\dfrac{2xh + h^2 + 3h}{h}\\)",
+      "\\(2x + h + 3\\)",
+      "\\(2x + 3\\) as \\(h \\to 0\\)"
+     ],
+     "modelAnswer": "\\(f'(x) = \\displaystyle\\lim_{h \\to 0}\\dfrac{2xh + h^2 + 3h}{h} = \\lim_{h \\to 0}(2x + h + 3) = 2x + 3\\)."
+    },
+    {
+     "q": "The function \\(g\\) is \\(g(x) = x^2 + a\\) for \\(x \\le 1\\) and \\(g(x) = bx\\) for \\(x > 1\\). Find \\(a\\) and \\(b\\) so that \\(g\\) is differentiable at \\(x = 1\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Equal gradients: \\(2 = b\\)",
+      "Equal values: \\(1 + a = b\\)",
+      "\\(a = 1\\) and \\(b = 2\\)"
+     ],
+     "modelAnswer": "The gradients must match: \\(2 \\times 1 = b\\), so \\(b = 2\\). The values must match: \\(1 + a = 2\\), so \\(a = 1\\)."
+    },
+    {
+     "q": "Find \\(\\displaystyle\\lim_{x \\to \\infty}\\dfrac{3x^2 - x}{2x^2 + 5}\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Divides the top and the bottom by \\(x^2\\)",
+      "\\(\\dfrac{3}{2}\\)"
+     ],
+     "modelAnswer": "\\(\\displaystyle\\lim_{x \\to \\infty}\\dfrac{3 - \\frac{1}{x}}{2 + \\frac{5}{x^2}} = \\dfrac{3}{2}\\)."
+    }
+   ]
+  },
+  {
+   "topic": "5.13 L’Hôpital’s rule (HL)",
+   "title": "Limits of the form 0/0",
+   "parts": [
+    {
+     "q": "Explain why l'Hôpital's rule can be used for \\(\\displaystyle\\lim_{x \\to 0}\\dfrac{\\sin 3x}{e^{2x} - 1}\\).",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The numerator tends to 0",
+      "The denominator tends to 0, so the form is \\(\\dfrac{0}{0}\\)"
+     ],
+     "modelAnswer": "At \\(x = 0\\) both \\(\\sin 3x\\) and \\(e^{2x} - 1\\) are 0, so the limit has the form \\(\\dfrac{0}{0}\\)."
+    },
+    {
+     "q": "Find this limit.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(3\\cos 3x\\)",
+      "\\(2e^{2x}\\)",
+      "\\(\\dfrac{3}{2}\\)"
+     ],
+     "modelAnswer": "\\(\\displaystyle\\lim_{x \\to 0}\\dfrac{3\\cos 3x}{2e^{2x}} = \\dfrac{3}{2}\\)."
+    },
+    {
+     "q": "Find \\(\\displaystyle\\lim_{x \\to 0}\\dfrac{1 - \\cos 2x}{x^2}\\).",
+     "marks": 5,
+     "commandTerm": "Find",
+     "points": [
+      "Checks the form \\(\\dfrac{0}{0}\\)",
+      "\\(\\dfrac{2\\sin 2x}{2x}\\)",
+      "This is \\(\\dfrac{0}{0}\\) again",
+      "\\(\\dfrac{4\\cos 2x}{2}\\)",
+      "2"
+     ],
+     "modelAnswer": "Applying the rule twice: \\(\\dfrac{1 - \\cos 2x}{x^2} \\to \\dfrac{2\\sin 2x}{2x} \\to \\dfrac{4\\cos 2x}{2}\\), which tends to 2."
+    }
+   ]
+  },
+  {
+   "topic": "5.14 Implicit differentiation and related rates (HL)",
+   "title": "Implicit curves and a growing balloon",
+   "parts": [
+    {
+     "q": "Find \\(\\dfrac{dy}{dx}\\) in terms of \\(x\\) and \\(y\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(2x + y + x\\dfrac{dy}{dx} + 2y\\dfrac{dy}{dx} = 0\\)",
+      "Collects the terms with \\(\\dfrac{dy}{dx}\\)",
+      "\\(-\\dfrac{2x + y}{x + 2y}\\)"
+     ],
+     "modelAnswer": "\\((x + 2y)\\dfrac{dy}{dx} = -(2x + y)\\), so \\(\\dfrac{dy}{dx} = -\\dfrac{2x + y}{x + 2y}\\)."
+    },
+    {
+     "q": "Find the gradient at the point (1, 2).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Substitutes \\(x = 1\\) and \\(y = 2\\)",
+      "\\(-\\dfrac{4}{5}\\)"
+     ],
+     "modelAnswer": "\\(-\\dfrac{2 + 2}{1 + 4} = -\\dfrac{4}{5}\\)."
+    },
+    {
+     "q": "A round balloon is filled at 50 cm³ per second. Find the rate at which its radius grows when the radius is 10 cm.",
+     "marks": 4,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\dfrac{dV}{dr} = 4\\pi r^2\\)",
+      "\\(\\dfrac{dV}{dt} = \\dfrac{dV}{dr} \\times \\dfrac{dr}{dt}\\)",
+      "\\(\\dfrac{dr}{dt} = \\dfrac{50}{400\\pi}\\)",
+      "0.0398 cm s⁻¹"
+     ],
+     "modelAnswer": "\\(50 = 4\\pi(10)^2\\dfrac{dr}{dt}\\), so \\(\\dfrac{dr}{dt} = \\dfrac{50}{400\\pi} = 0.0398\\) cm s⁻¹."
+    }
+   ],
+   "context": "A curve has the equation \\(x^2 + xy + y^2 = 7\\)."
+  },
+  {
+   "topic": "5.15 Further derivatives and integrals (HL)",
+   "title": "Standard derivatives and integrals",
+   "parts": [
+    {
+     "q": "Find \\(\\dfrac{d}{dx}\\left(\\arctan 3x\\right)\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Uses \\(\\dfrac{1}{1 + (3x)^2}\\)",
+      "\\(\\dfrac{3}{1 + 9x^2}\\)"
+     ],
+     "modelAnswer": "\\(\\dfrac{1}{1 + 9x^2} \\times 3 = \\dfrac{3}{1 + 9x^2}\\)."
+    },
+    {
+     "q": "Find the exact value of \\(\\displaystyle\\int_0^1 \\dfrac{1}{\\sqrt{4 - x^2}}\\,dx\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\arcsin\\dfrac{x}{2}\\)",
+      "Substitutes the limits",
+      "\\(\\dfrac{\\pi}{6}\\)"
+     ],
+     "modelAnswer": "\\(\\left[\\arcsin\\dfrac{x}{2}\\right]_0^1 = \\arcsin\\dfrac{1}{2} - 0 = \\dfrac{\\pi}{6}\\)."
+    },
+    {
+     "q": "Find \\(\\displaystyle\\int \\dfrac{1}{x^2 + 4x + 13}\\,dx\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Completes the square: \\((x + 2)^2 + 9\\)",
+      "Uses the arctan form with \\(a = 3\\)",
+      "\\(\\dfrac{1}{3}\\arctan\\dfrac{x + 2}{3} + c\\)"
+     ],
+     "modelAnswer": "\\(\\displaystyle\\int \\dfrac{1}{(x + 2)^2 + 3^2}\\,dx = \\dfrac{1}{3}\\arctan\\dfrac{x + 2}{3} + c\\)."
+    }
+   ]
+  },
+  {
+   "topic": "5.16 Integration by substitution and by parts (HL)",
+   "title": "By parts and by substitution",
+   "parts": [
+    {
+     "q": "Find \\(\\displaystyle\\int xe^{2x}\\,dx\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Chooses \\(u = x\\) and \\(\\dfrac{dv}{dx} = e^{2x}\\)",
+      "\\(\\dfrac{1}{2}xe^{2x} - \\displaystyle\\int \\dfrac{1}{2}e^{2x}\\,dx\\)",
+      "\\(\\dfrac{1}{2}xe^{2x} - \\dfrac{1}{4}e^{2x} + c\\)"
+     ],
+     "modelAnswer": "\\(\\dfrac{1}{2}xe^{2x} - \\displaystyle\\int \\dfrac{1}{2}e^{2x}\\,dx = \\dfrac{1}{2}xe^{2x} - \\dfrac{1}{4}e^{2x} + c\\)."
+    },
+    {
+     "q": "Find the exact value of \\(\\displaystyle\\int_1^e \\ln x\\,dx\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Uses \\(u = \\ln x\\) and \\(\\dfrac{dv}{dx} = 1\\)",
+      "\\(\\left[x\\ln x - x\\right]_1^e\\)",
+      "1"
+     ],
+     "modelAnswer": "\\(\\left[x\\ln x - x\\right]_1^e = (e - e) - (0 - 1) = 1\\)."
+    },
+    {
+     "q": "Use the substitution \\(u = \\sqrt{x}\\) to find the exact value of \\(\\displaystyle\\int_1^4 \\dfrac{1}{x + \\sqrt{x}}\\,dx\\).",
+     "marks": 4,
+     "commandTerm": "Find",
+     "points": [
+      "\\(dx = 2u\\,du\\)",
+      "The limits become 1 and 2",
+      "\\(\\displaystyle\\int_1^2 \\dfrac{2}{u + 1}\\,du\\)",
+      "\\(2\\ln\\dfrac{3}{2}\\)"
+     ],
+     "modelAnswer": "\\(\\displaystyle\\int_1^2 \\dfrac{2u}{u^2 + u}\\,du = \\int_1^2 \\dfrac{2}{u + 1}\\,du = 2\\ln 3 - 2\\ln 2 = 2\\ln\\dfrac{3}{2}\\)."
+    }
+   ]
+  },
+  {
+   "topic": "5.17 Areas and volumes of revolution (HL)",
+   "title": "Spinning a curve",
+   "parts": [
+    {
+     "q": "Find the exact area of \\(R\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\left[\\dfrac{2}{3}x^{3/2}\\right]_0^4\\)",
+      "\\(\\dfrac{16}{3}\\)"
+     ],
+     "modelAnswer": "\\(\\displaystyle\\int_0^4 x^{1/2}\\,dx = \\dfrac{2}{3} \\times 8 = \\dfrac{16}{3}\\)."
+    },
+    {
+     "q": "\\(R\\) is rotated through \\(2\\pi\\) about the \\(x\\)-axis. Find the exact volume.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\pi\\displaystyle\\int_0^4 y^2\\,dx\\)",
+      "\\(\\pi\\displaystyle\\int_0^4 x\\,dx\\)",
+      "\\(8\\pi\\)"
+     ],
+     "modelAnswer": "\\(\\pi\\displaystyle\\int_0^4 x\\,dx = \\pi\\left[\\dfrac{x^2}{2}\\right]_0^4 = 8\\pi\\)."
+    },
+    {
+     "q": "The region between \\(y = \\sqrt{x}\\), the \\(y\\)-axis and the line \\(y = 2\\) is rotated through \\(2\\pi\\) about the \\(y\\)-axis. Find the exact volume.",
+     "marks": 4,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\pi\\displaystyle\\int x^2\\,dy\\)",
+      "\\(x = y^2\\), so \\(x^2 = y^4\\)",
+      "Limits 0 and 2",
+      "\\(\\dfrac{32\\pi}{5}\\)"
+     ],
+     "modelAnswer": "\\(\\pi\\displaystyle\\int_0^2 y^4\\,dy = \\pi\\left[\\dfrac{y^5}{5}\\right]_0^2 = \\dfrac{32\\pi}{5}\\)."
+    }
+   ],
+   "context": "The region \\(R\\) lies between \\(y = \\sqrt{x}\\), the \\(x\\)-axis and the line \\(x = 4\\)."
+  },
+  {
+   "topic": "5.18 Differential equations (HL)",
+   "title": "Three kinds of differential equation",
+   "parts": [
+    {
+     "q": "Solve \\(\\dfrac{dy}{dx} = 2xy\\), given that \\(y = 3\\) when \\(x = 0\\).",
+     "marks": 4,
+     "commandTerm": "Solve",
+     "points": [
+      "Separates: \\(\\displaystyle\\int \\dfrac{1}{y}\\,dy = \\int 2x\\,dx\\)",
+      "\\(\\ln|y| = x^2 + c\\)",
+      "Uses \\(y = 3\\) at \\(x = 0\\)",
+      "\\(y = 3e^{x^2}\\)"
+     ],
+     "modelAnswer": "\\(\\ln|y| = x^2 + c\\), and \\(c = \\ln 3\\), so \\(y = 3e^{x^2}\\)."
+    },
+    {
+     "q": "Solve \\(\\dfrac{dy}{dx} + \\dfrac{2}{x}y = 5x^2\\), \\(x > 0\\), given that \\(y = 3\\) when \\(x = 1\\).",
+     "marks": 5,
+     "commandTerm": "Solve",
+     "points": [
+      "Integrating factor \\(e^{\\int \\frac{2}{x}dx} = x^2\\)",
+      "\\(\\dfrac{d}{dx}(x^2y) = 5x^4\\)",
+      "\\(x^2y = x^5 + c\\)",
+      "\\(c = 2\\)",
+      "\\(y = x^3 + \\dfrac{2}{x^2}\\)"
+     ],
+     "modelAnswer": "The integrating factor is \\(x^2\\). \\(x^2y = \\displaystyle\\int 5x^4\\,dx = x^5 + c\\). At \\(x = 1\\), \\(3 = 1 + c\\), so \\(c = 2\\) and \\(y = x^3 + \\dfrac{2}{x^2}\\)."
+    },
+    {
+     "q": "Use Euler's method with a step of 0.1 to estimate \\(y(0.2)\\) for \\(\\dfrac{dy}{dx} = x + y\\), \\(y(0) = 1\\).",
+     "marks": 3,
+     "commandTerm": "Estimate",
+     "points": [
+      "\\(y_1 = 1 + 0.1(0 + 1) = 1.1\\)",
+      "\\(y_2 = 1.1 + 0.1(0.1 + 1.1)\\)",
+      "1.22"
+     ],
+     "modelAnswer": "\\(y(0.1) \\approx 1.1\\) and \\(y(0.2) \\approx 1.1 + 0.1 \\times 1.2 = 1.22\\)."
+    }
+   ]
+  },
+  {
+   "topic": "5.19 Maclaurin series (HL)",
+   "title": "Series for e and sine",
+   "parts": [
+    {
+     "q": "Find the Maclaurin series of \\(e^{-x}\\) up to the term in \\(x^3\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Replaces \\(x\\) by \\(-x\\) in the series of \\(e^x\\)",
+      "\\(1 - x + \\dfrac{x^2}{2}\\)",
+      "\\(-\\dfrac{x^3}{6}\\)"
+     ],
+     "modelAnswer": "\\(1 - x + \\dfrac{x^2}{2} - \\dfrac{x^3}{6} + \\ldots\\)."
+    },
+    {
+     "q": "Hence find the series of \\(e^{-x}\\sin x\\) up to the term in \\(x^3\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\sin x = x - \\dfrac{x^3}{6} + \\ldots\\)",
+      "Multiplies the two series",
+      "\\(x - x^2 + \\dfrac{x^3}{3}\\)"
+     ],
+     "modelAnswer": "\\(\\left(1 - x + \\dfrac{x^2}{2}\\right)\\left(x - \\dfrac{x^3}{6}\\right) = x - x^2 + \\left(\\dfrac{1}{2} - \\dfrac{1}{6}\\right)x^3 = x - x^2 + \\dfrac{x^3}{3} + \\ldots\\)."
+    },
+    {
+     "q": "Use the series to find \\(\\displaystyle\\lim_{x \\to 0}\\dfrac{e^{-x}\\sin x - x}{x^2}\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "The numerator is \\(-x^2 + \\dfrac{x^3}{3} + \\ldots\\)",
+      "Divides by \\(x^2\\)",
+      "−1"
+     ],
+     "modelAnswer": "\\(\\dfrac{-x^2 + \\frac{x^3}{3}}{x^2} = -1 + \\dfrac{x}{3}\\), which tends to −1."
+    }
+   ]
+  }
+ ]
+}

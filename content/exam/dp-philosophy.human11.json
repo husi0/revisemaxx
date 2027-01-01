@@ -1,0 +1,566 @@
+{
+ "also": [],
+ "questions": [
+  {
+   "topic": "B1 Identity",
+   "title": "The ship and the self",
+   "parts": [
+    {
+     "q": "Explain how this puzzle can be used to ask what makes a person the same over time.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The cells of our bodies are also replaced over the years",
+      "If all parts have changed, it isn't clear that it is still the same thing",
+      "So something else must make us the same, such as form, memory or a soul, or perhaps nothing does"
+     ],
+     "modelAnswer": "Our bodies also change nearly all their material, so sameness of parts can't be what makes me the same person. We have to ask whether it is memory, bodily continuity, a soul, or whether there is no fixed self at all."
+    },
+    {
+     "q": "Explain Locke's view that memory makes personal identity.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "I am the same person as someone in the past if I remember that person's experiences",
+      "So identity depends on consciousness and not on the body",
+      "Example: the prince whose mind wakes up in the body of a cobbler"
+     ],
+     "modelAnswer": "For Locke a person is a thinking being who knows itself as the same at different times. If I remember doing something, I am the person who did it. If a prince's memories moved into a cobbler's body, he would still be the prince."
+    },
+    {
+     "q": "Evaluate this view.",
+     "marks": 4,
+     "commandTerm": "Evaluate",
+     "points": [
+      "It explains why we feel the same in spite of a changing body",
+      "We forget much, but don't stop being the same person",
+      "Reid's officer: the old general remembers the young officer, who remembered the boy, but the general doesn't remember the boy",
+      "A reply: overlapping chains of memory are enough, or a position of your own with reasons"
+     ],
+     "modelAnswer": "It fits the idea that swapping minds would swap persons. But I am the same person as the baby I can't remember. Reid's example shows a contradiction: the general would be and wouldn't be the boy. The theory can be repaired if a chain of linked memories is enough, though this gives up Locke's simple idea."
+    }
+   ],
+   "context": "Over many years every plank of a ship is replaced, one after another."
+  },
+  {
+   "topic": "B2 The self and the other",
+   "title": "Seen by others",
+   "parts": [
+    {
+     "q": "Explain what Sartre means when he describes how the look of another person changes me.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Alone I simply act",
+      "When someone sees me, I become aware of myself as an object for that person",
+      "Example: a person listening at a keyhole suddenly feels shame"
+     ],
+     "modelAnswer": "Someone looks through a keyhole and thinks of nothing else. Then there are footsteps, and shame comes. Under the look of the other person I see myself as an object that is judged."
+    },
+    {
+     "q": "Explain the problem of other minds.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "I know my own thoughts directly",
+      "I see only the behaviour of others",
+      "So I can't be certain that they have a mind, or feel as I do"
+     ],
+     "modelAnswer": "I feel my own pain, but I only see others cry. It is possible in theory that they feel nothing or something different, so knowledge of other minds seems uncertain."
+    },
+    {
+     "q": "Discuss whether we could become ourselves without other people.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "Language and values are learned from others",
+      "Views such as ubuntu, \"a person is a person through other persons\", see the self as made by relations",
+      "Sartre or Descartes start from the single mind, which can think for itself",
+      "A position with a reason, such as that we need others to become a self but can then distance ourselves"
+     ],
+     "modelAnswer": "We learn to speak and to judge from others, and in ubuntu philosophy a person exists only through others. Descartes, however, found certainty in his own thinking. Perhaps we need others in order to become a self, and can later question what they taught us."
+    }
+   ]
+  },
+  {
+   "topic": "B3 Mind, body and consciousness",
+   "title": "Minds and brains",
+   "parts": [
+    {
+     "q": "Outline the difference between dualism and physicalism.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Dualism: mind and body are two different kinds of things",
+      "Physicalism: everything is physical, so mental states are states of the brain or depend on it fully",
+      "Descartes was a dualist"
+     ],
+     "modelAnswer": "Dualists such as Descartes say that the mind is a thinking thing without extension, different from the body. Physicalists say that there are only physical things, so thoughts are processes in the brain."
+    },
+    {
+     "q": "Explain the main difficulty of dualism.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "It isn't clear how something without a place or mass can move a body",
+      "Although my decision to lift an arm lifts it"
+     ],
+     "modelAnswer": "If the mind isn't physical, it is hard to see how it can act on the body, as when I decide to raise my arm."
+    },
+    {
+     "q": "Mary knows every physical fact about colour but has lived in a black and white room. One day she sees a red apple. Discuss what this thought experiment by Frank Jackson shows.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "She seems to learn something new: what it is like to see red",
+      "So there would be facts that aren't physical (qualia)",
+      "Reply: she gains an ability or a new way of knowing the same fact, and no new fact",
+      "A judgement with a reason"
+     ],
+     "modelAnswer": "It seems that Mary learns what red looks like, although she knew all physical facts, so physicalism would miss something. Physicalists reply that she only gains the ability to recognize and imagine red. The argument shows at least that describing an experience isn't the same as having it."
+    }
+   ]
+  },
+  {
+   "topic": "B4 Personhood",
+   "title": "Who counts as a person?",
+   "parts": [
+    {
+     "q": "Outline three features that philosophers have used to decide who is a person.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Reason",
+      "Self-awareness or memory",
+      "Moral responsibility, language or relations with others"
+     ],
+     "modelAnswer": "They have named the ability to reason, awareness of oneself over time, and the ability to be responsible for actions."
+    },
+    {
+     "q": "Explain one problem with using reason as the only test.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Babies or people with severe dementia would not count",
+      "Some animals or machines might count",
+      "This goes against what most of us believe about their moral value"
+     ],
+     "modelAnswer": "A newborn baby can't reason, and a clever program might. If reason were the only test, the baby wouldn't be a person and the program could be, which most people find wrong."
+    },
+    {
+     "q": "Discuss whether an artificial intelligence could ever be a person.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "If the functions count, a machine that thinks and plans could be one",
+      "Searle's Chinese room: following rules isn't the same as understanding",
+      "Without feelings it may have no interests that can be harmed",
+      "We can't be sure about other minds in humans either, so a position with a reason"
+     ],
+     "modelAnswer": "If personhood depends on abilities, a future machine might have them. Searle answers that a computer only moves symbols without understanding them. A key question is whether it can feel. As we can't look into any mind, we might one day have to decide in favour of the machine in case of doubt."
+    }
+   ]
+  },
+  {
+   "topic": "B5 Human nature",
+   "title": "Good, bad or neither?",
+   "parts": [
+    {
+     "q": "Compare the views of Hobbes and Rousseau, or of Mencius and Xunzi, on human nature.",
+     "marks": 4,
+     "commandTerm": "Compare",
+     "points": [
+      "Hobbes: people are driven by self-interest and fear",
+      "So life without a state would be war of all against all",
+      "Rousseau: people are by nature free and have pity",
+      "Society and property make them unequal and bad, so they judge civilization differently"
+     ],
+     "modelAnswer": "For Hobbes people look after themselves, so without a strong state life would be \"solitary, poor, nasty, brutish, and short\". For Rousseau natural people are peaceful and feel pity, and property and society corrupt them. Hobbes sees the state as a cure, and Rousseau sees society as part of the disease."
+    },
+    {
+     "q": "Explain Sartre's claim that \"existence precedes essence\".",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "There is no fixed human nature and no plan by a maker",
+      "First we exist, and then we make ourselves by our choices",
+      "So we are fully responsible"
+     ],
+     "modelAnswer": "A knife is made for a purpose, but a human being isn't. We first exist and then become what we choose to be. So nobody can use \"human nature\" as an excuse."
+    },
+    {
+     "q": "Discuss whether biology proves that there is a human nature.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "We share needs, feelings and abilities, such as language",
+      "But culture shapes them in very different ways",
+      "A fact about how we are doesn't tell us how we should be"
+     ],
+     "modelAnswer": "All humans need food, can learn a language and feel fear. This supports a shared nature. But cultures form these gifts very differently, and from a natural tendency, such as aggression, it doesn't follow that it is good."
+    }
+   ]
+  },
+  {
+   "topic": "B6 Freedom",
+   "title": "Could you have done otherwise?",
+   "parts": [
+    {
+     "q": "Distinguish between hard determinism, libertarianism and compatibilism.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Hard determinism: all is caused, so there is no free will",
+      "Libertarianism: we have free will, so not all our actions are determined",
+      "Compatibilism: free will and determinism fit together"
+     ],
+     "modelAnswer": "Hard determinists say that every act is caused, so we aren't free. Libertarians say that we are free, so determinism is false. Compatibilists say that an act can be caused and free, if it comes from our own wishes without force."
+    },
+    {
+     "q": "Explain why determinism seems to threaten moral responsibility.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "If all acts follow from earlier causes, nobody could have acted otherwise",
+      "We usually blame people only if they could have acted otherwise",
+      "So blame and punishment seem unfair"
+     ],
+     "modelAnswer": "If my act was fixed by causes before my birth, I couldn't have done anything else. But we don't blame people for what they couldn't avoid. So punishment as a just reward seems to lose its basis."
+    },
+    {
+     "q": "Evaluate the compatibilist answer.",
+     "marks": 4,
+     "commandTerm": "Evaluate",
+     "points": [
+      "It keeps the everyday difference between a free act and one under threat",
+      "It fits with science",
+      "Critics say that our wishes are caused too, so we aren't really free",
+      "A judgement, such as that it explains responsibility in practice but not ultimate freedom"
+     ],
+     "modelAnswer": "It explains why a thief who wants money is to blame and someone who acts with a gun at the head isn't. But if the thief's wishes also come from genes and childhood, the freedom seems thin. Compatibilism is enough for law and daily life, but it may not satisfy those who want to be the first cause of their acts."
+    }
+   ]
+  },
+  {
+   "topic": "O1 Ethics",
+   "title": "The runaway tram",
+   "parts": [
+    {
+     "q": "Explain how a utilitarian and a follower of Kant would think about pulling the lever.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "The utilitarian counts the results",
+      "One death is better than five, so pull the lever",
+      "The Kantian asks whether the rule could hold for all and whether a person is used only as a means",
+      "Killing may be forbidden even for a good result, although here the one person isn't used as a means, so Kantians can disagree"
+     ],
+     "modelAnswer": "The utilitarian compares five deaths with one and pulls the lever. The Kantian doesn't count results but asks whether I may do this act at all. Some say that I must not kill. Others answer that the one person isn't used as a means here, but is hit as a side effect."
+    },
+    {
+     "q": "Explain what a virtue ethicist would ask instead.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "What would a good person do in this situation?",
+      "Which character shows in the choice, such as courage or compassion",
+      "It looks at the whole person and not only at a single act or rule"
+     ],
+     "modelAnswer": "A virtue ethicist asks what a wise and good person would do, and with what attitude. It matters whether someone acts with care and regret or coldly. There may be no formula for it."
+    },
+    {
+     "q": "Evaluate one of these three approaches.",
+     "marks": 3,
+     "commandTerm": "Evaluate",
+     "points": [
+      "A strength, such as that utilitarianism is clear and counts everyone equally",
+      "A weakness, such as that it could allow the sacrifice of an innocent person",
+      "A judgement"
+     ],
+     "modelAnswer": "Utilitarianism treats everybody's happiness as equal and gives clear answers. But it could justify killing a healthy person to save five patients with the organs, which seems wrong. Results matter, but rights seem to set a limit."
+    }
+   ],
+   "context": "A tram is heading for five people on the track. You can pull a lever and send it to another track, where it will kill one person."
+  },
+  {
+   "topic": "O2 Epistemology",
+   "title": "A lucky truth",
+   "parts": [
+    {
+     "q": "State the traditional definition of knowledge.",
+     "marks": 2,
+     "commandTerm": "State",
+     "points": [
+      "Justified",
+      "True belief"
+     ],
+     "modelAnswer": "Knowledge is justified true belief."
+    },
+    {
+     "q": "A stopped clock shows 3 o'clock. You look at it by chance at exactly 3 o'clock and believe that it is 3. Explain why such a case is a problem for the traditional definition.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "The belief is true",
+      "It is justified, as clocks are usually right",
+      "But it is true only by luck",
+      "So we wouldn't call it knowledge, and the definition isn't enough"
+     ],
+     "modelAnswer": "You believe that it is 3 o'clock, it is true, and you have a reason, because clocks are usually right. Still, you were only lucky. Most would say that you don't know the time, so justified true belief isn't enough. Gettier made this point in 1963 with other cases."
+    },
+    {
+     "q": "Compare the rationalist and the empiricist view of where knowledge comes from.",
+     "marks": 4,
+     "commandTerm": "Compare",
+     "points": [
+      "Rationalists: reason is the main source, and some ideas are innate",
+      "Their model is mathematics",
+      "Empiricists: all ideas come from experience",
+      "Locke compared the mind at birth with a blank sheet, and Kant tried to join both views"
+     ],
+     "modelAnswer": "Rationalists such as Descartes trust reason and take mathematics as their model. Empiricists such as Locke and Hume say that the mind begins as a blank sheet and all ideas come from experience. Kant said that both are needed: experience gives the material and the mind gives it form."
+    }
+   ]
+  },
+  {
+   "topic": "O3 Philosophy of religion",
+   "title": "God and suffering",
+   "parts": [
+    {
+     "q": "Outline the logical problem of evil.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "God is all-powerful, all-knowing and perfectly good",
+      "Such a God could and would prevent evil",
+      "But evil exists, so such a God seems not to exist"
+     ],
+     "modelAnswer": "If God is all-powerful and all-knowing, God can prevent evil. If God is perfectly good, God wants to. But there is evil, so these beliefs seem to contradict each other."
+    },
+    {
+     "q": "Explain the free will defence.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "God gave people free will, which has great value",
+      "Free people can choose evil",
+      "So moral evil comes from people, and a world without it would have no freedom"
+     ],
+     "modelAnswer": "A world with free people is better than one with robots. Free people can do wrong, so evil comes from them and not from God."
+    },
+    {
+     "q": "Evaluate this defence.",
+     "marks": 4,
+     "commandTerm": "Evaluate",
+     "points": [
+      "It explains cruelty and war",
+      "It doesn't explain natural evil, such as earthquakes or illness in children",
+      "God could perhaps have made people who freely choose the good",
+      "Other answers, such as Hick's soul-making or the limits of our understanding, and a judgement"
+     ],
+     "modelAnswer": "It gives a reason for human cruelty. But earthquakes and children's cancer don't come from free choices. Believers can add that suffering helps us to grow, or that we can't see God's reasons. The defence answers only a part of the problem."
+    }
+   ]
+  },
+  {
+   "topic": "O4 Political philosophy",
+   "title": "Fair rules behind a veil",
+   "parts": [
+    {
+     "q": "Explain Rawls's idea of the veil of ignorance.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "People choose the rules of society without knowing their own place in it",
+      "They don't know their class, talents, gender or religion",
+      "So they choose rules that are fair for everyone"
+     ],
+     "modelAnswer": "Imagine that you choose the rules of a society without knowing whether you will be rich or poor, healthy or ill. You would choose rules that are fair for all, because you could be anyone."
+    },
+    {
+     "q": "Explain Rawls's difference principle and why people behind the veil might choose it.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Inequality is just only if it helps the worst off most",
+      "They could turn out to be the worst off themselves",
+      "So they make sure that this position is as good as possible"
+     ],
+     "modelAnswer": "Differences in wealth are allowed only if they benefit the poorest, for example when higher pay for doctors improves health care for all. As I might be the poorest, I would want that position to be as good as possible."
+    },
+    {
+     "q": "Discuss Nozick's objection to such redistribution.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "If people got their money justly, by work or free exchange, it belongs to them",
+      "Taxing it for others is, he says, like forced labour",
+      "Reply: talents and family are luck, and wealth depends on society",
+      "A judgement on where the limit lies"
+     ],
+     "modelAnswer": "Nozick says that what is earned and exchanged freely is just, whatever the pattern, and that taxes on it take away part of a person's work. Rawls would reply that nobody deserves their talents or their parents. A reasonable view may protect property but ask for a share for basic needs."
+    }
+   ]
+  },
+  {
+   "topic": "O5 Aesthetics",
+   "title": "Is this art?",
+   "parts": [
+    {
+     "q": "Outline three theories of what art is.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Imitation of the world",
+      "Expression of feeling",
+      "Form, or what the art world accepts as art (institutional theory)"
+     ],
+     "modelAnswer": "Art has been seen as imitation (Plato, Aristotle), as the expression of feeling (Tolstoy), and as whatever the art world accepts as art (Dickie)."
+    },
+    {
+     "q": "In 1917 Marcel Duchamp sent an ordinary urinal with the title \"Fountain\" to an exhibition. Discuss whether it is art.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "Imitation theory: no, as it shows nothing",
+      "Expression or form: doubtful, as he didn't make it",
+      "Institutional theory: yes, as an artist presented it to the art world",
+      "It makes us think about what art is, which may be its value, and a judgement"
+     ],
+     "modelAnswer": "It imitates nothing, and Duchamp didn't make it by hand, so older theories reject it. The institutional theory accepts it, because an artist put it forward and the art world took it up. Its idea makes us ask what art is, and for many this is enough to count as art."
+    },
+    {
+     "q": "Discuss whether judgements of beauty are only a matter of taste.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "People and cultures disagree",
+      "But we argue about them and give reasons, unlike with ice cream",
+      "Hume points to experienced judges, and Kant says that we ask others to agree"
+     ],
+     "modelAnswer": "Tastes differ widely. But when we call a painting beautiful we give reasons and expect others to see it. Hume said that people with practice and without prejudice judge better. So such judgements aren't facts, but also not just private."
+    }
+   ]
+  },
+  {
+   "topic": "O6 Philosophy of science",
+   "title": "What makes it science?",
+   "parts": [
+    {
+     "q": "Explain Popper's idea of falsifiability, with an example.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "A scientific claim must be able to be shown wrong by a test",
+      "\"All swans are white\" can be, by one black swan",
+      "A claim that fits every result, such as many horoscopes, isn't scientific"
+     ],
+     "modelAnswer": "A claim is scientific if we can say what would prove it wrong. \"All swans are white\" is falsified by one black swan. A horoscope that is right whatever happens can't be tested."
+    },
+    {
+     "q": "Explain what Kuhn means by a paradigm shift.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Normal science works within a shared framework (paradigm)",
+      "Problems (anomalies) add up until there is a crisis",
+      "A new framework replaces the old, as when Copernicus or Einstein changed the view of the world"
+     ],
+     "modelAnswer": "Scientists usually work within a shared framework. When too many results don't fit, there is a crisis and a new framework takes over, as when the Sun replaced the Earth at the centre."
+    },
+    {
+     "q": "Discuss whether science gives us a true picture of the world.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "Its success, such as vaccines and space flight, would be a miracle if theories weren't roughly true",
+      "But many successful theories of the past turned out to be false",
+      "Observations depend on theories and instruments",
+      "A judgement, such as that science gets closer to the truth or gives useful models"
+     ],
+     "modelAnswer": "Planes fly and vaccines work, so theories must catch something real. But earlier successful theories, such as those about heat as a fluid, were wrong. A careful view is that science gives models that get better, not final truth."
+    }
+   ]
+  },
+  {
+   "topic": "O7 Social philosophy",
+   "title": "Do groups exist?",
+   "parts": [
+    {
+     "q": "Distinguish between individualism and holism in social philosophy.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Individualism: society is only the sum of single people and their acts",
+      "Holism: groups and structures have a reality and effects of their own",
+      "Example: a language existed before any single speaker of today"
+     ],
+     "modelAnswer": "Individualists say that there are only people and what they do. Holists say that structures such as language, law or class exist beyond single people and shape them."
+    },
+    {
+     "q": "Explain Marx's idea that workers are alienated under capitalism.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "From the product, which belongs to the owner",
+      "From the work itself, which is forced and dull",
+      "From other people, who become competitors",
+      "From their own human nature, which is to create freely"
+     ],
+     "modelAnswer": "The worker makes things that belong to someone else. The work is only a means to survive. Others become rivals. So people lose touch with what makes them human, creative work."
+    },
+    {
+     "q": "Discuss whether this idea still fits work today.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "Many jobs are still dull or controlled by algorithms",
+      "Others offer freedom and meaning, or workers have rights and shares",
+      "Alienation can also exist in well-paid office jobs, so a judgement"
+     ],
+     "modelAnswer": "Drivers and warehouse workers who are directed by an app may feel exactly what Marx described. But many others find meaning in their jobs, and laws protect workers. The idea is still useful as a question about each job."
+    }
+   ]
+  },
+  {
+   "topic": "H1 Philosophy and contemporary issues (HL)",
+   "title": "Technology and nature (HL)",
+   "parts": [
+    {
+     "q": "Explain Heidegger's worry about modern technology.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Technology isn't only a set of tools, but a way of seeing the world",
+      "Everything appears as a resource that is ready for use, also rivers and people",
+      "So we forget other ways of relating to things"
+     ],
+     "modelAnswer": "For Heidegger the danger isn't the single machine. Technology makes us see everything as stock to be used: a river becomes water power, and people become human resources. Other ways of seeing get lost."
+    },
+    {
+     "q": "Compare anthropocentric and ecocentric arguments for protecting a forest.",
+     "marks": 4,
+     "commandTerm": "Compare",
+     "points": [
+      "Anthropocentric: it gives people air, wood, medicine and rest",
+      "So its value is instrumental",
+      "Ecocentric: the forest has value in itself",
+      "They can lead to different decisions if the forest is of no use to people"
+     ],
+     "modelAnswer": "The first says that we need the forest for our own lives. The second says that living things and ecosystems have value of their own. If a forest were useless to us, only the second would still protect it."
+    },
+    {
+     "q": "Discuss whether we have duties to people who don't exist yet.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "They can't have rights now, and we don't know their wishes",
+      "But we know that they will need clean water and a stable climate",
+      "Our acts can harm them, so place in time seems no better excuse than distance"
+     ],
+     "modelAnswer": "Future people don't exist, so it seems strange to say that they have rights. But we know that there will be people and what they will need. If it is wrong to harm someone far away, it also seems wrong to harm someone far in the future."
+    }
+   ]
+  }
+ ]
+}

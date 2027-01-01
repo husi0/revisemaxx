@@ -1,0 +1,551 @@
+{
+ "also": [
+  "dp-math-ai-hl"
+ ],
+ "questions": [
+  {
+   "topic": "1.6 Approximation and error",
+   "title": "Measuring a garden",
+   "parts": [
+    {
+     "q": "Write down the lower and upper bounds of the length.",
+     "marks": 2,
+     "commandTerm": "Write down",
+     "points": [
+      "12.35 m",
+      "12.45 m"
+     ],
+     "modelAnswer": "The length is between 12.35 m and 12.45 m."
+    },
+    {
+     "q": "Find the upper bound and the lower bound of the area.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Uses 8.65 and 8.75 for the width",
+      "Upper bound 109 m² (108.94)",
+      "Lower bound 107 m² (106.83)"
+     ],
+     "modelAnswer": "Upper: \\(12.45 \\times 8.75 = 108.94\\) m². Lower: \\(12.35 \\times 8.65 = 106.83\\) m²."
+    },
+    {
+     "q": "The exact area is 108.5 m². Find the percentage error of the area calculated from 12.4 m and 8.7 m.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(12.4 \\times 8.7 = 107.88\\)",
+      "\\(\\left|\\dfrac{107.88 - 108.5}{108.5}\\right| \\times 100\\)",
+      "0.571%"
+     ],
+     "modelAnswer": "\\(\\left|\\dfrac{107.88 - 108.5}{108.5}\\right| \\times 100 = 0.571\\%\\)."
+    }
+   ],
+   "context": "A rectangular garden is measured as 12.4 m by 8.7 m, each correct to one decimal place."
+  },
+  {
+   "topic": "1.7 Loans and annuities",
+   "title": "Buying a car with a loan",
+   "parts": [
+    {
+     "q": "Find the monthly payment.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "60 payments, with 12 a year",
+      "Uses the finance app with a present value of 18 000 and a future value of 0",
+      "347.99 euros"
+     ],
+     "modelAnswer": "N = 60, I% = 6, PV = 18 000, FV = 0, P/Y = C/Y = 12 gives a payment of 347.99 euros."
+    },
+    {
+     "q": "Find the total interest Mia pays.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(60 \\times 347.99 = 20\\,879.40\\)",
+      "2879 euros (2879.40)"
+     ],
+     "modelAnswer": "\\(60 \\times 347.99 - 18\\,000 = 2879.40\\) euros."
+    },
+    {
+     "q": "Find how much Mia still owes after 2 years.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "N = 24, or 36 payments left",
+      "Keeps the payment of 347.99",
+      "11 439 euros (accept 11 438 to 11 440)"
+     ],
+     "modelAnswer": "With N = 24 and a payment of 347.99, the future value is 11 439 euros."
+    },
+    {
+     "q": "Suggest one way Mia could pay less interest.",
+     "marks": 1,
+     "commandTerm": "Suggest",
+     "points": [
+      "Pay it back over fewer months, pay a deposit or make larger payments"
+     ],
+     "modelAnswer": "Mia could pay the loan back in a shorter time, so interest is charged for fewer months."
+    }
+   ],
+   "context": "Mia borrows 18 000 euros for a car. The loan has an annual interest rate of 6%, compounded monthly, and is paid back in equal payments at the end of each month for 5 years."
+  },
+  {
+   "topic": "1.8 Solving equations with technology",
+   "title": "Tickets for a show",
+   "parts": [
+    {
+     "q": "Write down three equations for the numbers of adult, student and child tickets, \\(a\\), \\(s\\) and \\(c\\).",
+     "marks": 3,
+     "commandTerm": "Write down",
+     "points": [
+      "\\(a + s + c = 250\\)",
+      "\\(18a + 12s + 7c = 3210\\)",
+      "\\(a = 2c\\), or \\(a - 2c = 0\\)"
+     ],
+     "modelAnswer": "\\(a + s + c = 250\\), \\(18a + 12s + 7c = 3210\\) and \\(a = 2c\\)."
+    },
+    {
+     "q": "Use technology to find the number of each ticket sold.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "60 adult tickets",
+      "160 student tickets and 30 child tickets"
+     ],
+     "modelAnswer": "\\(a = 60\\), \\(s = 160\\) and \\(c = 30\\)."
+    },
+    {
+     "q": "The area of the stage is 84 m². It is a rectangle that is 5 m longer than it is wide. Find its width.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(w(w + 5) = 84\\)",
+      "\\(w = 7\\) or \\(w = -12\\)",
+      "7 m, as a width can't be negative"
+     ],
+     "modelAnswer": "\\(w^2 + 5w - 84 = 0\\) gives \\(w = 7\\) or \\(w = -12\\). A width is positive, so it is 7 m."
+    }
+   ],
+   "context": "A theatre sells adult, student and child tickets. One evening 250 tickets bring in 3210 dollars. Adult tickets cost 18 dollars, student tickets 12 dollars and child tickets 7 dollars. Twice as many adult tickets as child tickets are sold."
+  },
+  {
+   "topic": "2.5 Modelling with functions",
+   "title": "Tides in a harbour",
+   "parts": [
+    {
+     "q": "Find the values of \\(a\\) and \\(c\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(a = \\dfrac{9.6 - 2.4}{2}\\)",
+      "\\(a = 3.6\\)",
+      "\\(c = 6\\)"
+     ],
+     "modelAnswer": "\\(a = \\dfrac{9.6 - 2.4}{2} = 3.6\\) and \\(c = \\dfrac{9.6 + 2.4}{2} = 6\\)."
+    },
+    {
+     "q": "Find the value of \\(b\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "The period is 12 hours",
+      "\\(b = 30\\)"
+     ],
+     "modelAnswer": "The period is 12 hours, so \\(b = \\dfrac{360}{12} = 30\\)."
+    },
+    {
+     "q": "Find the depth at 02:00.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(3.6\\cos 60° + 6\\)",
+      "7.8 m"
+     ],
+     "modelAnswer": "\\(d(2) = 3.6\\cos 60° + 6 = 7.8\\) m."
+    },
+    {
+     "q": "A ship needs at least 5 m of water. Find the first time after midnight when it is no longer safe, to the nearest minute.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(3.6\\cos(30t) + 6 = 5\\)",
+      "\\(t = 3.54\\)",
+      "03:32"
+     ],
+     "modelAnswer": "\\(\\cos(30t) = -0.2778\\), so \\(30t = 106.1\\) and \\(t = 3.538\\) hours, which is 03:32."
+    },
+    {
+     "q": "State one reason why the model may not give the exact depth.",
+     "marks": 1,
+     "commandTerm": "State",
+     "points": [
+      "Wind, waves or air pressure change the depth, or the height and time of high tide change from day to day"
+     ],
+     "modelAnswer": "Real high tides aren't all the same height, and wind and air pressure also change the depth."
+    }
+   ],
+   "context": "The depth of water in a harbour, in metres, \\(t\\) hours after midnight is modelled by \\(d(t) = a\\cos(bt) + c\\), with \\(t\\) in hours and angles in degrees. High tide is 9.6 m at midnight. The next low tide is 2.4 m at 06:00."
+  },
+  {
+   "topic": "3.4 Arcs and sectors",
+   "title": "A windscreen wiper",
+   "parts": [
+    {
+     "q": "Find the length of the arc made by the outer end of the blade.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\dfrac{110}{360} \\times 2\\pi \\times 60\\)",
+      "115 cm"
+     ],
+     "modelAnswer": "\\(\\dfrac{110}{360} \\times 2\\pi \\times 60 = 115\\) cm."
+    },
+    {
+     "q": "Find the area of glass that the blade cleans.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Uses the sector area formula with 60 cm",
+      "Subtracts the sector with radius 15 cm",
+      "3240 cm² (3239.9)"
+     ],
+     "modelAnswer": "\\(\\dfrac{110}{360}\\pi(60^2 - 15^2) = 3240\\) cm²."
+    },
+    {
+     "q": "A new wiper with the same measurements cleans 3600 cm². Find the angle it turns through.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\dfrac{\\theta}{360}\\pi(60^2 - 15^2) = 3600\\)",
+      "122°"
+     ],
+     "modelAnswer": "\\(\\theta = \\dfrac{3600 \\times 360}{3375\\pi} = 122°\\)."
+    }
+   ],
+   "context": "A windscreen wiper has a rubber blade that is 45 cm long. It is fixed to an arm so that the blade goes from 15 cm to 60 cm from the turning point. It turns through 110°."
+  },
+  {
+   "topic": "3.5 Voronoi diagrams",
+   "title": "Where is the nearest hospital?",
+   "parts": [
+    {
+     "q": "Write down the equation of the edge between the cells of A and B.",
+     "marks": 1,
+     "commandTerm": "Write down",
+     "points": [
+      "\\(x = 6\\)"
+     ],
+     "modelAnswer": "The edge is the perpendicular bisector of AB, which is \\(x = 6\\)."
+    },
+    {
+     "q": "Find the equation of the perpendicular bisector of AC.",
+     "marks": 4,
+     "commandTerm": "Find",
+     "points": [
+      "The midpoint is (4, 6)",
+      "The gradient of AC is 2",
+      "The gradient of the bisector is \\(-\\dfrac{1}{2}\\)",
+      "\\(y = -\\dfrac{1}{2}x + 8\\)"
+     ],
+     "modelAnswer": "The midpoint of AC is (4, 6) and its gradient is \\(\\dfrac{8}{4} = 2\\), so the bisector has gradient \\(-\\dfrac{1}{2}\\). \\(y - 6 = -\\dfrac{1}{2}(x - 4)\\) gives \\(y = -\\dfrac{1}{2}x + 8\\)."
+    },
+    {
+     "q": "A new clinic should be as far as possible from all three hospitals, but inside triangle ABC. Find its position and its distance from each hospital.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "The clinic is at the vertex where the edges meet",
+      "(6, 5)",
+      "5 km"
+     ],
+     "modelAnswer": "At \\(x = 6\\), \\(y = -3 + 8 = 5\\). The distance to C is \\(10 - 5 = 5\\) km, and the distance to A is \\(\\sqrt{4^2 + 3^2} = 5\\) km."
+    },
+    {
+     "q": "An ambulance is called from (5, 6). Determine which hospital is nearest.",
+     "marks": 2,
+     "commandTerm": "Determine",
+     "points": [
+      "Compares the distances: A is 5 km, B is 6.40 km and C is 4.12 km",
+      "C"
+     ],
+     "modelAnswer": "The distances are \\(\\sqrt{9 + 16} = 5\\), \\(\\sqrt{25 + 16} = 6.40\\) and \\(\\sqrt{1 + 16} = 4.12\\) km. C is the nearest."
+    }
+   ],
+   "context": "Three hospitals are at A(2, 2), B(10, 2) and C(6, 10) on a map. Each unit is 1 km. A Voronoi diagram shows which hospital is nearest."
+  },
+  {
+   "topic": "4.10 Spearman’s rank correlation",
+   "title": "Judging a cooking contest",
+   "parts": [
+    {
+     "q": "Rank the cakes for each judge, with 1 for the highest mark.",
+     "marks": 3,
+     "commandTerm": "Write down",
+     "points": [
+      "Judge 1: A 1, B 4, C 2, D 5, E 3, F 6",
+      "Judge 2: A 2, C 1, F 5 and D 6",
+      "B and E share ranks 3 and 4, so each is 3.5"
+     ],
+     "modelAnswer": "Judge 1: 1, 4, 2, 5, 3, 6. Judge 2: 2, 3.5, 1, 6, 3.5, 5."
+    },
+    {
+     "q": "Calculate Spearman's rank correlation coefficient.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Finds the correlation coefficient of the ranks",
+      "0.870"
+     ],
+     "modelAnswer": "The Pearson coefficient of the two lists of ranks is \\(r_s = 0.870\\)."
+    },
+    {
+     "q": "Interpret this value.",
+     "marks": 2,
+     "commandTerm": "Interpret",
+     "points": [
+      "There is a strong positive association between the ranks",
+      "The judges mostly agree on the order of the cakes"
+     ],
+     "modelAnswer": "0.870 is close to 1, so the judges agree strongly on which cakes are better."
+    },
+    {
+     "q": "Suggest one advantage of Spearman's coefficient over Pearson's.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "It works for any relationship that keeps going up or keeps going down, not only a straight line",
+      "It is less affected by outliers"
+     ],
+     "modelAnswer": "Spearman's coefficient uses only the order of the values, so it is less affected by outliers, and it also works when the relationship isn't a straight line."
+    }
+   ],
+   "context": "Two judges give marks out of 20 to six cakes.",
+   "table": {
+    "head": [
+     "Cake",
+     "A",
+     "B",
+     "C",
+     "D",
+     "E",
+     "F"
+    ],
+    "rows": [
+     [
+      "Judge 1",
+      "18",
+      "12",
+      "15",
+      "9",
+      "14",
+      "7"
+     ],
+     [
+      "Judge 2",
+      "16",
+      "13",
+      "17",
+      "8",
+      "13",
+      "10"
+     ]
+    ]
+   }
+  },
+  {
+   "topic": "4.11 Hypothesis tests",
+   "title": "Lunch and year group",
+   "parts": [
+    {
+     "q": "State the null hypothesis.",
+     "marks": 1,
+     "commandTerm": "State",
+     "points": [
+      "The choice of lunch is independent of the year group"
+     ],
+     "modelAnswer": "\\(H_0\\): the lunch a student prefers is independent of their year group."
+    },
+    {
+     "q": "Show that the expected number of lower-year students who prefer a hot meal is 44.",
+     "marks": 2,
+     "commandTerm": "Show that",
+     "points": [
+      "Row total 110 and column total 80",
+      "\\(\\dfrac{110 \\times 80}{200} = 44\\)"
+     ],
+     "modelAnswer": "\\(\\dfrac{110 \\times 80}{200} = 44\\)."
+    },
+    {
+     "q": "Write down the number of degrees of freedom.",
+     "marks": 1,
+     "commandTerm": "Write down",
+     "points": [
+      "2"
+     ],
+     "modelAnswer": "\\((2 - 1)(3 - 1) = 2\\)."
+    },
+    {
+     "q": "Find the \\(\\chi^2\\) statistic.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Uses the observed and the expected values in the \\(\\chi^2\\) test",
+      "10.7"
+     ],
+     "modelAnswer": "From technology, \\(\\chi^2 = 10.7\\)."
+    },
+    {
+     "q": "State the conclusion of the test, with a reason.",
+     "marks": 2,
+     "commandTerm": "State",
+     "points": [
+      "10.7 > 5.991, or the p-value 0.00485 < 0.05",
+      "Rejects the null hypothesis: lunch choice depends on the year group"
+     ],
+     "modelAnswer": "As 10.7 is larger than 5.991, we reject \\(H_0\\). There is evidence at the 5% level that the choice of lunch depends on the year group."
+    }
+   ],
+   "context": "A school asks 200 students which lunch they prefer. A \\(\\chi^2\\) test for independence is done at the 5% level. The critical value is 5.991.",
+   "table": {
+    "head": [
+     "",
+     "Hot meal",
+     "Salad",
+     "Sandwich"
+    ],
+    "rows": [
+     [
+      "Lower years",
+      "52",
+      "18",
+      "40"
+     ],
+     [
+      "Upper years",
+      "28",
+      "32",
+      "30"
+     ]
+    ]
+   }
+  },
+  {
+   "topic": "5.6 Stationary points and optimization",
+   "title": "The price of a T-shirt",
+   "parts": [
+    {
+     "q": "Find \\(P'(x)\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(-24x\\)",
+      "\\(+\\,480\\)"
+     ],
+     "modelAnswer": "\\(P'(x) = -24x + 480\\)."
+    },
+    {
+     "q": "Find the price that gives the largest profit, and this profit.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Sets \\(P'(x) = 0\\)",
+      "20 euros",
+      "1500 euros"
+     ],
+     "modelAnswer": "\\(-24x + 480 = 0\\) gives \\(x = 20\\). \\(P(20) = -4800 + 9600 - 3300 = 1500\\) euros."
+    },
+    {
+     "q": "Find the prices at which the shop makes neither a profit nor a loss.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Solves \\(P(x) = 0\\)",
+      "8.82 euros and 31.18 euros"
+     ],
+     "modelAnswer": "Solving \\(-12x^2 + 480x - 3300 = 0\\) gives \\(x = 8.82\\) and \\(x = 31.18\\)."
+    },
+    {
+     "q": "State the interval of prices for which the profit is increasing.",
+     "marks": 1,
+     "commandTerm": "State",
+     "points": [
+      "\\(x < 20\\)"
+     ],
+     "modelAnswer": "\\(P'(x) > 0\\) when \\(x < 20\\)."
+    }
+   ],
+   "context": "A shop finds that its weekly profit from T-shirts, in euros, is \\(P(x) = -12x^2 + 480x - 3300\\), where \\(x\\) is the price in euros."
+  },
+  {
+   "topic": "5.8 The trapezoidal rule",
+   "title": "The area of a lake",
+   "parts": [
+    {
+     "q": "Use the trapezoidal rule to estimate the area of the lake.",
+     "marks": 3,
+     "commandTerm": "Estimate",
+     "points": [
+      "Strips with a width of 20 m",
+      "\\(\\dfrac{20}{2}\\left(0 + 0 + 2(18 + 27 + 31 + 22)\\right)\\)",
+      "1960 m²"
+     ],
+     "modelAnswer": "\\(\\dfrac{1}{2} \\times 20 \\times \\left(0 + 0 + 2(98)\\right) = 1960\\) m²."
+    },
+    {
+     "q": "The widths are modelled by \\(w(x) = 0.012x(100 - x)\\). Use an integral to find the area given by the model.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\displaystyle\\int_0^{100} 0.012x(100 - x)\\,dx\\)",
+      "Uses technology or integrates",
+      "2000 m²"
+     ],
+     "modelAnswer": "\\(\\displaystyle\\int_0^{100} 0.012x(100 - x)\\,dx = 2000\\) m²."
+    },
+    {
+     "q": "Find the percentage error of the trapezoidal estimate, compared with the model.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\left|\\dfrac{1960 - 2000}{2000}\\right| \\times 100\\)",
+      "2%"
+     ],
+     "modelAnswer": "\\(\\left|\\dfrac{1960 - 2000}{2000}\\right| \\times 100 = 2\\%\\)."
+    },
+    {
+     "q": "Explain why the trapezoidal rule gives too small a value for a curve such as \\(w(x)\\).",
+     "marks": 1,
+     "commandTerm": "Explain",
+     "points": [
+      "The curve bends downwards (it is concave down), so the straight tops of the trapezoids lie below it"
+     ],
+     "modelAnswer": "The curve is concave down, so every straight line between two points on it lies under the curve."
+    }
+   ],
+   "context": "The width of a lake is measured every 20 m along its length.",
+   "table": {
+    "head": [
+     "Distance (m)",
+     "0",
+     "20",
+     "40",
+     "60",
+     "80",
+     "100"
+    ],
+    "rows": [
+     [
+      "Width (m)",
+      "0",
+      "18",
+      "27",
+      "31",
+      "22",
+      "0"
+     ]
+    ]
+   }
+  }
+ ]
+}

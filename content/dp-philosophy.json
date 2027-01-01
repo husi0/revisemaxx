@@ -1,0 +1,3801 @@
+{
+  "slug": "dp-philosophy",
+  "name": "Philosophy",
+  "description": "Doing philosophy: analysing arguments and concepts about being human, optional themes, a prescribed text and, at HL, contemporary issues. Pitched at the current DP guide (new syllabus first assessed in 2025) at SL and HL.",
+  "level": "DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/individuals-and-societies/philosophy/",
+  "topics": [
+    {
+      "name": "Being human",
+      "summary": "The compulsory core theme, which asks what it means to be human through ideas such as identity, personhood, mind and body, freedom and our relations with others.",
+      "notes": [
+        "Being human is the core theme for both SL and HL and is assessed in Paper 1 Section A through a stimulus-based question.",
+        "Identity and the self: what makes you the same person over time? Psychological continuity (Locke's memory view) competes with bodily continuity and with no-self views such as Hume's bundle theory or the Buddhist idea of anatta.",
+        "Mind and body: dualists (Descartes) hold that mind and body are different substances; physicalists hold that mental states are physical states; functionalists define mental states by the role they play.",
+        "Freedom: hard determinists deny free will, libertarians defend it, and compatibilists (such as Hume) argue that freedom means acting on your own desires without external constraint.",
+        "Personhood and the other: philosophers ask which beings count as persons (animals, AI, foetuses) and how we know other minds; relational views (such as Levinas or ubuntu) stress that we become persons through others.",
+        "Good answers do not list theories: they pick a clear issue, set out positions with reasons, and weigh them against counter-arguments."
+      ],
+      "definitions": [
+        [
+          "Personal identity",
+          "What makes a person at one time the same person as someone at another time."
+        ],
+        [
+          "Dualism",
+          "The view that mind and body are two distinct kinds of thing, one mental and one physical."
+        ],
+        [
+          "Compatibilism",
+          "The view that free will is compatible with determinism, because freedom means acting on one's own reasons without external constraint."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Locke argued that personal identity over time depends mainly on:",
+          "options": [
+            "Having the same body",
+            "Continuity of memory and consciousness",
+            "Belonging to the same community",
+            "Having an immortal soul made of matter"
+          ],
+          "answer": 1,
+          "explanation": "Locke tied personal identity to consciousness, especially memory, rather than to the body."
+        },
+        {
+          "q": "Which view claims that mental states are identical to brain states?",
+          "options": [
+            "Substance dualism",
+            "Idealism",
+            "Physicalism (identity theory)",
+            "Libertarian free will"
+          ],
+          "answer": 2,
+          "explanation": "Identity theory, a form of physicalism, identifies each mental state with a brain state."
+        },
+        {
+          "q": "A compatibilist would say a person acts freely when they:",
+          "options": [
+            "Act on their own desires without being forced",
+            "Act without any prior cause",
+            "Act randomly",
+            "Act against all their desires"
+          ],
+          "answer": 0,
+          "explanation": "Compatibilists define freedom as acting on one's own motives without external compulsion, even in a determined world."
+        },
+        {
+          "q": "Hume's bundle theory of the self holds that:",
+          "options": [
+            "The self is an immortal soul",
+            "The self is identical to the brain",
+            "The self is created by the state",
+            "The self is a collection of perceptions with no underlying owner"
+          ],
+          "answer": 3,
+          "explanation": "Hume found only a bundle of perceptions when he looked inward, with no separate self behind them."
+        }
+      ],
+      "flashcards": [
+        [
+          "Which paper assesses the core theme?",
+          "Paper 1 Section A, through a stimulus-based question."
+        ],
+        [
+          "What is the problem of other minds?",
+          "How we can know that other beings have conscious experiences like our own."
+        ],
+        [
+          "Hard determinism in one line?",
+          "Every event is caused, so free will is an illusion and we are not truly responsible."
+        ],
+        [
+          "What is functionalism?",
+          "The view that a mental state is defined by its causal role, not by what it is made of."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Evaluate the claim that memory is what makes someone the same person over time.",
+          "marks": 6,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Sets out the memory or psychological continuity view (Locke).",
+              "keywords": [
+                "locke",
+                "memory",
+                "psychological continuity",
+                "consciousness"
+              ]
+            },
+            {
+              "point": "Gives a reason in support, such as thought experiments about body swaps.",
+              "keywords": [
+                "body swap",
+                "prince and the cobbler",
+                "thought experiment",
+                "transplant"
+              ]
+            },
+            {
+              "point": "Raises the problem of forgetting or amnesia.",
+              "keywords": [
+                "forget",
+                "amnesia",
+                "dementia",
+                "brave officer"
+              ]
+            },
+            {
+              "point": "Raises the circularity objection (Butler) or false memory problem.",
+              "keywords": [
+                "circular",
+                "butler",
+                "false memor",
+                "presuppose"
+              ]
+            },
+            {
+              "point": "Considers an alternative, such as bodily continuity or the no-self view.",
+              "keywords": [
+                "bod",
+                "animalism",
+                "bundle",
+                "no-self",
+                "anatta"
+              ]
+            },
+            {
+              "point": "Reaches a justified conclusion.",
+              "keywords": [
+                "conclu",
+                "overall",
+                "therefore",
+                "on balance"
+              ]
+            }
+          ],
+          "modelAnswer": "Locke argued that I am the same person as someone in the past if I can remember their experiences, and body-swap thought experiments support this, since we tend to follow memories rather than bodies. However, people forget most of their past, yet we still regard them as the same person, as the brave officer case shows. Butler also argued that genuine memory presupposes identity, so it cannot define it. Bodily continuity offers an alternative but struggles with the body-swap intuition, while Hume's bundle view questions whether there is a single self at all. On balance, memory matters but works best as part of a wider psychological continuity with overlapping links."
+        }
+      ]
+    },
+    {
+      "name": "Core theme analysis",
+      "summary": "How to answer the Paper 1 Section A stimulus question on being human: identify a philosophical issue in an unseen stimulus and analyse it in a structured, evaluative response.",
+      "notes": [
+        "Paper 1 is 1 hour 45 minutes at SL (50%) and 2 hours 30 minutes at HL (40%); Section A offers a choice of two stimuli on the core theme and you answer one.",
+        "Stimuli are often non-philosophical: an image, a news extract, a poem or a cartoon, so you must find the philosophical issue yourself and state it clearly.",
+        "A strong response identifies one focused issue, explains why the stimulus raises it, and sets out at least two contrasting philosophical positions.",
+        "Analysis means unpacking concepts, testing arguments with examples and counter-examples, and showing how positions answer each other.",
+        "Evaluation must be sustained: weigh strengths and weaknesses throughout and finish with a clear personal conclusion supported by the argument.",
+        "Keep returning to the stimulus and the issue; drifting into a general essay on the topic loses marks."
+      ],
+      "definitions": [
+        [
+          "Stimulus",
+          "Unseen material, such as an image or short text, from which the student must draw a philosophical issue."
+        ],
+        [
+          "Philosophical issue",
+          "A debatable question about concepts, values or knowledge that philosophers argue about, for example whether AI could be a person."
+        ],
+        [
+          "Counter-argument",
+          "A reasoned objection to a position, which a good answer states fairly and then responds to."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "In Paper 1 Section A, what must students do first?",
+          "options": [
+            "Summarise the stimulus in detail",
+            "Write a biography of a philosopher",
+            "Identify a philosophical issue raised by the stimulus",
+            "Answer both stimuli"
+          ],
+          "answer": 2,
+          "explanation": "The task starts by identifying and stating the issue linked to being human; you answer one of the two stimuli."
+        },
+        {
+          "q": "A stimulus shows a robot caring for an elderly person. Which issue fits the core theme best?",
+          "options": [
+            "Whether the robot was expensive",
+            "Whether a machine could count as a person or have a mind",
+            "How the robot was manufactured",
+            "Which company sells the robot"
+          ],
+          "answer": 1,
+          "explanation": "Personhood and mind are central core theme concepts; the others are factual or economic."
+        },
+        {
+          "q": "Which best describes good evaluation in a core theme answer?",
+          "options": [
+            "A single sentence of opinion at the end",
+            "Listing as many philosophers as possible",
+            "Repeating the stimulus wording",
+            "Weighing arguments throughout and reaching a justified conclusion"
+          ],
+          "answer": 3,
+          "explanation": "Evaluation should run through the response and lead to a conclusion that follows from the analysis."
+        },
+        {
+          "q": "How long is Paper 1 at HL?",
+          "options": [
+            "2 hours 30 minutes",
+            "1 hour 45 minutes",
+            "1 hour",
+            "3 hours"
+          ],
+          "answer": 0,
+          "explanation": "HL Paper 1 is 2 hours 30 minutes because HL students write two optional theme essays as well as the core theme response."
+        }
+      ],
+      "flashcards": [
+        [
+          "Paper 1 timings and weightings?",
+          "SL: 1 h 45 min, 50%. HL: 2 h 30 min, 40%."
+        ],
+        [
+          "What makes a good issue statement?",
+          "A precise, debatable question about being human that clearly arises from the stimulus."
+        ],
+        [
+          "What does analysis involve?",
+          "Unpacking concepts, testing arguments with examples, and comparing positions."
+        ],
+        [
+          "Common mistake in Section A?",
+          "Describing the stimulus or writing a general essay without a clear philosophical issue."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A stimulus shows a person scrolling through dozens of edited selfies. Identify a philosophical issue about being human raised by the stimulus and outline two positions on it.",
+          "marks": 4,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Identifies a clear issue, such as whether the self is constructed or authentic.",
+              "keywords": [
+                "authentic",
+                "construct",
+                "self",
+                "identity"
+              ]
+            },
+            {
+              "point": "Links the issue to the stimulus (edited selfies, online image).",
+              "keywords": [
+                "selfie",
+                "edit",
+                "online",
+                "image"
+              ]
+            },
+            {
+              "point": "Outlines a first position, such as existentialist self-creation.",
+              "keywords": [
+                "sartre",
+                "existential",
+                "create",
+                "choose"
+              ]
+            },
+            {
+              "point": "Outlines a second position, such as a fixed essence or a no-self view.",
+              "keywords": [
+                "essence",
+                "fixed",
+                "no-self",
+                "bundle",
+                "hume",
+                "true self"
+              ]
+            }
+          ],
+          "modelAnswer": "The issue is whether there is an authentic self or whether the self is constructed. The edited selfies suggest a person shaping how they appear and perhaps who they are. Sartre's existentialism holds that we create ourselves through our choices, so curating an image could be part of self-making. Against this, essentialist views claim there is a fixed true self that editing hides, while Hume's bundle view denies there is any single self to be authentic to."
+        }
+      ]
+    },
+    {
+      "name": "Optional themes",
+      "summary": "The optional themes (SL one, HL two) studied in depth and assessed by essay in Paper 1 Section B.",
+      "notes": [
+        "There are seven optional themes: aesthetics, epistemology, ethics, philosophy of religion, philosophy of science, political philosophy and social philosophy.",
+        "SL students study one theme and write one essay in Paper 1 Section B; HL students study two themes and write two essays.",
+        "Ethics covers normative theories (utilitarianism, Kantian deontology, virtue ethics), meta-ethics (is morality objective?) and applied questions.",
+        "Epistemology covers knowledge and justification, scepticism, and empiricism versus rationalism; political philosophy covers justice, power, liberty and the legitimacy of the state.",
+        "Essays should answer the exact question, define key terms, set out competing positions with named thinkers, and evaluate them to a reasoned conclusion.",
+        "Use examples to test theories, for instance the trolley problem against utilitarianism or Gettier cases against justified true belief."
+      ],
+      "definitions": [
+        [
+          "Utilitarianism",
+          "The ethical theory that the right action is the one that produces the greatest overall happiness or well-being."
+        ],
+        [
+          "Justified true belief",
+          "The traditional analysis of knowledge: you know p if p is true, you believe p, and your belief is justified."
+        ],
+        [
+          "Social contract",
+          "The idea that political authority is legitimate because people agree, actually or hypothetically, to accept it."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "How many optional themes do HL students study?",
+          "options": [
+            "One",
+            "Three",
+            "Four",
+            "Two"
+          ],
+          "answer": 3,
+          "explanation": "HL students study two optional themes; SL students study one."
+        },
+        {
+          "q": "Gettier cases are used to challenge which idea?",
+          "options": [
+            "That knowledge is justified true belief",
+            "That the state needs consent",
+            "That beauty is subjective",
+            "That God exists"
+          ],
+          "answer": 0,
+          "explanation": "Gettier showed cases of justified true belief that seem not to count as knowledge."
+        },
+        {
+          "q": "Kant's categorical imperative says we should act only on maxims that:",
+          "options": [
+            "Maximise pleasure",
+            "We could will to become universal laws",
+            "Our community approves of",
+            "Bring us personal happiness"
+          ],
+          "answer": 1,
+          "explanation": "The first formulation asks whether you could will your maxim to be a universal law."
+        },
+        {
+          "q": "Which theme would include the problem of evil?",
+          "options": [
+            "Aesthetics",
+            "Philosophy of science",
+            "Philosophy of religion",
+            "Social philosophy"
+          ],
+          "answer": 2,
+          "explanation": "The problem of evil asks how a good, all-powerful God allows suffering, a key topic in philosophy of religion."
+        }
+      ],
+      "flashcards": [
+        [
+          "List the seven optional themes.",
+          "Aesthetics, epistemology, ethics, philosophy of religion, philosophy of science, political philosophy, social philosophy."
+        ],
+        [
+          "SL vs HL optional themes?",
+          "SL: one theme, one essay. HL: two themes, two essays."
+        ],
+        [
+          "Virtue ethics in one line?",
+          "Right action is what a virtuous person would do; focus on character rather than rules or outcomes."
+        ],
+        [
+          "What is falsificationism?",
+          "Popper's view that a theory is scientific only if it could be shown false by observation."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Evaluate the claim that the morality of an action depends only on its consequences.",
+          "marks": 6,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Explains consequentialism or utilitarianism (Bentham, Mill).",
+              "keywords": [
+                "utilitar",
+                "consequential",
+                "bentham",
+                "mill",
+                "greatest"
+              ]
+            },
+            {
+              "point": "Gives a strength, such as impartiality or practical guidance.",
+              "keywords": [
+                "impartial",
+                "practical",
+                "well-being",
+                "happiness"
+              ]
+            },
+            {
+              "point": "Raises a counter-example, such as punishing an innocent person or the trolley problem.",
+              "keywords": [
+                "innocent",
+                "trolley",
+                "scapegoat",
+                "transplant",
+                "justice"
+              ]
+            },
+            {
+              "point": "Presents an alternative such as Kantian duty or virtue ethics.",
+              "keywords": [
+                "kant",
+                "duty",
+                "deontolog",
+                "virtue",
+                "aristotle"
+              ]
+            },
+            {
+              "point": "Considers a reply, such as rule utilitarianism.",
+              "keywords": [
+                "rule utilitar",
+                "reply",
+                "respon",
+                "defend"
+              ]
+            },
+            {
+              "point": "Reaches a justified conclusion.",
+              "keywords": [
+                "conclu",
+                "overall",
+                "therefore",
+                "on balance"
+              ]
+            }
+          ],
+          "modelAnswer": "Utilitarians such as Mill claim the right act produces the greatest overall well-being, which is impartial and gives practical guidance. Yet if only consequences mattered, framing an innocent person to calm a riot could be right, which seems unjust. Kant argues that persons must never be used merely as means, so some acts are wrong whatever their results. Rule utilitarians reply that rules protecting the innocent maximise well-being in the long run, but this seems to give rules a weight that consequences alone cannot explain. On balance, consequences matter morally but cannot be the only factor."
+        }
+      ]
+    },
+    {
+      "name": "Prescribed text and contemporary issues",
+      "summary": "Reading and doing philosophy: the prescribed text in Paper 2 and, at HL, applying philosophy to contemporary issues in the Paper 3 unseen text.",
+      "notes": [
+        "Paper 2 (SL and HL, 1 hour, 25% SL and 20% HL) asks for one extended response on the single prescribed text studied from the IB list.",
+        "A Paper 2 answer needs accurate knowledge of the author's arguments and key terms, close reference to the text, and evaluation from other perspectives.",
+        "HL Paper 3 (1 hour 15 minutes, 20%) assesses the HL extension, philosophy and contemporary issues: students respond to an unseen philosophical text of about 800 words.",
+        "In Paper 3, identify the contemporary issue, explain the author's argument and approach, compare it with other philosophical approaches, and judge its strengths and limits.",
+        "Philosophical activity includes clarifying concepts, building and testing arguments, using thought experiments, and questioning assumptions, including your own.",
+        "Good practice: steelman opposing views (state them in their strongest form) before criticising them."
+      ],
+      "definitions": [
+        [
+          "Prescribed text",
+          "A philosophical work chosen from the IB list that students study closely for Paper 2."
+        ],
+        [
+          "Thought experiment",
+          "An imagined scenario used to test a concept or theory, such as the experience machine."
+        ],
+        [
+          "Assumption",
+          "An unstated belief that an argument relies on, which philosophers try to make explicit and test."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What does HL Paper 3 assess?",
+          "options": [
+            "The prescribed text",
+            "The core theme stimulus",
+            "The HL extension on philosophy and contemporary issues through an unseen text",
+            "The internal assessment"
+          ],
+          "answer": 2,
+          "explanation": "Paper 3 is an unseen text paper on the HL extension, philosophy and contemporary issues."
+        },
+        {
+          "q": "How many prescribed texts are studied for Paper 2?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "None at SL"
+          ],
+          "answer": 0,
+          "explanation": "Both SL and HL students study one prescribed text."
+        },
+        {
+          "q": "Nozick's experience machine is an example of:",
+          "options": [
+            "An empirical survey",
+            "A prescribed text paper",
+            "A historical source",
+            "A thought experiment"
+          ],
+          "answer": 3,
+          "explanation": "It is an imagined scenario designed to test whether pleasure is all that matters."
+        },
+        {
+          "q": "What is the weighting of Paper 2 at SL?",
+          "options": [
+            "20%",
+            "25%",
+            "40%",
+            "50%"
+          ],
+          "answer": 1,
+          "explanation": "Paper 2 is 25% at SL and 20% at HL."
+        }
+      ],
+      "flashcards": [
+        [
+          "Paper 2 details?",
+          "One extended response on the prescribed text: 1 hour; 25% SL, 20% HL."
+        ],
+        [
+          "Paper 3 details (HL)?",
+          "Unseen text (about 800 words) on a contemporary issue: 1 h 15 min, 20%."
+        ],
+        [
+          "What is steelmanning?",
+          "Stating an opposing view in its strongest form before evaluating it."
+        ],
+        [
+          "Name the HL extension.",
+          "Philosophy and contemporary issues."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain what is meant by doing philosophy, as opposed to learning about philosophers.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Doing philosophy means actively questioning and clarifying concepts.",
+              "keywords": [
+                "question",
+                "clarif",
+                "concept"
+              ]
+            },
+            {
+              "point": "It involves constructing and testing arguments.",
+              "keywords": [
+                "argument",
+                "reason",
+                "test"
+              ]
+            },
+            {
+              "point": "It uses examples, counter-examples or thought experiments.",
+              "keywords": [
+                "example",
+                "thought experiment",
+                "counter"
+              ]
+            },
+            {
+              "point": "It contrasts with memorising or describing views without evaluation.",
+              "keywords": [
+                "memoris",
+                "describ",
+                "summar",
+                "list"
+              ]
+            }
+          ],
+          "modelAnswer": "Doing philosophy means actively questioning ideas and clarifying the concepts involved, rather than accepting them. It involves building arguments and testing them for validity and soundness. Philosophers use examples, counter-examples and thought experiments to probe whether a view holds. This differs from simply memorising or describing what famous philosophers said without evaluating it."
+        }
+      ]
+    },
+    {
+      "name": "Philosophical analysis (IA)",
+      "summary": "The internal assessment: a philosophical analysis of a non-philosophical stimulus, written by the student in up to 2,000 words.",
+      "notes": [
+        "The IA is a philosophical analysis of a non-philosophical stimulus, such as a film scene, news story, advert, song or artwork; it has a 2,000-word limit and takes about 20 hours.",
+        "It is worth 25% at SL and 20% at HL, is marked by the teacher and moderated by the IB.",
+        "Students must identify the stimulus and the philosophical issue it raises, then explain the link between them.",
+        "The core of the IA is analysis and evaluation: set out relevant philosophical positions, test them with examples and counter-arguments, and reach a clear conclusion.",
+        "The stimulus must not itself be philosophical: an extract from a philosophy book would not be allowed.",
+        "Choose a stimulus that raises one precise issue; a broad issue such as 'what is ethics' leads to shallow analysis."
+      ],
+      "definitions": [
+        [
+          "Non-philosophical stimulus",
+          "Material not written as philosophy, such as a film, image or news article, used to start a philosophical analysis."
+        ],
+        [
+          "Philosophical analysis",
+          "A careful examination of an issue that clarifies concepts, sets out arguments and evaluates them."
+        ],
+        [
+          "Moderation",
+          "The IB's check of teacher-marked IA samples to make marking consistent across schools."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the word limit for the Philosophy IA?",
+          "options": [
+            "1,500 words",
+            "2,500 words",
+            "2,000 words",
+            "4,000 words"
+          ],
+          "answer": 2,
+          "explanation": "The philosophical analysis has a 2,000-word limit."
+        },
+        {
+          "q": "Which would be an acceptable IA stimulus?",
+          "options": [
+            "A newspaper article about lab-grown meat",
+            "A chapter of Plato's Republic",
+            "A summary of Kant's ethics",
+            "An encyclopedia entry on utilitarianism"
+          ],
+          "answer": 0,
+          "explanation": "The stimulus must be non-philosophical; the others are philosophical texts."
+        },
+        {
+          "q": "What is the IA weighting at HL?",
+          "options": [
+            "25%",
+            "20%",
+            "30%",
+            "40%"
+          ],
+          "answer": 1,
+          "explanation": "The IA is 20% at HL and 25% at SL."
+        },
+        {
+          "q": "Which issue is best focused for an IA?",
+          "options": [
+            "What is philosophy?",
+            "Is everything relative?",
+            "What is the meaning of life?",
+            "Is it wrong to eat meat if lab-grown meat is available?"
+          ],
+          "answer": 3,
+          "explanation": "A narrow, debatable question allows deep analysis within 2,000 words."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is the Philosophy IA?",
+          "A philosophical analysis of a non-philosophical stimulus, max 2,000 words."
+        ],
+        [
+          "IA weighting?",
+          "25% SL, 20% HL."
+        ],
+        [
+          "Give three possible IA stimuli.",
+          "A film scene, a news article, an advert, an artwork or a song."
+        ],
+        [
+          "What must the IA explain early on?",
+          "The stimulus, the philosophical issue it raises, and the link between them."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how a student could turn a news story about a self-driving car accident into a strong Philosophy IA.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Identifies a precise issue, such as moral responsibility for machine decisions.",
+              "keywords": [
+                "responsib",
+                "blame",
+                "accountab",
+                "moral"
+              ]
+            },
+            {
+              "point": "Links the issue clearly to the stimulus.",
+              "keywords": [
+                "stimulus",
+                "accident",
+                "self-driving",
+                "news"
+              ]
+            },
+            {
+              "point": "Uses relevant philosophical positions such as utilitarianism or Kantian ethics.",
+              "keywords": [
+                "utilitar",
+                "kant",
+                "deontolog",
+                "virtue",
+                "trolley"
+              ]
+            },
+            {
+              "point": "Evaluates with counter-arguments and reaches a conclusion.",
+              "keywords": [
+                "counter",
+                "evaluat",
+                "conclu",
+                "object"
+              ]
+            }
+          ],
+          "modelAnswer": "The student could focus on who is morally responsible when an autonomous car causes harm. They would explain how the accident in the news story raises this issue directly. They could then compare a utilitarian view, which judges programming by outcomes, with a Kantian view that stresses respect for persons and human accountability. Testing each against objections, such as the trolley problem, would lead to a reasoned conclusion."
+        }
+      ]
+    },
+    {
+      "name": "B1 Identity",
+      "summary": "What makes you the same person over time?",
+      "notes": [
+        "Numerical identity means being one and the same thing. Qualitative identity means being exactly alike.",
+        "Locke: a person is the same as far back as their consciousness and memory reach.",
+        "Reid's objection: an old general may remember being a young officer, who remembered being a boy, while the general does not remember the boy. Memory theory then gives a contradiction.",
+        "Hume: when I look inside I find only a bundle of perceptions, not a self.",
+        "Parfit: identity may matter less than psychological connection, which comes in degrees.",
+        "Buddhist thought (anatta) denies a fixed self. Ubuntu holds that a person is a person through other people.",
+        "Identity is also social: gender, culture, class and stories shape who we are."
+      ],
+      "definitions": [
+        [
+          "Numerical identity",
+          "Being one and the same thing."
+        ],
+        [
+          "Bundle theory",
+          "The view that the self is only a collection of perceptions."
+        ],
+        [
+          "Anatta",
+          "The Buddhist teaching that there is no permanent self."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Two identical chairs from a factory have which kind of identity?",
+          "options": [
+            "Numerical but not qualitative",
+            "Both",
+            "Neither",
+            "Qualitative but not numerical"
+          ],
+          "answer": 3,
+          "explanation": "They are alike, but they are two things."
+        },
+        {
+          "q": "What makes me the same person over time, according to Locke?",
+          "options": [
+            "The same body",
+            "The same name",
+            "Consciousness and memory",
+            "The same friends"
+          ],
+          "answer": 2,
+          "explanation": "His prince and cobbler example separates mind and body."
+        },
+        {
+          "q": "Whose view is the bundle theory?",
+          "options": [
+            "Descartes",
+            "Hume",
+            "Plato",
+            "Kant"
+          ],
+          "answer": 1,
+          "explanation": "He found no impression of a self."
+        },
+        {
+          "q": "What does Reid's example of the general try to show?",
+          "options": [
+            "Memory theory leads to a contradiction",
+            "Generals have no memory",
+            "The body does not change",
+            "Souls exist"
+          ],
+          "answer": 0,
+          "explanation": "Identity should carry over from step to step, but memory does not."
+        },
+        {
+          "q": "Which idea says that we become persons through others?",
+          "options": [
+            "Solipsism",
+            "Ubuntu",
+            "Dualism",
+            "Hard determinism"
+          ],
+          "answer": 1,
+          "explanation": "It comes from southern African thought."
+        },
+        {
+          "q": "What did Parfit think about personal identity?",
+          "options": [
+            "It may not be what matters most",
+            "It is a soul",
+            "It is the same as a passport",
+            "It never changes"
+          ],
+          "answer": 0,
+          "explanation": "What matters is psychological connection."
+        }
+      ],
+      "flashcards": [
+        [
+          "Ship of Theseus",
+          "A puzzle: is a ship with every plank replaced still the same ship?"
+        ],
+        [
+          "Two kinds of identity",
+          "Numerical and qualitative."
+        ],
+        [
+          "Reid's target",
+          "Locke's memory theory."
+        ],
+        [
+          "Social identity",
+          "The part of who we are that comes from groups and roles."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain Locke's view of personal identity.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Person",
+              "keywords": [
+                "person"
+              ]
+            },
+            {
+              "point": "Memory",
+              "keywords": [
+                "memory"
+              ]
+            },
+            {
+              "point": "Not the body",
+              "keywords": [
+                "body"
+              ]
+            }
+          ],
+          "modelAnswer": "For Locke a person is a thinking being that can see itself as itself at different times. I am the same person as someone in the past if I have memory of their experiences. The body can change, or even be exchanged, without changing the person."
+        },
+        {
+          "q": "Evaluate the view that memory is what makes us the same person.",
+          "marks": 4,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Strength",
+              "keywords": [
+                "responsib"
+              ]
+            },
+            {
+              "point": "Weakness",
+              "keywords": [
+                "forget"
+              ]
+            },
+            {
+              "point": "Alternative",
+              "keywords": [
+                "body",
+                "story"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "overall"
+              ]
+            }
+          ],
+          "modelAnswer": "Memory fits our sense that responsibility depends on knowing what we did. But we forget much of our lives, and false memories exist, so memory is not a safe test. The body or a life story shared with others may carry identity where memory fails. Overall memory is an important part of identity, but not the whole."
+        },
+        {
+          "q": "Discuss whether a person with total memory loss is still the same person.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Different",
+              "keywords": [
+                "locke"
+              ]
+            },
+            {
+              "point": "Same",
+              "keywords": [
+                "body",
+                "family"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "depends"
+              ]
+            }
+          ],
+          "modelAnswer": "On Locke's view, the person would be a different one, because the link of memory is broken. Others would point to the same body and to a family that still loves and knows them. The answer depends on what we ask: for medical care and family ties it is the same person, but for praise and blame we may doubt it."
+        }
+      ],
+      "syllabus": "Core theme: being human."
+    },
+    {
+      "name": "B2 The self and the other",
+      "summary": "How we know, need and see other people.",
+      "notes": [
+        "The problem of other minds: I see bodies and behaviour, never another mind directly.",
+        "The argument from analogy says that others act as I do, so they probably have minds. A weakness is that it rests on one case: mine.",
+        "Solipsism is the view that only my own mind is certain to exist.",
+        "Hegel: we become self-aware through recognition by others, as in the master and slave story.",
+        "Sartre: the look of another turns me into an object, which I feel in shame.",
+        "Buber: I-Thou meets a person as a whole. I-It treats them as a thing.",
+        "De Beauvoir: woman has been made the Other, defined in relation to man. The term helps to explain racism and exclusion as well."
+      ],
+      "definitions": [
+        [
+          "Solipsism",
+          "The view that only one's own mind is certain to exist."
+        ],
+        [
+          "Intersubjectivity",
+          "Shared experience and understanding between people."
+        ],
+        [
+          "The Other",
+          "A person or group defined as different and often as lesser."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the problem of other minds?",
+          "options": [
+            "How I can know that others have minds",
+            "How to remember names",
+            "Whether brains exist",
+            "How to win arguments"
+          ],
+          "answer": 0,
+          "explanation": "I have direct access only to my own mind."
+        },
+        {
+          "q": "Which thinker described I-Thou and I-It relations?",
+          "options": [
+            "David Hume",
+            "Karl Popper",
+            "Martin Buber",
+            "John Rawls"
+          ],
+          "answer": 2,
+          "explanation": "I-Thou is a full meeting."
+        },
+        {
+          "q": "What does Sartre say about the look?",
+          "options": [
+            "It proves that God exists",
+            "It ends all conflict",
+            "It has no effect",
+            "It makes me aware of myself as an object for others"
+          ],
+          "answer": 3,
+          "explanation": "Shame shows this."
+        },
+        {
+          "q": "What is a weakness of the argument from analogy?",
+          "options": [
+            "It denies bodies",
+            "It needs a computer",
+            "It is based on a single case",
+            "It is too short"
+          ],
+          "answer": 2,
+          "explanation": "I can only check the link between mind and behaviour in myself."
+        },
+        {
+          "q": "What does de Beauvoir mean by the Other?",
+          "options": [
+            "A stranger on a train",
+            "Someone defined as secondary to a norm",
+            "A ghost",
+            "A twin"
+          ],
+          "answer": 1,
+          "explanation": "Man was treated as the norm."
+        },
+        {
+          "q": "What is needed for full self-awareness, according to Hegel?",
+          "options": [
+            "Total isolation",
+            "Wealth",
+            "Sleep",
+            "Recognition by another self"
+          ],
+          "answer": 3,
+          "explanation": "The self is formed in relation."
+        }
+      ],
+      "flashcards": [
+        [
+          "Argument from analogy",
+          "Others behave like me, so they probably have minds like mine."
+        ],
+        [
+          "Author of The Second Sex",
+          "Simone de Beauvoir."
+        ],
+        [
+          "I-It relation",
+          "Treating a person as a thing to use."
+        ],
+        [
+          "Opposite of solipsism in daily life",
+          "Trust that others think and feel."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain the argument from analogy for other minds.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "My case",
+              "keywords": [
+                "my own"
+              ]
+            },
+            {
+              "point": "Others",
+              "keywords": [
+                "similar"
+              ]
+            },
+            {
+              "point": "Conclusion",
+              "keywords": [
+                "probably"
+              ]
+            }
+          ],
+          "modelAnswer": "In my own case, pain goes with crying out and pulling away. Other people have similar bodies and act in similar ways. So they probably have experiences like mine."
+        },
+        {
+          "q": "Evaluate Sartre's claim that other people limit my freedom.",
+          "marks": 3,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Support",
+              "keywords": [
+                "judg"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "love",
+                "friend"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "overall"
+              ]
+            }
+          ],
+          "modelAnswer": "When others judge us we may act for their eyes and lose ease. But others also open possibilities: through friendship, love and teaching we become able to do more. Overall the look can limit freedom, but Sartre makes one kind of meeting stand for all."
+        },
+        {
+          "q": "Discuss whether online contact can be an I-Thou relation.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "open",
+                "honest"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "profile",
+                "image"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "possible"
+              ]
+            }
+          ],
+          "modelAnswer": "Two people can be honest and open in a long exchange of messages, and attend to each other fully. Platforms often reduce people to a profile and a number of likes, which is closer to I-It. It is possible online, but the design of many platforms works against it."
+        }
+      ],
+      "syllabus": "Core theme: being human."
+    },
+    {
+      "name": "B3 Mind, body and consciousness",
+      "summary": "How the mind relates to the brain.",
+      "notes": [
+        "Consciousness has a subjective side: there is something it is like to taste coffee. These felt qualities are called qualia.",
+        "Dualism (Descartes): mind and body are different substances. The problem is how they can affect each other.",
+        "Physicalism: everything mental is physical. The identity theory says that mental states are brain states.",
+        "Functionalism: a mental state is defined by what it does, so different materials could have the same mind.",
+        "Jackson's Mary knows all the physics of colour but has never seen red. If she learns something new on seeing it, physical facts are not all the facts.",
+        "Chalmers calls the question why brain activity feels like anything the hard problem.",
+        "Searle's Chinese room: following rules for symbols is not understanding. This is used against strong claims for artificial intelligence."
+      ],
+      "definitions": [
+        [
+          "Dualism",
+          "The view that mind and body are two different kinds of thing."
+        ],
+        [
+          "Qualia",
+          "The felt qualities of experience."
+        ],
+        [
+          "Functionalism",
+          "The view that mental states are defined by what they do."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the main problem for Descartes' dualism?",
+          "options": [
+            "How to count bodies",
+            "Why brains are grey",
+            "How to remember",
+            "How mind and body interact"
+          ],
+          "answer": 3,
+          "explanation": "Elisabeth of Bohemia raised it in letters to him."
+        },
+        {
+          "q": "What does the story of Mary try to show?",
+          "options": [
+            "Colour does not exist",
+            "Scientists make errors",
+            "Physical facts may leave something out",
+            "Memory is false"
+          ],
+          "answer": 2,
+          "explanation": "She seems to learn what red looks like."
+        },
+        {
+          "q": "What does the Chinese room argue?",
+          "options": [
+            "Chinese is hard",
+            "Rooms can think",
+            "Following rules is not the same as understanding",
+            "Machines are too slow"
+          ],
+          "answer": 2,
+          "explanation": "It is Searle's argument."
+        },
+        {
+          "q": "Which theory allows a robot to have a mind in principle?",
+          "options": [
+            "Functionalism",
+            "Identity theory of human brains only",
+            "Substance dualism",
+            "Solipsism"
+          ],
+          "answer": 0,
+          "explanation": "What matters is the role and not the material."
+        },
+        {
+          "q": "What is the hard problem?",
+          "options": [
+            "Why brain processes are felt",
+            "Where the brain is",
+            "How long nerves are",
+            "How to build a chip"
+          ],
+          "answer": 0,
+          "explanation": "The name comes from Chalmers."
+        },
+        {
+          "q": "Which statement is physicalist?",
+          "options": [
+            "Pain is in the soul",
+            "Pain is a process in the nervous system",
+            "Pain is an illusion of ghosts",
+            "Pain has no cause"
+          ],
+          "answer": 1,
+          "explanation": "All mental states are physical."
+        }
+      ],
+      "flashcards": [
+        [
+          "Cogito",
+          "I think, therefore I am: Descartes' first certainty."
+        ],
+        [
+          "Identity theory",
+          "Mental states are the same as brain states."
+        ],
+        [
+          "Author of the Chinese room",
+          "John Searle."
+        ],
+        [
+          "Two problems for physicalism",
+          "Qualia and the hard problem."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain the interaction problem for dualism.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Two substances",
+              "keywords": [
+                "different"
+              ]
+            },
+            {
+              "point": "Interaction",
+              "keywords": [
+                "cause",
+                "move"
+              ]
+            },
+            {
+              "point": "Problem",
+              "keywords": [
+                "how"
+              ]
+            }
+          ],
+          "modelAnswer": "Descartes held that mind and body are different substances: the mind thinks and has no size, while the body has size and does not think. Yet a decision can move an arm, and an injury can cause pain. It is hard to explain how something with no place could push something that has one."
+        },
+        {
+          "q": "Evaluate the Chinese room argument.",
+          "marks": 3,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Argument",
+              "keywords": [
+                "symbols"
+              ]
+            },
+            {
+              "point": "Reply",
+              "keywords": [
+                "system"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "shows"
+              ]
+            }
+          ],
+          "modelAnswer": "Searle shows that a person can handle symbols by rules without knowing Chinese, so correct output is not proof of understanding. The systems reply says that the whole system, with the rules and the room, understands, not the person alone. The argument shows that behaviour is not enough evidence, but it does not prove that no machine could ever understand."
+        },
+        {
+          "q": "Discuss whether artificial intelligence could be conscious.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "function"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "feel",
+                "searle"
+              ]
+            },
+            {
+              "point": "Uncertainty",
+              "keywords": [
+                "other minds",
+                "know"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "If minds are defined by function, a machine with the right organization could be conscious. Searle would answer that it handles symbols and does not feel anything. We also face the problem of other minds, so we may not be able to know. I conclude that present behaviour alone is weak evidence, but nothing rules it out in principle."
+        }
+      ],
+      "syllabus": "Core theme: being human."
+    },
+    {
+      "name": "B4 Personhood",
+      "summary": "Who or what counts as a person?",
+      "notes": [
+        "A human being is a biological kind. A person is a moral or legal status. The two may come apart.",
+        "Suggested criteria: consciousness, reason, self-awareness, communication, relations and moral agency.",
+        "Kant: persons have dignity and must never be treated only as means.",
+        "If the bar is high, babies or people with severe dementia may be left out, which many find wrong.",
+        "Singer argues that some animals have more self-awareness than some humans, so species alone should not decide.",
+        "In law, companies can be persons, and in some places rivers have legal personhood, such as the Whanganui River in New Zealand (2017).",
+        "Community views, as in much African philosophy, treat personhood as something that grows through relations and duties."
+      ],
+      "definitions": [
+        [
+          "Personhood",
+          "The status of being a person, with moral or legal standing."
+        ],
+        [
+          "Moral agent",
+          "A being that can be held responsible for its actions."
+        ],
+        [
+          "Speciesism",
+          "Giving more weight to a being only because of its species."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the difference between human and person?",
+          "options": [
+            "There is no difference in any theory",
+            "Human is biological and person is a moral or legal status",
+            "Person is a species",
+            "Human is a legal title"
+          ],
+          "answer": 1,
+          "explanation": "Some theories separate the two."
+        },
+        {
+          "q": "Which being has been given legal personhood in New Zealand?",
+          "options": [
+            "The Moon",
+            "A passport",
+            "A bus",
+            "The Whanganui River"
+          ],
+          "answer": 3,
+          "explanation": "The law of 2017 follows Maori views of the river."
+        },
+        {
+          "q": "What does Kant say about persons?",
+          "options": [
+            "They must not be used only as means",
+            "They are worth a price",
+            "They are all equal in strength",
+            "They have no duties"
+          ],
+          "answer": 0,
+          "explanation": "They have dignity."
+        },
+        {
+          "q": "What is a problem with reason as the only test?",
+          "options": [
+            "Adults would not count",
+            "Babies would not count",
+            "It includes stones",
+            "It is easy to measure"
+          ],
+          "answer": 1,
+          "explanation": "This goes against strong moral beliefs."
+        },
+        {
+          "q": "Who criticizes speciesism?",
+          "options": [
+            "Thomas Hobbes",
+            "Plato",
+            "René Descartes",
+            "Peter Singer"
+          ],
+          "answer": 3,
+          "explanation": "He argues for equal consideration of interests."
+        },
+        {
+          "q": "How is personhood seen in many communal views?",
+          "options": [
+            "As a gift of wealth",
+            "As a brain scan result",
+            "As something developed through relations",
+            "As fixed by height"
+          ],
+          "answer": 2,
+          "explanation": "Duties and care help one to become a person."
+        }
+      ],
+      "flashcards": [
+        [
+          "Four possible criteria for personhood",
+          "Consciousness, reason, self-awareness and relations."
+        ],
+        [
+          "Moral patient",
+          "A being that can be wronged, even if it cannot be held responsible."
+        ],
+        [
+          "Dignity",
+          "Worth that has no price."
+        ],
+        [
+          "Legal person",
+          "Anything that the law treats as having rights and duties."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain the difference between a moral agent and a moral patient.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Agent",
+              "keywords": [
+                "responsible"
+              ]
+            },
+            {
+              "point": "Patient",
+              "keywords": [
+                "wronged"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "baby",
+                "dog"
+              ]
+            }
+          ],
+          "modelAnswer": "A moral agent can be held responsible for what it does, such as an adult. A moral patient can be wronged, even if it is not responsible. A baby is a moral patient but not yet a moral agent."
+        },
+        {
+          "q": "Evaluate the view that only rational beings are persons.",
+          "marks": 4,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Strength",
+              "keywords": [
+                "choose",
+                "duties"
+              ]
+            },
+            {
+              "point": "Weakness",
+              "keywords": [
+                "babies",
+                "dementia"
+              ]
+            },
+            {
+              "point": "Alternative",
+              "keywords": [
+                "relations",
+                "degree"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "too narrow"
+              ]
+            }
+          ],
+          "modelAnswer": "Reason explains why persons can choose and have duties. But babies and people with severe dementia would lose their status, which seems wrong. A view based on relations or on the ability to feel would protect them. The rational view is too narrow as a test of who deserves respect."
+        },
+        {
+          "q": "Discuss whether an advanced robot should have rights.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "suffer",
+                "aware"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "tool",
+                "program"
+              ]
+            },
+            {
+              "point": "Risk",
+              "keywords": [
+                "compan",
+                "blame"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "only if"
+              ]
+            }
+          ],
+          "modelAnswer": "If a robot could suffer or was aware of itself, it would be hard to deny it some moral standing. Present robots are tools that follow a program and have no known feelings. Giving them rights could also let companies avoid blame. They should have rights only if there is strong evidence that they can feel."
+        }
+      ],
+      "syllabus": "Core theme: being human."
+    },
+    {
+      "name": "B5 Human nature",
+      "summary": "Is there something that all humans share?",
+      "notes": [
+        "Essentialism says that humans have a fixed nature. Aristotle called the human being a rational and political animal.",
+        "Hobbes: people seek power and safety, so life without a state would be harsh. Rousseau: people are naturally caring, and society corrupts them.",
+        "Mencius: human nature tends to good, like sprouts that need care. Xunzi: it tends to bad, and needs training.",
+        "Existentialists deny a fixed nature. Sartre: existence comes before essence.",
+        "Marx: what we are depends on our work and social conditions.",
+        "Darwin and genetics show shared origins and links with other animals. Nature and upbringing work together.",
+        "Claims about human nature have been used to justify inequality, so ask who makes the claim and why."
+      ],
+      "definitions": [
+        [
+          "Essentialism",
+          "The view that things have a fixed nature that makes them what they are."
+        ],
+        [
+          "State of nature",
+          "The imagined condition of humans without government."
+        ],
+        [
+          "Existence precedes essence",
+          "Sartre's claim that we first exist and then make ourselves what we are."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which thinker said that human nature tends towards good?",
+          "options": [
+            "Xunzi",
+            "Hobbes",
+            "Machiavelli",
+            "Mencius"
+          ],
+          "answer": 3,
+          "explanation": "He used the image of sprouts."
+        },
+        {
+          "q": "What does Sartre mean by existence precedes essence?",
+          "options": [
+            "We are designed for a purpose",
+            "Souls live before birth",
+            "We make ourselves through choices",
+            "Essence is a perfume"
+          ],
+          "answer": 2,
+          "explanation": "There is no given human nature."
+        },
+        {
+          "q": "How did Hobbes describe life without a state?",
+          "options": [
+            "Peaceful and rich",
+            "Without any people",
+            "Harsh and short, because of fear and competition",
+            "Ruled by law"
+          ],
+          "answer": 2,
+          "explanation": "This is why people accept a strong ruler."
+        },
+        {
+          "q": "Why is human nature a political idea?",
+          "options": [
+            "It is a party name",
+            "It can be used to justify who should rule",
+            "It is decided by vote",
+            "It has no effect on politics"
+          ],
+          "answer": 1,
+          "explanation": "Claims about women or races are examples from history."
+        },
+        {
+          "q": "What shapes human beings most, according to Marx?",
+          "options": [
+            "Social and economic conditions",
+            "The stars",
+            "A fixed soul",
+            "Climate alone"
+          ],
+          "answer": 0,
+          "explanation": "Consciousness is shaped by social life."
+        },
+        {
+          "q": "What did Rousseau think about society?",
+          "options": [
+            "It can corrupt natural compassion",
+            "It has no influence",
+            "It is always perfect",
+            "It came before humans"
+          ],
+          "answer": 0,
+          "explanation": "Inequality and vanity grow with it."
+        }
+      ],
+      "flashcards": [
+        [
+          "Aristotle's description of humans",
+          "Rational and political animals."
+        ],
+        [
+          "Mencius and Xunzi",
+          "Nature tends to good; nature tends to bad."
+        ],
+        [
+          "Nature and nurture",
+          "What we are born with, and how we are brought up."
+        ],
+        [
+          "Rousseau against Hobbes",
+          "Natural compassion against natural competition."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Compare the views of Hobbes and Rousseau on human nature.",
+          "marks": 3,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Hobbes",
+              "keywords": [
+                "fear",
+                "compet"
+              ]
+            },
+            {
+              "point": "Rousseau",
+              "keywords": [
+                "compassion"
+              ]
+            },
+            {
+              "point": "Society",
+              "keywords": [
+                "society"
+              ]
+            }
+          ],
+          "modelAnswer": "Hobbes thinks that people are driven by competition and fear, so they need a strong state. Rousseau thinks that people have natural compassion, and that society with property and vanity makes them worse. For one the state cures the problem, and for the other society is part of its cause."
+        },
+        {
+          "q": "Evaluate the claim that there is no human nature.",
+          "marks": 3,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Support",
+              "keywords": [
+                "cultur",
+                "choice"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "biolog",
+                "language"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "both"
+              ]
+            }
+          ],
+          "modelAnswer": "Great differences between cultures and our freedom of choice support the claim. But biology gives all humans shared needs, language and emotions. Both seem partly right: we have a common base, but it leaves wide room for what we make of ourselves."
+        },
+        {
+          "q": "Discuss whether humans are naturally selfish.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "surviv"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "help",
+                "babies"
+              ]
+            },
+            {
+              "point": "Definition",
+              "keywords": [
+                "selfish"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "not only"
+              ]
+            }
+          ],
+          "modelAnswer": "We need to survive, and people often put themselves first. Yet people help strangers, and even babies show signs of sharing and concern. Some reply that helping is selfish because it feels good, but then the word selfish loses its meaning. Humans are not only selfish: they have both tendencies, and society can strengthen either."
+        }
+      ],
+      "syllabus": "Core theme: being human."
+    },
+    {
+      "name": "B6 Freedom",
+      "summary": "Do we really choose?",
+      "notes": [
+        "Determinism: every event, including a choice, has causes that make it happen.",
+        "Hard determinism: determinism is true, so there is no free will. Libertarianism: we have free will, so determinism is false.",
+        "Compatibilism (Hume): being free means acting on your own wishes without force, which fits with determinism.",
+        "Sartre: we are condemned to be free. Bad faith is pretending that we have no choice.",
+        "Social limits matter too: poverty, oppression and habits shape real options.",
+        "Libet's experiments found brain activity before people reported a decision. What this shows is debated.",
+        "Responsibility: if nobody could have done otherwise, can we praise or punish? Frankfurt argued that we can, if the act came from the person's own will."
+      ],
+      "definitions": [
+        [
+          "Determinism",
+          "The view that every event is the necessary result of earlier causes."
+        ],
+        [
+          "Compatibilism",
+          "The view that free will and determinism can both be true."
+        ],
+        [
+          "Bad faith",
+          "Lying to oneself about one's own freedom."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which view says that free will and determinism fit together?",
+          "options": [
+            "Hard determinism",
+            "Libertarianism",
+            "Compatibilism",
+            "Solipsism"
+          ],
+          "answer": 2,
+          "explanation": "Free means acting on your own wishes."
+        },
+        {
+          "q": "A waiter says that he has no choice but to be a waiter for ever. What would Sartre call this?",
+          "options": [
+            "Good will",
+            "Bad faith",
+            "Virtue",
+            "Alienation of labour"
+          ],
+          "answer": 1,
+          "explanation": "He denies his own freedom."
+        },
+        {
+          "q": "What did Libet's experiments measure?",
+          "options": [
+            "Brain activity before reported decisions",
+            "The weight of the brain",
+            "Dreams",
+            "Honesty"
+          ],
+          "answer": 0,
+          "explanation": "Their meaning is still debated."
+        },
+        {
+          "q": "What does a libertarian about free will believe?",
+          "options": [
+            "All taxes are wrong",
+            "Nothing is free",
+            "The brain is a machine only",
+            "Some choices are not determined"
+          ],
+          "answer": 3,
+          "explanation": "This differs from political libertarianism."
+        },
+        {
+          "q": "Why does determinism seem to threaten blame?",
+          "options": [
+            "Nobody does wrong",
+            "Blame is illegal",
+            "The person could not have done otherwise",
+            "Laws are not caused"
+          ],
+          "answer": 2,
+          "explanation": "Frankfurt challenged this link."
+        },
+        {
+          "q": "Which case limits freedom through social conditions?",
+          "options": [
+            "A person who chooses tea",
+            "A girl who is not allowed to go to school",
+            "A stone that falls",
+            "A chess player who thinks"
+          ],
+          "answer": 1,
+          "explanation": "Real options matter as well as inner choice."
+        }
+      ],
+      "flashcards": [
+        [
+          "Sartre's phrase on freedom",
+          "We are condemned to be free."
+        ],
+        [
+          "Hard determinism",
+          "Everything is caused, so there is no free will."
+        ],
+        [
+          "Two kinds of limits on freedom",
+          "Inner causes and outer social conditions."
+        ],
+        [
+          "Frankfurt's point",
+          "One can be responsible even without another option."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain compatibilism with an example.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Own wishes",
+              "keywords": [
+                "want"
+              ]
+            },
+            {
+              "point": "No force",
+              "keywords": [
+                "force"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "example"
+              ]
+            }
+          ],
+          "modelAnswer": "Compatibilists say that an act is free if it comes from what you want, without force, even if your wants have causes. For example, a student who goes to the library to learn is free, but one who is dragged there is not."
+        },
+        {
+          "q": "Evaluate Sartre's claim that we are always free.",
+          "marks": 4,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Strength",
+              "keywords": [
+                "responsib"
+              ]
+            },
+            {
+              "point": "Weakness",
+              "keywords": [
+                "poverty",
+                "oppress"
+              ]
+            },
+            {
+              "point": "Reply",
+              "keywords": [
+                "attitude"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "too strong"
+              ]
+            }
+          ],
+          "modelAnswer": "The claim reminds us of our responsibility and exposes excuses. But poverty, illness and oppression leave some people few real options. Sartre could reply that we still choose our attitude to a situation. The claim is too strong if freedom means real options, but useful as a warning against bad faith."
+        },
+        {
+          "q": "Discuss whether criminals should be punished if determinism is true.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Against",
+              "keywords": [
+                "deserve"
+              ]
+            },
+            {
+              "point": "For",
+              "keywords": [
+                "protect",
+                "deter"
+              ]
+            },
+            {
+              "point": "Alternative",
+              "keywords": [
+                "treat",
+                "rehabilit"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "purpose"
+              ]
+            }
+          ],
+          "modelAnswer": "If nobody could have acted otherwise, it is hard to say that they deserve to suffer. Punishment could still protect others and deter crime. Treatment and rehabilitation would make more sense than revenge. So the purpose of punishment would change, but some response to crime would remain justified."
+        }
+      ],
+      "syllabus": "Core theme: being human."
+    },
+    {
+      "name": "O1 Ethics",
+      "summary": "What should we do, and why?",
+      "notes": [
+        "Normative ethics asks what is right. Meta-ethics asks what moral words mean. Applied ethics looks at real cases.",
+        "Virtue ethics (Aristotle, Confucius): ask what a good person would do. Virtue lies between two extremes, as courage lies between fear and recklessness.",
+        "Deontology (Kant): act only on rules that you could will for everyone, and treat people as ends.",
+        "Utilitarianism (Bentham, Mill): choose what brings the greatest good for the greatest number.",
+        "Ethics of care (Gilligan, Noddings): relations and needs matter, not only abstract rules.",
+        "Relativism says that right and wrong depend on culture. A problem is that it makes it hard to criticize any culture, or to call reform progress.",
+        "Applied issues include animals, the environment, war, medicine and the distribution of wealth."
+      ],
+      "definitions": [
+        [
+          "Deontology",
+          "Ethics based on duties and rules."
+        ],
+        [
+          "Utilitarianism",
+          "The view that the right act is the one with the best results for all."
+        ],
+        [
+          "Moral relativism",
+          "The view that right and wrong depend on culture or person."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which theory would forbid a lie even if it brought good results?",
+          "options": [
+            "Act utilitarianism",
+            "Kantian deontology",
+            "Egoism",
+            "Hedonism"
+          ],
+          "answer": 1,
+          "explanation": "A rule that allows lies cannot be willed for everyone."
+        },
+        {
+          "q": "What is the golden mean?",
+          "options": [
+            "The virtue between two extremes",
+            "A tax on gold",
+            "The average income",
+            "The best result"
+          ],
+          "answer": 0,
+          "explanation": "It is Aristotle's idea."
+        },
+        {
+          "q": "What is a common objection to utilitarianism?",
+          "options": [
+            "It may sacrifice an individual for the majority",
+            "It ignores results",
+            "It has too many gods",
+            "It forbids happiness"
+          ],
+          "answer": 0,
+          "explanation": "Rights may be broken."
+        },
+        {
+          "q": "Which theory begins with relations and needs?",
+          "options": [
+            "Social contract",
+            "Nihilism",
+            "Logical positivism",
+            "Ethics of care"
+          ],
+          "answer": 3,
+          "explanation": "Gilligan and Noddings developed it."
+        },
+        {
+          "q": "Which question is meta-ethical?",
+          "options": [
+            "What does good mean?",
+            "Should I give to charity?",
+            "Is war wrong?",
+            "Is it right to eat meat?"
+          ],
+          "answer": 0,
+          "explanation": "It is about the nature of moral language."
+        },
+        {
+          "q": "What problem does relativism face?",
+          "options": [
+            "It has no examples",
+            "It needs a king",
+            "It cannot easily criticize cruel customs",
+            "It says all are the same"
+          ],
+          "answer": 2,
+          "explanation": "Each culture is right by its own standard."
+        }
+      ],
+      "flashcards": [
+        [
+          "Kant's test",
+          "Could you will your rule as a law for everyone?"
+        ],
+        [
+          "Mill on pleasure",
+          "Some pleasures are higher in quality than others."
+        ],
+        [
+          "Three branches of ethics",
+          "Meta-ethics, normative ethics and applied ethics."
+        ],
+        [
+          "Trolley problem",
+          "A case that tests results against duties."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain the difference between act and rule utilitarianism.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Act",
+              "keywords": [
+                "each act"
+              ]
+            },
+            {
+              "point": "Rule",
+              "keywords": [
+                "rule"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "promise"
+              ]
+            }
+          ],
+          "modelAnswer": "Act utilitarianism judges each act by its own results. Rule utilitarianism follows the rule that brings the best results if everyone follows it. The first could allow a broken promise when it helps a little, while the second would usually keep the promise."
+        },
+        {
+          "q": "Evaluate Kant's view that lying is always wrong.",
+          "marks": 3,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Strength",
+              "keywords": [
+                "trust",
+                "respect"
+              ]
+            },
+            {
+              "point": "Weakness",
+              "keywords": [
+                "murderer"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "too strict"
+              ]
+            }
+          ],
+          "modelAnswer": "The view protects trust and respect, because a lie uses another person. But if a murderer asks where your friend is, telling the truth seems wrong. Kant's rule is too strict in such cases, although he is right that a lie always needs a strong reason."
+        },
+        {
+          "q": "To what extent do you agree that virtue-based approaches give enough guidance for action?",
+          "marks": 3,
+          "commandTerm": "To what extent",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "character",
+                "experience"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "conflict",
+                "unclear"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "extent"
+              ]
+            }
+          ],
+          "modelAnswer": "Virtue ethics looks at character and fits real life, where experience matters more than a formula. It can be unclear in a crisis, and virtues may conflict, as honesty and kindness sometimes do. It gives guidance to some extent, above all for how to live, but hard policy questions also need principles and a look at results."
+        }
+      ],
+      "syllabus": "Optional theme."
+    },
+    {
+      "name": "O2 Epistemology",
+      "summary": "What can we know?",
+      "notes": [
+        "Traditional view: knowledge is justified true belief. Gettier (1963) showed cases of lucky true belief that do not seem to be knowledge.",
+        "Rationalists (Descartes, Leibniz) stress reason. Empiricists (Locke, Hume) stress experience. Kant said that both are needed.",
+        "Scepticism questions whether we can know at all. Descartes imagined an evil demon; a modern version is a brain in a vat.",
+        "Hume's problem of induction: past cases do not prove that the future will be the same.",
+        "Theories of truth: correspondence (fits facts), coherence (fits other beliefs) and pragmatic (works).",
+        "Zhuangzi's butterfly dream asks how we know that we are awake.",
+        "Power and knowledge: Foucault asked who decides what counts as knowledge. Fricker calls it testimonial injustice when a speaker is not believed because of prejudice."
+      ],
+      "definitions": [
+        [
+          "Empiricism",
+          "The view that knowledge comes mainly from experience."
+        ],
+        [
+          "Scepticism",
+          "Doubt about whether knowledge is possible."
+        ],
+        [
+          "Induction",
+          "Reasoning from observed cases to a general claim."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What did Gettier challenge?",
+          "options": [
+            "The existence of truth",
+            "The use of books",
+            "The laws of physics",
+            "Knowledge as justified true belief"
+          ],
+          "answer": 3,
+          "explanation": "Lucky cases meet all three conditions."
+        },
+        {
+          "q": "Which thinker raised the problem of induction?",
+          "options": [
+            "René Descartes",
+            "Plato",
+            "David Hume",
+            "Confucius"
+          ],
+          "answer": 2,
+          "explanation": "We expect the sun to rise but cannot prove it."
+        },
+        {
+          "q": "A belief is true if it matches the facts. Which theory is this?",
+          "options": [
+            "Coherence",
+            "Correspondence",
+            "Pragmatic",
+            "Relativist"
+          ],
+          "answer": 1,
+          "explanation": "Snow is white is true if snow is white."
+        },
+        {
+          "q": "What is testimonial injustice?",
+          "options": [
+            "Not being believed because of prejudice",
+            "Telling a lie in court",
+            "Losing a book",
+            "Forgetting a fact"
+          ],
+          "answer": 0,
+          "explanation": "The term comes from Miranda Fricker."
+        },
+        {
+          "q": "What was Descartes looking for with his method of doubt?",
+          "options": [
+            "An easy life",
+            "Proof that nobody knows anything",
+            "A new language",
+            "A certain foundation"
+          ],
+          "answer": 3,
+          "explanation": "He found the cogito."
+        },
+        {
+          "q": "What did Kant say about reason and experience?",
+          "options": [
+            "Only reason counts",
+            "Only experience counts",
+            "Both are needed for knowledge",
+            "Neither matters"
+          ],
+          "answer": 2,
+          "explanation": "Concepts without intuitions are empty, he argued."
+        }
+      ],
+      "flashcards": [
+        [
+          "Justified true belief",
+          "The traditional definition of knowledge."
+        ],
+        [
+          "Three theories of truth",
+          "Correspondence, coherence and pragmatic."
+        ],
+        [
+          "A priori",
+          "Known without experience, such as that all bachelors are unmarried."
+        ],
+        [
+          "Butterfly dream",
+          "Zhuangzi's question of how we tell dream from waking."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain a Gettier case.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Justified",
+              "keywords": [
+                "reason"
+              ]
+            },
+            {
+              "point": "True",
+              "keywords": [
+                "true"
+              ]
+            },
+            {
+              "point": "Luck",
+              "keywords": [
+                "luck"
+              ]
+            }
+          ],
+          "modelAnswer": "You look at a clock that has stopped, and it shows three. It happens to be three. You have good reason to believe it, and it is true, but only by luck, so it does not seem to be knowledge."
+        },
+        {
+          "q": "Evaluate empiricism as an account of knowledge.",
+          "marks": 3,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Strength",
+              "keywords": [
+                "science"
+              ]
+            },
+            {
+              "point": "Weakness",
+              "keywords": [
+                "mathematic",
+                "induction"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "partly"
+              ]
+            }
+          ],
+          "modelAnswer": "Empiricism fits the success of science, where claims are tested by observation. It has trouble with mathematics, which seems certain without experience, and with induction. It is partly right: experience gives content, but the mind also brings order to it."
+        },
+        {
+          "q": "Discuss whether we should trust experts.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "training"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "wrong",
+                "interest"
+              ]
+            },
+            {
+              "point": "Conditions",
+              "keywords": [
+                "evidence",
+                "agree"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "reasonable"
+              ]
+            }
+          ],
+          "modelAnswer": "Experts have training that most of us lack, and nobody can test everything. Experts can be wrong or have an interest in the result. It helps to check whether they give evidence and whether other experts agree. Trust is reasonable when it is open to correction, not when it is blind."
+        }
+      ],
+      "syllabus": "Optional theme."
+    },
+    {
+      "name": "O3 Philosophy of religion",
+      "summary": "God, evil and religious experience.",
+      "notes": [
+        "Arguments for God: ontological (Anselm: the greatest being must exist), cosmological (Aquinas, and al-Ghazali: a first cause) and design (order suggests a designer).",
+        "Objections: Kant said that existence is not a property. Hume doubted the comparison with human design. Evolution explains much order without a plan.",
+        "The problem of evil: how can evil exist if God is all-good, all-powerful and all-knowing?",
+        "Answers include free will and soul-making (Hick). Critics point to the suffering of children and animals.",
+        "Religious experience can feel like direct contact, but it is private and has other possible explanations.",
+        "Faith and reason: Pascal's wager says that belief is the better bet. Kierkegaard spoke of a leap.",
+        "Not all religions centre on a creator God. Many Buddhist and Daoist traditions do not."
+      ],
+      "definitions": [
+        [
+          "Theism",
+          "Belief in a personal God who made and sustains the world."
+        ],
+        [
+          "Theodicy",
+          "An attempt to explain why God allows evil."
+        ],
+        [
+          "Ontological argument",
+          "An argument that God must exist because of what God is."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which argument begins with the idea of a first cause?",
+          "options": [
+            "Ontological",
+            "Cosmological",
+            "Moral",
+            "Design"
+          ],
+          "answer": 1,
+          "explanation": "Everything that begins has a cause."
+        },
+        {
+          "q": "Who said that existence is not a property?",
+          "options": [
+            "Kant",
+            "Anselm",
+            "Aquinas",
+            "Pascal"
+          ],
+          "answer": 0,
+          "explanation": "It is an objection to the ontological argument."
+        },
+        {
+          "q": "What is the free will defence?",
+          "options": [
+            "Evil does not exist",
+            "God has no power",
+            "Freedom is an illusion",
+            "Evil results from human freedom, which is worth having"
+          ],
+          "answer": 3,
+          "explanation": "It deals best with moral evil."
+        },
+        {
+          "q": "Which kind of evil is an earthquake?",
+          "options": [
+            "Moral evil",
+            "Social evil",
+            "Natural evil",
+            "Logical evil"
+          ],
+          "answer": 2,
+          "explanation": "It is not caused by a human choice."
+        },
+        {
+          "q": "What does Pascal's wager say?",
+          "options": [
+            "God can be proved by maths",
+            "Believing is the better bet",
+            "Games are sinful",
+            "Faith is impossible"
+          ],
+          "answer": 1,
+          "explanation": "The possible gain is infinite."
+        },
+        {
+          "q": "How does evolution affect the design argument?",
+          "options": [
+            "It explains complex life without a designer",
+            "It proves a designer",
+            "It denies order",
+            "It has no link"
+          ],
+          "answer": 0,
+          "explanation": "Some believers hold that God works through it."
+        }
+      ],
+      "flashcards": [
+        [
+          "Three classic arguments for God",
+          "Ontological, cosmological and design."
+        ],
+        [
+          "Soul-making",
+          "Hick's view that suffering helps people to grow."
+        ],
+        [
+          "Agnostic",
+          "A person who holds that we do not or cannot know whether God exists."
+        ],
+        [
+          "Moral and natural evil",
+          "Caused by people, and caused by nature."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain the logical problem of evil.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Attributes",
+              "keywords": [
+                "all-powerful"
+              ]
+            },
+            {
+              "point": "Evil exists",
+              "keywords": [
+                "evil exists"
+              ]
+            },
+            {
+              "point": "Conflict",
+              "keywords": [
+                "cannot"
+              ]
+            }
+          ],
+          "modelAnswer": "God is said to be all-good, all-powerful and all-knowing. Such a being would want to remove evil and would be able to. But evil exists. So it seems that all of these claims cannot be true together."
+        },
+        {
+          "q": "Evaluate the design argument.",
+          "marks": 4,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Strength",
+              "keywords": [
+                "order"
+              ]
+            },
+            {
+              "point": "Weakness",
+              "keywords": [
+                "evolution",
+                "hume"
+              ]
+            },
+            {
+              "point": "Modern version",
+              "keywords": [
+                "laws",
+                "constants"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "overall"
+              ]
+            }
+          ],
+          "modelAnswer": "The order of nature is striking, and design is a simple explanation. Hume said that the world is not like a machine, and evolution explains living things. A modern version points to the laws and constants that allow life, though others answer with many universes or chance. Overall it may support belief, but it does not prove a God of any one religion."
+        },
+        {
+          "q": "Discuss whether religious experience is good evidence for God.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "many people",
+                "seems"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "brain",
+                "culture"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "for the person"
+              ]
+            }
+          ],
+          "modelAnswer": "Many people in many cultures report such experiences, and we normally trust how things seem. But they may come from the brain or from what a culture leads people to expect, and they conflict between religions. They can be good evidence for the person who has them, but weaker for others."
+        }
+      ],
+      "syllabus": "Optional theme."
+    },
+    {
+      "name": "O4 Political philosophy",
+      "summary": "Power, justice, rights and freedom.",
+      "notes": [
+        "Why obey the state? Social contract thinkers say that we agree, openly or not. Hobbes wants a strong ruler, Locke limited government that protects rights, and Rousseau the general will.",
+        "Justice: Rawls asks us to choose rules behind a veil of ignorance. He argues for equal liberties, and that inequality must help the worst off.",
+        "Nozick: justice is about fair gain and transfer. Taxation for redistribution violates rights.",
+        "Berlin: negative liberty is freedom from interference. Positive liberty is the power to direct your own life.",
+        "Mill's harm principle: power may be used against a person only to prevent harm to others.",
+        "Confucius stressed moral rulers and duties. The Dao De Jing favours light rule.",
+        "Rights may be seen as natural, as given by law or as agreed by people. Critics ask whether they are truly universal."
+      ],
+      "definitions": [
+        [
+          "Social contract",
+          "The idea that authority rests on an agreement among people."
+        ],
+        [
+          "Veil of ignorance",
+          "Rawls's idea of choosing rules without knowing your own place in society."
+        ],
+        [
+          "Harm principle",
+          "Mill's view that freedom may be limited only to prevent harm to others."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What do people behind the veil of ignorance not know?",
+          "options": [
+            "That society exists",
+            "Any facts at all",
+            "What rules are",
+            "Their own place in society"
+          ],
+          "answer": 3,
+          "explanation": "This makes the choice fair."
+        },
+        {
+          "q": "Which thinker defended a minimal state?",
+          "options": [
+            "John Rawls",
+            "Karl Marx",
+            "Robert Nozick",
+            "Plato"
+          ],
+          "answer": 2,
+          "explanation": "He opposed redistribution by tax."
+        },
+        {
+          "q": "A law forces adults to exercise for their own good. What would Mill say?",
+          "options": [
+            "It is fine because health is good",
+            "It goes beyond the harm principle",
+            "It is a social contract",
+            "It is positive liberty"
+          ],
+          "answer": 1,
+          "explanation": "The person harms only themselves."
+        },
+        {
+          "q": "What is negative liberty?",
+          "options": [
+            "Freedom from interference",
+            "Having no rights",
+            "Freedom to harm",
+            "Control over others"
+          ],
+          "answer": 0,
+          "explanation": "It comes from Isaiah Berlin's essay of 1958."
+        },
+        {
+          "q": "When may people resist a government, according to Locke?",
+          "options": [
+            "Never",
+            "When taxes exist",
+            "Only in wartime",
+            "When it breaks their basic rights"
+          ],
+          "answer": 3,
+          "explanation": "Government holds power on trust."
+        },
+        {
+          "q": "What does Rawls's difference principle allow?",
+          "options": [
+            "Any inequality",
+            "No inequality at all",
+            "Inequality that benefits the worst off",
+            "Rule by the rich"
+          ],
+          "answer": 2,
+          "explanation": "For example, higher pay for doctors if all gain."
+        }
+      ],
+      "flashcards": [
+        [
+          "Two kinds of liberty",
+          "Negative and positive."
+        ],
+        [
+          "Hobbes's book",
+          "Leviathan, 1651."
+        ],
+        [
+          "Rawls's book",
+          "A Theory of Justice, 1971."
+        ],
+        [
+          "Civil disobedience",
+          "Openly breaking an unjust law to change it."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain Rawls's veil of ignorance.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Do not know",
+              "keywords": [
+                "not know"
+              ]
+            },
+            {
+              "point": "Fair",
+              "keywords": [
+                "fair"
+              ]
+            },
+            {
+              "point": "Result",
+              "keywords": [
+                "worst off",
+                "liberties"
+              ]
+            }
+          ],
+          "modelAnswer": "Imagine that you choose the rules of society, but do not know whether you will be rich or poor, healthy or ill. You would then choose fair rules. Rawls thinks that people would want equal basic liberties and protection for the worst off."
+        },
+        {
+          "q": "Evaluate the claim that there is an irresolvable tension between liberty and our obligations to others.",
+          "marks": 3,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Tension",
+              "keywords": [
+                "tax",
+                "limit"
+              ]
+            },
+            {
+              "point": "Agreement",
+              "keywords": [
+                "positive",
+                "school"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "tension"
+              ]
+            }
+          ],
+          "modelAnswer": "Obligations such as tax or vaccination rules limit what we may do, so there is a real conflict with negative liberty. If liberty is positive, obligations can increase it: a school paid for by all gives poor children real choices. The tension is therefore not irresolvable, but it returns in each new case and must be balanced."
+        },
+        {
+          "q": "Discuss whether it is ever right to break the law.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Against",
+              "keywords": [
+                "order"
+              ]
+            },
+            {
+              "point": "For",
+              "keywords": [
+                "unjust"
+              ]
+            },
+            {
+              "point": "Conditions",
+              "keywords": [
+                "peaceful",
+                "accept"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Law gives order, and if everyone chose which laws to obey, trust would fail. Yet some laws are unjust, as under apartheid. Thinkers such as King set conditions: try legal means, stay peaceful and accept the penalty. I conclude that it can be right when a law breaks basic rights and these conditions are met."
+        }
+      ],
+      "syllabus": "Optional theme."
+    },
+    {
+      "name": "O5 Aesthetics",
+      "summary": "What is art, and can taste be wrong?",
+      "notes": [
+        "What is art? Answers: imitation (Plato, Aristotle), expression of feeling (Tolstoy, Collingwood), form (Bell) and what the art world accepts (Danto, Dickie).",
+        "Plato mistrusted art as a copy of a copy. Aristotle thought that tragedy can clear and teach the emotions (catharsis).",
+        "Hume: taste differs, but good judges with practice tend to agree. Kant: a judgement of beauty is felt, yet it claims that others should agree.",
+        "Duchamp's Fountain (1917), a urinal, asked whether choice and context can make art.",
+        "Wabi-sabi in Japan values the simple and the imperfect. Ideas of beauty differ between cultures.",
+        "Art and morality: can a work be great if its message or maker is bad?",
+        "Art can serve power, protest, identity and memory. New questions include work made with artificial intelligence."
+      ],
+      "definitions": [
+        [
+          "Aesthetic judgement",
+          "A judgement about beauty or artistic value."
+        ],
+        [
+          "Catharsis",
+          "The release or clearing of emotions through art."
+        ],
+        [
+          "Institutional theory",
+          "The view that art is what the art world treats as art."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which work raised the question whether an ordinary object can be art?",
+          "options": [
+            "The Mona Lisa",
+            "The Parthenon",
+            "Duchamp's Fountain",
+            "Hokusai's Great Wave"
+          ],
+          "answer": 2,
+          "explanation": "It was a urinal signed R. Mutt."
+        },
+        {
+          "q": "Why did Plato mistrust art?",
+          "options": [
+            "It costs too much",
+            "It is too quiet",
+            "It needs machines",
+            "It copies things that are already copies of the Forms"
+          ],
+          "answer": 3,
+          "explanation": "It leads us away from truth."
+        },
+        {
+          "q": "What did Tolstoy think art does?",
+          "options": [
+            "Copies nature exactly",
+            "Raises prices",
+            "Follows rules of geometry",
+            "Passes on feeling from artist to audience"
+          ],
+          "answer": 3,
+          "explanation": "This is an expression theory."
+        },
+        {
+          "q": "What does Kant say about judgements of beauty?",
+          "options": [
+            "They are felt but claim agreement from others",
+            "They are facts of physics",
+            "They are only about use",
+            "They are always wrong"
+          ],
+          "answer": 0,
+          "explanation": "Beauty is not only private liking."
+        },
+        {
+          "q": "What does wabi-sabi value?",
+          "options": [
+            "Gold and symmetry",
+            "Speed",
+            "Size",
+            "Simplicity and imperfection"
+          ],
+          "answer": 3,
+          "explanation": "It is a Japanese idea."
+        },
+        {
+          "q": "Which question is about art and morality?",
+          "options": [
+            "Is this blue?",
+            "Can a film be great if it praises cruelty?",
+            "How old is the canvas?",
+            "Who owns the frame?"
+          ],
+          "answer": 1,
+          "explanation": "It asks whether ethical faults are artistic faults."
+        }
+      ],
+      "flashcards": [
+        [
+          "Four answers to what art is",
+          "Imitation, expression, form and institution."
+        ],
+        [
+          "Significant form",
+          "Clive Bell's term for the lines and colours that move us."
+        ],
+        [
+          "Hume's good judge",
+          "Someone with practice, clear sense and no prejudice."
+        ],
+        [
+          "Catharsis",
+          "Aristotle's idea about the effect of tragedy."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain the institutional theory of art.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Art world",
+              "keywords": [
+                "museum",
+                "critic"
+              ]
+            },
+            {
+              "point": "Status",
+              "keywords": [
+                "treat",
+                "accept"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "fountain"
+              ]
+            }
+          ],
+          "modelAnswer": "On this theory something is art if people in the art world, such as artists, critics and museum staff, treat it as a candidate for appreciation. Duchamp's Fountain is art because of this, and not because of how it looks."
+        },
+        {
+          "q": "Evaluate the claim that beauty is only in the eye of the beholder.",
+          "marks": 3,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "differ"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "agree",
+                "reasons"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "partly"
+              ]
+            }
+          ],
+          "modelAnswer": "Tastes differ between people and cultures, which supports the claim. But we give reasons for our judgements, learn to see more, and many works win praise for centuries, so people agree more than the claim suggests. Beauty is partly personal, but it is not only private liking."
+        },
+        {
+          "q": "Discuss whether a picture made by artificial intelligence can be art.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Against",
+              "keywords": [
+                "intention",
+                "feel"
+              ]
+            },
+            {
+              "point": "For",
+              "keywords": [
+                "choice",
+                "audience"
+              ]
+            },
+            {
+              "point": "Fairness",
+              "keywords": [
+                "artists"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Expression theories would say no, because the program has no intention and does not feel. Others stress the choice of the person who gives instructions, or the response of the audience. There is also a question of fairness to artists whose work was used for training. I conclude that it can be art when a person shapes it with a purpose, but the credit should be honest."
+        }
+      ],
+      "syllabus": "Optional theme."
+    },
+    {
+      "name": "O6 Philosophy of science",
+      "summary": "What makes science special, if anything?",
+      "notes": [
+        "Demarcation: how do we tell science from non-science? Popper: a scientific claim must be falsifiable.",
+        "Verification (logical positivists) asked for claims to be confirmed by experience. General laws can never be fully verified.",
+        "Kuhn: science works within a paradigm until problems pile up and a revolution brings a new one.",
+        "Realists say that good theories are true or nearly true of the world. Anti-realists say that they are useful tools.",
+        "Observation is theory-laden: what we see depends on what we know.",
+        "Values enter science through the choice of questions, money and the use of results.",
+        "Feminist and postcolonial critics ask whose knowledge has been left out, including Indigenous knowledge."
+      ],
+      "definitions": [
+        [
+          "Falsifiability",
+          "The quality of a claim that could be shown to be false by a test."
+        ],
+        [
+          "Paradigm",
+          "A shared framework of theory and method in a science."
+        ],
+        [
+          "Scientific realism",
+          "The view that good theories describe the world as it is."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which claim is falsifiable?",
+          "options": [
+            "All swans are white",
+            "Something will happen some day",
+            "Fate decides everything",
+            "It will rain or not rain"
+          ],
+          "answer": 0,
+          "explanation": "One black swan shows that it is false."
+        },
+        {
+          "q": "Whose idea is the paradigm shift?",
+          "options": [
+            "Karl Popper",
+            "Francis Bacon",
+            "David Hume",
+            "Thomas Kuhn"
+          ],
+          "answer": 3,
+          "explanation": "His book came out in 1962."
+        },
+        {
+          "q": "What does theory-laden observation mean?",
+          "options": [
+            "Theories are heavy",
+            "Observation is useless",
+            "What we observe depends on our ideas",
+            "Only theories matter"
+          ],
+          "answer": 2,
+          "explanation": "A doctor sees more in an X-ray than a child does."
+        },
+        {
+          "q": "What do anti-realists say about electrons?",
+          "options": [
+            "They are ghosts",
+            "They are useful for prediction, and may not be real",
+            "They are visible",
+            "They are never used"
+          ],
+          "answer": 1,
+          "explanation": "A theory can work without being true."
+        },
+        {
+          "q": "Why can general laws not be fully verified?",
+          "options": [
+            "We cannot check all cases",
+            "They are secret",
+            "They are too short",
+            "They change daily"
+          ],
+          "answer": 0,
+          "explanation": "This is linked with the problem of induction."
+        },
+        {
+          "q": "Where do values most clearly enter science?",
+          "options": [
+            "In the boiling point of water",
+            "In the number of planets",
+            "In the length of a metre",
+            "In the choice of what to study"
+          ],
+          "answer": 3,
+          "explanation": "Money and public need affect it."
+        }
+      ],
+      "flashcards": [
+        [
+          "Popper's test for science",
+          "Falsifiability."
+        ],
+        [
+          "Example of a paradigm shift",
+          "From an Earth-centred to a Sun-centred system."
+        ],
+        [
+          "Normal science",
+          "Kuhn's term for puzzle solving within a paradigm."
+        ],
+        [
+          "Pseudoscience",
+          "Something that claims to be science but does not meet its standards."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain Popper's view of the difference between science and pseudoscience.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Falsifiable",
+              "keywords": [
+                "false"
+              ]
+            },
+            {
+              "point": "Risk",
+              "keywords": [
+                "risk",
+                "test"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "astrology"
+              ]
+            }
+          ],
+          "modelAnswer": "For Popper a scientific theory takes a risk: it says what would show that it is false, and scientists test it. Astrology is so vague that any event seems to fit, so it is not science."
+        },
+        {
+          "q": "Evaluate Kuhn's account of scientific change.",
+          "marks": 3,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Strength",
+              "keywords": [
+                "history"
+              ]
+            },
+            {
+              "point": "Weakness",
+              "keywords": [
+                "relativ",
+                "progress"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "overall"
+              ]
+            }
+          ],
+          "modelAnswer": "Kuhn fits much of the history of science, such as the move to a Sun-centred system, and shows the role of community. If paradigms cannot be compared, it is hard to explain progress, and critics feared relativism. Overall he describes how scientists behave well, but new theories also win because they predict more."
+        },
+        {
+          "q": "Discuss whether science is free from values.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "test",
+                "method"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "funding",
+                "choice"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "distin"
+              ]
+            }
+          ],
+          "modelAnswer": "The method aims to be neutral, since tests can be repeated by anyone. The choice of topics, funding and use of results depends on values, and some groups were studied less in medicine. We should distinguish between results, which can be tested by all, and aims, which always involve values."
+        }
+      ],
+      "syllabus": "Optional theme."
+    },
+    {
+      "name": "O7 Social philosophy",
+      "summary": "Society, work, family, gender and technology.",
+      "notes": [
+        "Is society more than the people in it? Individualists say no. Holists say that groups and structures have a reality of their own.",
+        "Tradition and change: Burke valued slow growth. Critical thinkers want to uncover hidden power.",
+        "Work: Marx said that workers under capitalism are alienated from their product, their activity, others and themselves.",
+        "Gender: de Beauvoir wrote that one is not born, but becomes, a woman. Butler sees gender as something that is performed.",
+        "Intersectionality (Crenshaw): race, gender and class combine in ways that a single category misses.",
+        "Family, community and care: how much do we owe to those close to us, and how much to strangers?",
+        "Media and technology shape recognition, privacy and public debate."
+      ],
+      "definitions": [
+        [
+          "Alienation",
+          "Being cut off from one's work, others or self."
+        ],
+        [
+          "Social construct",
+          "Something that exists because people treat it as real, such as money."
+        ],
+        [
+          "Intersectionality",
+          "How different kinds of identity and disadvantage combine."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What did Marx mean by alienation from the product?",
+          "options": [
+            "Products break",
+            "Workers dislike shops",
+            "Workers do not own or control what they make",
+            "Prices are too high"
+          ],
+          "answer": 2,
+          "explanation": "The product belongs to someone else."
+        },
+        {
+          "q": "Which is a social construct?",
+          "options": [
+            "Gravity",
+            "Oxygen",
+            "A mountain",
+            "Money"
+          ],
+          "answer": 3,
+          "explanation": "It works because people accept it."
+        },
+        {
+          "q": "Who wrote that one is not born, but becomes, a woman?",
+          "options": [
+            "Judith Butler",
+            "Edmund Burke",
+            "Kimberlé Crenshaw",
+            "Simone de Beauvoir"
+          ],
+          "answer": 3,
+          "explanation": "It is in The Second Sex."
+        },
+        {
+          "q": "What does intersectionality help us to see?",
+          "options": [
+            "Combined forms of disadvantage",
+            "Traffic problems",
+            "Only class",
+            "Only age"
+          ],
+          "answer": 0,
+          "explanation": "Crenshaw used cases of Black women at work."
+        },
+        {
+          "q": "What is methodological individualism?",
+          "options": [
+            "Living alone",
+            "Explaining society through individuals and their actions",
+            "Denying all groups in law",
+            "Voting twice"
+          ],
+          "answer": 1,
+          "explanation": "Holists disagree."
+        },
+        {
+          "q": "Is a social construct unreal?",
+          "options": [
+            "No, it can have strong effects",
+            "Yes, it can be ignored",
+            "Yes, it is a dream",
+            "No, it is made of atoms only"
+          ],
+          "answer": 0,
+          "explanation": "Money and borders shape lives."
+        }
+      ],
+      "flashcards": [
+        [
+          "Four kinds of alienation in Marx",
+          "From product, activity, others and human nature."
+        ],
+        [
+          "Butler on gender",
+          "Gender is performed through repeated acts."
+        ],
+        [
+          "Holism",
+          "The view that social wholes are more than their parts."
+        ],
+        [
+          "Example of a social construct",
+          "Money, borders or a job title."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain what it means to say that gender is socially constructed.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Roles",
+              "keywords": [
+                "roles"
+              ]
+            },
+            {
+              "point": "Differs",
+              "keywords": [
+                "differ"
+              ]
+            },
+            {
+              "point": "Learned",
+              "keywords": [
+                "learn"
+              ]
+            }
+          ],
+          "modelAnswer": "It means that ideas and roles of men and women are made by society and not simply given by biology. They differ between times and places. Children learn them through family, school and media."
+        },
+        {
+          "q": "Evaluate Marx's idea of alienated work for today's jobs.",
+          "marks": 3,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Fits",
+              "keywords": [
+                "warehouse",
+                "app"
+              ]
+            },
+            {
+              "point": "Does not fit",
+              "keywords": [
+                "enjoy",
+                "creative"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "overall"
+              ]
+            }
+          ],
+          "modelAnswer": "The idea fits a warehouse worker whose every move is measured by software. It fits less well for people who enjoy creative or caring work and have some control. Overall it is still useful, if we look at control and meaning and not only at who owns the factory."
+        },
+        {
+          "q": "Discuss whether we have stronger duties to family than to strangers.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "relation",
+                "care"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "equal",
+                "utilitar"
+              ]
+            },
+            {
+              "point": "Limits",
+              "keywords": [
+                "basic needs"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Relations of care create special duties, as parents owe more to their own child. Utilitarians reply that all people count as equal, so distance should not matter. A middle way allows special care, but not at the cost of the basic needs of others. I conclude that duties to family are stronger, but they do not cancel duties to strangers."
+        }
+      ],
+      "syllabus": "Optional theme."
+    },
+    {
+      "name": "H1 Philosophy and contemporary issues (HL)",
+      "summary": "New machines and a changing planet.",
+      "notes": [
+        "The HL extension asks what philosophy says about technology and the environment. Paper 3 gives an unseen text.",
+        "Technology: does it only serve our aims, or does it change how we see the world? Heidegger warned that it makes us see everything as a resource.",
+        "Issues: privacy, surveillance, automation, responsibility for artificial intelligence, human enhancement and access.",
+        "Environment: does nature have value in itself (intrinsic) or only for us (instrumental)?",
+        "Views: human-centred (anthropocentric), life-centred (Taylor), ecosystem-centred (Leopold's land ethic) and deep ecology (Naess).",
+        "Duties to future people: they do not exist yet, but our acts will affect them. Climate justice asks who should pay.",
+        "Indigenous and Eastern traditions often see humans as part of nature and not as its masters."
+      ],
+      "definitions": [
+        [
+          "Intrinsic value",
+          "Value that something has in itself."
+        ],
+        [
+          "Anthropocentrism",
+          "The view that humans are the centre of value."
+        ],
+        [
+          "Surveillance",
+          "Close watching of people, often through technology."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A forest matters even if nobody uses it. Which value is this?",
+          "options": [
+            "Instrumental",
+            "Market",
+            "Intrinsic",
+            "Aesthetic price"
+          ],
+          "answer": 2,
+          "explanation": "It is good in itself."
+        },
+        {
+          "q": "Who wrote about the land ethic?",
+          "options": [
+            "Martin Heidegger",
+            "Aldo Leopold",
+            "John Rawls",
+            "Jeremy Bentham"
+          ],
+          "answer": 1,
+          "explanation": "He widened the moral community to soil, water, plants and animals."
+        },
+        {
+          "q": "What did Heidegger fear about modern technology?",
+          "options": [
+            "It makes us see the world as a stock of resources",
+            "It is too slow",
+            "It uses too much metal",
+            "It is only for children"
+          ],
+          "answer": 0,
+          "explanation": "People may be seen this way too."
+        },
+        {
+          "q": "What makes duties to future people puzzling?",
+          "options": [
+            "They are too rich",
+            "They have no rights to food",
+            "They live abroad",
+            "They do not exist yet"
+          ],
+          "answer": 3,
+          "explanation": "Still, our acts will affect whoever is born."
+        },
+        {
+          "q": "A self-driving car hurts someone. What is the responsibility gap?",
+          "options": [
+            "The car must go to prison",
+            "Nobody was hurt",
+            "It is unclear who should be blamed",
+            "The law forbids cars"
+          ],
+          "answer": 2,
+          "explanation": "Maker, owner and programmer may all share it."
+        },
+        {
+          "q": "Which view protects nature only because it helps humans?",
+          "options": [
+            "Deep ecology",
+            "Anthropocentrism",
+            "Biocentrism",
+            "Land ethic"
+          ],
+          "answer": 1,
+          "explanation": "It can still support strong protection."
+        }
+      ],
+      "flashcards": [
+        [
+          "Two topics of the HL extension",
+          "Technology and the environment."
+        ],
+        [
+          "Arne Naess",
+          "Founder of deep ecology."
+        ],
+        [
+          "Biocentrism",
+          "The view that all living things have value in themselves."
+        ],
+        [
+          "Precautionary principle",
+          "Avoid actions that might cause serious harm, even if proof is not complete."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain the difference between intrinsic and instrumental value.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Intrinsic",
+              "keywords": [
+                "in itself"
+              ]
+            },
+            {
+              "point": "Instrumental",
+              "keywords": [
+                "use"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "river",
+                "tree"
+              ]
+            }
+          ],
+          "modelAnswer": "Intrinsic value is value that a thing has in itself. Instrumental value is value for some use. A river has instrumental value because it gives water, and some hold that it also has intrinsic value apart from any use."
+        },
+        {
+          "q": "Evaluate the view that technology is neutral and only its use is good or bad.",
+          "marks": 4,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "knife"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "design"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "camera",
+                "app"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "A knife can cut bread or hurt someone, which supports the view. But design makes some uses more likely: an app built to hold attention pushes users in one direction, and a face camera makes surveillance easy. I conclude that technology is not neutral, though people remain responsible for how it is made and used."
+        },
+        {
+          "q": "Discuss whether we have duties to people who are not yet born.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "harm"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "exist"
+              ]
+            },
+            {
+              "point": "Practice",
+              "keywords": [
+                "climate"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "duty"
+              ]
+            }
+          ],
+          "modelAnswer": "If I bury poison that will harm a child in a hundred years, it seems wrong, so time does not remove harm. Critics say that people who do not exist cannot have rights, and that our choices affect who is born. We can still have a duty not to leave a world that is unfit for whoever comes, which supports action on climate change."
+        }
+      ],
+      "syllabus": "HL extension, assessed in Paper 3: technology and the environment."
+    },
+    {
+      "name": "X1 Papers, prescribed text and analysis",
+      "summary": "How to do philosophy in an exam.",
+      "notes": [
+        "Paper 1: one question on the core theme with a stimulus, and one essay on an optional theme (SL, 1 h 45 min, 50 per cent). HL writes two essays on two themes (2 h 30 min, 40 per cent).",
+        "Paper 2: a two-part question on your prescribed text, 1 hour. Part a explains (10 marks) and part b evaluates (15 marks). It counts for 25 per cent at SL and 20 at HL.",
+        "Paper 3 (HL): an unseen text on a contemporary issue, 1 h 15 min, 20 per cent.",
+        "Internal assessment: an analysis of up to 2,000 words of a stimulus that is not philosophical, such as a song or picture. It counts for 25 per cent at SL and 20 at HL.",
+        "For the core question, name the philosophical issue in the stimulus and link it to what it means to be human.",
+        "Good essays have a clear line of argument, exact ideas from thinkers, objections, replies and a conclusion.",
+        "Do not only list philosophers. Use them to move the argument forward."
+      ],
+      "definitions": [
+        [
+          "Stimulus",
+          "A text or image that is used as a starting point."
+        ],
+        [
+          "Premise",
+          "A statement that supports a conclusion."
+        ],
+        [
+          "Validity",
+          "A quality of an argument whose conclusion must be true if its premises are true."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What should you do first with the Paper 1 stimulus?",
+          "options": [
+            "Describe every detail",
+            "Write the life of the artist",
+            "Ignore it",
+            "Name the philosophical issue it raises"
+          ],
+          "answer": 3,
+          "explanation": "The answer must be about being human."
+        },
+        {
+          "q": "Which argument is valid but has a false premise?",
+          "options": [
+            "Some cats are black; so Tom is black",
+            "It rained, so it is Monday",
+            "All cats can fly; Tom is a cat; so Tom can fly",
+            "Tom is a cat"
+          ],
+          "answer": 2,
+          "explanation": "The conclusion follows, but the first premise is false."
+        },
+        {
+          "q": "How long may the philosophical analysis be?",
+          "options": [
+            "800 words",
+            "2,000 words",
+            "4,000 words",
+            "500 words"
+          ],
+          "answer": 1,
+          "explanation": "It uses a stimulus that is not philosophical."
+        },
+        {
+          "q": "What is a straw man?",
+          "options": [
+            "A weak version of an opponent's view",
+            "A strong objection",
+            "A true premise",
+            "A kind of stimulus"
+          ],
+          "answer": 0,
+          "explanation": "Good essays answer the best version."
+        },
+        {
+          "q": "How many marks does part b of a Paper 2 question have?",
+          "options": [
+            "5",
+            "10",
+            "25",
+            "15"
+          ],
+          "answer": 3,
+          "explanation": "Part a has 10."
+        },
+        {
+          "q": "Which paper is only for HL?",
+          "options": [
+            "Paper 1",
+            "Paper 2",
+            "Paper 3",
+            "The analysis"
+          ],
+          "answer": 2,
+          "explanation": "It is based on an unseen text."
+        }
+      ],
+      "flashcards": [
+        [
+          "Sound argument",
+          "A valid argument with true premises."
+        ],
+        [
+          "Steps of a good paragraph",
+          "Claim, reason, objection and reply."
+        ],
+        [
+          "Weight of Paper 1",
+          "50 per cent at SL and 40 per cent at HL."
+        ],
+        [
+          "Three examples of a stimulus for the analysis",
+          "A song, a photograph or a news story."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Identify the philosophical issue in this stimulus: a man looks at old photos and says he does not know the boy in them.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Issue",
+              "keywords": [
+                "identity"
+              ]
+            },
+            {
+              "point": "Link to human",
+              "keywords": [
+                "person"
+              ]
+            },
+            {
+              "point": "Thinker",
+              "keywords": [
+                "locke",
+                "hume"
+              ]
+            }
+          ],
+          "modelAnswer": "The issue is personal identity over time: is the man the same person as the boy? Locke would ask whether he remembers the boy's experiences. The stimulus suggests a break in memory or in feeling, so it raises the question of what holds a human life together."
+        },
+        {
+          "q": "Outline a plan for an essay on whether we are free.",
+          "marks": 4,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Define",
+              "keywords": [
+                "define"
+              ]
+            },
+            {
+              "point": "Argument",
+              "keywords": [
+                "determinism"
+              ]
+            },
+            {
+              "point": "Objection",
+              "keywords": [
+                "objection"
+              ]
+            },
+            {
+              "point": "Conclusion",
+              "keywords": [
+                "conclusion"
+              ]
+            }
+          ],
+          "modelAnswer": "First define freedom and responsibility. Then explain determinism and why it threatens freedom. Next present compatibilism as a reply and raise an objection from hard determinists. Add Sartre and the role of social limits. The conclusion gives a clear judgement."
+        },
+        {
+          "q": "Explain how to use a prescribed text well in part b.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Exact",
+              "keywords": [
+                "passage"
+              ]
+            },
+            {
+              "point": "Evaluate",
+              "keywords": [
+                "objection"
+              ]
+            },
+            {
+              "point": "Judge",
+              "keywords": [
+                "judgement"
+              ]
+            }
+          ],
+          "modelAnswer": "Refer to an exact passage and explain it in your own words. Test it with an objection and think about how the author could reply. End with a judgement on how strong the idea is."
+        }
+      ],
+      "syllabus": "Assessment: Papers 1 to 3 and the philosophical analysis."
+    }
+  ]
+}

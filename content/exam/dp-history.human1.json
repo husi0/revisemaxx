@@ -1,0 +1,877 @@
+{
+ "also": [],
+ "questions": [
+  {
+   "topic": "C1 Cause and consequence",
+   "title": "Sorting causes",
+   "parts": [
+    {
+     "q": "Distinguish between a long-term cause, a short-term cause and a trigger, using the First World War.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Long-term: built up over years, such as alliances or the arms race",
+      "Short-term: close to the event, such as the Balkan Wars of 1912 to 1913",
+      "Trigger: set it off, the murder at Sarajevo on 28 June 1914"
+     ],
+     "modelAnswer": "The alliances and the arms race built up tension over years. The Balkan Wars raised it shortly before. The murder of Archduke Franz Ferdinand on 28 June 1914 was the trigger."
+    },
+    {
+     "q": "Explain why \"it happened before, so it caused it\" is a weak argument.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Events can follow each other by chance",
+      "Both can have a common cause",
+      "The historian must show how one led to the other, with evidence"
+     ],
+     "modelAnswer": "Two events can follow each other without being linked, or both may come from a third cause. A historian needs evidence that shows how the first led to the second, for example a letter in which a leader gives this reason."
+    },
+    {
+     "q": "You want to argue that one cause of a war was more important than the others. Suggest four things that make such an argument convincing.",
+     "marks": 4,
+     "commandTerm": "Suggest",
+     "points": [
+      "A clear reason for ranking, such as \"without it there would have been no war\"",
+      "Exact evidence, such as dates, numbers or decisions",
+      "A link between this cause and the others",
+      "A fair look at another view, and why it is weaker"
+     ],
+     "modelAnswer": "Say what \"important\" means, for example that the war wouldn't have happened without it. Give exact evidence. Show how it made the other causes stronger. Deal with a different view and explain why it convinces less."
+    }
+   ]
+  },
+  {
+   "topic": "C2 Continuity and change",
+   "title": "What changed and what stayed",
+   "parts": [
+    {
+     "q": "Explain what a turning point is and why historians can disagree about it.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "A moment after which things go in a clearly different direction",
+      "It depends on which side of life is studied, such as politics or daily life",
+      "It depends on the length of time or the group that is looked at"
+     ],
+     "modelAnswer": "A turning point is a moment after which developments take a new direction. For politics 1917 was one in Russia. For a peasant the change to collective farms after 1929 may have mattered more."
+    },
+    {
+     "q": "Use Meiji Japan (from 1868) to show that change and continuity can exist side by side.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Change: a modern army with conscription, or factories and railways",
+      "Change: the end of the samurai class, or schools for all",
+      "Continuity: the emperor as the centre of the state",
+      "Continuity: hard life in villages, or old values used in new schools"
+     ],
+     "modelAnswer": "Japan built railways, a conscript army and a national school system within a few decades, and the samurai lost their privileges. At the same time the emperor stayed at the centre, and most people still farmed small plots and paid heavy taxes."
+    },
+    {
+     "q": "Suggest two questions that help you to judge the size of a change.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "How many people were affected, and which groups?",
+      "How deep and how lasting was it?"
+     ],
+     "modelAnswer": "Who and how many felt it? Did it last, or did things go back to the way they were?"
+    }
+   ]
+  },
+  {
+   "topic": "C3 Perspectives",
+   "title": "Why historians disagree",
+   "parts": [
+    {
+     "q": "Explain three reasons why two historians can write different accounts of the same event.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "They ask different questions",
+      "They use different sources, or new archives have opened",
+      "They write in different times and places, with other values"
+     ],
+     "modelAnswer": "One may ask about leaders and the other about workers. One may have seen archives that were closed to the other. Both are shaped by the time in which they write."
+    },
+    {
+     "q": "Outline the orthodox, the revisionist and the post-revisionist view of the origins of the Cold War.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Orthodox: the USSR caused it by expanding",
+      "Revisionist: the USA was responsible, with its economic aims",
+      "Post-revisionist: both sides, with misunderstanding and fear"
+     ],
+     "modelAnswer": "The orthodox view blames Soviet expansion. The revisionist view blames American economic and political aims. The post-revisionist view sees responsibility and misunderstanding on both sides."
+    },
+    {
+     "q": "Explain why a biased source can still be useful.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "It shows what its author thought or wanted others to think",
+      "So it is good evidence for attitudes or propaganda, if this is taken into account"
+     ],
+     "modelAnswer": "A propaganda poster doesn't show facts about the enemy, but it shows what a government wanted people to believe."
+    }
+   ]
+  },
+  {
+   "topic": "C4 Significance",
+   "title": "Why remember this?",
+   "parts": [
+    {
+     "q": "Outline three criteria for judging how significant an event was.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "How many people it affected and how deeply",
+      "How long its effects lasted",
+      "What it reveals about its time, or how it was seen then"
+     ],
+     "modelAnswer": "One can ask how many people were affected and how strongly, how long the effects lasted, and what the event shows about its time."
+    },
+    {
+     "q": "The influenza of 1918 to 1919 killed tens of millions of people, but was long given little space in history books. Suggest reasons for this.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The First World War took all the attention",
+      "It had no heroes or battles, and people were used to deaths by disease",
+      "Later pandemics made historians look at it again, so significance changes with the present"
+     ],
+     "modelAnswer": "The war was in the centre of attention, and governments censored reports on the illness. A disease has no battles or heroes. Interest grew again when new pandemics came, which shows that significance depends on the time of the historian."
+    },
+    {
+     "q": "Distinguish between fame and significance.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Fame: many people know it",
+      "Significance: it had important effects or reveals something important"
+     ],
+     "modelAnswer": "Something can be famous without changing much. A slow change, such as the spread of a new crop, can change millions of lives without being famous."
+    }
+   ]
+  },
+  {
+   "topic": "F1 Independence and identity",
+   "title": "The end of British rule in India",
+   "parts": [
+    {
+     "q": "Outline four methods or events in the Indian struggle for independence between 1920 and 1947.",
+     "marks": 4,
+     "commandTerm": "Outline",
+     "points": [
+      "Non-cooperation movement (1920 to 1922)",
+      "Salt March (1930)",
+      "Quit India movement (1942)",
+      "The Muslim League's demand for separate states (1940), or talks with Britain"
+     ],
+     "modelAnswer": "In 1920 Congress began non-cooperation. In 1930 Gandhi marched to the sea to break the salt law. In 1940 the Muslim League demanded separate states for Muslims, and in 1942 Congress called on the British to quit India."
+    },
+    {
+     "q": "Explain how the Second World War helped to bring independence.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Britain was in debt and exhausted",
+      "India had given soldiers and money, and expected freedom in return",
+      "Its new government after 1945 wanted a quick transfer of power, as control was slipping"
+     ],
+     "modelAnswer": "The war left Britain poor and deep in debt. Millions of Indians had served, and demands for freedom grew. The Labour government elected in 1945 decided to leave quickly, also because violence and mutiny showed that control was being lost."
+    },
+    {
+     "q": "\"Partition in 1947 was unavoidable.\" Discuss.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "For: the Muslim League and Congress no longer trusted each other, and violence was growing",
+      "Against: plans for a loose federation existed in 1946",
+      "Judgement: choices by leaders and the hurry of the British made it happen in the form it took"
+     ],
+     "modelAnswer": "By 1946 the two parties hardly trusted each other, and riots killed thousands. But a plan for a federation was on the table in 1946, and it failed because of decisions by leaders. The rush in 1947 made it worse. So it was likely by then, but not fixed from the start."
+    }
+   ]
+  },
+  {
+   "topic": "F2 Political and economic transitions",
+   "title": "The end of communist rule",
+   "parts": [
+    {
+     "q": "Outline what Gorbachev meant by glasnost and perestroika, and one effect.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Glasnost: openness, with more freedom to speak",
+      "Perestroika: restructuring of the economy and the state",
+      "Effect: criticism grew and control by the party got weaker"
+     ],
+     "modelAnswer": "Glasnost allowed open discussion. Perestroika was meant to reform the economy. People began to criticize the party openly, and republics asked for independence."
+    },
+    {
+     "q": "Compare the transitions in Poland and in China around 1989.",
+     "marks": 4,
+     "commandTerm": "Compare",
+     "points": [
+      "In both, people asked for political reform in 1989, and the economy was changing",
+      "Poland: talks led to partly free elections in June 1989",
+      "Poland: a government without communist leadership followed",
+      "China: the army crushed the protests in June 1989, and one-party rule stayed while the market economy grew"
+     ],
+     "modelAnswer": "In both countries people wanted more freedom. In Poland the government talked with Solidarity, and in the elections of June 1989 the opposition won nearly all seats it could contest. In China the army ended the protests in Tiananmen Square that same month. The party kept power, but went on opening the economy."
+    },
+    {
+     "q": "Explain one economic cost of the change to a market economy for ordinary people in Eastern Europe.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Prices were freed and rose quickly",
+      "State factories closed, so unemployment rose",
+      "Savings lost value and inequality grew, although shops filled up"
+     ],
+     "modelAnswer": "Prices jumped when they were freed, so savings lost their value. Many state firms closed and people lost secure jobs. Shops had more goods, but not all could pay for them."
+    }
+   ]
+  },
+  {
+   "topic": "F3 Conflict and displacement",
+   "title": "Forced to leave",
+   "parts": [
+    {
+     "q": "Distinguish between a refugee and an internally displaced person.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "A refugee has crossed a border",
+      "An internally displaced person has fled inside the home country"
+     ],
+     "modelAnswer": "A refugee has left the country. An internally displaced person had to flee but is still inside it."
+    },
+    {
+     "q": "Explain four reasons why tens of millions of people in Europe were displaced in 1945.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Survivors of the camps",
+      "Forced workers brought to Germany",
+      "Prisoners of war",
+      "Germans who fled or were expelled from Eastern Europe, or people moved by new borders"
+     ],
+     "modelAnswer": "Survivors of the camps had no homes to go back to. Millions of forced workers and prisoners of war were far from home. About 12 million Germans fled or were expelled from the East, and borders such as Poland's were moved."
+    },
+    {
+     "q": "Explain how the Refugee Convention of 1951 was a result of these events.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "States saw that they had no common rules for refugees",
+      "It defined who is a refugee and what rights they have",
+      "At first it covered only events before 1951, mostly in Europe, and the limits were removed in 1967"
+     ],
+     "modelAnswer": "The mass displacement and the failure to protect Jewish refugees before the war showed that rules were missing. The Convention defined refugees and said that they mustn't be sent back into danger. Until the Protocol of 1967 it covered only events before 1951."
+    }
+   ]
+  },
+  {
+   "topic": "F4 Climate and innovation",
+   "title": "Weather, hunger and ideas",
+   "parts": [
+    {
+     "q": "Explain how the eruption of Tambora in 1815 affected people on other continents.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Ash and sulfur in the upper air blocked sunlight",
+      "1816 was cold, and harvests failed in parts of Europe and North America",
+      "Bread prices rose, with hunger, unrest and migration"
+     ],
+     "modelAnswer": "The eruption in Indonesia sent sulfur high into the air, which cooled the Earth. In 1816, the \"year without a summer\", harvests failed in parts of Europe and North America. Bread got expensive, and many people went hungry or left."
+    },
+    {
+     "q": "\"Climate shapes history.\" Discuss with the example of the 1600s.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "Cold periods of the Little Ice Age led to bad harvests",
+      "Many regions had wars and revolts at that time",
+      "The Dutch Republic did well with trade, windmills and drainage",
+      "So climate brings pressure, but politics and technology decide the result"
+     ],
+     "modelAnswer": "Bad harvests in the cold 1600s added to hunger and unrest in many regions. But the Dutch Republic became rich in the same climate, thanks to trade and technology. Climate made life harder, while institutions and choices decided how each society coped."
+    },
+    {
+     "q": "Suggest two kinds of evidence with which historians study past climate.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Tree rings or ice cores",
+      "Records such as harvest dates, diaries or prices"
+     ],
+     "modelAnswer": "Tree rings show warm and cold years, and old records give the dates of the grape harvest."
+    }
+   ]
+  },
+  {
+   "topic": "F5 Protest and change",
+   "title": "Two struggles against racism",
+   "parts": [
+    {
+     "q": "Compare the methods of the civil rights movement in the USA (1954 to 1965) and of the movement against apartheid in South Africa.",
+     "marks": 4,
+     "commandTerm": "Compare",
+     "points": [
+      "Both used boycotts, marches and mass protest",
+      "In the USA courts and federal laws were important, such as Brown v Board (1954)",
+      "In South Africa the law itself was used for oppression, and the ANC turned to armed struggle from 1961",
+      "Sanctions from abroad mattered in South Africa"
+     ],
+     "modelAnswer": "Both used boycotts and marches. In the USA activists could use the constitution and the courts, as in Brown v Board. In South Africa the state banned the ANC, which began an armed struggle in 1961, and pressure from other countries became important in the 1980s."
+    },
+    {
+     "q": "Explain why pictures from Birmingham in 1963 helped the movement in the USA.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "They showed police dogs and water hoses used against peaceful marchers, also young people",
+      "Television brought them into homes all over the country",
+      "This raised support for the Civil Rights Act of 1964"
+     ],
+     "modelAnswer": "Television showed police with dogs and hoses attacking peaceful young marchers. Many people who hadn't cared before were shocked, and President Kennedy called for a law, which became the Civil Rights Act of 1964."
+    },
+    {
+     "q": "Discuss whether leaders or ordinary people mattered more in these movements.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "Leaders such as King or Mandela gave aims and words and could negotiate",
+      "Without thousands of people who boycotted buses or struck there would have been no pressure",
+      "Leaders and local groups needed each other"
+     ],
+     "modelAnswer": "King and Mandela gave their movements a voice. But the Montgomery boycott worked because thousands of people walked to work for over a year. Leaders gave direction, and ordinary people gave the movement its power."
+    }
+   ]
+  },
+  {
+   "topic": "T1 Why conflicts begin",
+   "title": "Causes of the Second World War in Europe",
+   "parts": [
+    {
+     "q": "Explain how four factors led to war in Europe in 1939.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Hitler's aim to expand to the east",
+      "Weak collective security, as the League of Nations failed over Manchuria and Abyssinia",
+      "Appeasement, as at Munich in 1938",
+      "The Nazi-Soviet Pact of August 1939, which removed the danger of a war on two fronts"
+     ],
+     "modelAnswer": "Hitler wanted land in the east. The League had failed to stop Japan and Italy, so aggression seemed to pay. At Munich Britain and France let him have the Sudetenland. The pact with Stalin in August 1939 allowed him to attack Poland without fear of the USSR."
+    },
+    {
+     "q": "Discuss whether appeasement was a mistake.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "It gave Hitler land and arms factories, and made him bolder",
+      "Leaders feared another war like the First, and Britain wasn't ready",
+      "With what they knew then it was understandable, but after March 1939 it had clearly failed"
+     ],
+     "modelAnswer": "Appeasement strengthened Germany and convinced Hitler that others wouldn't fight. But the memory of the First World War was fresh, and Britain needed time to arm. It was an understandable policy that misjudged Hitler's aims."
+    },
+    {
+     "q": "Define a proxy war, with an example.",
+     "marks": 2,
+     "commandTerm": "Define",
+     "points": [
+      "A war in which larger powers support opposite sides without fighting each other directly",
+      "Such as Angola from 1975"
+     ],
+     "modelAnswer": "In a proxy war great powers support different sides without fighting each other themselves, as in Angola from 1975."
+    }
+   ]
+  },
+  {
+   "topic": "T2 How wars are fought and what they change",
+   "title": "Total war",
+   "parts": [
+    {
+     "q": "Outline three features of a total war.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "The whole economy is turned to the war",
+      "Civilians work for the war or are attacked",
+      "The state controls news, food and work"
+     ],
+     "modelAnswer": "Factories make weapons instead of consumer goods. Civilians become workers and targets. The state rations food and censors news."
+    },
+    {
+     "q": "Explain why Germany lost the Second World War.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "It fought against the USSR, the USA and Britain at the same time",
+      "Its enemies had more people and produced more tanks and planes",
+      "Heavy losses in the USSR, as at Stalingrad (1942 to 1943)",
+      "Bombing, codebreaking and lack of oil, or Hitler's own decisions"
+     ],
+     "modelAnswer": "After 1941 Germany faced powers with far more people and factories. It lost whole armies in the USSR, for example at Stalingrad. Bombing and lack of oil weakened it, and Hitler refused to let armies retreat."
+    },
+    {
+     "q": "Discuss whether wars improved the position of women.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "Women took over jobs in factories and offices, and some gained the vote after 1918",
+      "Many were sent back home when the soldiers returned",
+      "Change was uneven by country and class, and had also begun before the wars"
+     ],
+     "modelAnswer": "Women proved in both wars that they could do \"men's jobs\", and in several countries they won the vote after 1918. But many lost these jobs after the war. Wars sped up a change that had already begun, more than they caused it."
+    }
+   ]
+  },
+  {
+   "topic": "T3 How authoritarian rulers gain power",
+   "title": "Hitler comes to power",
+   "parts": [
+    {
+     "q": "Explain four reasons why Hitler became chancellor in January 1933.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "The depression, with about six million unemployed",
+      "Weak governments that ruled by emergency decrees",
+      "Nazi propaganda and promises to end the Treaty of Versailles",
+      "Conservatives such as von Papen thought that they could control him"
+     ],
+     "modelAnswer": "Six million people had no work, and governments had no majority and ruled by decree. The Nazis promised work and an end to Versailles. Von Papen and others persuaded President Hindenburg to appoint Hitler, because they believed they could use him."
+    },
+    {
+     "q": "Compare how Hitler and Mao came to power.",
+     "marks": 4,
+     "commandTerm": "Compare",
+     "points": [
+      "Both used a crisis and promised a new start",
+      "Both used violence and propaganda",
+      "Hitler was appointed legally in 1933, after success in elections",
+      "Mao won a civil war in 1949 with support from peasants"
+     ],
+     "modelAnswer": "Both used deep crises, propaganda and violence. Hitler came to office by the constitution, with the help of conservative elites. Mao won power in a long civil war, supported by peasants who had been promised land."
+    },
+    {
+     "q": "Suggest why the term \"legal revolution\" is used for Hitler and why it can mislead.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "He was appointed by the president and used laws such as the Enabling Act",
+      "But violence and threats by the SA were part of it"
+     ],
+     "modelAnswer": "He became chancellor legally and used a law to end democracy. But his opponents were beaten and arrested, so it wasn't simply legal."
+    }
+   ]
+  },
+  {
+   "topic": "T4 Keeping power and changing society",
+   "title": "Staying in power",
+   "parts": [
+    {
+     "q": "Explain four ways in which Stalin kept control of the USSR in the 1930s.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Terror: arrests, camps and executions, above all in 1936 to 1938",
+      "Propaganda and a cult of personality",
+      "Control of the economy through five-year plans and collective farms",
+      "Control of education, art and news, or rewards for loyal officials"
+     ],
+     "modelAnswer": "The secret police arrested huge numbers of people, and hundreds of thousands were shot in 1937 to 1938. Stalin was praised everywhere as a wise leader. The state controlled farms and factories. Schools, films and newspapers followed the party line."
+    },
+    {
+     "q": "Explain why the Great Leap Forward (from 1958) led to a famine.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Peasants were moved into communes and made steel instead of farming",
+      "Officials reported harvests that were much too high",
+      "The state took grain based on these reports, so villages starved"
+     ],
+     "modelAnswer": "Peasants had to build dams and make steel while crops rotted. Local leaders reported false record harvests. The state took its share from these numbers and left too little to eat. Tens of millions died."
+    },
+    {
+     "q": "Discuss whether authoritarian rulers stayed in power mainly by fear.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "Terror stopped opposition",
+      "Many people also supported them because of jobs, national pride or belief",
+      "Propaganda hid failures, so force and consent worked together"
+     ],
+     "modelAnswer": "The secret police made opposition very dangerous. But many Germans also liked the return of jobs and national success. Fear and consent worked together, and the balance differed from group to group."
+    }
+   ]
+  },
+  {
+   "topic": "T5 Innovation and transformation",
+   "title": "Why Britain first?",
+   "parts": [
+    {
+     "q": "Explain four reasons why industrialization began in Britain.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Coal that was easy to reach",
+      "Capital from trade and farming",
+      "Colonies and markets, which gave raw cotton and customers",
+      "High wages that made machines worthwhile, or stable property laws"
+     ],
+     "modelAnswer": "Britain had coal near its cities, and money from trade and farming to invest. Its empire and the slave trade supplied cotton and markets. High wages made it worth using machines."
+    },
+    {
+     "q": "Compare the explanations of Kenneth Pomeranz and Robert Allen.",
+     "marks": 3,
+     "commandTerm": "Compare",
+     "points": [
+      "Pomeranz: Britain wasn't far ahead of parts of China before about 1800, and coal and the Americas made the difference",
+      "Allen: high wages and cheap energy made inventions profitable",
+      "Both see coal as important, and one looks at the world and the other more at prices in Britain"
+     ],
+     "modelAnswer": "Pomeranz says that the richest parts of China were as developed as Britain, and that coal and land in the Americas made the difference. Allen says that labour was expensive and coal cheap, so machines paid off in Britain first."
+    },
+    {
+     "q": "Explain how the printing press changed Europe after about 1450.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Books became cheaper and more numerous",
+      "Ideas of the Reformation spread quickly",
+      "Scientists could share and check exact copies, and more people learned to read"
+     ],
+     "modelAnswer": "Books became much cheaper. Luther's writings reached all of Germany within weeks. Scholars could use the same exact texts and pictures, which helped science."
+    }
+   ]
+  },
+  {
+   "topic": "T6 Popular movements",
+   "title": "Ending slavery",
+   "parts": [
+    {
+     "q": "Explain how four factors led to the end of the British slave trade (1807) and of slavery in most colonies (law of 1833).",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Resistance by enslaved people, such as the revolution in Haiti or the revolt in Jamaica in 1831",
+      "Campaigns with petitions and boycotts of sugar",
+      "Religious ideas, for example of the Quakers",
+      "Economic change, or politicians such as Wilberforce in parliament"
+     ],
+     "modelAnswer": "Enslaved people rose up, in Haiti from 1791 and in Jamaica in 1831, which showed that slavery couldn't last. Hundreds of thousands signed petitions and many refused to buy sugar. Quakers and others called slavery a sin. Some historians add that sugar from the colonies had become less important for the economy."
+    },
+    {
+     "q": "Outline when women won the vote in three countries of your choice, and one method they used.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Such as New Zealand 1893, Azerbaijan 1918, the USA 1920, Britain 1918 in part and 1928 in full",
+      "At least three correct",
+      "Method: petitions, marches, hunger strikes or work for the state in war"
+     ],
+     "modelAnswer": "New Zealand in 1893, Azerbaijan in 1918 and the USA in 1920. Women collected signatures, marched, and in Britain some went on hunger strike."
+    },
+    {
+     "q": "Explain why a popular movement can split.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Members disagree on methods, such as peaceful or violent",
+      "They have different aims or come from different classes",
+      "The state may give in to one part and suppress the other"
+     ],
+     "modelAnswer": "British suffragists used petitions, and suffragettes broke windows. Members may also want different things, and a government can win over the moderate part."
+    }
+   ]
+  },
+  {
+   "topic": "T7 Origins of the Cold War",
+   "title": "From allies to enemies",
+   "parts": [
+    {
+     "q": "Outline what was agreed at Yalta (February 1945) and why there was less trust at Potsdam (July 1945).",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Yalta: zones in Germany and free elections in liberated countries such as Poland",
+      "By July the USSR controlled Eastern Europe and hadn't kept its promise on Poland",
+      "Truman had followed Roosevelt, and the USA had tested an atomic bomb"
+     ],
+     "modelAnswer": "At Yalta the Allies agreed on occupation zones and on free elections in Poland. By July Stalin had put a friendly government in Poland. Truman, who had followed Roosevelt, trusted Stalin less, and the USA had just tested the atomic bomb."
+    },
+    {
+     "q": "Explain how the Truman Doctrine and the Marshall Plan (1947) added to the tension.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "The Truman Doctrine promised help to countries threatened by communism, first Greece and Turkey",
+      "The Marshall Plan gave money to rebuild Europe",
+      "The USSR saw both as an attempt to control Europe",
+      "It forbade its allies to take part and set up Cominform and later Comecon"
+     ],
+     "modelAnswer": "Truman promised support against communism, and the Marshall Plan offered billions for rebuilding. The USA saw this as defence and help. Stalin saw it as American expansion, kept Eastern Europe out and founded Cominform, so Europe was divided more clearly."
+    },
+    {
+     "q": "Explain why the Berlin Blockade (1948 to 1949) was a turning point.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "It was the first great crisis in which both sides risked a clash",
+      "The airlift showed that the West would stay",
+      "In 1949 NATO and two German states were founded, so the division became firm"
+     ],
+     "modelAnswer": "Stalin tried to force the West out of Berlin, and the airlift supplied the city for almost a year. In 1949 NATO and two German states followed, so the division of Europe was fixed."
+    }
+   ]
+  },
+  {
+   "topic": "T8 Cold War crises",
+   "title": "Thirteen days in October",
+   "parts": [
+    {
+     "q": "Explain three reasons why Khrushchev placed missiles in Cuba in 1962.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "To protect Cuba after the Bay of Pigs invasion of 1961",
+      "To balance American missiles in Turkey and the lead of the USA in long-range missiles",
+      "To gain prestige, or a stronger position over Berlin"
+     ],
+     "modelAnswer": "He wanted to protect Castro after the failed American-backed invasion of 1961. The missiles would also balance the American ones in Turkey. And a success would raise his standing."
+    },
+    {
+     "q": "Describe how the crisis was solved.",
+     "marks": 4,
+     "commandTerm": "Describe",
+     "points": [
+      "Kennedy ordered a naval \"quarantine\" instead of an attack",
+      "Soviet ships turned back, and letters were exchanged",
+      "The USSR agreed to remove the missiles",
+      "The USA promised not to invade Cuba, and secretly to remove its missiles from Turkey"
+     ],
+     "modelAnswer": "Kennedy chose a naval blockade, called a quarantine. Soviet ships stopped or turned round. In secret talks Khrushchev agreed to take the missiles away. The USA promised not to invade Cuba and agreed in secret to remove its missiles from Turkey."
+    },
+    {
+     "q": "Discuss whether the crisis made the world safer.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "Both sides saw how close they had come to nuclear war",
+      "A hotline (1963) and a treaty limiting nuclear tests (1963) followed",
+      "But the arms race went on, as the USSR built more missiles"
+     ],
+     "modelAnswer": "The shock led to a hotline between Washington and Moscow and to the Partial Test Ban Treaty of 1963. But the USSR built more missiles so as not to be weaker again. The rules got better, while the danger remained."
+    }
+   ]
+  },
+  {
+   "topic": "T9 The end of the Cold War",
+   "title": "Why did it end?",
+   "parts": [
+    {
+     "q": "Explain four reasons for the end of the Cold War.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "The Soviet economy was weak, and arms cost too much",
+      "Gorbachev's reforms and his decision not to use force in Eastern Europe",
+      "Protest by people, as in Poland and East Germany",
+      "Pressure by Reagan and his arms programme, or agreements such as the INF Treaty of 1987"
+     ],
+     "modelAnswer": "The Soviet economy couldn't carry the cost of arms and the war in Afghanistan. Gorbachev wanted reform and didn't send tanks when Eastern Europe changed. Millions of people demonstrated in 1989. American pressure and then talks, such as the INF Treaty, also played a part."
+    },
+    {
+     "q": "\"Gorbachev ended the Cold War.\" Discuss.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "For: he started reforms, made arms agreements and gave up force",
+      "Against: economic problems left him little choice",
+      "Against: people in Eastern Europe forced the change, or Western pressure mattered",
+      "Judgement: another leader might have used force, so his choices decided how it ended"
+     ],
+     "modelAnswer": "Gorbachev was decisive because he refused to use force in 1989. But the weak economy pushed him to reform, and the crowds in Leipzig and Warsaw made change unstoppable. The problems made change likely, and he made it peaceful in most places."
+    },
+    {
+     "q": "Outline what happened to the USSR in 1991.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "In August a coup against Gorbachev failed",
+      "In December the USSR was dissolved into independent republics"
+     ],
+     "modelAnswer": "In August hardliners tried to remove Gorbachev and failed. The republics became independent, and the USSR ended in December 1991."
+    }
+   ]
+  },
+  {
+   "topic": "R1 Africa and the Middle East (HL)",
+   "title": "The end of apartheid",
+   "parts": [
+    {
+     "q": "Outline what apartheid was, with two examples of its laws or effects.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "A system of racial separation and white rule in South Africa from 1948",
+      "Such as separate areas to live in (Group Areas Act)",
+      "Such as pass laws, poorer schools or no vote for Black people"
+     ],
+     "modelAnswer": "From 1948 the state divided people by race and kept power for white people. Black people had to live in certain areas, carry passes and couldn't vote for parliament."
+    },
+    {
+     "q": "Explain four reasons why apartheid ended between 1990 and 1994.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Resistance inside, with strikes, boycotts and townships that couldn't be governed",
+      "Sanctions and isolation, which harmed the economy",
+      "The end of the Cold War, so the government could no longer present the ANC as a Soviet danger",
+      "Decisions by leaders, as De Klerk freed Mandela in 1990 and both negotiated"
+     ],
+     "modelAnswer": "Strikes and protest made the country hard to govern. Sanctions hurt the economy. With the end of the Cold War the fear of communism lost its force. De Klerk lifted the ban on the ANC and freed Mandela in 1990, and talks led to the first election for all in 1994."
+    },
+    {
+     "q": "Discuss how far pressure from outside was decisive.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "Sanctions and bans in sport and trade weakened the government",
+      "But some large states acted late, and firms found ways round the sanctions",
+      "Without resistance at home there would have been no reason for sanctions"
+     ],
+     "modelAnswer": "Sanctions and isolation cost the country money and pride. But Britain and the USA hesitated for long, and it was resistance at home that made the world act. Outside pressure helped, and the movement in the country was decisive."
+    }
+   ]
+  },
+  {
+   "topic": "R2 The Americas (HL)",
+   "title": "The New Deal",
+   "parts": [
+    {
+     "q": "Outline what Roosevelt's New Deal (from 1933) tried to do, using the words relief, recovery and reform.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Relief: help for the unemployed, such as work programmes",
+      "Recovery: get farming and industry going again",
+      "Reform: new rules, such as for banks, and Social Security (1935)"
+     ],
+     "modelAnswer": "Relief gave work and money to the unemployed, for example in the CCC. Recovery supported farm prices and industry. Reform brought new rules for banks and the stock market, and Social Security in 1935."
+    },
+    {
+     "q": "Discuss whether the New Deal was a success.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "Unemployment fell from about 25% in 1933, and trust in banks came back",
+      "It built roads, dams and schools",
+      "Unemployment stayed high until the war, with a new fall of the economy in 1937",
+      "Many Black Americans and farm workers got less from it"
+     ],
+     "modelAnswer": "It gave millions of people work and hope and made banks safe. But unemployment stayed high until arms production for the war began, and many farm and domestic workers, often Black, were left out. It eased the crisis more than it ended it."
+    },
+    {
+     "q": "Explain why some Americans opposed it.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Business leaders disliked taxes and rules",
+      "The Supreme Court declared some laws unconstitutional",
+      "Others, such as Huey Long, thought that it didn't go far enough"
+     ],
+     "modelAnswer": "Business leaders said that the state had too much power, and the Supreme Court stopped several laws. On the other side, critics such as Huey Long wanted to take much more from the rich."
+    }
+   ]
+  },
+  {
+   "topic": "R3 Asia and Oceania (HL)",
+   "title": "Japan's rise",
+   "parts": [
+    {
+     "q": "Explain why Japan changed so quickly after 1868.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The arrival of Perry's ships in 1853 showed how weak it was",
+      "Unequal treaties made leaders want to be as strong as the West",
+      "New leaders used the emperor's authority and learned from abroad (Iwakura Mission)"
+     ],
+     "modelAnswer": "American warships forced Japan to open in the 1850s, and unequal treaties followed. The new leaders wanted to avoid the fate of China. In the emperor's name they sent missions abroad and copied what seemed useful."
+    },
+    {
+     "q": "Outline four changes of the Meiji period.",
+     "marks": 4,
+     "commandTerm": "Outline",
+     "points": [
+      "The feudal domains were abolished and a central government set up",
+      "Compulsory education (1872)",
+      "Conscription (1873), so the samurai lost their role",
+      "Railways and factories, or the constitution of 1889"
+     ],
+     "modelAnswer": "Domains became prefectures under the central state. Schools for all began in 1872 and conscription in 1873. The state built railways and factories, and in 1889 Japan got a constitution."
+    },
+    {
+     "q": "Explain why the victory over Russia in 1905 was seen as important around the world.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "An Asian state had beaten a European great power in a modern war",
+      "It gave hope to people under colonial rule",
+      "Japan gained control over Korea and became a great power"
+     ],
+     "modelAnswer": "For the first time in modern history an Asian country defeated a European great power. It encouraged nationalists in India and elsewhere. Japan gained a free hand in Korea, which it annexed in 1910."
+    }
+   ]
+  },
+  {
+   "topic": "R4 Europe (HL)",
+   "title": "France in 1789",
+   "parts": [
+    {
+     "q": "Explain four causes of the French Revolution.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "State debt, also from the American war",
+      "An unfair tax system, as nobles and clergy paid little",
+      "Bad harvests and high bread prices in 1788 to 1789",
+      "Ideas of the Enlightenment, or a weak king"
+     ],
+     "modelAnswer": "The state was nearly bankrupt, partly because of its help for the American Revolution. The Third Estate paid most taxes. Bad harvests made bread very expensive. New ideas about rights and liberty made people question privileges."
+    },
+    {
+     "q": "Explain why the Revolution became more violent in 1793 to 1794.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "War with other European powers and fear of traitors",
+      "Revolts in the country, as in the Vendée, and food shortages",
+      "The Committee of Public Safety under Robespierre used terror to save the Republic"
+     ],
+     "modelAnswer": "France was at war with most of Europe, and there was revolt in the Vendée. Leaders feared enemies everywhere. Robespierre and the Committee of Public Safety had many thousands of people executed."
+    },
+    {
+     "q": "Discuss whether Napoleon ended or continued the Revolution.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "Continued: equality before the law in the Civil Code of 1804",
+      "Continued: careers open to talent",
+      "Ended: he made himself emperor, censored the press and brought back slavery in the colonies in 1802"
+     ],
+     "modelAnswer": "His Civil Code kept equality before the law for men, and people could rise by talent. But he ended political freedom, crowned himself emperor and restored slavery in 1802. He kept much of the social result and ended the democratic part."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "also": [
+  "dp-math-ai-hl"
+ ],
+ "questions": [
+  {
+   "topic": "1.12 Complex numbers (HL)",
+   "title": "Complex numbers",
+   "parts": [
+    {
+     "q": "Find \\(zw\\) in the form \\(a + bi\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Expands and uses \\(i^2 = -1\\)",
+      "\\(11 + 2i\\)"
+     ],
+     "modelAnswer": "\\(3 + 6i - 4i - 8i^2 = 11 + 2i\\)."
+    },
+    {
+     "q": "Find \\(\\dfrac{z}{w}\\) in the form \\(a + bi\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Multiplies the top and the bottom by \\(1 - 2i\\)",
+      "Denominator 5",
+      "\\(-1 - 2i\\)"
+     ],
+     "modelAnswer": "\\(\\dfrac{(3 - 4i)(1 - 2i)}{5} = \\dfrac{3 - 6i - 4i + 8i^2}{5} = \\dfrac{-5 - 10i}{5} = -1 - 2i\\)."
+    },
+    {
+     "q": "Find \\(|z|\\) and explain what it means on the Argand diagram.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "5",
+      "It is the distance of \\(z\\) from the origin"
+     ],
+     "modelAnswer": "\\(|z| = \\sqrt{9 + 16} = 5\\), the distance from the origin to the point (3, −4)."
+    },
+    {
+     "q": "Solve \\(x^2 - 6x + 25 = 0\\).",
+     "marks": 3,
+     "commandTerm": "Solve",
+     "points": [
+      "The discriminant is −64",
+      "\\(\\sqrt{-64} = 8i\\)",
+      "\\(x = 3 \\pm 4i\\)"
+     ],
+     "modelAnswer": "\\(x = \\dfrac{6 \\pm \\sqrt{36 - 100}}{2} = \\dfrac{6 \\pm 8i}{2} = 3 \\pm 4i\\)."
+    }
+   ],
+   "context": "\\(z = 3 - 4i\\) and \\(w = 1 + 2i\\)."
+  }
+ ]
+}

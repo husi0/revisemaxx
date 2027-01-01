@@ -1,0 +1,404 @@
+{
+ "also": [],
+ "questions": [
+  {
+   "topic": "P4 Types of power",
+   "title": "Two ways to win support",
+   "context": "Country A keeps 5 000 troops in a neighbouring state and says they will leave when its government changes its policy. Country B pays for 2 000 students from the same state to study at its universities each year and shows its films there for free.",
+   "parts": [
+    {
+     "q": "Outline the difference between hard power and soft power.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Hard power uses force or payment (coercion, sanctions, economic rewards)",
+      "Soft power attracts and persuades, through culture, values or policies"
+     ],
+     "modelAnswer": "Hard power gets others to act through force, threats or payment. Soft power gets them to want the same thing, through attraction to a country's culture, values or policies."
+    },
+    {
+     "q": "Explain why Country B's way of gaining influence may last longer than Country A's, and one weakness it has.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Country B uses soft power: scholarships and culture",
+      "People who agree because they want to are likely to go on supporting it",
+      "Country A's influence depends on its troops staying, and may cause resentment",
+      "Weakness: soft power is slow, hard to measure or doesn't work in an emergency"
+     ],
+     "modelAnswer": "Country B uses soft power. Students who had a scholarship there may keep good links with it for years, so support doesn't depend on pressure. Country A's influence may end when its troops leave, and it can cause resentment. But soft power is slow and hard to measure, so Country B couldn't use it to stop a sudden attack."
+    },
+    {
+     "q": "Evaluate the claim that economic power matters more than military power in global politics today.",
+     "marks": 9,
+     "commandTerm": "Evaluate",
+     "points": [
+      "Defines or explains both types of power",
+      "A clear argument for economic power, such as sanctions, trade or loans",
+      "A real example used correctly for this argument",
+      "A clear argument for military power, such as deterrence or the control of territory",
+      "A real example used correctly for this argument",
+      "Shows how the two are linked, for example that wealth pays for armies",
+      "Considers the view of a theory, such as realism or liberalism",
+      "Considers how the answer depends on the actor, place or aim",
+      "A judgement that follows from the argument"
+     ],
+     "modelAnswer": "Economic power is the ability to influence others through trade, money and resources. Military power is the ability to use or threaten force. States are closely tied by trade, so access to markets can change what others do. The European Union, which has no army of its own, shapes rules far beyond its borders because firms want to sell there. Liberals see this as proof that interdependence has made force less useful. Realists disagree: in an anarchic system survival comes first. Russia's full invasion of Ukraine in 2022 showed that force can still change who controls territory, and the wide sanctions that followed didn't end the war quickly. The two types are also linked, because a rich state can pay for a strong army. So the claim holds for everyday influence between states that trade with each other, but when security or territory is at stake, military power still decides more."
+    }
+   ]
+  },
+  {
+   "topic": "S2 Challenges to state sovereignty",
+   "title": "Who decides?",
+   "parts": [
+    {
+     "q": "Outline what is meant by state sovereignty.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "A state's supreme authority inside its own territory (internal)",
+      "Its independence from other states, which recognize it as equal (external)"
+     ],
+     "modelAnswer": "State sovereignty means that a state has the highest authority inside its borders, and that other states recognize it as independent and don't interfere."
+    },
+    {
+     "q": "Explain two ways in which globalization can challenge the sovereignty of a state.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Multinational companies can influence laws or taxes, because the state wants their jobs",
+      "Explains how this limits the state's choices",
+      "A second way, such as rules of international organizations or problems that cross borders",
+      "Explains how this limits the state's choices"
+     ],
+     "modelAnswer": "Large multinational companies can move their money and jobs to another country, so a government may keep taxes low although it would like to raise them. States also face problems such as climate change that no state can solve alone. They join agreements that set limits on what they can do at home."
+    },
+    {
+     "q": "Discuss the view that membership of an organization such as the European Union weakens the sovereignty of its members.",
+     "marks": 8,
+     "commandTerm": "Discuss",
+     "points": [
+      "Explains what sovereignty means for the question",
+      "For: members must follow common laws, and EU law comes before national law in the areas they agreed",
+      "For: they give up sole control of areas such as trade",
+      "Against: states chose to join, and can leave, as the United Kingdom did in 2020",
+      "Against: by pooling sovereignty they gain influence they wouldn't have alone",
+      "Members can block some decisions, such as in foreign policy, which need unanimity",
+      "Different members or theories see this differently",
+      "A judgement"
+     ],
+     "modelAnswer": "Sovereignty means supreme authority inside a state and independence outside it. EU members do give up some of this. EU law comes before national law in the areas they agreed, and members can't make their own trade deals on goods. But they accepted this by choice and can leave, as the United Kingdom did in 2020, so the final authority is still theirs. Important decisions in foreign policy also need every member to agree. Many smaller states would say that pooling sovereignty gives them more real power, because together they can negotiate with the United States or China. Realists would point to the loss of control, and liberals to the gains from cooperation. Membership limits the sovereignty that members use from day to day, but it doesn't take away their sovereignty itself."
+    }
+   ]
+  },
+  {
+   "topic": "L1 State and government legitimacy",
+   "title": "A president after an election",
+   "context": "A president wins an election with 84% of the votes. Two rivals weren't allowed to take part, only 31% of people voted, and newspapers that criticized the result were closed. A neighbouring state congratulated the president the same day.",
+   "parts": [
+    {
+     "q": "Define the term legitimacy.",
+     "marks": 2,
+     "commandTerm": "Define",
+     "points": [
+      "The right to rule, or the belief that a government's power is rightful",
+      "Accepted by the people or by other states"
+     ],
+     "modelAnswer": "Legitimacy is the accepted right of a government to rule, so that people follow its decisions because they see its power as rightful and not only out of fear."
+    },
+    {
+     "q": "Identify three things in the text that could weaken the president's legitimacy.",
+     "marks": 3,
+     "commandTerm": "Identify",
+     "points": [
+      "Two rivals weren't allowed to take part",
+      "Only 31% of people voted",
+      "Newspapers that criticized the result were closed"
+     ],
+     "modelAnswer": "Two rivals weren't allowed to stand, only 31% of people voted, and newspapers that criticized the result were closed."
+    },
+    {
+     "q": "Explain how a government without fair elections may still gain legitimacy.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Performance: economic growth, services or security",
+      "Why this makes people accept its rule",
+      "Another source, such as tradition, religion, ideology or a charismatic leader, or recognition by other states",
+      "Why this makes people accept its rule"
+     ],
+     "modelAnswer": "A government can gain legitimacy through what it achieves. If incomes rise and streets are safe, many people accept its rule although they didn't choose it. It can also rely on tradition or religion. In some monarchies people see the ruling family as rightful because it has ruled for generations."
+    },
+    {
+     "q": "Discuss whether fair elections are enough to make a government legitimate.",
+     "marks": 6,
+     "commandTerm": "Discuss",
+     "points": [
+      "Elections show consent of the people",
+      "They make governments accountable, because they can be removed",
+      "But an elected government can break the law or violate rights",
+      "Minorities may be ignored by a majority",
+      "An example used correctly",
+      "A judgement"
+     ],
+     "modelAnswer": "Fair elections are a strong source of legitimacy, because people consent to be governed and can remove leaders who fail. But an elected government can still lose legitimacy if it ignores the constitution, attacks the courts or takes away the rights of a minority. In 1933 Hitler became head of government in Germany by legal means and then destroyed the democracy that allowed it. So fair elections are close to necessary, but not enough. A government also has to respect rights and the rule of law between elections."
+    }
+   ]
+  },
+  {
+   "topic": "I2 The United Nations",
+   "title": "The Security Council and the veto",
+   "parts": [
+    {
+     "q": "Outline how the UN Security Council makes a binding decision.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "It has 15 members, 5 of them permanent (China, France, Russia, the United Kingdom and the United States)",
+      "At least 9 votes in favour are needed",
+      "Any permanent member can block it with a veto"
+     ],
+     "modelAnswer": "The Council has 15 members. A decision needs at least 9 votes in favour, and none of the five permanent members, China, France, Russia, the United Kingdom and the United States, may vote against it."
+    },
+    {
+     "q": "Explain one argument for and one argument against the veto.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "For: keeps the great powers inside the UN",
+      "Why this matters: it avoids action by the UN against a great power, which could lead to a large war",
+      "Against: one state can stop action that most states want",
+      "Why this matters: the Council can fail to respond to a conflict or a mass crime, or it's unequal"
+     ],
+     "modelAnswer": "The veto keeps the most powerful states inside the UN, because they know it can't be used against their most important interests. That lowers the risk of the UN being drawn into a war with one of them. But it lets one state block action that almost all others support, so the Council may do nothing when many civilians are being killed."
+    },
+    {
+     "q": "Evaluate how effective the United Nations is at keeping peace.",
+     "marks": 8,
+     "commandTerm": "Evaluate",
+     "points": [
+      "Explains what effective would mean here",
+      "A success with a real example",
+      "A failure with a real example",
+      "Explains a cause of success, such as agreement in the Council or consent of the parties",
+      "Explains a cause of failure, such as the veto or a weak mandate",
+      "Considers work beyond the Security Council, such as mediation or development",
+      "Considers that the UN depends on its members",
+      "A judgement"
+     ],
+     "modelAnswer": "The UN is effective if it prevents wars, stops them or helps peace last. In Namibia a UN mission in 1989 and 1990 oversaw a peaceful move to independence, helped by the consent of the parties and agreement in the Council. In Rwanda in 1994 a small mission with a weak mandate couldn't stop the genocide, because members weren't willing to send more troops. When a permanent member is involved in a conflict, a veto can stop the Council completely. The UN's quieter work, such as mediation, looking after refugees and development, also makes war less likely but is hard to measure. The UN isn't a world government and can do only what its members allow. It's fairly effective where the parties want peace and the great powers agree, and weak where they don't."
+    }
+   ]
+  },
+  {
+   "topic": "R6 Debates on rights and justice",
+   "title": "Are human rights universal?",
+   "parts": [
+    {
+     "q": "Outline what cultural relativism says about human rights.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Values depend on culture",
+      "So rights shouldn't be judged or imposed from outside by one universal standard"
+     ],
+     "modelAnswer": "Cultural relativism says that ideas of right and wrong come from culture, so one universal list of rights shouldn't be imposed on every society."
+    },
+    {
+     "q": "Explain one argument that human rights are universal and one argument that they reflect the views of certain states.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Universal: they belong to every person because they are human",
+      "Support: such as the wide acceptance of the Universal Declaration of Human Rights or of UN treaties",
+      "Not universal: many countries were still colonies in 1948, so they had no voice",
+      "Support: such as a focus on the individual instead of the community"
+     ],
+     "modelAnswer": "Supporters of universal rights say that every person has them simply because they are human, and nearly every state has accepted UN treaties such as the one on the rights of the child. Critics say that when the Universal Declaration was adopted in 1948, much of Africa and Asia was still under colonial rule and had no vote. They add that it puts the individual before the community."
+    },
+    {
+     "q": "Discuss the claim that states use human rights mainly to serve their own interests.",
+     "marks": 9,
+     "commandTerm": "Discuss",
+     "points": [
+      "Explains the claim",
+      "Argument for: states criticize rivals more than allies",
+      "An example used correctly",
+      "Argument against: states accept limits on themselves, such as courts",
+      "An example used correctly",
+      "Role of non-state actors, such as NGOs, which act without state interests",
+      "Uses a theory, such as realism against liberalism",
+      "Shows that interests and values can work together",
+      "A judgement"
+     ],
+     "modelAnswer": "The claim is that human rights are a tool, not a goal. Realists point out that states often criticize their rivals loudly and stay quiet about their allies, for example when they sell weapons to governments with poor records. But states have also accepted limits on themselves. The members of the Council of Europe let the European Court of Human Rights rule against them, and often change their laws afterwards. NGOs such as Amnesty International report on friends and rivals alike, and make it harder for states to pick and choose. Interests and values can also point the same way, since respect for rights can make a region more stable. States do use rights selectively, so the claim is partly true, but it can't explain why so many of them build courts that can judge their own actions."
+    }
+   ]
+  },
+  {
+   "topic": "D4 Factors that shape development",
+   "title": "A country with a lot of oil",
+   "context": "The table shows changes in a country that began to export oil in 2005.",
+   "table": {
+    "head": [
+     "Indicator",
+     "2005",
+     "2020"
+    ],
+    "rows": [
+     [
+      "GDP per person (dollars)",
+      "2 100",
+      "6 800"
+     ],
+     [
+      "People in poverty",
+      "41%",
+      "39%"
+     ],
+     [
+      "Share of income of the richest 10%",
+      "35%",
+      "46%"
+     ],
+     [
+      "Adults who can read",
+      "71%",
+      "76%"
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "q": "Identify two signs in the table that growth hasn't reached everyone.",
+     "marks": 2,
+     "commandTerm": "Identify",
+     "points": [
+      "The poverty rate has hardly changed",
+      "The share of income of the richest 10% has gone up"
+     ],
+     "modelAnswer": "Poverty fell only from 41% to 39%, and the share of income of the richest 10% rose from 35% to 46%."
+    },
+    {
+     "q": "Explain two reasons why a country with a lot of oil may develop slowly.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Dependence on one export, so income falls when the price falls",
+      "How this harms development, such as cuts in services",
+      "A second reason, such as corruption, conflict or a stronger currency that hurts other exports",
+      "How this harms development"
+     ],
+     "modelAnswer": "If most income comes from oil, a fall in the world price leaves the government without money for schools and hospitals. Oil can also lead to corruption, because large sums go to a small group of officials who don't depend on taxes and so feel less pressure to serve citizens."
+    },
+    {
+     "q": "Evaluate the view that good government is the most important factor for development.",
+     "marks": 9,
+     "commandTerm": "Evaluate",
+     "points": [
+      "Defines development more widely than GDP",
+      "Explains how government affects it: law, services, stable policy",
+      "An example used correctly",
+      "Another factor: geography or resources",
+      "Another factor: history, such as colonial rule or debt",
+      "Another factor: global trade rules, aid or conflict",
+      "An example used correctly for another factor",
+      "Shows how the factors are linked",
+      "A judgement"
+     ],
+     "modelAnswer": "Development means better lives, including health, education and freedom, and not only a higher GDP. A government that enforces the law and spends money well turns income into better lives. Botswana found diamonds soon after it became independent and used much of the income for schools, health and roads, while other states with minerals had wars over them. But government isn't the only factor. Landlocked states pay more for trade, colonial rule left borders and economies built around the export of raw materials, and trade rules and debt limit what even a good government can do. These factors also shape government itself: conflict and debt make it harder to build strong institutions. Good government is probably the most important factor that a country can change by itself, but outside conditions decide how much it can achieve."
+    }
+   ]
+  },
+  {
+   "topic": "C3 Causes of conflict",
+   "title": "Violence over a river",
+   "context": "Farmers and cattle herders share a river that gets smaller every year. The farmers have had no seats in the regional government for 20 years. In March a farmer was shot at a water pump. A radio station blamed the farmers, and weapons came in from across the border. By May 300 people were dead.",
+   "parts": [
+    {
+     "q": "Outline the difference between a structural cause and a trigger of conflict.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Structural: a deep, long-term condition, such as inequality or exclusion",
+      "Trigger: a single event that starts the violence"
+     ],
+     "modelAnswer": "A structural cause is a long-term condition, such as unequal access to land. A trigger is a single event that turns the tension into violence."
+    },
+    {
+     "q": "Using the text, identify one structural cause, one trigger and one factor that made the conflict worse.",
+     "marks": 3,
+     "commandTerm": "Identify",
+     "points": [
+      "Structural: unequal access to water or no seats in the regional government",
+      "Trigger: the killing of a farmer at the pump",
+      "Made it worse: radio messages that blamed one group, or weapons from across the border"
+     ],
+     "modelAnswer": "Structural: the farmers have had no seats in the regional government for 20 years. Trigger: a farmer was shot at a water pump. The radio station that blamed the farmers, and the weapons that came over the border, made it worse."
+    },
+    {
+     "q": "Discuss the view that conflicts are caused mainly by competition for resources.",
+     "marks": 9,
+     "commandTerm": "Discuss",
+     "points": [
+      "Explains the view",
+      "For: scarcity or valuable resources create reasons to fight",
+      "An example used correctly",
+      "Against: identity or religion can be the main division",
+      "Against: exclusion from power or a weak state",
+      "An example used correctly",
+      "Resources can keep a war going without causing it",
+      "Shows how causes combine",
+      "A judgement"
+     ],
+     "modelAnswer": "Some people see conflict as a fight over things that are scarce or valuable. In Sierra Leone in the 1990s rebels sold diamonds to pay for weapons, so resources clearly mattered. But diamonds helped the war to last more than they started it, as anger about corruption and exclusion came first. In Northern Ireland the main division was about national identity and equal rights, not a resource. Many places share scarce water peacefully, because fair institutions settle the disputes. Resources usually lead to violence when a group is also shut out of power and leaders use identity to unite people against others. Competition for resources is therefore an important cause, but rarely the main one on its own."
+    }
+   ]
+  },
+  {
+   "topic": "C5 Peacemaking and peacekeeping",
+   "title": "After the ceasefire",
+   "parts": [
+    {
+     "q": "Outline the difference between peacemaking and peacekeeping.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Peacemaking: talks to reach an agreement",
+      "Peacekeeping: people on the ground who help to keep a ceasefire or agreement"
+     ],
+     "modelAnswer": "Peacemaking brings the sides to an agreement, for example through mediation. Peacekeeping uses people on the ground to help keep an agreement or ceasefire that already exists."
+    },
+    {
+     "q": "Explain two reasons why a peacekeeping mission may fail.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "A weak mandate or too few troops",
+      "So it can't protect civilians",
+      "No real consent, or one side still wants to fight",
+      "So the mission has no peace to keep, or becomes a target"
+     ],
+     "modelAnswer": "A mission may have too few troops or a mandate that doesn't let it use force, so it can only watch when civilians are attacked. It also needs the consent of the parties. If one side still thinks it can win, it goes on fighting and there is no peace to keep."
+    },
+    {
+     "q": "Evaluate the claim that peace lasts only if both sides want it.",
+     "marks": 9,
+     "commandTerm": "Evaluate",
+     "points": [
+      "Explains the claim",
+      "Negative peace and positive peace",
+      "For: agreements fail without commitment, with an example",
+      "Against: outside pressure or guarantees can bring sides together, with an example",
+      "The role of other actors, such as neighbours or spoilers",
+      "The role of justice or reconciliation after the war",
+      "The role of better living conditions",
+      "Views of different groups in society",
+      "A judgement"
+     ],
+     "modelAnswer": "The claim is that outside actors can't create peace that the parties don't want. In Angola the peace agreement of 1991 failed because one side rejected the election result and went back to war. But outside pressure can change what the sides want. In Bosnia, NATO air strikes and talks led by the United States brought the parties to the Dayton Agreement in 1995, and troops from other countries helped it hold. That ended the war, which is negative peace, but the communities are still divided, so positive peace is less complete. Lasting peace also needs courts, jobs and a voice for ordinary people, and not only the agreement of leaders. Outsiders can stop a war and give people time, but peace lasts only when most groups have more to gain from it than from fighting."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,475 @@
+{
+ "also": [],
+ "questions": [
+  {
+   "topic": "E1 The nine key concepts",
+   "title": "Culture is not a box",
+   "parts": [
+    {
+     "q": "Explain why anthropologists don't see culture as a fixed list of customs.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "It is learned and shared, but not by all in the same way",
+      "People argue about it, use it and change it",
+      "Groups mix and borrow from each other"
+     ],
+     "modelAnswer": "People learn culture from others, but they don't all agree on it. They discuss, break and change its rules. Ideas and things move between groups, so there is no clear border around a culture."
+    },
+    {
+     "q": "Choose two of the key concepts, such as power and symbolism, and explain how they help to understand a school uniform.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Symbolism: the uniform stands for belonging or order",
+      "Students can change its meaning, for example by the way they wear it",
+      "Power: the school decides about the bodies of students",
+      "Students resist in small ways, or rules differ for boys and girls"
+     ],
+     "modelAnswer": "As a symbol the uniform shows that someone belongs to the school. It also shows power, as the school decides what students wear. When students roll up a sleeve, they give it their own meaning and resist a little."
+    },
+    {
+     "q": "Outline what materiality means as a concept.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Objects and places have a role in social life",
+      "They carry meaning and shape what people do"
+     ],
+     "modelAnswer": "It draws attention to things. A gift, a house or a phone isn't only used but also shapes relations and has meaning."
+    }
+   ]
+  },
+  {
+   "topic": "E2 Fieldwork and methods",
+   "title": "In the field",
+   "parts": [
+    {
+     "q": "Explain what participant observation can show that a questionnaire can't.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "What people do and not only what they say",
+      "Things that they take for granted and don't mention",
+      "The context and feelings, as the researcher stays for a long time and builds trust"
+     ],
+     "modelAnswer": "People may say that they share the housework, while daily life shows something else. By living with them the researcher sees habits that nobody would mention in a questionnaire."
+    },
+    {
+     "q": "Discuss how the position of the researcher influences fieldwork.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "Gender, age, origin or wealth open some doors and close others",
+      "People change what they say to an outsider",
+      "An insider understands more quickly but may not notice what seems normal",
+      "Reflexivity: thinking and writing openly about this makes the research more honest"
+     ],
+     "modelAnswer": "A young woman may be welcome in the kitchen but not in the men's meeting. Outsiders may be told what sounds good. Insiders know the language but may overlook what seems normal. So researchers describe their own position."
+    },
+    {
+     "q": "Suggest three ethical rules for a study in a small community.",
+     "marks": 3,
+     "commandTerm": "Suggest",
+     "points": [
+      "Informed consent, which can be taken back",
+      "Changing names and details",
+      "No harm, also after publication, or giving something back"
+     ],
+     "modelAnswer": "People must know what the study is for and may stop at any time. Names and places are changed. The researcher thinks about the harm that a text may cause and shares results with the community."
+    }
+   ]
+  },
+  {
+   "topic": "E3 Thinking and theory",
+   "title": "Judging and understanding",
+   "parts": [
+    {
+     "q": "Explain what cultural relativism means and what it doesn't mean.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "A practice should be understood in its own context",
+      "Before it is judged, and without taking one's own culture as the measure",
+      "It doesn't mean that everything is morally acceptable"
+     ],
+     "modelAnswer": "The anthropologist first tries to understand why a practice makes sense to the people. This is a method against quick judgements. It doesn't mean that nothing can be criticized."
+    },
+    {
+     "q": "Compare a functionalist with a conflict (Marxist) view of a wedding with an expensive bride price.",
+     "marks": 4,
+     "commandTerm": "Compare",
+     "points": [
+      "Functionalist: it links two families and creates stability",
+      "It looks at how a practice keeps society together",
+      "Conflict view: it shows inequality between rich and poor or men and women",
+      "It asks who gains and who has to pay or obey"
+     ],
+     "modelAnswer": "The functionalist sees an alliance that joins families and creates duties. The Marxist or feminist asks who profits: older men gain control, and poor young men can't marry. One looks at order and the other at power."
+    },
+    {
+     "q": "Outline what holism means in anthropology.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Parts of social life, such as religion, economy and family, are studied together",
+      "As each influences the others"
+     ],
+     "modelAnswer": "It means that no part is studied alone. To understand a harvest feast one has to look at farming, religion and kinship."
+    }
+   ]
+  },
+  {
+   "topic": "1. Belonging",
+   "title": "Making relatives",
+   "parts": [
+    {
+     "q": "Explain how people can become relatives without being related by blood.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Adoption or marriage",
+      "Living and eating together and care over a long time",
+      "Rituals, such as becoming godparents"
+     ],
+     "modelAnswer": "Families adopt children or gain relatives by marriage. In Langkawi in Malaysia, studied by Janet Carsten, people become kin by living in one house and sharing rice cooked on the same hearth."
+    },
+    {
+     "q": "Use an ethnographic example to discuss whether belonging is chosen or given.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "A real example with place and author, such as Carsten on Langkawi",
+      "What is given, such as birth or citizenship",
+      "What is made or chosen, such as shared food or joining a group",
+      "A conclusion: others must also accept the person, so it is made between people"
+     ],
+     "modelAnswer": "In Langkawi a child is born into a family, but kinship grows through shared meals and living together. So belonging is partly given and partly made. It also has limits, as others can refuse to accept someone."
+    },
+    {
+     "q": "Outline how a state can decide who belongs.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "By giving or refusing citizenship and documents",
+      "This affects rights such as work, school or voting"
+     ],
+     "modelAnswer": "The state decides who gets a passport. People without papers have fewer rights, even if they were born there."
+    }
+   ]
+  },
+  {
+   "topic": "2. Classifying the world",
+   "title": "Dirt and danger",
+   "parts": [
+    {
+     "q": "Explain Mary Douglas's idea that dirt is \"matter out of place\".",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Things aren't dirty in themselves",
+      "They are dirty when they cross the borders of our order",
+      "Such as shoes on the table, or hair in the soup"
+     ],
+     "modelAnswer": "Shoes on the floor are fine, and on the table they are dirty, even if they are new. Dirt shows that something breaks our system of order."
+    },
+    {
+     "q": "Explain how classifications of people, such as race or caste, are social and still have real effects.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "The categories were made by people and differ by place and time",
+      "Example: the same person can be seen as Black in one country and not in another",
+      "They decide about marriage, work or treatment by the state",
+      "So they create real inequality, although they have no biological basis"
+     ],
+     "modelAnswer": "In Brazil and in the USA the same person may be put into different racial categories, which shows that they are made by society. But they decide who gets jobs or is stopped by the police, so their effects are real."
+    },
+    {
+     "q": "Outline the role of taboos in a society.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "They mark borders, such as between pure and impure or relative and non-relative",
+      "Breaking them brings shame or punishment, and this strengthens the group"
+     ],
+     "modelAnswer": "A food taboo shows who belongs to the group. Whoever breaks it risks shame, so the rule is kept."
+    }
+   ]
+  },
+  {
+   "topic": "3. Communication, expression and technology",
+   "title": "More than words",
+   "parts": [
+    {
+     "q": "Explain how a way of speaking can bring advantages or disadvantages.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Accent or dialect shows region or class",
+      "One variety counts as \"correct\" and opens doors in school and work",
+      "Speakers of others are seen as less able, although no language is better than another"
+     ],
+     "modelAnswer": "Someone with the accent of the capital may seem more educated in a job interview. Speakers of dialects are often judged badly, although their language is just as complex."
+    },
+    {
+     "q": "Explain, with an example, how the same technology can be used differently in different societies.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "People fit it into their own relations and values",
+      "An example with a place, such as the use of mobile phones or social media",
+      "What is special there, such as shared accounts or keeping in touch with migrants",
+      "So the effect isn't fixed by the device"
+     ],
+     "modelAnswer": "The Why We Post study led by Daniel Miller compared social media in nine places. In a factory town in China young migrants built a new life online, while in a town in southern Italy people used it to confirm their place in the community. The technology was similar, but its meaning differed."
+    },
+    {
+     "q": "Outline how art or dance can be a form of protest.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "It can express criticism in a hidden or joyful way",
+      "When open criticism is dangerous"
+     ],
+     "modelAnswer": "A song or dance can make fun of the powerful, and people understand it without anything being said openly."
+    }
+   ]
+  },
+  {
+   "topic": "4. Conflict",
+   "title": "Feuds and hidden violence",
+   "parts": [
+    {
+     "q": "Explain how the Nuer, as described by Evans-Pritchard, could keep order without a state.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Groups of kin (lineages) supported each other and balanced each other",
+      "Smaller groups joined against a larger enemy",
+      "The leopard-skin chief acted as a mediator, and cattle were paid as compensation"
+     ],
+     "modelAnswer": "Among the Nuer in South Sudan kin groups stood together. Close groups could be rivals and still unite against others, so there was a balance. In a killing a leopard-skin chief mediated, and cattle were given in compensation."
+    },
+    {
+     "q": "Explain what Paul Farmer means by structural violence, with an example.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Harm that comes from unequal social structures and not from one attacker",
+      "Poverty, racism or politics put some people at risk",
+      "Example: people in Haiti who died of AIDS or tuberculosis",
+      "The diseases could be treated, but the poor had no access"
+     ],
+     "modelAnswer": "In Haiti Farmer saw poor people die of diseases that can be treated. No single person killed them. Poverty, unequal trade and politics made them ill and kept them from treatment."
+    },
+    {
+     "q": "Outline a small, everyday form of resistance.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Working slowly, gossip or pretending not to understand",
+      "As described by James Scott, when open protest is too risky"
+     ],
+     "modelAnswer": "Peasants may work slowly or make jokes about the landlord. Scott called these the weapons of the weak."
+    }
+   ]
+  },
+  {
+   "topic": "5. Development",
+   "title": "Whose development?",
+   "parts": [
+    {
+     "q": "Explain James Ferguson's argument about a development project in Lesotho.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "The planners described Lesotho as an isolated country of farmers",
+      "In reality many families lived on wages from South African mines",
+      "So the project failed in its own aims",
+      "But it built roads and offices and increased the power of the state, and politics was treated as a technical matter"
+     ],
+     "modelAnswer": "The project saw the people as backward farmers, although many families lived on work in South Africa. Its farming aims failed. But it brought a road and more state offices to the region. Ferguson calls this the anti-politics machine, since poverty was treated as a technical problem."
+    },
+    {
+     "q": "Suggest three things that an anthropologist could do before a well is built in a village.",
+     "marks": 3,
+     "commandTerm": "Suggest",
+     "points": [
+      "Find out who fetches water now, and what this means for them",
+      "Ask who owns or controls the land and the water",
+      "Listen to different groups, such as women, the poor and elders"
+     ],
+     "modelAnswer": "The anthropologist could go with the women who fetch water, find out who owns the land at the planned place, and talk with groups who aren't heard in meetings."
+    },
+    {
+     "q": "Outline one criticism of the word \"developed\".",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "It takes rich Western countries as the goal for all",
+      "Other ways to live well seem backward"
+     ],
+     "modelAnswer": "It suggests one path, with the West at its end. Other ideas of a good life are then seen as a lack."
+    }
+   ]
+  },
+  {
+   "topic": "6. Health, illness and healing",
+   "title": "Being ill in different worlds",
+   "parts": [
+    {
+     "q": "Distinguish between disease, illness and sickness.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Disease: the biological problem that a doctor finds",
+      "Illness: how the person feels and lives it",
+      "Sickness: how society sees and treats it"
+     ],
+     "modelAnswer": "Disease is the change in the body. Illness is the personal experience. Sickness is the social role, such as being excused from work or being avoided."
+    },
+    {
+     "q": "Explain why a treatment may fail when a doctor doesn't understand the patient's view of the illness.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "The patient may explain the illness in another way, such as spirits or a loss of balance",
+      "The patient may not trust the treatment or may stop it",
+      "Example: Anne Fadiman's account of a Hmong child with epilepsy in California",
+      "Doctors have a culture too, so both sides must listen"
+     ],
+     "modelAnswer": "In Fadiman's book a Hmong family saw their daughter's epilepsy as the loss of her soul. The doctors saw only that they didn't give the medicine correctly. Both wanted to help the child, but they didn't understand each other, with terrible results."
+    },
+    {
+     "q": "Outline what medical pluralism means.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "People use several systems of healing at the same time",
+      "Such as a hospital, a herbalist and prayer"
+     ],
+     "modelAnswer": "A person may take tablets from the hospital, visit a healer and pray, without seeing a contradiction."
+    }
+   ]
+  },
+  {
+   "topic": "7. Movement, time and space",
+   "title": "Between two stages",
+   "parts": [
+    {
+     "q": "Outline the three stages of a rite of passage according to van Gennep, with an example.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Separation from the old status",
+      "Liminality, a time in between with special rules",
+      "Incorporation into the new status, for example at a graduation, wedding or initiation"
+     ],
+     "modelAnswer": "At an initiation young people leave their families (separation), live apart under special rules (liminality), and return as adults (incorporation)."
+    },
+    {
+     "q": "Explain Victor Turner's idea of communitas and compare it with the time after a ritual.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "In the liminal stage people are equal, without rank",
+      "A strong feeling of togetherness grows",
+      "Example: pilgrims or young people in an initiation",
+      "Afterwards ranks return, so the order of society is often strengthened"
+     ],
+     "modelAnswer": "Pilgrims wear the same clothes and share food, and rich and poor feel close to each other. Turner calls this communitas. After the pilgrimage everyone goes back to their place, and the order is often even stronger."
+    },
+    {
+     "q": "Outline how the use of space can show inequality.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Who may enter or sit where",
+      "Such as separate entrances for servants, or gated communities"
+     ],
+     "modelAnswer": "Rich people live behind gates, and servants use the back door. So space shows who has a higher position."
+    }
+   ]
+  },
+  {
+   "topic": "8. Production, exchange and consumption",
+   "title": "A gift is never free",
+   "parts": [
+    {
+     "q": "Explain Mauss's three duties of the gift.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "To give",
+      "To receive",
+      "To return, so a relation goes on"
+     ],
+     "modelAnswer": "People have to give, they have to accept, and they have to give something back later. A gift that isn't returned hurts the relation."
+    },
+    {
+     "q": "Explain how the kula ring in the Trobriand Islands shows that exchange isn't only about profit.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Shell necklaces and armbands move in opposite directions between islands",
+      "They have no practical use, and nobody keeps them for long",
+      "They bring fame and create partnerships for life",
+      "Ordinary goods are traded beside it"
+     ],
+     "modelAnswer": "In the kula described by Malinowski, men sail long distances to exchange necklaces and armbands. The objects aren't useful and are passed on. They bring prestige and lasting ties, and ordinary trade takes place at the same time."
+    },
+    {
+     "q": "Discuss whether shopping in a mall is a social act or only an economic one.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "People buy for others and show care, as Daniel Miller found",
+      "Brands show belonging and status",
+      "Prices and profit still set limits for what people can do"
+     ],
+     "modelAnswer": "Miller showed that shoppers in London mostly think of the people they buy for, so shopping can be a way to show love. Brands show who one wants to be. But those without money are left out, so it is economic as well."
+    }
+   ]
+  },
+  {
+   "topic": "9. The body",
+   "title": "The body in society",
+   "parts": [
+    {
+     "q": "Explain what Mauss meant by \"techniques of the body\".",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Ways of walking, sitting or swimming are learned",
+      "They differ between societies and change over time",
+      "So even simple movements are cultural"
+     ],
+     "modelAnswer": "We think that walking is natural, but it is learned by copying others. Mauss noticed that soldiers from different countries marched and dug in different ways."
+    },
+    {
+     "q": "Explain how the body can show both belonging and control by others.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Tattoos, scars or hair show membership of a group or status",
+      "People choose or are proud of them",
+      "Dress codes, beauty ideals or forced marks control bodies",
+      "An example with a place or group, and a comment that one sign can have both meanings"
+     ],
+     "modelAnswer": "Among the Maori a moko tells about family and rank and is worn with pride. In prisons or camps marks were forced on people. A headscarf can be an expression of faith for one woman and a rule from outside for another."
+    },
+    {
+     "q": "Suggest why ideals of beauty change over time.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "They are linked with class and wealth, such as pale skin when the poor worked outside",
+      "Media and trade spread new ideals"
+     ],
+     "modelAnswer": "When poor people worked in the sun, pale skin showed wealth. When they moved into factories, a tan showed that someone could travel."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "also": [
+  "dp-math-aa-hl",
+  "dp-math-ai-sl",
+  "dp-math-ai-hl"
+ ],
+ "questions": [
+  {
+   "topic": "1.2 Arithmetic sequences and series",
+   "title": "Seats in a theatre",
+   "context": "The first row of a theatre has 7 seats. Each row after it has 4 more seats than the row in front.",
+   "parts": [
+    {
+     "q": "Find the number of seats in row 20.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(u_{20}=7+19\\times4\\)",
+      "83"
+     ],
+     "modelAnswer": "\\(u_{20}=7+19\\times4=83\\) seats."
+    },
+    {
+     "q": "Find the total number of seats in the first 20 rows.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(S_{20}=\\frac{20}{2}(7+83)\\)",
+      "900"
+     ],
+     "modelAnswer": "\\(S_{20}=\\frac{20}{2}(7+83)=900\\) seats."
+    },
+    {
+     "q": "Show that the first \\(n\\) rows have \\(2n^2+5n\\) seats in total.",
+     "marks": 2,
+     "commandTerm": "Show that",
+     "points": [
+      "\\(S_n=\\frac n2\\left(2\\times7+4(n-1)\\right)\\)",
+      "Correct algebra to \\(2n^2+5n\\)"
+     ],
+     "modelAnswer": "\\(S_n=\\frac n2\\left(14+4(n-1)\\right)=\\frac n2(4n+10)=2n^2+5n\\)."
+    },
+    {
+     "q": "Another theatre with the same pattern has fewer than 2 000 seats in total. Find the greatest number of rows it can have.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(2n^2+5n<2000\\)",
+      "Solves to get \\(n<30.4\\), or tests \\(n=30\\) and \\(n=31\\)",
+      "30 rows"
+     ],
+     "modelAnswer": "\\(2n^2+5n=2000\\) gives \\(n=30.4\\), to 3 significant figures. For \\(n=30\\) the total is 1 950, and for \\(n=31\\) it is 2 077. So the greatest number of rows is 30."
+    }
+   ]
+  },
+  {
+   "topic": "1.4 Compound interest and depreciation",
+   "title": "Saving for a car",
+   "context": "Aylin puts 5 000 dollars in an account that pays 3.6% interest a year, compounded monthly.",
+   "parts": [
+    {
+     "q": "Find the value of the account after 5 years, to the nearest dollar.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(FV=5000\\left(1+\\frac{3.6}{100\\times12}\\right)^{12\\times5}\\)",
+      "Exponent of 60, or correct calculator entries",
+      "5 985 dollars"
+     ],
+     "modelAnswer": "\\(5000\\times1.003^{60}=5984.7\\ldots\\), so 5 985 dollars."
+    },
+    {
+     "q": "Find the number of complete years it takes for the account to reach 8 000 dollars.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(5000\\times1.003^{12n}=8000\\)",
+      "\\(n=13.07\\ldots\\)",
+      "14 years"
+     ],
+     "modelAnswer": "\\(1.003^{12n}=1.6\\), so \\(n=\\dfrac{\\ln1.6}{12\\ln1.003}=13.07\\ldots\\). After 13 years there isn't quite enough, so it takes 14 complete years."
+    },
+    {
+     "q": "A car costs 20 000 dollars and loses 15% of its value each year. Find its value after 4 years, to the nearest dollar.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(20000\\times0.85^4\\)",
+      "Uses 0.85 as the ratio",
+      "10 440 dollars"
+     ],
+     "modelAnswer": "\\(20000\\times0.85^4=10440.125\\), so 10 440 dollars."
+    }
+   ]
+  },
+  {
+   "topic": "3.2 Trigonometry in triangles",
+   "title": "A triangular field",
+   "context": "A field has the shape of a triangle \\(ABC\\) with \\(AC=8\\) m, \\(BC=11\\) m and \\(\\hat C=70^\\circ\\).",
+   "parts": [
+    {
+     "q": "Find the length of \\(AB\\), to 3 significant figures.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Uses the cosine rule",
+      "\\(AB^2=8^2+11^2-2(8)(11)\\cos70^\\circ\\)",
+      "11.2 m"
+     ],
+     "modelAnswer": "\\(AB^2=8^2+11^2-2(8)(11)\\cos70^\\circ=124.8\\ldots\\), so \\(AB=11.2\\) m."
+    },
+    {
+     "q": "Find the size of angle \\(\\hat B\\), to 3 significant figures.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Uses the sine rule or the cosine rule",
+      "\\(\\sin\\hat B=\\dfrac{8\\sin70^\\circ}{11.17\\ldots}\\)",
+      "\\(42.3^\\circ\\)"
+     ],
+     "modelAnswer": "\\(\\dfrac{\\sin\\hat B}{8}=\\dfrac{\\sin70^\\circ}{11.17\\ldots}\\), so \\(\\sin\\hat B=0.672\\ldots\\) and \\(\\hat B=42.3^\\circ\\). It can't be the obtuse angle, because \\(\\hat B\\) is opposite the shortest side."
+    },
+    {
+     "q": "Find the area of the field.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\frac12(8)(11)\\sin70^\\circ\\)",
+      "\\(41.3\\text{ m}^2\\)"
+     ],
+     "modelAnswer": "\\(\\frac12(8)(11)\\sin70^\\circ=41.3\\text{ m}^2\\)."
+    }
+   ]
+  },
+  {
+   "topic": "4.8 Binomial distribution",
+   "title": "Faulty lamps",
+   "context": "10% of the lamps made in a factory are faulty, independently of each other. The lamps are sold in boxes of 20.",
+   "parts": [
+    {
+     "q": "Find the probability that exactly 3 lamps in the box are faulty.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(X\\sim B(20,0.1)\\)",
+      "0.190"
+     ],
+     "modelAnswer": "\\(X\\sim B(20,0.1)\\), so \\(P(X=3)=\\binom{20}{3}0.1^3\\,0.9^{17}=0.190\\)."
+    },
+    {
+     "q": "Find the probability that at least 3 lamps are faulty.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(1-P(X\\le2)\\)",
+      "0.323"
+     ],
+     "modelAnswer": "\\(P(X\\ge3)=1-P(X\\le2)=1-0.677=0.323\\)."
+    },
+    {
+     "q": "Find the expected number of faulty lamps and the variance.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(E(X)=2\\)",
+      "\\(\\text{Var}(X)=1.8\\)"
+     ],
+     "modelAnswer": "\\(E(X)=np=20\\times0.1=2\\), and \\(\\text{Var}(X)=np(1-p)=1.8\\)."
+    },
+    {
+     "q": "Find the smallest number of lamps a shop must buy so that the probability of at least one faulty lamp is greater than 0.95.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(1-0.9^n>0.95\\)",
+      "\\(n>28.4\\)",
+      "29"
+     ],
+     "modelAnswer": "\\(1-0.9^n>0.95\\) means \\(0.9^n<0.05\\), so \\(n>\\dfrac{\\ln0.05}{\\ln0.9}=28.4\\). The smallest number is 29."
+    }
+   ]
+  },
+  {
+   "topic": "4.9 Normal distribution",
+   "title": "Bags of rice",
+   "context": "The mass of a bag of rice is normally distributed with a mean of 500 g and a standard deviation of 8 g.",
+   "parts": [
+    {
+     "q": "Find the probability that a bag has a mass of more than 510 g.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(P(X>510)\\) set up with \\(X\\sim N(500,8^2)\\)",
+      "0.106"
+     ],
+     "modelAnswer": "\\(X\\sim N(500,8^2)\\), so \\(P(X>510)=0.106\\)."
+    },
+    {
+     "q": "Find the probability that a bag has a mass between 490 g and 510 g.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Uses symmetry or a calculator",
+      "0.789"
+     ],
+     "modelAnswer": "\\(P(490<X<510)=1-2\\times0.10565=0.789\\)."
+    },
+    {
+     "q": "The lightest 2% of bags are rejected. Find the greatest mass of a bag that is rejected.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(P(X<m)=0.02\\)",
+      "484 g"
+     ],
+     "modelAnswer": "\\(P(X<m)=0.02\\) gives \\(m=483.6\\), so 484 g to 3 significant figures."
+    },
+    {
+     "q": "Five bags are chosen at random. Find the probability that exactly two of them have a mass of more than 510 g.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Uses a binomial distribution with \\(n=5\\)",
+      "\\(p=0.10565\\)",
+      "0.0798"
+     ],
+     "modelAnswer": "\\(Y\\sim B(5,0.10565)\\), so \\(P(Y=2)=\\binom52(0.10565)^2(0.89435)^3=0.0798\\)."
+    }
+   ]
+  }
+ ]
+}

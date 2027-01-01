@@ -1,0 +1,442 @@
+{
+ "also": [],
+ "questions": [
+  {
+   "topic": "B1 Neurotransmission",
+   "title": "How a signal crosses a synapse",
+   "parts": [
+    {
+     "q": "Describe how a signal passes from one neuron to the next.",
+     "marks": 4,
+     "commandTerm": "Describe",
+     "points": [
+      "An action potential reaches the end (terminal) of the neuron",
+      "Neurotransmitters are released from vesicles into the synapse",
+      "They bind to receptors on the next neuron",
+      "The next neuron becomes more or less likely to fire",
+      "The neurotransmitter is then taken back up (reuptake) or broken down"
+     ],
+     "modelAnswer": "An electrical impulse travels along the neuron to its terminal. Vesicles there release neurotransmitters into the synaptic gap. They bind to receptors on the next neuron, which makes it more or less likely to fire. What is left is taken back into the first neuron or broken down by enzymes."
+    },
+    {
+     "q": "Distinguish between an agonist and an antagonist.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "An agonist increases or copies the effect of a neurotransmitter",
+      "An antagonist blocks or reduces it"
+     ],
+     "modelAnswer": "An agonist increases or copies the effect of a neurotransmitter. An antagonist reduces it, for example by blocking the receptors."
+    },
+    {
+     "q": "Explain the effect of one neurotransmitter on behaviour, with reference to one study.",
+     "marks": 5,
+     "commandTerm": "Explain",
+     "points": [
+      "Names a neurotransmitter and what it's linked to",
+      "Aim or method of a relevant study",
+      "Results of the study",
+      "Links the results to the effect of the neurotransmitter",
+      "Says what the study can't show, such as a small sample or other causes"
+     ],
+     "modelAnswer": "Acetylcholine is linked to memory. Rogers and Kesner (2003) injected rats in the hippocampus with either scopolamine, which blocks acetylcholine receptors, or a saline solution, and tested them in a maze. Rats that got scopolamine before they learned the maze made more mistakes and took longer to learn it. This suggests that acetylcholine is needed to form (encode) new memories. The study used rats, so we have to be careful before we say the same about people."
+    }
+   ]
+  },
+  {
+   "topic": "C2 Schema theory",
+   "title": "Remembering a story",
+   "context": "Students read a story about a drum ceremony in a culture they didn't know. A week later they wrote down what they remembered. Most left out the drums, and several wrote that it was a birthday party.",
+   "parts": [
+    {
+     "q": "Outline what a schema is.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "A mental framework of knowledge built from past experience",
+      "It helps us organize, understand or predict new information"
+     ],
+     "modelAnswer": "A schema is a mental framework of knowledge, built from past experience, that helps us organize and make sense of new information."
+    },
+    {
+     "q": "Explain how schema theory could account for the changes the students made to the story.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Students used their own schemas to make sense of an unfamiliar story",
+      "Unfamiliar details, such as the drum ceremony, were left out or replaced (levelling or assimilation)",
+      "Details that fit their schemas, such as a birthday, were added",
+      "So memory is reconstructive and not an exact copy"
+     ],
+     "modelAnswer": "The students had no schema for the drum ceremony, so they found it hard to store. When they recalled the story, they filled the gaps with what they already knew, such as a birthday party. Schema theory says that memory is rebuilt with the help of existing knowledge, so unfamiliar details are lost or changed to fit."
+    },
+    {
+     "q": "Evaluate schema theory.",
+     "marks": 6,
+     "commandTerm": "Evaluate",
+     "points": [
+      "Strength: supported by research, such as Bartlett (1932)",
+      "Strength: useful in real life, for example to explain mistakes of eyewitnesses or stereotypes",
+      "Limit: schemas can't be seen or measured directly",
+      "Limit: it isn't clear how schemas are first formed",
+      "A limit of a supporting study, such as little control in Bartlett's method",
+      "A balanced conclusion"
+     ],
+     "modelAnswer": "Schema theory is supported by many studies. Bartlett (1932) found that British participants changed a Native American story to fit their own culture. It also explains everyday mistakes, such as eyewitnesses who remember things that weren't there. But a schema can't be observed directly, and the theory doesn't say clearly how schemas first form. Bartlett's study also had few controls over when people recalled the story. The theory is very useful for explaining why memory changes, but it's less good at predicting exactly what a person will remember."
+    }
+   ]
+  },
+  {
+   "topic": "C3 Cognitive models of memory",
+   "title": "Two tasks at once",
+   "context": "Three groups each tried to remember a list of 20 words while doing something else.",
+   "table": {
+    "head": [
+     "Second task",
+     "Mean number of words recalled"
+    ],
+    "rows": [
+     [
+      "None",
+      "14"
+     ],
+     [
+      "Tapping a pattern",
+      "13"
+     ],
+     [
+      "Repeating \"the, the, the\"",
+      "9"
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "q": "Outline what the phonological loop and the visuospatial sketchpad do.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Phonological loop: holds sounds and words",
+      "Visuospatial sketchpad: holds images and positions"
+     ],
+     "modelAnswer": "The phonological loop holds information in the form of sounds and words. The visuospatial sketchpad holds images and where things are."
+    },
+    {
+     "q": "Explain the results in the table, using the working memory model.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Repeating a word and remembering a list both use the phonological loop",
+      "Each part has a limited capacity, so they interfere with each other",
+      "Tapping a pattern uses the visuospatial sketchpad, so it interferes much less"
+     ],
+     "modelAnswer": "Remembering words and repeating \"the, the, the\" both use the phonological loop. Its capacity is limited, so the two tasks compete and recall falls to 9 words. Tapping a pattern uses the visuospatial sketchpad, a separate part, so recall stays almost the same."
+    },
+    {
+     "q": "Compare and contrast the working memory model with the multi-store model.",
+     "marks": 5,
+     "commandTerm": "Compare and contrast",
+     "points": [
+      "Both see memory as a system with separate stores",
+      "Both say that short-term capacity is limited",
+      "The multi-store model has a single short-term store, while working memory has several parts",
+      "Working memory explains doing two tasks at once, which the multi-store model can't",
+      "The multi-store model also explains long-term memory, while working memory is about short-term memory"
+     ],
+     "modelAnswer": "Both models divide memory into separate stores and say that short-term memory is limited. In the multi-store model, short-term memory is one passive store that passes information on through rehearsal. The working memory model replaces it with several active parts led by a central executive, so it can explain why two tasks of different types can be done together. The multi-store model covers the whole path from the senses to long-term memory, while working memory says little about long-term memory."
+    },
+    {
+     "q": "Suggest one limit of using word lists to study memory.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Learning word lists isn't like remembering in real life",
+      "So the results may not apply to everyday memory (low ecological or mundane validity)"
+     ],
+     "modelAnswer": "People rarely learn lists of unrelated words in real life, so the results may not tell us how memory works in everyday situations."
+    }
+   ]
+  },
+  {
+   "topic": "S1 Social identity theory",
+   "title": "Two teams at a summer camp",
+   "context": "At a summer camp, children were put into a red team and a blue team by chance. Within two days each team had its own song. When children were asked to share out sweets, most gave more to their own team.",
+   "parts": [
+    {
+     "q": "Outline the three processes in social identity theory.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Social categorization: we sort people into groups",
+      "Social identification: we take on the identity of our own group",
+      "Social comparison: we compare our group with others, and favour it to feel good about ourselves"
+     ],
+     "modelAnswer": "First we sort people into groups (categorization). Then we take on the values and behaviour of our own group (identification). Finally we compare it with other groups in a way that makes ours look better (comparison), which raises our self-esteem."
+    },
+    {
+     "q": "Explain the behaviour of the children at the camp, using social identity theory.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "The colours create an in-group and an out-group",
+      "The children identify with their team, for example with their own song",
+      "They favour the in-group when they share out sweets",
+      "This raises their self-esteem or makes their group look better, although the groups were formed by chance"
+     ],
+     "modelAnswer": "The colours split the children into an in-group and an out-group. They soon identified with their team and made up a song. When they gave out sweets they favoured their own team, although the groups were formed by chance, because a better position for the group raises each member's self-esteem."
+    },
+    {
+     "q": "Discuss social identity theory with reference to one or more studies.",
+     "marks": 8,
+     "commandTerm": "Discuss",
+     "points": [
+      "Explains the main idea of the theory",
+      "Describes the aim and method of a relevant study, such as Tajfel et al. (1971)",
+      "Describes its results",
+      "Links the results to the theory",
+      "Strength of the theory, such as wide use to explain prejudice",
+      "Limit of the study, such as an artificial task or a sample of boys only",
+      "Limit of the theory, such as individual differences or the role of competition for resources",
+      "A conclusion"
+     ],
+     "modelAnswer": "Social identity theory says that part of our self-esteem comes from the groups we belong to, so we favour them. Tajfel et al. (1971) put schoolboys in groups that seemed to be based on their taste in paintings but were really random. They then gave points to other boys, and most gave more to their own group. Many even chose a bigger gap between the groups over a larger total for their own. This supports the idea that simply being put in a group is enough for favouritism. But the task was artificial and only boys from one area took part, so we can't be sure that others behave the same way. The theory also doesn't explain why some people show much more prejudice than others, or how far real competition for resources causes conflict. It explains well how favouritism starts, but other factors are needed to explain how strong it becomes."
+    }
+   ]
+  },
+  {
+   "topic": "R1 Experiments and correlational studies",
+   "title": "Music and memory",
+   "context": "Ten students learned the same list of words. Five were allocated at random to learn in silence, and five learned with music.",
+   "table": {
+    "head": [
+     "Participant",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "rows": [
+     [
+      "Words recalled, silence",
+      "14",
+      "12",
+      "15",
+      "11",
+      "13"
+     ],
+     [
+      "Words recalled, music",
+      "9",
+      "8",
+      "10",
+      "7",
+      "11"
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "q": "Identify the independent and the dependent variable.",
+     "marks": 2,
+     "commandTerm": "Identify",
+     "points": [
+      "Independent: whether there was music while they learned",
+      "Dependent: the number of words recalled"
+     ],
+     "modelAnswer": "The independent variable is whether the participants learned in silence or with music. The dependent variable is the number of words they recalled."
+    },
+    {
+     "q": "Calculate the mean score of each group.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Silence: 13",
+      "Music: 9"
+     ],
+     "modelAnswer": "Silence: (14 + 12 + 15 + 11 + 13) ÷ 5 = 13. Music: (9 + 8 + 10 + 7 + 11) ÷ 5 = 9."
+    },
+    {
+     "q": "Suggest one extraneous variable, and how to control it.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "A variable such as the time of day, the volume or how good a person's memory is",
+      "A fitting control, such as testing at the same time or allocating people to groups at random"
+     ],
+     "modelAnswer": "Some people simply have a better memory. Allocating participants to the two groups at random makes it likely that the groups are similar."
+    },
+    {
+     "q": "Explain why this study can suggest cause and effect, but a study that finds a correlation between hours of music and grades can't.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "In an experiment the researcher changes the independent variable and controls others",
+      "So a difference in the dependent variable is likely to come from it",
+      "In a correlation no variable is changed: a third variable or the opposite direction could explain the link"
+     ],
+     "modelAnswer": "In the experiment the researcher changes only the music and keeps other things the same, so a difference in recall is likely to be caused by it. In a correlational study nothing is changed. Students with low grades may listen to more music to relax, or a third factor such as little sleep may affect both."
+    }
+   ]
+  },
+  {
+   "topic": "R5 Ethics in research",
+   "title": "A study that hides its aim",
+   "context": "A researcher tells 16-year-old students that they are taking an intelligence test. In fact the study is about stress. All of them are told that they got the lowest score in the school. When one student asks to leave, the researcher says no. Afterwards everyone goes back to class.",
+   "parts": [
+    {
+     "q": "Identify three ethical problems in this study.",
+     "marks": 3,
+     "commandTerm": "Identify",
+     "points": [
+      "Deception about the aim",
+      "No informed consent, or no consent from parents",
+      "Possible stress or harm",
+      "No right to withdraw",
+      "No debriefing"
+     ],
+     "modelAnswer": "The students were deceived about the aim, they couldn't leave, and nobody explained the study to them afterwards."
+    },
+    {
+     "q": "Explain how the researcher could change the study to deal with two of these problems.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "A fitting change for the first problem",
+      "How it protects the participants",
+      "A fitting change for the second problem",
+      "How it protects the participants"
+     ],
+     "modelAnswer": "The researcher should tell the students that they can stop at any time without a reason, so nobody has to go on when they feel stressed. After the test there should be a debriefing that explains the real aim, says that the scores were invented and lets students take their data out. They then don't leave with a wrong idea about their ability."
+    },
+    {
+     "q": "Discuss whether deception can ever be justified in research.",
+     "marks": 5,
+     "commandTerm": "Discuss",
+     "points": [
+      "For: some behaviour changes if people know the aim",
+      "For: it can be allowed if harm is small and an ethics committee agrees",
+      "Against: people can't give fully informed consent",
+      "Against: it can harm trust in researchers",
+      "A conclusion with conditions, such as a full debriefing"
+     ],
+     "modelAnswer": "If people know that a study is about conformity, they are likely to behave differently, so some topics are hard to study without hiding the aim. But a person who is deceived can't give fully informed consent, and may trust researchers less in future. Deception can be justified only when there is no other way, the risk of harm is very small, an ethics committee has agreed and participants are told the truth soon afterwards."
+    }
+   ]
+  },
+  {
+   "topic": "D4 Attachment and childhood experiences",
+   "title": "The Strange Situation",
+   "parts": [
+    {
+     "q": "Describe how the Strange Situation is used to study attachment.",
+     "marks": 4,
+     "commandTerm": "Describe",
+     "points": [
+      "A caregiver and a child of about one year are in a room with toys, and are observed",
+      "A stranger comes in",
+      "The caregiver leaves and comes back",
+      "Researchers record behaviour such as exploring, crying and the reaction to the caregiver's return"
+     ],
+     "modelAnswer": "A caregiver and a child of about one year are observed in a room with toys. In a set order of short steps a stranger comes in, the caregiver leaves and later returns. Researchers note how much the child explores, how it reacts to the separation and to the stranger and, above all, what it does when the caregiver comes back."
+    },
+    {
+     "q": "Outline how a secure, an avoidant and a resistant (ambivalent) child usually behave when the caregiver returns.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Secure: seeks contact and is calmed quickly",
+      "Avoidant: ignores or avoids the caregiver",
+      "Resistant: wants contact but resists it, and is hard to calm"
+     ],
+     "modelAnswer": "A secure child goes to the caregiver and soon calms down. An avoidant child shows little reaction and avoids contact. A resistant child wants to be held but also pushes the caregiver away, and stays upset."
+    },
+    {
+     "q": "Discuss whether the Strange Situation can be used in every culture.",
+     "marks": 6,
+     "commandTerm": "Discuss",
+     "points": [
+      "It was developed in the United States by Ainsworth",
+      "Uses its idea of a secure child as a standard for others (an imposed etic)",
+      "Example: many Japanese babies are rarely apart from their mothers, so the separation is very stressful",
+      "Research such as van IJzendoorn and Kroonenberg (1988) found secure attachment the most common type in the countries studied",
+      "The same research found more variation within countries than between them",
+      "A conclusion"
+     ],
+     "modelAnswer": "Ainsworth developed the procedure in the United States. It treats her idea of a secure child as normal everywhere, which may be an imposed etic. In Japan, for example, babies were traditionally rarely left alone, so the separation may be so stressful that a child looks resistant when the bond is strong. Van IJzendoorn and Kroonenberg (1988) compared studies from eight countries. Secure attachment was the most common type in all of them, and differences within countries were larger than those between countries. This supports the use of the procedure in different places, but the other types should be interpreted with knowledge of how children are raised there."
+    }
+   ]
+  },
+  {
+   "topic": "H4 Treating mental health disorders",
+   "title": "Two treatments for depression",
+   "context": "The table shows the results of a study (invented for this question) of 200 adults with depression.",
+   "table": {
+    "head": [
+     "Result",
+     "Medication",
+     "CBT"
+    ],
+    "rows": [
+     [
+      "Improved after 12 weeks",
+      "58%",
+      "56%"
+     ],
+     [
+      "Of those, ill again within a year",
+      "47%",
+      "28%"
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "q": "Outline how SSRIs are thought to work.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "They block the reuptake of serotonin",
+      "So more serotonin stays in the synapse"
+     ],
+     "modelAnswer": "SSRIs block the reuptake of serotonin into the neuron that released it, so more of it stays in the synapse and can act on the next neuron."
+    },
+    {
+     "q": "Describe what the table shows about the two treatments.",
+     "marks": 2,
+     "commandTerm": "Describe",
+     "points": [
+      "After 12 weeks both groups improved by similar amounts",
+      "A year later more people from the medication group had become ill again"
+     ],
+     "modelAnswer": "After 12 weeks 58% of the medication group and 56% of the CBT group had improved, so the results are very close. A year later relapse was more common after medication (47%) than after CBT (28%)."
+    },
+    {
+     "q": "Explain one possible reason for the difference in relapse.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "CBT teaches people to notice and change negative thoughts",
+      "They can go on using these skills after the treatment ends",
+      "Medication works only while it's taken, so symptoms can return when it stops"
+     ],
+     "modelAnswer": "CBT teaches skills for noticing and changing negative thoughts, and people can keep using them after the sessions end. Medication changes the symptoms while it's taken, but it doesn't teach new skills, so the symptoms can return when it stops."
+    },
+    {
+     "q": "Discuss the use of biological and psychological treatments for one disorder.",
+     "marks": 6,
+     "commandTerm": "Discuss",
+     "points": [
+      "Strength of biological treatment, such as easy to use or suitable for severe cases",
+      "Limit of biological treatment, such as side effects or relapse",
+      "Strength of psychological treatment, such as lasting skills",
+      "Limit of psychological treatment, such as cost, time or the effort it asks for",
+      "Refers to research on treatments",
+      "A conclusion, for example about combining them or the needs of the person"
+     ],
+     "modelAnswer": "For depression, antidepressants are easy to provide and can help people who are too unwell to take part in therapy, but they can have side effects and the symptoms may come back afterwards. CBT gives people skills that last, but it takes time and effort and trained therapists are hard to find in many places. In the Treatment for Adolescents with Depression Study (2004), 71% of teenagers improved with fluoxetine and CBT together, compared with 61% with fluoxetine alone and 43% with CBT alone after 12 weeks. This suggests that a combination can work best. The choice still depends on how severe the depression is, what is available and what the person wants, and it should be made with a doctor."
+    }
+   ]
+  }
+ ]
+}

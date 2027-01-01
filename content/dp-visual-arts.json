@@ -1,0 +1,2062 @@
+{
+  "slug": "dp-visual-arts",
+  "name": "Visual Arts",
+  "description": "DP Visual Arts as set out in the guide first assessed in May 2027: art-making as inquiry, built around the core areas create, connect and communicate. These notes map each topic to the three assessment tasks: the art-making inquiries portfolio, the connections study (SL) or artist project (HL), and the resolved artworks.",
+  "level": "DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/the-arts/visual-arts/",
+  "topics": [
+    {
+      "name": "Process journal",
+      "summary": "How you develop work through experimentation, investigation and refinement in the process journal, which supplies the evidence for the art-making inquiries portfolio and the resolved artworks.",
+      "notes": [
+        "The process journal is where you record experiments, research, sketches, notes, photos of work in progress and feedback. It is not submitted or marked on its own, but material from it is selected for the assessed tasks.",
+        "Work grows from lines of inquiry, written as inquiry questions or generative statements (for example, 'How can erosion be shown through layering paper?'). These keep your experiments focused.",
+        "Use a range of art-making forms (such as painting, printmaking, sculpture, photography, installation, digital media) and creative strategies (such as appropriation, collage, chance, repetition or serial work).",
+        "The assessment objectives use action verbs: investigate, generate, refine, resolve, synthesise, situate and curate. Process evidence mostly shows investigating, generating and refining.",
+        "Refining means changing work in response to what you learn from tests, dialogue and critique. Show the before and after and say why you changed course.",
+        "Failed experiments are useful evidence if you explain what you learned from them and how they shaped the next step."
+      ],
+      "definitions": [
+        [
+          "Process journal",
+          "The student's ongoing record of research, experiments, reflections and feedback, used as a source for assessed submissions."
+        ],
+        [
+          "Line of inquiry",
+          "A personal question or theme that drives a connected series of experiments and artworks."
+        ],
+        [
+          "Creative strategy",
+          "A deliberate method for generating or developing ideas, such as appropriation, juxtaposition, chance or working in series."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the status of the process journal in the 2027 Visual Arts assessment?",
+          "options": [
+            "It is submitted in full and marked as a separate component",
+            "It is not marked on its own, but material from it is selected for the assessed tasks",
+            "It is only used at HL",
+            "It replaces the resolved artworks"
+          ],
+          "answer": 1,
+          "explanation": "The journal supports all tasks, but it is not submitted or weighted as a separate component."
+        },
+        {
+          "q": "Which of these is written as a generative statement rather than an inquiry question?",
+          "options": [
+            "How does light change the mood of a room?",
+            "Can rust be used as a drawing tool?",
+            "Why do I collect objects?",
+            "Exploring how torn photographs can show broken memories"
+          ],
+          "answer": 3,
+          "explanation": "A generative statement sets out a direction as a statement; the other three are questions."
+        },
+        {
+          "q": "A student tests five glazes, keeps two and explains why the others failed. Which assessment objective does this mainly show?",
+          "options": [
+            "Refine",
+            "Curate",
+            "Situate",
+            "Resolve"
+          ],
+          "answer": 0,
+          "explanation": "Testing, selecting and adjusting in response to results is refining intentions and art-making."
+        },
+        {
+          "q": "Which of these is an example of a creative strategy rather than an art-making form?",
+          "options": [
+            "Printmaking",
+            "Ceramics",
+            "Appropriation",
+            "Video"
+          ],
+          "answer": 2,
+          "explanation": "Printmaking, ceramics and video are forms; appropriation is a strategy that can be used in any form."
+        }
+      ],
+      "flashcards": [
+        [
+          "The seven assessment objective verbs (2027)",
+          "Investigate, generate, refine, resolve, synthesise, situate, curate."
+        ],
+        [
+          "Two ways to phrase a line of inquiry",
+          "An inquiry question or a generative statement."
+        ],
+        [
+          "Art-making form vs creative strategy",
+          "A form is the medium or kind of art (painting, film); a strategy is the method used to develop ideas (collage, chance, series)."
+        ],
+        [
+          "Why include unsuccessful experiments?",
+          "They show investigation and refinement when you explain what you learned and what you changed next."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe how a student could use the process journal to show refinement of an idea over time.",
+          "marks": 3,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Records experiments or tests with different media or approaches",
+              "keywords": [
+                "experiment",
+                "test",
+                "trial",
+                "media",
+                "material"
+              ]
+            },
+            {
+              "point": "Records feedback, critique or reflection on the results",
+              "keywords": [
+                "feedback",
+                "critique",
+                "reflect",
+                "dialogue"
+              ]
+            },
+            {
+              "point": "Shows changes made in response, with reasons",
+              "keywords": [
+                "change",
+                "adjust",
+                "develop",
+                "because",
+                "refin"
+              ]
+            }
+          ],
+          "modelAnswer": "The student documents a series of tests, for example trying the same image as a drypoint, a monoprint and a collage. Beside each they note their own reflection and any feedback from peers or the teacher. They then show the next version and explain what they changed and why, so the journal traces a clear path of refinement towards the final idea."
+        }
+      ]
+    },
+    {
+      "name": "Art-making inquiries portfolio",
+      "summary": "The art-making inquiries portfolio, the externally assessed task common to SL (40%) and HL (30%) that shows how you worked through one or more lines of inquiry.",
+      "notes": [
+        "The portfolio is a single PDF of up to 15 screens and 3,000 words, with a separate sources file. It must include your inquiry questions or generative statements.",
+        "It is a curated selection, not a dump of your journal. Choose pages that show how ideas started, developed and changed across a range of art-making forms and creative strategies.",
+        "Show visual evidence first and use text to explain intentions, decisions and reflections. Examiners need to see the thinking as well as the making.",
+        "Strong portfolios show investigation of other artists and contexts feeding into your own experiments, not as separate research pages.",
+        "The portfolio is marked out of 32 at both levels, against criteria linked to the assessment objectives such as investigating, generating, refining and curating.",
+        "Plan screens like a designer: clear layout, readable text size, labelled images and a logical sequence from inquiry to outcomes."
+      ],
+      "definitions": [
+        [
+          "Screen",
+          "One page of the submitted PDF, viewed by the examiner on a computer; the portfolio has a maximum of 15."
+        ],
+        [
+          "Visual language",
+          "The personal set of forms, marks, materials and symbols an artist develops to communicate ideas."
+        ],
+        [
+          "Sources file",
+          "A separate text document listing all references for images, texts and ideas that are not the student's own."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What are the limits for the art-making inquiries portfolio?",
+          "options": [
+            "10 screens and 2,500 words",
+            "15 screens and 3,000 words",
+            "20 pages and 4,000 words",
+            "12 screens and a 3 minute video"
+          ],
+          "answer": 1,
+          "explanation": "The portfolio is up to 15 screens and 3,000 words, plus a sources file."
+        },
+        {
+          "q": "What is the weighting of the art-making inquiries portfolio at HL?",
+          "options": [
+            "20%",
+            "40%",
+            "60%",
+            "30%"
+          ],
+          "answer": 3,
+          "explanation": "It is 40% at SL and 30% at HL."
+        },
+        {
+          "q": "Which approach is most likely to score well in the portfolio?",
+          "options": [
+            "Selected screens showing how experiments, research and reflection developed a line of inquiry",
+            "Every page of the process journal scanned in order",
+            "Only photos of finished artworks",
+            "Long essays on art history with few images"
+          ],
+          "answer": 0,
+          "explanation": "The task rewards a curated, visual record of inquiry-driven practice with clear thinking."
+        },
+        {
+          "q": "What must the portfolio include to show the direction of the student's practice?",
+          "options": [
+            "A list of exhibitions visited",
+            "A teacher's report",
+            "The student's inquiry questions or generative statements",
+            "A selection chart of non-selected works"
+          ],
+          "answer": 2,
+          "explanation": "The inquiry questions or generative statements must be stated in the portfolio."
+        }
+      ],
+      "flashcards": [
+        [
+          "Art-making inquiries portfolio: assessment type",
+          "External assessment, SL 40% and HL 30%."
+        ],
+        [
+          "Portfolio marks",
+          "32 marks at both SL and HL."
+        ],
+        [
+          "Portfolio limits",
+          "Up to 15 screens and 3,000 words, plus a sources file."
+        ],
+        [
+          "Portfolio vs process journal",
+          "The journal is the full working record; the portfolio is a curated selection from it made for the examiner."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain why students should curate their art-making inquiries portfolio rather than submit pages straight from their process journal.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Notes the screen or word limit means only the most useful evidence fits",
+              "keywords": [
+                "15 screen",
+                "limit",
+                "3,000",
+                "3000",
+                "space"
+              ]
+            },
+            {
+              "point": "Selection shows a clear development of the line of inquiry",
+              "keywords": [
+                "develop",
+                "inquiry",
+                "progress",
+                "sequence"
+              ]
+            },
+            {
+              "point": "Curating makes intentions and decisions clear to the examiner",
+              "keywords": [
+                "examiner",
+                "clear",
+                "intention",
+                "decision",
+                "communicat"
+              ]
+            }
+          ],
+          "modelAnswer": "The portfolio is limited to 15 screens and 3,000 words, so only the strongest evidence can fit. Choosing and arranging material lets the student show a clear sequence in which a line of inquiry develops through experiments, research and reflection. Curated screens also communicate intentions and decisions clearly to the examiner, who would struggle to follow raw journal pages."
+        }
+      ]
+    },
+    {
+      "name": "Connections study and artist project",
+      "summary": "Investigating artists, artworks and contexts (the connect area of the course), which is assessed directly in the SL connections study and the connections part of the HL artist project.",
+      "notes": [
+        "The 2027 guide organises learning into three core areas: create (art-making forms and creative strategies), connect (artworks from different times, places and cultures) and communicate (presenting, curating and critique), with most time spent combining all three in your own lines of inquiry.",
+        "The SL connections study is externally assessed (20%): a PDF of up to 10 screens and 2,500 words that takes one of your own resolved artworks and links it to your personal context and to at least two artworks by different artists, without making a new piece.",
+        "At HL the artist project (external, 30%) also asks you to make connections with other artists, but you use them to inform a new stand-alone artwork that you realise and curate.",
+        "Good exploration goes beyond biography: look closely at materials, scale, process, intended meaning and cultural significance, and ask why the artwork was made where and when it was.",
+        "Choose artists for a real reason. Examiners reward connections that explain how another artist's strategy, concept or context relates to your own decisions, not a list of artists whose work looks similar.",
+        "Every image and idea that is not yours needs a source. The portfolio, connections study and artist project are each submitted with a separate sources file."
+      ],
+      "definitions": [
+        [
+          "Context",
+          "The personal, cultural, historical, social or political circumstances in which an artwork is made and received, which shape its meaning."
+        ],
+        [
+          "Cultural significance",
+          "The value or meaning an artwork holds for a particular community, time or place, beyond its visual qualities."
+        ],
+        [
+          "Communities of practice",
+          "Groups of artists, makers and audiences who share methods, traditions or concerns, against which you can situate your own work."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "In the 2027 Visual Arts guide, what is the SL connections study built around?",
+          "options": [
+            "A new artwork made specially for the task",
+            "One of the student's own resolved artworks linked to at least two artworks by different artists",
+            "A comparison of two artists from the same movement with no link to the student's work",
+            "A timed written exam on art history"
+          ],
+          "answer": 1,
+          "explanation": "The SL connections study situates one of your own resolved artworks in relation to your context and to at least two artworks by different artists. No new piece is made."
+        },
+        {
+          "q": "Which of these is the strongest reason to include an artist in a connections study?",
+          "options": [
+            "The artist is very famous",
+            "The artist uses the same colour as you",
+            "The artist's strategy or concept helps explain a specific decision in your own artwork",
+            "The artist was recommended by a friend"
+          ],
+          "answer": 2,
+          "explanation": "Connections are credited when they explain how another artist's work informs or contrasts with your own intentions and choices."
+        },
+        {
+          "q": "Which core area of the course focuses on investigating artworks from different times, places and cultures?",
+          "options": [
+            "Connect",
+            "Create",
+            "Communicate",
+            "Curate"
+          ],
+          "answer": 0,
+          "explanation": "Connect is the core area about investigating other artworks, contexts and cultural significance."
+        },
+        {
+          "q": "How is the HL artist project different from the SL connections study?",
+          "options": [
+            "It is internally assessed",
+            "It has no word limit",
+            "It only analyses other artists",
+            "It leads to a new stand-alone artwork that the student realises and curates"
+          ],
+          "answer": 3,
+          "explanation": "The HL artist project uses connections and feedback to inform a new artwork, documented in a PDF and a video of up to 3 minutes."
+        }
+      ],
+      "flashcards": [
+        [
+          "SL connections study: limits and weighting",
+          "External, 20%, a PDF of up to 10 screens and 2,500 words, plus a sources file."
+        ],
+        [
+          "Minimum number of other artworks in the SL connections study",
+          "At least two artworks by different artists."
+        ],
+        [
+          "The three core areas of DP Visual Arts (2027)",
+          "Create, connect and communicate."
+        ],
+        [
+          "What must accompany each externally assessed PDF?",
+          "A separate text file listing sources."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how a student can make strong connections between their own resolved artwork and the work of other artists in the SL connections study.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Chooses artists whose ideas, strategies or processes relate to the student's own work",
+              "keywords": [
+                "strateg",
+                "process",
+                "idea",
+                "concept",
+                "technique"
+              ]
+            },
+            {
+              "point": "Considers the context or cultural significance of the other artworks",
+              "keywords": [
+                "context",
+                "cultur",
+                "histor",
+                "social"
+              ]
+            },
+            {
+              "point": "Links the comparison back to the student's own intentions or decisions",
+              "keywords": [
+                "intention",
+                "my own",
+                "own work",
+                "decision",
+                "own artwork"
+              ]
+            },
+            {
+              "point": "Shows similarities and differences rather than only description",
+              "keywords": [
+                "differ",
+                "similar",
+                "contrast",
+                "compar"
+              ]
+            }
+          ],
+          "modelAnswer": "The student should pick artists whose strategies or concepts closely relate to their own process, such as an artist who also uses found materials to talk about memory. They should look at the context and cultural significance of each artwork, not just how it looks. Each comparison should be tied back to the intentions and decisions behind their own artwork, and should point out differences as well as similarities so the analysis goes beyond description."
+        }
+      ]
+    },
+    {
+      "name": "Resolved artworks",
+      "summary": "Resolving and curating a body of work for the internally assessed resolved artworks task (SL) or selected resolved artworks task (HL), worth 40% at both levels.",
+      "notes": [
+        "SL submit five resolved artworks plus a rationale of up to 700 words on no more than 2 screens. HL select five artworks from at least eight, with a rationale of up to 700 words and five artwork texts totalling up to 1,000 words.",
+        "Each artwork is submitted as an image or a video file of up to 3 minutes, with its title, medium and size. Up to two supporting images per artwork can show detail or installation views.",
+        "The rationale explains the coherence of the body of work: the line of inquiry, your intentions and how the pieces relate to each other and to an audience.",
+        "HL students also include images of three works they did not select and explain the selection, which shows curatorial judgement.",
+        "The 2027 task no longer requires you to document a physical exhibition, but you still need to think like a curator about order, grouping and how meaning builds across the works.",
+        "Photograph work carefully: even lighting, true colour, a plain background and a scale reference where useful. A poor photo can hide strong work."
+      ],
+      "definitions": [
+        [
+          "Resolved artwork",
+          "A finished piece that fulfils the artist's intentions and conveys meaning, as opposed to a test or study."
+        ],
+        [
+          "Curate",
+          "To select, order and present artworks so that together they communicate intentions to an audience."
+        ],
+        [
+          "Artwork text (HL)",
+          "A short written text for each selected artwork explaining its intentions and how it connects to the rest of the body of work."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "How many resolved artworks are submitted for the internal assessment at SL?",
+          "options": [
+            "Three",
+            "Four",
+            "Five",
+            "Eight"
+          ],
+          "answer": 2,
+          "explanation": "Both SL and HL submit five resolved artworks; HL choose them from at least eight."
+        },
+        {
+          "q": "What is the maximum length of the rationale for the resolved artworks task?",
+          "options": [
+            "700 words",
+            "300 words",
+            "1,500 words",
+            "There is no limit"
+          ],
+          "answer": 0,
+          "explanation": "The rationale is up to 700 words at both levels."
+        },
+        {
+          "q": "Which element appears only in the HL selected resolved artworks task?",
+          "options": [
+            "Titles and media for each work",
+            "A rationale",
+            "Video files for time-based work",
+            "Images of three non-selected works and five artwork texts"
+          ],
+          "answer": 3,
+          "explanation": "HL show curatorial selection by including three non-selected works and writing artwork texts."
+        },
+        {
+          "q": "What makes a body of resolved artworks coherent?",
+          "options": [
+            "All works use exactly the same medium",
+            "The works are linked by a line of inquiry and intentions, even if forms differ",
+            "All works were made in the same week",
+            "Each work has a different unrelated theme"
+          ],
+          "answer": 1,
+          "explanation": "Coherence comes from shared intentions and inquiry, not from identical media."
+        }
+      ],
+      "flashcards": [
+        [
+          "Resolved artworks weighting",
+          "Internal assessment, 40% at SL and HL."
+        ],
+        [
+          "HL selection rule",
+          "Five artworks selected from at least eight of the student's works."
+        ],
+        [
+          "HL artwork texts limit",
+          "Five texts totalling up to 1,000 words."
+        ],
+        [
+          "Maximum length of a video artwork file",
+          "3 minutes."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline what a strong rationale for the resolved artworks task should include.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "States the line of inquiry or intentions behind the body of work",
+              "keywords": [
+                "inquiry",
+                "intention",
+                "theme",
+                "aim"
+              ]
+            },
+            {
+              "point": "Explains how the works relate to each other or why they form a coherent body",
+              "keywords": [
+                "coheren",
+                "relat",
+                "connect",
+                "link",
+                "together"
+              ]
+            },
+            {
+              "point": "Considers audience or how the work is presented or curated",
+              "keywords": [
+                "audience",
+                "viewer",
+                "present",
+                "curat",
+                "display"
+              ]
+            }
+          ],
+          "modelAnswer": "A strong rationale states the line of inquiry and the intentions that drove the work. It explains how the five pieces relate to each other, for example through a shared theme of home seen in different forms, so the body of work reads as coherent. It also considers the audience and how the works are curated and presented to communicate meaning."
+        }
+      ]
+    },
+    {
+      "name": "Reflection and evaluation",
+      "summary": "Critical reflection, dialogue and evaluation, which run through every task and are assessed most directly in the evaluation and future development sections of the HL artist project and in situating work in the SL connections study.",
+      "notes": [
+        "Reflection in Visual Arts is critical, not just personal: it judges how well a work fulfils its intentions and why, using evidence from the work itself.",
+        "Seek feedback through critiques with peers and teachers and record it. The refine objective expects you to act on dialogue, not just collect it.",
+        "The HL artist project PDF has sections that include a proposal, connections, dialogues, evaluation and future development, so reflection is built into its structure.",
+        "Situating your work means placing it in relation to context, audience and communities of practice: who is this for, and where does it sit among other art?",
+        "Use subject language when reflecting: composition, scale, surface, materiality, juxtaposition, symbolism, negative space and so on.",
+        "A useful pattern is: what I intended, what I did, what effect it had, what I would change and why."
+      ],
+      "definitions": [
+        [
+          "Critique",
+          "A structured discussion in which artworks are analysed and evaluated, often with peers, to inform further development."
+        ],
+        [
+          "Evaluation",
+          "A judgement of how successfully an artwork meets its intentions, supported by evidence and reasons."
+        ],
+        [
+          "Situate",
+          "To place an artwork in relation to its context, audience and other artists or practices."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which statement is the best example of critical reflection?",
+          "options": [
+            "I really enjoyed making this piece.",
+            "The large scale makes the figure dominate the viewer, which supports my aim of showing pressure, but the flat background weakens the depth I wanted.",
+            "This took me three weeks.",
+            "My friends liked it."
+          ],
+          "answer": 1,
+          "explanation": "It judges the work against intentions with specific visual evidence and identifies a weakness."
+        },
+        {
+          "q": "In the HL artist project, which of these is part of the PDF structure?",
+          "options": [
+            "A timed essay on a set artist",
+            "A list of exam questions",
+            "Evaluation and future development",
+            "A record of an exhibition visit only"
+          ],
+          "answer": 2,
+          "explanation": "The artist project PDF includes proposal, connections, dialogues, evaluation and future development."
+        },
+        {
+          "q": "Why should students record feedback from critiques?",
+          "options": [
+            "So they can show how dialogue led to refinement of their work",
+            "Because feedback is marked separately",
+            "To prove attendance",
+            "It is only needed for the SL task"
+          ],
+          "answer": 0,
+          "explanation": "Refining through investigation, dialogue and critical reflection is one of the assessment objectives."
+        },
+        {
+          "q": "Which assessment objective is about placing work in relation to context, audience and communities of practice?",
+          "options": [
+            "Generate",
+            "Resolve",
+            "Refine",
+            "Situate"
+          ],
+          "answer": 3,
+          "explanation": "Situate covers relating your own and others' work to context, audience and communities of practice."
+        }
+      ],
+      "flashcards": [
+        [
+          "A four-step reflection pattern",
+          "What I intended, what I did, the effect it had, what I would change and why."
+        ],
+        [
+          "HL artist project video",
+          "Up to 3 minutes showing the realised artwork, with a text of up to 100 words on finalised intentions."
+        ],
+        [
+          "Description vs evaluation",
+          "Description says what the work looks like; evaluation judges how well it meets its intentions and why."
+        ],
+        [
+          "What does 'dialogue' mean in the guide?",
+          "Conversations and feedback with others (peers, teachers, audiences) that inform your art-making."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Evaluate how the HL artist project encourages students to reflect on their art-making.",
+          "marks": 4,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Identifies that the project includes an evaluation or future development section",
+              "keywords": [
+                "evaluat",
+                "future development",
+                "next step"
+              ]
+            },
+            {
+              "point": "Notes that dialogue or feedback is part of the project",
+              "keywords": [
+                "dialogue",
+                "feedback",
+                "critique",
+                "audience response"
+              ]
+            },
+            {
+              "point": "Explains that connections with other artists help the student judge their own choices",
+              "keywords": [
+                "connection",
+                "other artist",
+                "situat",
+                "compar"
+              ]
+            },
+            {
+              "point": "Gives a limitation or condition, such as word limits or the risk of description instead of judgement",
+              "keywords": [
+                "limit",
+                "however",
+                "but",
+                "risk",
+                "descript"
+              ]
+            }
+          ],
+          "modelAnswer": "The artist project builds reflection into its structure because the PDF includes evaluation and future development, so students must judge how well the realised artwork meets its intentions. Dialogues and feedback are documented, which pushes students to respond to others rather than only themselves. Connections with other artists give a reference point for situating their choices. However, with a 2,500 word limit across several sections, students who write description instead of judgement can lose the benefit, so the quality of reflection depends on how critically they use the space."
+        }
+      ]
+    },
+    {
+      "name": "A1 The elements of art",
+      "summary": "Line, shape, form, tone, colour, texture and space.",
+      "notes": [
+        "The elements are line, shape, form, tone, colour, texture and space.",
+        "Line can describe an edge or carry feeling: a jagged line feels tense, a long curve feels calm.",
+        "Shape is flat and form has depth. Tone, from light to dark, makes a flat shape look solid.",
+        "Colour has hue, saturation and value. Complementary colours, such as blue and orange, make each other look stronger.",
+        "Texture may be real, as in thick paint, or implied, as in a smooth painting of fur.",
+        "Positive space is the subject and negative space is the area around it.",
+        "In analysis, name an element, describe how it is used and say what effect it has."
+      ],
+      "definitions": [
+        [
+          "Hue",
+          "The name of a colour, such as red."
+        ],
+        [
+          "Tone",
+          "How light or dark an area is."
+        ],
+        [
+          "Negative space",
+          "The area around and between the subjects of an image."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which pair of colours is complementary?",
+          "options": [
+            "Blue and green",
+            "Blue and orange",
+            "Red and orange",
+            "Yellow and green"
+          ],
+          "answer": 1,
+          "explanation": "They sit opposite each other on the colour wheel."
+        },
+        {
+          "q": "What makes a drawn circle look like a ball?",
+          "options": [
+            "Tone from light to dark",
+            "A thicker outline",
+            "A title",
+            "A smaller size"
+          ],
+          "answer": 0,
+          "explanation": "Shading suggests form."
+        },
+        {
+          "q": "What is implied texture?",
+          "options": [
+            "A flat surface that looks textured",
+            "Sand glued to a canvas",
+            "A rough stone",
+            "A torn page"
+          ],
+          "answer": 0,
+          "explanation": "The effect is only visual."
+        },
+        {
+          "q": "Which sentence is analysis?",
+          "options": [
+            "There are lines in the sky",
+            "I like the sky",
+            "Jagged lines in the sky create tension",
+            "The sky is at the top"
+          ],
+          "answer": 2,
+          "explanation": "It links an element with an effect."
+        },
+        {
+          "q": "What does low saturation look like?",
+          "options": [
+            "Very bright colour",
+            "Dull or greyish colour",
+            "Pure red",
+            "Neon light"
+          ],
+          "answer": 1,
+          "explanation": "Saturation is the strength of a colour."
+        },
+        {
+          "q": "Why would an artist leave much negative space?",
+          "options": [
+            "To save time only",
+            "To hide the subject",
+            "To add texture",
+            "To make the subject seem alone or important"
+          ],
+          "answer": 3,
+          "explanation": "Emptiness has an effect too."
+        }
+      ],
+      "flashcards": [
+        [
+          "Seven elements of art",
+          "Line, shape, form, tone, colour, texture and space."
+        ],
+        [
+          "Three qualities of colour",
+          "Hue, saturation and value."
+        ],
+        [
+          "Warm and cool colours",
+          "Reds and yellows, and blues and greens."
+        ],
+        [
+          "Impasto",
+          "Thick paint that stands up from the surface."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how colour can create mood in a painting.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Colour",
+              "keywords": [
+                "blue",
+                "warm"
+              ]
+            },
+            {
+              "point": "Mood",
+              "keywords": [
+                "sad",
+                "calm",
+                "energy"
+              ]
+            },
+            {
+              "point": "Contrast",
+              "keywords": [
+                "contrast"
+              ]
+            }
+          ],
+          "modelAnswer": "Pale blue and grey can make a scene feel sad or calm. Warm red and orange give energy. A strong contrast, such as one red figure in a blue room, pulls the eye and adds tension."
+        },
+        {
+          "q": "Describe how tone can make a flat drawing look three-dimensional.",
+          "marks": 3,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Light source",
+              "keywords": [
+                "light"
+              ]
+            },
+            {
+              "point": "Dark side",
+              "keywords": [
+                "dark"
+              ]
+            },
+            {
+              "point": "Shadow",
+              "keywords": [
+                "shadow"
+              ]
+            }
+          ],
+          "modelAnswer": "Choose where the light comes from and leave that side pale. Make the opposite side dark with a gradual change between. Add a cast shadow on the ground so that the object seems to stand on it."
+        },
+        {
+          "q": "Outline how negative space can add meaning to an image.",
+          "marks": 2,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Empty",
+              "keywords": [
+                "empty"
+              ]
+            },
+            {
+              "point": "Meaning",
+              "keywords": [
+                "alone",
+                "small"
+              ]
+            }
+          ],
+          "modelAnswer": "A small figure in a large empty field looks alone, so the viewer feels its isolation."
+        }
+      ],
+      "syllabus": "Core area: create. The basic visual language."
+    },
+    {
+      "name": "A2 Principles of design",
+      "summary": "Balance, contrast, emphasis, movement, pattern, proportion and unity.",
+      "notes": [
+        "Balance may be symmetrical, asymmetrical or radial.",
+        "Contrast sets different things side by side: light and dark, large and small, rough and smooth.",
+        "Emphasis creates a focal point. Tools are contrast, size, position and lines that lead the eye.",
+        "Movement guides the eye through a work. Rhythm comes from repeated shapes.",
+        "Proportion is the size of parts to each other. Exaggeration can show power or comedy.",
+        "Unity makes the parts belong together, for example through a limited palette.",
+        "The rule of thirds places the subject off centre. It is a guide and not a law."
+      ],
+      "definitions": [
+        [
+          "Focal point",
+          "The part of a work that draws the eye first."
+        ],
+        [
+          "Composition",
+          "The arrangement of parts in a work."
+        ],
+        [
+          "Rule of thirds",
+          "A guide that divides an image into nine equal parts to place the subject."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A mandala has which kind of balance?",
+          "options": [
+            "Asymmetrical",
+            "None",
+            "Diagonal only",
+            "Radial"
+          ],
+          "answer": 3,
+          "explanation": "Parts spread out from the centre."
+        },
+        {
+          "q": "What helps to create a focal point?",
+          "options": [
+            "Equal detail everywhere",
+            "One tone only",
+            "A single bright area in a dark image",
+            "A blank page"
+          ],
+          "answer": 2,
+          "explanation": "Contrast attracts the eye."
+        },
+        {
+          "q": "Why might a ruler be painted much larger than others?",
+          "options": [
+            "To save paint",
+            "To show power",
+            "Because of perspective only",
+            "By mistake"
+          ],
+          "answer": 1,
+          "explanation": "This is called hierarchical scale."
+        },
+        {
+          "q": "How can a limited palette help?",
+          "options": [
+            "It gives unity",
+            "It adds chaos",
+            "It removes tone",
+            "It makes form impossible"
+          ],
+          "answer": 0,
+          "explanation": "Related colours tie the parts together."
+        },
+        {
+          "q": "What are leading lines?",
+          "options": [
+            "The first lines drawn",
+            "Lines of text",
+            "Borders of a frame",
+            "Lines that guide the eye to the subject"
+          ],
+          "answer": 3,
+          "explanation": "A road or fence can do this."
+        },
+        {
+          "q": "Which describes asymmetrical balance?",
+          "options": [
+            "Both sides are the same",
+            "All parts circle a point",
+            "A large pale shape is balanced by a small dark one",
+            "Nothing is balanced"
+          ],
+          "answer": 2,
+          "explanation": "Visual weight and not size decides."
+        }
+      ],
+      "flashcards": [
+        [
+          "Three kinds of balance",
+          "Symmetrical, asymmetrical and radial."
+        ],
+        [
+          "Rhythm in art",
+          "Repeated shapes or colours that lead the eye."
+        ],
+        [
+          "Hierarchical scale",
+          "Making important figures larger."
+        ],
+        [
+          "Visual weight",
+          "How strongly a part attracts the eye."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain two ways in which an artist can lead the viewer's eye.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Lines",
+              "keywords": [
+                "line"
+              ]
+            },
+            {
+              "point": "Contrast",
+              "keywords": [
+                "contrast"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "eye"
+              ]
+            }
+          ],
+          "modelAnswer": "Lines such as a road can point to the main figure. Contrast also works: the eye goes first to the lightest spot in a dark picture."
+        },
+        {
+          "q": "Compare symmetrical and asymmetrical balance and their effects.",
+          "marks": 2,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Symmetrical",
+              "keywords": [
+                "calm",
+                "formal"
+              ]
+            },
+            {
+              "point": "Asymmetrical",
+              "keywords": [
+                "dynamic",
+                "movement"
+              ]
+            }
+          ],
+          "modelAnswer": "Symmetrical balance has equal sides and feels calm and formal, as in many temples. Asymmetrical balance uses different parts with equal visual weight and feels more dynamic."
+        },
+        {
+          "q": "Suggest how to improve a poster in which everything has the same size.",
+          "marks": 3,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Emphasis",
+              "keywords": [
+                "larger"
+              ]
+            },
+            {
+              "point": "Space",
+              "keywords": [
+                "space"
+              ]
+            },
+            {
+              "point": "Unity",
+              "keywords": [
+                "colour"
+              ]
+            }
+          ],
+          "modelAnswer": "Make the most important word much larger. Leave space around it so that it stands out. Use two or three colours so that the parts belong together."
+        }
+      ],
+      "syllabus": "Core area: create. How the elements are organized."
+    },
+    {
+      "name": "A3 Materials and techniques",
+      "summary": "Choosing how to make a work, and why.",
+      "notes": [
+        "Two-dimensional forms: drawing, painting, print, collage and photography. Three-dimensional: sculpture, ceramics, textiles and installation. Time-based: video, animation, sound and performance.",
+        "Each material has limits and strengths. Watercolour is clear and quick, oil dries slowly, clay keeps marks.",
+        "Printmaking gives several copies: relief (lino), intaglio (etching), screen and lithography.",
+        "Sculpture may be carved, modelled, cast or assembled.",
+        "Digital tools allow layers, copies and easy change.",
+        "The choice of material should serve the idea. Rusty metal says something different from silk.",
+        "Work safely: air flow for solvents, care with blades, gloves and masks for some materials."
+      ],
+      "definitions": [
+        [
+          "Medium",
+          "The material or form used to make art."
+        ],
+        [
+          "Relief print",
+          "A print made from the raised parts of a block."
+        ],
+        [
+          "Installation",
+          "Art that fills or changes a space that people can enter or see."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which printing method uses the raised surface of a block?",
+          "options": [
+            "Intaglio",
+            "Screen print",
+            "Photography",
+            "Relief"
+          ],
+          "answer": 3,
+          "explanation": "Linocut is an example."
+        },
+        {
+          "q": "Which sculptor's action removes material?",
+          "options": [
+            "Modelling",
+            "Casting",
+            "Carving",
+            "Assembling"
+          ],
+          "answer": 2,
+          "explanation": "Marble is carved."
+        },
+        {
+          "q": "Why might an artist use old plastic bags in a work on the sea?",
+          "options": [
+            "They are easy to sell",
+            "The material carries the message",
+            "They last a day",
+            "They are required"
+          ],
+          "answer": 1,
+          "explanation": "Medium and idea support each other."
+        },
+        {
+          "q": "What is needed when using oil paint with solvents?",
+          "options": [
+            "Good air flow",
+            "A closed room",
+            "Direct sun",
+            "Loud music"
+          ],
+          "answer": 0,
+          "explanation": "Fumes can be harmful."
+        },
+        {
+          "q": "Which form is time-based?",
+          "options": [
+            "Charcoal drawing",
+            "Ceramic bowl",
+            "Woodcut",
+            "Video art"
+          ],
+          "answer": 3,
+          "explanation": "It unfolds over time."
+        },
+        {
+          "q": "What is an edition in printmaking?",
+          "options": [
+            "The first sketch",
+            "The frame",
+            "A set of copies from one plate",
+            "A signature style"
+          ],
+          "answer": 2,
+          "explanation": "Copies are often numbered, such as 3/10."
+        }
+      ],
+      "flashcards": [
+        [
+          "Four main types of print",
+          "Relief, intaglio, screen and lithography."
+        ],
+        [
+          "Assemblage",
+          "Sculpture made by joining found objects."
+        ],
+        [
+          "Lost-wax casting",
+          "Making a metal form by replacing a wax model."
+        ],
+        [
+          "Mixed media",
+          "Using several materials in one work."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how the choice of material can support an idea, with an example.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Material",
+              "keywords": [
+                "glass",
+                "metal",
+                "cloth",
+                "plastic"
+              ]
+            },
+            {
+              "point": "Idea",
+              "keywords": [
+                "fragile",
+                "waste",
+                "memory"
+              ]
+            },
+            {
+              "point": "Link",
+              "keywords": [
+                "because",
+                "so"
+              ]
+            }
+          ],
+          "modelAnswer": "An artist who works on memory might sew old family cloth into a map. The cloth has been worn by relatives, so the material itself holds the memory."
+        },
+        {
+          "q": "Compare painting in oil with painting in watercolour.",
+          "marks": 3,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Oil",
+              "keywords": [
+                "slow"
+              ]
+            },
+            {
+              "point": "Watercolour",
+              "keywords": [
+                "transparent",
+                "quick"
+              ]
+            },
+            {
+              "point": "Correction",
+              "keywords": [
+                "change",
+                "correct"
+              ]
+            }
+          ],
+          "modelAnswer": "Oil dries slowly and can be layered, so it is easy to change. Watercolour is transparent and dries quick, and mistakes are hard to correct, which gives a fresh look."
+        },
+        {
+          "q": "Outline a safe way to test a new material.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Small",
+              "keywords": [
+                "small"
+              ]
+            },
+            {
+              "point": "Safety",
+              "keywords": [
+                "gloves",
+                "label"
+              ]
+            },
+            {
+              "point": "Record",
+              "keywords": [
+                "photo",
+                "notes"
+              ]
+            }
+          ],
+          "modelAnswer": "Read the label and use gloves if needed. Make a small sample first. Take a photo and write notes on what worked."
+        }
+      ],
+      "syllabus": "Core area: create. Two-dimensional, three-dimensional and time-based art."
+    },
+    {
+      "name": "C1 Looking at and comparing artworks",
+      "summary": "Formal qualities, context, purpose and meaning.",
+      "notes": [
+        "Analyse in steps: describe, analyse the formal qualities, interpret, then judge with reasons.",
+        "Context includes time, place, belief, politics and the life of the artist.",
+        "Function may be religious, political, decorative, personal or commercial.",
+        "Symbols depend on culture. White means mourning in some places and weddings in others.",
+        "Compare works from different cultures with respect. Do not treat the West as the only standard.",
+        "Cultural significance means what the work means to people then and now.",
+        "Always credit the artist: name, title, date, medium, size and source."
+      ],
+      "definitions": [
+        [
+          "Formal qualities",
+          "The visual features of a work, such as line, colour and composition."
+        ],
+        [
+          "Cultural significance",
+          "The meaning and value of a work for people in a time and place."
+        ],
+        [
+          "Iconography",
+          "The study of symbols and subjects in art."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which step comes first in a careful analysis?",
+          "options": [
+            "Judge the price",
+            "Describe what you can see",
+            "Guess the artist's mood",
+            "Give a mark"
+          ],
+          "answer": 1,
+          "explanation": "Evidence comes before meaning."
+        },
+        {
+          "q": "Which statement is about context?",
+          "options": [
+            "It was painted during the Spanish Civil War",
+            "It has many grey tones",
+            "It is 7 metres wide",
+            "It has sharp shapes"
+          ],
+          "answer": 0,
+          "explanation": "Picasso's Guernica is the example."
+        },
+        {
+          "q": "Why do symbols need research?",
+          "options": [
+            "They are always secret",
+            "They have no meaning",
+            "They are only letters",
+            "Their meaning changes between cultures"
+          ],
+          "answer": 3,
+          "explanation": "White is one example."
+        },
+        {
+          "q": "What should a good comparison do?",
+          "options": [
+            "List facts on each work apart",
+            "Choose the prettier work",
+            "Link similarities and differences to meaning",
+            "Avoid context"
+          ],
+          "answer": 2,
+          "explanation": "The link is the analysis."
+        },
+        {
+          "q": "A mask was made for a ceremony and is now in a museum. What has changed?",
+          "options": [
+            "Its function and how people see it",
+            "Its material",
+            "Its size",
+            "Its maker"
+          ],
+          "answer": 0,
+          "explanation": "Display changes meaning."
+        },
+        {
+          "q": "Which caption is most complete?",
+          "options": [
+            "Wave picture",
+            "Japanese art",
+            "Hokusai, Under the Wave off Kanagawa, about 1831, woodblock print",
+            "Hokusai"
+          ],
+          "answer": 2,
+          "explanation": "It gives artist, title, date and medium."
+        }
+      ],
+      "flashcards": [
+        [
+          "Four steps of analysis",
+          "Describe, analyse, interpret and judge."
+        ],
+        [
+          "Possible functions of art",
+          "Religious, political, decorative, personal or commercial."
+        ],
+        [
+          "Guernica",
+          "Picasso's 1937 painting against the bombing of a Basque town."
+        ],
+        [
+          "Parts of a caption",
+          "Artist, title, date, medium, size and source."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how context can change the meaning of an artwork.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Context",
+              "keywords": [
+                "context",
+                "war",
+                "ceremony"
+              ]
+            },
+            {
+              "point": "Change",
+              "keywords": [
+                "meaning"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "mask",
+                "guernica"
+              ]
+            }
+          ],
+          "modelAnswer": "A mask that is used in a ceremony has sacred power for its community. In a museum the context is different: people look at its shape, and much of the meaning is lost unless a label explains it."
+        },
+        {
+          "q": "Compare two artworks you know in terms of formal qualities and purpose.",
+          "marks": 4,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Work one",
+              "keywords": [
+                "guernica"
+              ]
+            },
+            {
+              "point": "Work two",
+              "keywords": [
+                "hokusai",
+                "wave"
+              ]
+            },
+            {
+              "point": "Formal",
+              "keywords": [
+                "line",
+                "colour"
+              ]
+            },
+            {
+              "point": "Purpose",
+              "keywords": [
+                "purpose",
+                "protest"
+              ]
+            }
+          ],
+          "modelAnswer": "Picasso's Guernica uses broken shapes and only black, white and grey, while Hokusai's Great Wave uses flowing line and strong blue. The purpose of the first is protest against war. The second was a print made for sale to many people. Both use a sense of danger: one from bombs, the other from the sea."
+        },
+        {
+          "q": "Discuss whether we need to know about the artist's life to understand a work.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "life"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "viewer",
+                "itself"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Facts about a life can explain symbols and choices. But the work itself speaks through form, and each viewer brings meaning. I conclude that a life story helps, but it should not replace careful looking."
+        }
+      ],
+      "syllabus": "Core area: connect."
+    },
+    {
+      "name": "S1 Inquiry, journal and portfolio",
+      "summary": "Showing how your ideas grew.",
+      "notes": [
+        "The new course is first assessed in May 2027. It is built on three areas: create, connect and communicate.",
+        "The journal is your own space for sketches, tests, notes and thoughts. It is not handed in as a whole.",
+        "The portfolio has up to 15 screens and 3,000 words, and is marked out of 32.",
+        "Start with an inquiry question or a generative statement, such as how can shadow show absence?",
+        "Show experiments, failures, decisions and links with other artists.",
+        "Write short notes next to images: what I tried, what happened, what I will do next.",
+        "Credit every image that is not yours."
+      ],
+      "definitions": [
+        [
+          "Line of inquiry",
+          "A question or idea that guides a series of art-making."
+        ],
+        [
+          "Generative statement",
+          "A statement that leads to many ideas and works."
+        ],
+        [
+          "Annotation",
+          "A short note that explains an image or choice."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is the best inquiry question?",
+          "options": [
+            "How can worn objects tell the story of a family?",
+            "What is art?",
+            "Can I paint?",
+            "Is blue nice?"
+          ],
+          "answer": 0,
+          "explanation": "It is open and leads to making."
+        },
+        {
+          "q": "Why include a failed test in the portfolio?",
+          "options": [
+            "It fills space",
+            "It proves talent",
+            "It is required by law",
+            "It shows learning and decisions"
+          ],
+          "answer": 3,
+          "explanation": "Explain what you changed after it."
+        },
+        {
+          "q": "Which note is most useful?",
+          "options": [
+            "Nice",
+            "The wash was too wet, so I will use less water to keep the edge",
+            "This is blue",
+            "I did this on Monday"
+          ],
+          "answer": 1,
+          "explanation": "It gives problem, cause and next step."
+        },
+        {
+          "q": "How many screens may the portfolio have?",
+          "options": [
+            "Up to 5",
+            "Up to 50",
+            "Up to 15",
+            "Exactly 100"
+          ],
+          "answer": 2,
+          "explanation": "The word limit is 3,000."
+        },
+        {
+          "q": "What is the journal for?",
+          "options": [
+            "A final exam",
+            "A private space to explore and record",
+            "A list of marks",
+            "A price list"
+          ],
+          "answer": 1,
+          "explanation": "You select evidence from it."
+        },
+        {
+          "q": "What must you do with another artist's image?",
+          "options": [
+            "Crop out the name",
+            "Credit it",
+            "Say it is yours",
+            "Leave it without a label"
+          ],
+          "answer": 1,
+          "explanation": "Academic honesty applies in the arts too."
+        }
+      ],
+      "flashcards": [
+        [
+          "Three core areas of the course",
+          "Create, connect and communicate."
+        ],
+        [
+          "Portfolio limits",
+          "15 screens and 3,000 words, 32 marks."
+        ],
+        [
+          "Good annotation",
+          "What I tried, what happened and what comes next."
+        ],
+        [
+          "First assessment of the new course",
+          "May 2027."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write one inquiry question on the theme of home and explain why it works.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Question",
+              "keywords": [
+                "how"
+              ]
+            },
+            {
+              "point": "Open",
+              "keywords": [
+                "open"
+              ]
+            },
+            {
+              "point": "Making",
+              "keywords": [
+                "material",
+                "test"
+              ]
+            }
+          ],
+          "modelAnswer": "How can light and thread show what makes a place feel like home? It is open, so there are many answers. It also leads to making, because I can test each material in different rooms."
+        },
+        {
+          "q": "Explain how to show development in a portfolio.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Tests",
+              "keywords": [
+                "test",
+                "experiment"
+              ]
+            },
+            {
+              "point": "Decision",
+              "keywords": [
+                "decision",
+                "chose"
+              ]
+            },
+            {
+              "point": "Order",
+              "keywords": [
+                "next"
+              ]
+            }
+          ],
+          "modelAnswer": "Show several tests of the same idea side by side. Say which one you chose and why this decision was made. Then show how the next piece uses what you learned."
+        },
+        {
+          "q": "Suggest how to cut a portfolio that is too long.",
+          "marks": 2,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Focus",
+              "keywords": [
+                "question"
+              ]
+            },
+            {
+              "point": "Repeat",
+              "keywords": [
+                "repeat"
+              ]
+            }
+          ],
+          "modelAnswer": "Keep the screens that answer the inquiry question and remove images that repeat the same point. Replace long text with short notes."
+        }
+      ],
+      "syllabus": "External task: art-making inquiries portfolio (SL 40%, HL 30%)."
+    },
+    {
+      "name": "S2 Connections study and artist project",
+      "summary": "Placing your own work among others.",
+      "notes": [
+        "SL: the connections study starts from one of your own resolved artworks. You link it with your context and with at least two works by other artists.",
+        "It is marked out of 24: connections with context, connections with artworks, and investigation of cultural significance.",
+        "HL: in the artist project you make a stand-alone work in a context that you choose, and share it with an audience.",
+        "HL students plan, make, present and evaluate, and give video evidence of the work in place.",
+        "Connections should be exact: a technique, a symbol or a question, not only I was inspired by.",
+        "Think about place: a work in a station speaks to other people than one in a gallery.",
+        "Ask the audience and use their answers in your evaluation."
+      ],
+      "definitions": [
+        [
+          "Resolved artwork",
+          "A finished work that fulfils its intention."
+        ],
+        [
+          "Stand-alone work",
+          "A work that makes sense on its own and not only in a series."
+        ],
+        [
+          "Site-specific",
+          "Made for one place."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which sentence shows a strong connection?",
+          "options": [
+            "I was inspired by Kusama",
+            "Kusama is famous",
+            "I also like dots",
+            "Like Kusama, I repeat dots until the figure almost disappears"
+          ],
+          "answer": 3,
+          "explanation": "It names a technique and an effect."
+        },
+        {
+          "q": "What is the starting point of the SL connections study?",
+          "options": [
+            "A museum visit report",
+            "A teacher's drawing",
+            "One of your own resolved artworks",
+            "A written exam"
+          ],
+          "answer": 2,
+          "explanation": "Then you link outward."
+        },
+        {
+          "q": "What do HL students do instead of the connections study?",
+          "options": [
+            "A language exam",
+            "An artist project",
+            "A second portfolio",
+            "Nothing"
+          ],
+          "answer": 1,
+          "explanation": "It counts for 30 per cent."
+        },
+        {
+          "q": "Why does the place of a work matter?",
+          "options": [
+            "It affects who sees it and what it means",
+            "It changes its date",
+            "It fixes the price",
+            "It has no effect"
+          ],
+          "answer": 0,
+          "explanation": "Context shapes reading."
+        },
+        {
+          "q": "What is useful evidence of audience response?",
+          "options": [
+            "Your guess",
+            "The number of brushes",
+            "The weather",
+            "Short recorded comments and notes on behaviour"
+          ],
+          "answer": 3,
+          "explanation": "Real responses support evaluation."
+        },
+        {
+          "q": "What does cultural significance ask about?",
+          "options": [
+            "How heavy it is",
+            "How much it costs only",
+            "What a work means to people in a culture",
+            "Who framed it"
+          ],
+          "answer": 2,
+          "explanation": "It needs research."
+        }
+      ],
+      "flashcards": [
+        [
+          "Marks for the SL connections study",
+          "24."
+        ],
+        [
+          "Two kinds of connection",
+          "With context and with artworks."
+        ],
+        [
+          "HL artist project",
+          "A stand-alone work shown to an audience in a chosen context."
+        ],
+        [
+          "Weak phrase to avoid",
+          "I was inspired by, without saying how."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Rewrite this sentence so that it shows a real connection: I was inspired by Frida Kahlo.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Feature",
+              "keywords": [
+                "self-portrait",
+                "symbol"
+              ]
+            },
+            {
+              "point": "Own work",
+              "keywords": [
+                "my"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "show"
+              ]
+            }
+          ],
+          "modelAnswer": "Kahlo places symbols of pain around her face in a self-portrait, and in my work I place broken plates around mine to show the end of a friendship."
+        },
+        {
+          "q": "Explain how a student could choose a place for an artist project on noise.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Place",
+              "keywords": [
+                "station",
+                "street",
+                "library"
+              ]
+            },
+            {
+              "point": "Audience",
+              "keywords": [
+                "people"
+              ]
+            },
+            {
+              "point": "Reason",
+              "keywords": [
+                "because"
+              ]
+            }
+          ],
+          "modelAnswer": "A library entrance would work well, because people there expect silence. A piece that turns street noise into light would surprise them and make them think about sound."
+        },
+        {
+          "q": "Outline how to evaluate the success of a project.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Intention",
+              "keywords": [
+                "intention"
+              ]
+            },
+            {
+              "point": "Response",
+              "keywords": [
+                "audience"
+              ]
+            },
+            {
+              "point": "Change",
+              "keywords": [
+                "change",
+                "improve"
+              ]
+            }
+          ],
+          "modelAnswer": "Return to your intention and ask if it was met. Use comments from the audience as evidence. Say what you would change next time."
+        }
+      ],
+      "syllabus": "External task: SL connections study (20%), HL artist project (30%)."
+    },
+    {
+      "name": "S3 Resolved artworks and rationale",
+      "summary": "Building a body of work that belongs together.",
+      "notes": [
+        "Choose five resolved artworks that form a coherent body of work.",
+        "HL students also show how they selected the five from a larger production.",
+        "Coherence can come from an idea, a process, a material or a visual language. The works do not have to look the same.",
+        "Resolved means that skill, material and idea fit together.",
+        "A rationale explains intentions and choices in clear, short text.",
+        "Photograph the work with even light, a plain background and true colour.",
+        "Order and spacing matter when works are shown together."
+      ],
+      "definitions": [
+        [
+          "Coherent",
+          "Holding together clearly as a whole."
+        ],
+        [
+          "Rationale",
+          "A short text that explains intentions and choices."
+        ],
+        [
+          "Curate",
+          "To choose and arrange works for an audience."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "How many resolved artworks are submitted?",
+          "options": [
+            "One",
+            "Ten",
+            "Five",
+            "Twenty"
+          ],
+          "answer": 2,
+          "explanation": "This is the same at SL and HL."
+        },
+        {
+          "q": "What makes a body of work coherent?",
+          "options": [
+            "The same size for all",
+            "A clear idea, process or visual language that links the pieces",
+            "The same frame",
+            "The same day"
+          ],
+          "answer": 1,
+          "explanation": "Variety is still welcome."
+        },
+        {
+          "q": "Which is best for a photo of a painting?",
+          "options": [
+            "Even light and a plain background",
+            "A strong flash",
+            "A dark room",
+            "A tilted angle"
+          ],
+          "answer": 0,
+          "explanation": "Examiners see only the image."
+        },
+        {
+          "q": "What do HL students add?",
+          "options": [
+            "A written exam",
+            "Five more essays",
+            "A price list",
+            "Evidence of how they chose the five works"
+          ],
+          "answer": 3,
+          "explanation": "They show non-selected works too."
+        },
+        {
+          "q": "Which sentence belongs in a rationale?",
+          "options": [
+            "I worked hard",
+            "Art is my favourite subject",
+            "I left the edges raw to suggest an unfinished memory",
+            "The canvas came from a shop"
+          ],
+          "answer": 2,
+          "explanation": "It links choice and meaning."
+        },
+        {
+          "q": "What might weaken a set of five works?",
+          "options": [
+            "A shared question",
+            "One strong piece that has no link to the others",
+            "Good photos",
+            "A clear title"
+          ],
+          "answer": 1,
+          "explanation": "It breaks the whole."
+        }
+      ],
+      "flashcards": [
+        [
+          "Weight of the internal task",
+          "40 per cent at SL and HL."
+        ],
+        [
+          "Three things that fit together in a resolved work",
+          "Skill, material and idea."
+        ],
+        [
+          "Ways to link works",
+          "Idea, process, material or visual language."
+        ],
+        [
+          "Good photo of a work",
+          "Even light, plain background, true colour."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write two sentences of a rationale for a set of works on migration.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Intention",
+              "keywords": [
+                "explore"
+              ]
+            },
+            {
+              "point": "Choice",
+              "keywords": [
+                "paper",
+                "thread",
+                "map"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "show"
+              ]
+            }
+          ],
+          "modelAnswer": "My works explore what people carry when they leave home. I used old map paper and loose thread to show that routes can be broken and tied again."
+        },
+        {
+          "q": "Explain how to choose five works from ten.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Idea",
+              "keywords": [
+                "idea"
+              ]
+            },
+            {
+              "point": "Quality",
+              "keywords": [
+                "skill"
+              ]
+            },
+            {
+              "point": "Together",
+              "keywords": [
+                "together"
+              ]
+            }
+          ],
+          "modelAnswer": "Lay all ten side by side and write the main idea of each. Remove those with weaker skill or no link to the idea. Then check that the five work well together and show some variety."
+        },
+        {
+          "q": "Discuss whether a body of work should have one style.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "unity",
+                "clear"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "range",
+                "experiment"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "One style gives unity and is clear to viewers. A range of forms shows that the artist can experiment. I conclude that one strong idea matters more than one style."
+        }
+      ],
+      "syllabus": "Internal task: five resolved artworks (40% at SL and HL)."
+    }
+  ]
+}

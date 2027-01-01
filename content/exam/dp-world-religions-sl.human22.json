@@ -1,0 +1,437 @@
+{
+ "also": [],
+ "questions": [
+  {
+   "topic": "F1 What counts as religion",
+   "title": "What is a religion?",
+   "parts": [
+    {
+     "q": "Distinguish between a substantive and a functional definition of religion.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Substantive: says what religion is, such as belief in spiritual beings (Tylor)",
+      "Functional: says what it does, such as uniting a community (Durkheim)"
+     ],
+     "modelAnswer": "A substantive definition names the content, such as belief in gods. A functional definition names the effect, such as holding a group together."
+    },
+    {
+     "q": "Explain one weakness of each kind of definition, with an example.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Substantive: may leave out traditions without a creator god",
+      "Such as some forms of Buddhism",
+      "Functional: may include too much",
+      "Such as football or nationalism, which also unite people"
+     ],
+     "modelAnswer": "If religion means belief in a god, some forms of Buddhism hardly fit. If it means whatever unites people, a football club could be a religion."
+    },
+    {
+     "q": "Suggest why the question matters outside the classroom.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "States give rights, such as tax benefits or holidays, to recognized religions",
+      "Groups that aren't recognized may lose protection"
+     ],
+     "modelAnswer": "A state that recognizes a group as a religion may give it tax benefits and protection. So the definition has practical results."
+    }
+   ]
+  },
+  {
+   "topic": "F2 Frameworks for studying traditions",
+   "title": "Lived religion",
+   "parts": [
+    {
+     "q": "Explain one advantage and two problems of the \"world religions\" framework.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "It gives a simple overview and lets traditions be compared",
+      "It leaves out small, local and mixed traditions",
+      "It treats each religion as one block, or measures all by Christian ideas such as a holy book"
+     ],
+     "modelAnswer": "It is easy to teach. But indigenous traditions are often left out, and the great differences inside each religion disappear."
+    },
+    {
+     "q": "Explain what the study of lived religion looks at, with an example from one tradition.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "What people do in daily life",
+      "And not only official teaching or texts",
+      "An example, such as a home altar, food or visits to a shrine",
+      "What it shows, such as that people mix or change rules"
+     ],
+     "modelAnswer": "It looks at practice in homes, streets and kitchens. Many Hindus have a small shrine at home and pray there each morning, though texts say little about how exactly. This shows how people make a tradition their own."
+    },
+    {
+     "q": "Outline one example of diversity inside a religion.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Two branches, such as Sunni and Shia Islam or Theravada and Mahayana Buddhism",
+      "One difference between them"
+     ],
+     "modelAnswer": "In Islam, Sunnis and Shias disagree about who should have led the community after the Prophet Muhammad."
+    }
+   ]
+  },
+  {
+   "topic": "F3 Academic and devotional approaches",
+   "title": "Studying from inside and outside",
+   "parts": [
+    {
+     "q": "Distinguish between a devotional and an academic approach to a religious text.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Devotional: reads it as a believer to deepen faith",
+      "Academic: asks when, by whom and why it was written and how it has been used",
+      "The academic approach doesn't judge whether the belief is true"
+     ],
+     "modelAnswer": "A believer reads the text for guidance. A scholar asks about its origin, language and use, and doesn't decide whether its message is true."
+    },
+    {
+     "q": "Discuss whether an insider or an outsider understands a religion better.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "Insiders know the feelings, language and practice",
+      "They may not notice what seems normal, or may avoid criticism",
+      "Outsiders can compare and ask new questions",
+      "They can misunderstand or bring prejudice, so both views together give the best picture"
+     ],
+     "modelAnswer": "A believer knows what prayer feels like. But someone from outside may see patterns that insiders take for granted. Outsiders can also misunderstand. So a good study listens to believers and also keeps some distance."
+    },
+    {
+     "q": "Outline what methodological agnosticism means.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "The scholar leaves the question of truth open",
+      "And studies what people believe and do"
+     ],
+     "modelAnswer": "The scholar neither says that God exists nor that God doesn't, and describes beliefs and practices."
+    }
+   ]
+  },
+  {
+   "topic": "1.1 Responses and adaptations to change",
+   "title": "Old faith, new times",
+   "parts": [
+    {
+     "q": "Explain, with one tradition, two different ways of answering modern life.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "A named tradition",
+      "Adaptation, such as Reform Judaism with new forms of worship",
+      "Keeping strict practice, such as Orthodox Judaism with the laws of the Sabbath",
+      "The reason behind each, such as change with the times or loyalty to God's law"
+     ],
+     "modelAnswer": "In Judaism the Reform movement sees the tradition as developing and has, for example, women rabbis. Orthodox Jews hold that God's law doesn't change and keep the rules of the Sabbath fully. Both want to preserve Judaism, but in different ways."
+    },
+    {
+     "q": "Explain how migration can change a religious community.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "It moves to a place where it is a minority",
+      "Buildings, language or times of worship adapt",
+      "Young people mix the tradition with the new culture, or the community becomes stricter to protect itself"
+     ],
+     "modelAnswer": "In a new country a temple may also become a social centre, and services are held at the weekend in the local language. Some young people take up new forms, and others hold on to the old ones more strongly."
+    },
+    {
+     "q": "Outline one way in which technology has changed religious practice.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Such as streamed services or apps for prayer times",
+      "And its effect, such as reaching people at home, or less meeting in person"
+     ],
+     "modelAnswer": "Services are streamed, so ill people can take part, but some miss the community."
+    }
+   ]
+  },
+  {
+   "topic": "1.2 Religious efforts to change society",
+   "title": "Faith and justice",
+   "parts": [
+    {
+     "q": "Explain how religion supported the civil rights movement in the USA.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Black churches gave places to meet and money",
+      "Ministers such as Martin Luther King Jr. were leaders",
+      "Biblical ideas, such as the exodus from slavery, gave hope",
+      "Songs and the idea of loving the enemy supported non-violence"
+     ],
+     "modelAnswer": "Black churches were places where people could meet freely. King, a Baptist minister, used the story of the exodus and the command to love one's enemies. Hymns gave people courage during marches."
+    },
+    {
+     "q": "Discuss whether religion is more a force for change or for keeping things as they are.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "Change: movements against slavery or poverty",
+      "Keeping: teachings used to defend caste, slavery or unequal roles for women",
+      "The same text can be used on both sides",
+      "So it depends on who interprets it and in what situation, with a judgement"
+     ],
+     "modelAnswer": "Quakers fought against slavery with the Bible, and slave owners defended it with the Bible. Religions give strong motives, but people decide what they are used for. So neither answer is right for all times."
+    },
+    {
+     "q": "Outline one example of religious work for the environment.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Such as monks in Thailand who ordain trees",
+      "The idea is that people respect what is holy and don't cut it down"
+     ],
+     "modelAnswer": "In Thailand some Buddhist monks wrap trees in robes and \"ordain\" them, so that people don't cut them down."
+    }
+   ]
+  },
+  {
+   "topic": "2.1 Identity within religious communities",
+   "title": "Belonging to a community",
+   "parts": [
+    {
+     "q": "Distinguish between orthodoxy and orthopraxy, with an example.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Orthodoxy: the right belief is central",
+      "Orthopraxy: the right action is central",
+      "Example: creeds in Christianity, and observing the law in Judaism or Islam, though both elements exist in each"
+     ],
+     "modelAnswer": "Orthodoxy stresses right belief, as in the Christian creeds. Orthopraxy stresses right action, as in keeping the commandments in Judaism. Most traditions have both."
+    },
+    {
+     "q": "Explain how one rite of passage changes a person's identity in the community.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "A named rite, such as bar or bat mitzvah",
+      "What happens, such as reading from the Torah in public",
+      "The new status, with duties of an adult",
+      "How the community takes part and confirms it"
+     ],
+     "modelAnswer": "At a bar or bat mitzvah a young person of 13 (or 12) reads from the Torah in front of the community. From then on they are responsible for keeping the commandments. Family and community celebrate and so confirm the new role."
+    },
+    {
+     "q": "Suggest how clothes can express religious identity.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "They show belonging to others and remind the person of their faith",
+      "Such as the turban of many Sikhs, a cross or a headscarf"
+     ],
+     "modelAnswer": "The turban of many Sikhs shows their faith to others and reminds them of its duties."
+    }
+   ]
+  },
+  {
+   "topic": "2.2 Identity in relation to others",
+   "title": "Us and them",
+   "parts": [
+    {
+     "q": "Distinguish between exclusivism, inclusivism and pluralism.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Exclusivism: only our religion is true or leads to salvation",
+      "Inclusivism: ours is the fullest, but others share in the truth",
+      "Pluralism: several religions are valid paths"
+     ],
+     "modelAnswer": "For the exclusivist only one religion is right. The inclusivist sees part of the truth in others. The pluralist thinks that several paths can lead to the goal."
+    },
+    {
+     "q": "Explain how two religious communities in a city could improve their relations.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Dialogue, so that they learn about each other",
+      "Visits to each other's places of worship or feasts",
+      "Common projects, such as a food bank",
+      "This builds trust, so rumours have less effect"
+     ],
+     "modelAnswer": "They could invite each other to their feasts and run a food bank together. People who work side by side get to know each other, and prejudice loses its power."
+    },
+    {
+     "q": "Discuss whether conflicts between religious groups are really about religion.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "Land, power or poverty are often involved",
+      "Leaders use religion to unite one side",
+      "But beliefs, holy places or insults to what is sacred can also be a real reason, so each case has to be studied"
+     ],
+     "modelAnswer": "In Northern Ireland the groups were called Catholic and Protestant, but the conflict was mostly about power and which state to belong to. Holy places can matter in themselves, however. Religion is usually one part among several."
+    }
+   ]
+  },
+  {
+   "topic": "3.1 Interpreting texts and stories",
+   "title": "Reading holy texts",
+   "parts": [
+    {
+     "q": "Distinguish between a literal, an allegorical and a historical-critical reading of a text.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Literal: the words mean exactly what they say",
+      "Allegorical: they stand for a deeper meaning",
+      "Historical-critical: the text is studied in the time and language in which it was written"
+     ],
+     "modelAnswer": "A literal reader of Genesis believes in six days of creation. An allegorical reader sees a picture of God's order. A historical-critical reader asks who wrote it, when and for whom."
+    },
+    {
+     "q": "Explain why the interpretation of a text can lead to conflict inside a tradition.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "The text is seen as holy, so its meaning matters a lot",
+      "Words can be translated or read in several ways",
+      "Those who decide about the meaning have power",
+      "Example: texts about the role of women"
+     ],
+     "modelAnswer": "If a text is God's word, a wrong reading is serious. But words are open to several readings. In many traditions people argue about verses on women: some see them as rules for all time, and others as rules for their own time."
+    },
+    {
+     "q": "Outline the role of oral tradition in one religion.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Stories, songs or prayers are passed on by voice",
+      "Such as the Vedas, which were learned by heart for centuries, or indigenous traditions"
+     ],
+     "modelAnswer": "The Vedas were passed on by exact recitation for many centuries before they were written down."
+    }
+   ]
+  },
+  {
+   "topic": "3.2 Interpreting the world",
+   "title": "Why do we suffer?",
+   "parts": [
+    {
+     "q": "Outline the four noble truths of Buddhism.",
+     "marks": 4,
+     "commandTerm": "Outline",
+     "points": [
+      "Life involves suffering (dukkha)",
+      "Suffering comes from craving (tanha)",
+      "It can end (nirvana)",
+      "The Eightfold Path leads to its end"
+     ],
+     "modelAnswer": "Life involves suffering. Its cause is craving. Suffering can end. The way to its end is the Eightfold Path."
+    },
+    {
+     "q": "Compare the Buddhist view of suffering with that of one other religion.",
+     "marks": 4,
+     "commandTerm": "Compare",
+     "points": [
+      "Both see suffering as a central question and offer a way to deal with it",
+      "Buddhism: it comes from craving, and practice ends it",
+      "The other view, such as Christianity: suffering can come from sin or free will, or be a mystery",
+      "Hope lies in God, with the example of Jesus, and in a life after death"
+     ],
+     "modelAnswer": "Both take suffering seriously. In Buddhism its root is craving, and each person can overcome it by practice. In Christianity it is linked with sin and freedom, and believers trust in God, who suffers with them in Jesus and promises eternal life."
+    },
+    {
+     "q": "Outline how belief in karma can influence the way people act.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Actions have effects in this or the next life",
+      "So people try to act well, or accept what happens to them"
+     ],
+     "modelAnswer": "Those who believe that good and bad acts come back to them try to act well. It can also lead them to accept a hard fate."
+    }
+   ]
+  },
+  {
+   "topic": "4.1 Power within communities",
+   "title": "Who leads?",
+   "parts": [
+    {
+     "q": "Outline Max Weber's three types of authority with a religious example of each.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Traditional: such as inherited or long-standing roles",
+      "Charismatic: by personal gifts, such as a prophet or founder",
+      "Legal-rational: by rules and office, such as a bishop appointed under church law"
+     ],
+     "modelAnswer": "Traditional authority rests on custom, as with hereditary priests. Charismatic authority rests on a special person, such as a prophet. Legal-rational authority rests on an office with rules, such as that of a bishop."
+    },
+    {
+     "q": "Discuss the arguments for and against women as religious leaders within one tradition.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "A named tradition, such as Christianity",
+      "Against: tradition, or texts and the example of male apostles",
+      "For: equality before God, women in the early church, or a new reading of texts",
+      "Different groups have decided differently, such as Catholics and many Protestants"
+     ],
+     "modelAnswer": "In the Catholic Church only men can be priests, since Jesus chose male apostles and tradition has kept to this. Others point to women such as Phoebe in the early church and to equality before God. Many Protestant churches ordain women."
+    },
+    {
+     "q": "Outline one way in which ordinary believers can have power.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "They can leave, give or refuse money, or start new movements",
+      "Or lead daily practice at home"
+     ],
+     "modelAnswer": "Members can support or leave a community, and in many homes women pass on the faith to the children."
+    }
+   ]
+  },
+  {
+   "topic": "4.2 Religion and political power",
+   "title": "Faith and the state",
+   "parts": [
+    {
+     "q": "Outline four different relations between state and religion, with an example of each.",
+     "marks": 4,
+     "commandTerm": "Outline",
+     "points": [
+      "Theocracy or rule by religious leaders, such as Iran",
+      "State church, such as England",
+      "Secular state, such as France or Azerbaijan",
+      "State atheism, such as the former USSR"
+     ],
+     "modelAnswer": "In Iran a religious leader has the highest power. England has an established church. France and Azerbaijan are secular states. The USSR spread atheism."
+    },
+    {
+     "q": "Discuss whether a secular state should ban religious clothes in public schools.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "The state should be neutral, and all students are treated the same",
+      "It may protect students from pressure",
+      "It limits freedom of religion and of expression",
+      "It affects some minorities more than others, so neutrality can also mean allowing all signs"
+     ],
+     "modelAnswer": "Supporters, as in France, say that school must be neutral and free of pressure. Critics say that a neutral state should let people wear what they like, and that such bans mostly affect Muslim girls. It depends on whether secularism means keeping religion out or treating all alike."
+    },
+    {
+     "q": "Explain how a government can use religion to strengthen its power.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "It claims that its rule is wanted by God or defends the faith",
+      "So criticism of it looks like an attack on religion"
+     ],
+     "modelAnswer": "Leaders present themselves as protectors of the faith. Those who criticize them then seem to be enemies of religion."
+    }
+   ]
+  }
+ ]
+}

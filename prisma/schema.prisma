@@ -1,0 +1,258 @@
+// SQLite on your own computer. The live site uses the Postgres copy in prisma/postgres (npm run db:postgres).
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id               String    @id @default(cuid())
+  email            String    @unique
+  passwordHash     String // empty when the student only signs in with Google
+  googleId         String?   @unique // the account number Google gives us, never the Google password
+  name             String
+  programme        String    @default("pre-dp")
+  subjects         String    @default("[]") // JSON array of subject slugs
+  grade            String    @default("") // 6 to 12, or other. Empty until the setup page is filled in
+  exams            String    @default("[]") // JSON: [{id, date}], where "main" is the exam of their programme
+  levels           String    @default("{}") // JSON: subject slug to SL or HL
+  learning         String    @default("[]") // JSON: how they like to study, see LEARNING in src/lib/setup.ts
+  studyMinutes     Int       @default(0) // a day. 0 until they say
+  ageBand          String    @default("") // 13-15 | 16+. The date of birth is never stored
+  sessionVersion   Int       @default(0) // goes up when the password changes, which logs out other devices
+  role             String    @default("student") // student | moderator | admin
+  subscriptionTier String    @default("free") // free | dp_monthly | all_access_annual
+  stripeCustomerId String?   @unique
+  streak           Int       @default(0)
+  lastStudyDate    DateTime?
+  createdAt        DateTime  @default(now())
+
+  progress     UserProgress[]
+  attempts     QuizAttempt[]
+  cardProgress FlashcardProgress[]
+  readyResults ReadyResult[]
+  subscription Subscription?
+  resetTokens  PasswordResetToken[]
+  results      QuestionResult[]
+  sessions     PracticeSession[]
+  plan         StudyPlan?
+}
+
+model PasswordResetToken {
+  id        String    @id @default(cuid())
+  tokenHash String    @unique
+  userId    String
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  expiresAt DateTime
+  usedAt    DateTime?
+}
+
+model Subject {
+  id             String  @id @default(cuid())
+  slug           String  @unique
+  name           String
+  programme      String // pre-dp | myp | dp | sat
+  curriculumType String // Pre-DP | MYP | DP_SL | DP_HL | DP | SAT
+  level          String  @default("")
+  group          String
+  description    String  @default("")
+  officialUrl    String  @default("")
+  order          Int     @default(0)
+  topics         Topic[]
+  sessions       PracticeSession[]
+
+  @@index([programme])
+}
+
+model Topic {
+  id           String         @id @default(cuid())
+  slug         String
+  name         String
+  summary      String         @default("")
+  syllabus     String         @default("")
+  order        Int            @default(0)
+  subjectId    String
+  subject      Subject        @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+  note         Note?
+  questions    Question[]
+  flashcards   Flashcard[]
+  progress     UserProgress[]
+  attempts     QuizAttempt[]
+  readyResults ReadyResult[]
+
+  @@unique([subjectId, slug])
+}
+
+model Note {
+  id          String @id @default(cuid())
+  topicId     String @unique
+  topic       Topic  @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  content     String // JSON array of note sentences
+  definitions String // JSON array of [term, definition]
+  formulas    String @default("[]") // JSON array of strings
+}
+
+model Question {
+  id          String @id @default(cuid())
+  topicId     String
+  topic       Topic  @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  order       Int    @default(0)
+  key         String @default("") // m0, m1... match, f0, f1... Stays the same when questions are added
+  type        String // mcq | free | matching
+  text        String
+  options     String @default("[]") // JSON
+  answer      String // JSON: index for mcq, pairs order for matching, model answer for free
+  markScheme  String @default("[]") // JSON: [{point, keywords[]}] for free response
+  marks       Int    @default(1)
+  difficulty  Int    @default(1)
+  commandTerm String @default("")
+  explanation String @default("")
+  results     QuestionResult[]
+
+  @@index([topicId])
+}
+
+model Flashcard {
+  id       String              @id @default(cuid())
+  topicId  String
+  topic    Topic               @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  order    Int                 @default(0)
+  front    String
+  back     String
+  progress FlashcardProgress[]
+}
+
+model FlashcardProgress {
+  id             String    @id @default(cuid())
+  userId         String
+  user           User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  flashcardId    String
+  flashcard      Flashcard @relation(fields: [flashcardId], references: [id], onDelete: Cascade)
+  easeFactor     Float     @default(2.5)
+  interval       Int       @default(0)
+  repetition     Int       @default(0)
+  nextReviewDate DateTime  @default(now())
+
+  @@unique([userId, flashcardId])
+}
+
+model QuizAttempt {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  topicId   String
+  topic     Topic    @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  mode      String   @default("quiz") // quiz | paper
+  score     Int
+  maxScore  Int
+  createdAt DateTime @default(now())
+
+  @@index([userId, createdAt])
+}
+
+model UserProgress {
+  id           String   @id @default(cuid())
+  userId       String
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  topicId      String
+  topic        Topic    @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  completed    Boolean  @default(false)
+  lastAccessed DateTime @default(now())
+
+  @@unique([userId, topicId])
+}
+
+model Subscription {
+  id               String    @id @default(cuid())
+  userId           String    @unique
+  user             User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  stripeSubId      String?   @unique
+  status           String
+  currentPeriodEnd DateTime?
+}
+
+// A ready check: questions on the earlier topics a DP topic builds on.
+// detail is JSON: { "<earlier topic id>": [marks got, marks available] }.
+model ReadyResult {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  topicId   String
+  topic     Topic    @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  score     Int
+  maxScore  Int
+  detail    String
+  createdAt DateTime @default(now())
+
+  @@index([userId, createdAt])
+}
+
+// The latest result on one question. streak counts full marks in a row, and a question that was missed
+// stays on the mistakes list until the streak reaches two. The prev fields let a student correct the marks
+// of the answer they just gave without counting it twice.
+model QuestionResult {
+  id         String   @id @default(cuid())
+  userId     String
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  questionId String
+  question   Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  got        Int
+  max        Int
+  tries      Int      @default(1)
+  streak     Int      @default(0)
+  missed     Boolean  @default(false)
+  prevStreak Int      @default(0)
+  prevMissed Boolean  @default(false)
+  updatedAt  DateTime @updatedAt
+
+  @@unique([userId, questionId])
+}
+
+// A finished practice set, mistakes set or mock exam in one subject.
+model PracticeSession {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  subjectId String
+  subject   Subject  @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+  mode      String // practice | mistakes | mock
+  score     Int
+  maxScore  Int
+  createdAt DateTime @default(now())
+
+  @@index([userId, createdAt])
+}
+
+model StudyPlan {
+  userId   String @id
+  user     User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  examDate String // YYYY-MM-DD
+  minutes  Int
+  daysOff  String @default("[]") // JSON: weekday numbers, 0 is Sunday
+  subjects String // JSON: subject slugs
+}
+
+// Counts recent attempts, so bots cannot keep guessing. The key is a keyed hash, never an address or email.
+model RateLimit {
+  key       String   @id
+  count     Int      @default(1)
+  expiresAt DateTime
+
+  @@index([expiresAt])
+}
+
+/// A mistake that someone reported. It holds no name, email or account.
+model Report {
+  id        String   @id @default(cuid())
+  page      String
+  ref       String   @default("") // q:<question id> or c:<flashcard id>
+  about     String   @default("") // the words of that question or card, as they were
+  text      String
+  done      Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  @@index([done, createdAt])
+}

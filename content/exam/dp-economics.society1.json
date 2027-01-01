@@ -1,0 +1,1097 @@
+{
+ "also": [],
+ "questions": [
+  {
+   "topic": "1.1 What is economics?",
+   "title": "Choices on an island",
+   "parts": [
+    {
+     "q": "Define the term opportunity cost.",
+     "marks": 2,
+     "commandTerm": "Define",
+     "points": [
+      "The value of the next best alternative",
+      "That is given up when a choice is made"
+     ],
+     "modelAnswer": "Opportunity cost is the value of the next best alternative that is given up when a choice is made."
+    },
+    {
+     "q": "Calculate the opportunity cost of moving from 60 boats and 20 huts to 40 huts, in total and per extra hut.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "60 boats in total",
+      "3 boats for each extra hut"
+     ],
+     "modelAnswer": "The island gives up all 60 boats to get 20 more huts, so each extra hut costs 60 ÷ 20 = 3 boats."
+    },
+    {
+     "q": "Explain what a production point inside the curve would show.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Resources are unused or used badly (unemployment or inefficiency)",
+      "So the island could make more of both goods without giving anything up"
+     ],
+     "modelAnswer": "Some resources are idle or used inefficiently. The island could make more boats and more huts at the same time."
+    },
+    {
+     "q": "Distinguish between a free good and an economic good.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "A free good isn't scarce and has no opportunity cost, such as sunlight",
+      "An economic good is scarce, so it has an opportunity cost"
+     ],
+     "modelAnswer": "A free good is available without giving up anything, such as air. An economic good is scarce, so having it means giving up something else."
+    }
+   ],
+   "context": "An island can use all of its resources to make either 100 boats and no huts, or 40 huts and no boats, or combinations in between. It now makes 60 boats and 20 huts, which lies on its production possibilities curve."
+  },
+  {
+   "topic": "1.2 How do economists approach the world?",
+   "title": "How economists think",
+   "parts": [
+    {
+     "q": "Distinguish between a positive and a normative statement, with an example of each.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Positive: can be tested with facts, such as \"unemployment rose by 2%\"",
+      "Normative: a value judgement, such as \"the government should do more about unemployment\""
+     ],
+     "modelAnswer": "A positive statement can be checked, for example \"the price of bread rose by 5%\". A normative statement gives an opinion, for example \"bread should be cheaper\"."
+    },
+    {
+     "q": "Explain why economists use the assumption ceteris paribus.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "It means that all other things stay the same",
+      "So the effect of one variable can be studied alone"
+     ],
+     "modelAnswer": "Ceteris paribus means \"other things being equal\". Many things change at once in the real world, so economists hold the others constant to see the effect of one."
+    },
+    {
+     "q": "Outline the difference between microeconomics and macroeconomics.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Micro: single consumers, firms and markets",
+      "Macro: the economy as a whole, such as growth, inflation and unemployment"
+     ],
+     "modelAnswer": "Microeconomics looks at single markets, for example the price of coffee. Macroeconomics looks at the whole economy, for example inflation."
+    },
+    {
+     "q": "Explain one reason why economists can disagree even when they use the same data.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "They have different values, or judge aims such as equality and growth differently",
+      "Or they use different models and assumptions"
+     ],
+     "modelAnswer": "Data doesn't say what should be done. One economist may care more about equality and another more about growth, so they suggest different policies."
+    }
+   ]
+  },
+  {
+   "topic": "2.1 Demand",
+   "title": "The demand for cinema tickets",
+   "parts": [
+    {
+     "q": "State the law of demand.",
+     "marks": 2,
+     "commandTerm": "State",
+     "points": [
+      "When the price of a good falls, the quantity demanded rises (and the other way round)",
+      "Ceteris paribus"
+     ],
+     "modelAnswer": "Ceteris paribus, a lower price leads to a larger quantity demanded, and a higher price to a smaller one."
+    },
+    {
+     "q": "Distinguish between a movement along the demand curve and a shift of the curve.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Movement: caused by a change in the price of the good itself",
+      "Shift: caused by a change in another factor, such as income or tastes"
+     ],
+     "modelAnswer": "When the price of tickets changes, there is a movement along the curve. When something else changes, such as income, the whole curve shifts."
+    },
+    {
+     "q": "Explain how each event affects the demand for cinema tickets: incomes rise, streaming gets cheaper, popcorn gets much more expensive.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Incomes rise: demand shifts right, if tickets are a normal good",
+      "Streaming is a substitute, so demand for tickets shifts left",
+      "Popcorn is a complement, so demand for tickets shifts left"
+     ],
+     "modelAnswer": "Higher incomes shift demand to the right if tickets are a normal good. Cheaper streaming draws people away from the cinema, so demand shifts to the left. Popcorn goes with a film, so a high price for it lowers the demand for tickets a little."
+    },
+    {
+     "q": "Calculate how much the cinema earns at each price.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "€4000 at €10",
+      "€4160 at €8"
+     ],
+     "modelAnswer": "10 × 400 = €4000 and 8 × 520 = €4160."
+    }
+   ],
+   "context": "At a price of €10 people want 400 tickets a week. At €8 they want 520."
+  },
+  {
+   "topic": "2.2 Supply",
+   "title": "The supply of strawberries",
+   "parts": [
+    {
+     "q": "Explain why the supply curve usually slopes upwards.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "A higher price makes production more profitable",
+      "It also covers the higher cost of extra units, so firms offer more"
+     ],
+     "modelAnswer": "At a higher price farmers earn more and can cover the rising cost of extra units, so they are willing to supply more."
+    },
+    {
+     "q": "Explain how each event affects the supply of strawberries: a frost in spring, a new picking machine, a subsidy for farmers.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Frost: supply shifts left",
+      "Machine: costs fall, so supply shifts right",
+      "Subsidy: it lowers the costs of farmers, so supply shifts right"
+     ],
+     "modelAnswer": "Frost destroys flowers, so supply falls (shift to the left). A machine lowers costs, so supply rises. A subsidy also lowers costs, so supply shifts to the right."
+    },
+    {
+     "q": "Explain why a strong rise in the price of raspberries may lower the supply of strawberries.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Both use the same land and workers (competitive supply)",
+      "Farmers move resources to the more profitable raspberries"
+     ],
+     "modelAnswer": "Raspberries and strawberries compete for the same fields. When raspberries bring more money, some farmers switch, so fewer strawberries are supplied."
+    }
+   ]
+  },
+  {
+   "topic": "2.3 Competitive market equilibrium",
+   "title": "Finding the equilibrium",
+   "parts": [
+    {
+     "q": "Calculate the equilibrium price and quantity.",
+     "marks": 3,
+     "commandTerm": "Calculate",
+     "points": [
+      "200 − 20P = 40 + 20P",
+      "P = €4",
+      "Q = 120"
+     ],
+     "modelAnswer": "200 − 20P = 40 + 20P, so 160 = 40P and P = 4. Q = 200 − 80 = 120."
+    },
+    {
+     "q": "Calculate the excess demand or supply at a price of €5.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Demand 100, supply 140",
+      "Excess supply of 40"
+     ],
+     "modelAnswer": "Demand is 200 − 100 = 100 and supply is 40 + 100 = 140, so there is an excess supply of 40."
+    },
+    {
+     "q": "Calculate the consumer surplus in equilibrium.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "The demand curve meets the price axis at €10",
+      "½ × 120 × (10 − 4) = €360"
+     ],
+     "modelAnswer": "Demand is zero at P = 10. The area of the triangle is ½ × 120 × 6 = €360."
+    },
+    {
+     "q": "Explain how the price brings this market back to equilibrium when there is excess supply.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Sellers with unsold goods lower the price",
+      "Demand rises and supply falls until they are equal"
+     ],
+     "modelAnswer": "Firms can't sell all their notebooks, so they cut the price. More people buy and firms produce less, until both quantities are equal."
+    }
+   ],
+   "context": "In the market for notebooks, demand is Q = 200 − 20P and supply is Q = 40 + 20P. P is the price in euros and Q the number per day."
+  },
+  {
+   "topic": "2.4 Critique of the maximizing behaviour of consumers and producers (HL)",
+   "title": "Are we rational?",
+   "parts": [
+    {
+     "q": "Outline three assumptions about a rational consumer.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "They try to get the most utility from their money",
+      "They have full information",
+      "Their choices are consistent"
+     ],
+     "modelAnswer": "Consumers are assumed to maximize their utility, to have perfect information about prices and quality, and to choose consistently."
+    },
+    {
+     "q": "Explain how three biases can lead to other choices.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Anchoring: the first number seen affects the judgement, such as an old price",
+      "Availability bias: recent or vivid events seem more likely",
+      "Rule of thumb: people use quick rules instead of comparing everything",
+      "Framing: \"90% fat free\" sounds better than \"10% fat\""
+     ],
+     "modelAnswer": "A crossed-out high price makes a sale look like a bargain (anchoring). After news of a plane crash people think that flying is dangerous (availability). Many buy the brand they always buy, without comparing (rule of thumb)."
+    },
+    {
+     "q": "Discuss whether a government should use nudges, such as fruit at eye level in school canteens.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "Nudges leave people free to choose, and they are cheap",
+      "They can improve health, as a default or position has a large effect",
+      "Someone else decides what is good for people, or the effects may be small for large problems"
+     ],
+     "modelAnswer": "A nudge keeps all choices open and costs little, and people do take what is easy to reach. But critics say that governments shouldn't steer people without their knowing. For large problems, such as obesity, taxes or rules may also be needed."
+    },
+    {
+     "q": "Outline one aim of a firm other than maximum profit.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Corporate social responsibility, market share, growth or satisficing",
+      "With a reason, such as a good name in the long run"
+     ],
+     "modelAnswer": "A firm may want a larger market share, even at lower profit now, in order to be stronger later."
+    }
+   ]
+  },
+  {
+   "topic": "2.9 Market failure: public goods",
+   "title": "Who pays for street lights?",
+   "parts": [
+    {
+     "q": "Define a public good.",
+     "marks": 2,
+     "commandTerm": "Define",
+     "points": [
+      "Non-rivalrous: use by one person doesn't leave less for others",
+      "Non-excludable: nobody can be kept from using it"
+     ],
+     "modelAnswer": "A public good is non-rivalrous and non-excludable, so one person's use doesn't reduce another's, and nobody can be excluded."
+    },
+    {
+     "q": "Explain why private firms wouldn't supply enough street lights.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "People who don't pay can still use the light (free riders)",
+      "So firms can't earn enough money from it",
+      "The market supplies too little or none, which is a market failure"
+     ],
+     "modelAnswer": "Everybody in the street gets the light, whether or not they pay. So many would wait for others to pay, and a firm couldn't cover its costs. The market would supply too few lights or none."
+    },
+    {
+     "q": "Explain why a motorway with a toll isn't a public good.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Drivers who don't pay can be kept out, so it is excludable",
+      "When it is crowded, one more car slows others, so it is partly rivalrous"
+     ],
+     "modelAnswer": "Barriers keep out those who don't pay. In heavy traffic each extra car also slows the others."
+    },
+    {
+     "q": "Outline two ways in which a government can provide street lights.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Provide them directly, paid by taxes",
+      "Pay a private firm to do it (contracting out)"
+     ],
+     "modelAnswer": "The town can build and run them with tax money, or pay a private firm to do so."
+    }
+   ]
+  },
+  {
+   "topic": "2.10 Market failure: asymmetric information (HL)",
+   "title": "Used cars and hidden faults",
+   "parts": [
+    {
+     "q": "Define asymmetric information.",
+     "marks": 2,
+     "commandTerm": "Define",
+     "points": [
+      "One side in a deal",
+      "Has more or better information than the other"
+     ],
+     "modelAnswer": "It is a situation in which the buyer or the seller knows more about the product than the other side."
+    },
+    {
+     "q": "Explain how hidden faults can make good used cars disappear from the market (adverse selection).",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Buyers can't tell good cars from bad ones, so they offer an average price",
+      "This is too little for the owners of good cars, so they don't sell",
+      "The share of bad cars rises and prices fall further"
+     ],
+     "modelAnswer": "Buyers fear a bad car and pay only an average price. Owners of good cars find this too low and leave the market. More of the cars that are left are bad, so the price falls again."
+    },
+    {
+     "q": "Explain moral hazard, with an example from insurance.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "People take more risks when someone else bears the cost",
+      "Example: a driver with full insurance parks less carefully"
+     ],
+     "modelAnswer": "Someone who is protected from the cost of a risk acts less carefully. A person with full bicycle insurance may lock the bicycle less often."
+    },
+    {
+     "q": "Suggest one way in which sellers and one way in which governments can reduce the problem of used cars.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Sellers: a warranty or an independent test (signalling)",
+      "Government: laws on honest information, or the right to return a faulty car"
+     ],
+     "modelAnswer": "A seller can give a one-year guarantee, which shows trust in the car. The government can force sellers to report known faults."
+    }
+   ]
+  },
+  {
+   "topic": "2.11 Market failure: market power (HL)",
+   "title": "A monopoly sets its price",
+   "parts": [
+    {
+     "q": "Determine the quantity, price and profit at which the firm earns the largest profit.",
+     "marks": 3,
+     "commandTerm": "Determine",
+     "points": [
+      "Profits are 40, 80, 95, 85 and 45",
+      "Quantity 3 and price €80",
+      "Profit €95"
+     ],
+     "modelAnswer": "The profits are €40, €80, €95, €85 and €45. The largest is €95, at 3 units and a price of €80."
+    },
+    {
+     "q": "Use marginal revenue and marginal cost to show why the firm doesn't sell the fourth unit.",
+     "marks": 2,
+     "commandTerm": "Show",
+     "points": [
+      "Marginal revenue 280 − 240 = €40",
+      "Marginal cost 195 − 145 = €50, which is larger"
+     ],
+     "modelAnswer": "The fourth unit adds €40 to revenue but €50 to cost, so it lowers the profit by €10."
+    },
+    {
+     "q": "Explain why this result is a market failure.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The price is higher than marginal cost, so too little is sold (allocative inefficiency)",
+      "Welfare is lost, as some patients would pay more than the medicine costs to make"
+     ],
+     "modelAnswer": "The monopoly keeps output low and the price above marginal cost. Some patients who value the medicine more than its extra cost don't get it, so there is a welfare loss."
+    },
+    {
+     "q": "Discuss whether governments should allow monopolies on new medicines through patents.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "Patents give firms a reason to spend money on research",
+      "Without them others could copy the medicine cheaply",
+      "High prices keep poor people from getting treatment, so limits on time or price are needed"
+     ],
+     "modelAnswer": "Without patents few firms would pay for long and risky research. But high prices exclude poorer patients. Patents that end after some years, with lower prices for poorer countries, try to balance both."
+    }
+   ],
+   "context": "A firm is the only seller of a medicine. The table shows its weekly figures.",
+   "table": {
+    "head": [
+     "Quantity",
+     "Price (€)",
+     "Total revenue (€)",
+     "Total cost (€)"
+    ],
+    "rows": [
+     [
+      "1",
+      "100",
+      "100",
+      "60"
+     ],
+     [
+      "2",
+      "90",
+      "180",
+      "100"
+     ],
+     [
+      "3",
+      "80",
+      "240",
+      "145"
+     ],
+     [
+      "4",
+      "70",
+      "280",
+      "195"
+     ],
+     [
+      "5",
+      "60",
+      "300",
+      "255"
+     ]
+    ]
+   }
+  },
+  {
+   "topic": "2.12 The market’s inability to achieve equity (HL)",
+   "title": "Fair or efficient?",
+   "parts": [
+    {
+     "q": "Distinguish between equity and equality.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Equality: everyone gets the same",
+      "Equity: everyone gets what is fair, which is a value judgement"
+     ],
+     "modelAnswer": "Equality means the same for all. Equity means fairness, and people disagree about what is fair."
+    },
+    {
+     "q": "Explain why a free market can lead to a very unequal distribution of income.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Income depends on the resources people own, such as land, capital or skills",
+      "These are distributed unequally, also by birth",
+      "The market gives goods to those who can pay, not to those who need them most"
+     ],
+     "modelAnswer": "People earn from what they own: labour, skills, land or capital. As these are shared unequally, incomes are unequal too. Those who can't pay get nothing, even if they need it."
+    },
+    {
+     "q": "Suggest two policies that make the result more equal.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Progressive taxes",
+      "Transfers, or free education and health care"
+     ],
+     "modelAnswer": "Progressive taxes with higher rates for high incomes, and transfers such as child benefits."
+    }
+   ]
+  },
+  {
+   "topic": "3.1 Measuring economic activity and illustrating its variations",
+   "title": "Measuring a small economy",
+   "parts": [
+    {
+     "q": "Calculate nominal GDP.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "300 + 80 + 110 + (60 − 50)",
+      "$500 billion"
+     ],
+     "modelAnswer": "GDP = C + I + G + (X − M) = 300 + 80 + 110 + 10 = $500 billion."
+    },
+    {
+     "q": "Calculate nominal GNI.",
+     "marks": 1,
+     "commandTerm": "Calculate",
+     "points": [
+      "$485 billion"
+     ],
+     "modelAnswer": "500 − 15 = $485 billion."
+    },
+    {
+     "q": "Calculate real GDP and real GDP per person.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "500 ÷ 125 × 100 = $400 billion",
+      "$16 000 per person"
+     ],
+     "modelAnswer": "500 ÷ 1.25 = $400 billion. 400 billion ÷ 25 million = $16 000."
+    },
+    {
+     "q": "Discuss whether GDP per person is a good measure of well-being.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "Higher income usually allows better health and education",
+      "It says nothing about distribution, unpaid work or the environment",
+      "Other measures, such as the Happy Planet Index or the OECD Better Life Index, include more"
+     ],
+     "modelAnswer": "A higher GDP often goes with longer lives and better schools. But it is an average that hides inequality, and it leaves out unpaid care and pollution. Measures such as the OECD Better Life Index give a fuller picture."
+    }
+   ],
+   "context": "In one year a country has these figures, in billions of dollars: consumption 300, investment 80, government spending 110, exports 60, imports 50. Net income from abroad is −15. The GDP deflator is 125 and the population is 25 million."
+  },
+  {
+   "topic": "3.2 Variations in economic activity: aggregate demand and aggregate supply",
+   "title": "A shock to the economy",
+   "parts": [
+    {
+     "q": "Explain three reasons why the aggregate demand curve slopes down.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Wealth effect: a lower price level makes savings worth more, so people spend more",
+      "Interest rate effect: less money is needed, so interest rates fall and investment rises",
+      "International trade effect: exports become cheaper for others, so net exports rise"
+     ],
+     "modelAnswer": "At a lower price level money buys more, so people spend more. Interest rates tend to fall, which raises investment. Domestic goods are cheaper compared with foreign ones, so net exports rise."
+    },
+    {
+     "q": "The price of imported oil doubles. Explain the effect on output and the price level in the short run.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Costs of firms rise",
+      "Short-run aggregate supply shifts to the left",
+      "The price level rises and real output falls (stagflation)"
+     ],
+     "modelAnswer": "Production and transport cost more, so short-run aggregate supply shifts to the left. The economy has higher prices and lower output at the same time."
+    },
+    {
+     "q": "Compare the monetarist (new classical) and the Keynesian view of what happens after a fall in aggregate demand.",
+     "marks": 3,
+     "commandTerm": "Compare",
+     "points": [
+      "New classical: wages and prices adjust, and output returns to its full employment level by itself",
+      "Keynesian: wages don't fall easily, so the economy can stay below full employment",
+      "So Keynesians want the government to act, while monetarists rely more on the market"
+     ],
+     "modelAnswer": "New classical economists think that wages fall after a while and output goes back to full employment. Keynesians say that wages are sticky downwards, so a deflationary gap can last. They want the state to raise demand."
+    }
+   ]
+  },
+  {
+   "topic": "3.3 Macroeconomic objectives",
+   "title": "Jobs and prices",
+   "parts": [
+    {
+     "q": "Calculate the unemployment rate.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Labour force 40 million",
+      "5%"
+     ],
+     "modelAnswer": "2 ÷ (38 + 2) × 100 = 5%."
+    },
+    {
+     "q": "Calculate the inflation rate.",
+     "marks": 1,
+     "commandTerm": "Calculate",
+     "points": [
+      "5%"
+     ],
+     "modelAnswer": "(126 − 120) ÷ 120 × 100 = 5%."
+    },
+    {
+     "q": "Distinguish between frictional, structural and cyclical unemployment.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Frictional: people between two jobs",
+      "Structural: skills or places don't match the jobs",
+      "Cyclical: too little demand in a recession"
+     ],
+     "modelAnswer": "Frictional unemployment is the short time between two jobs. Structural unemployment comes from changes in the economy, for example when mines close. Cyclical unemployment comes from falling demand in a recession."
+    },
+    {
+     "q": "Explain why central banks want low inflation but not deflation.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "High inflation lowers the value of savings and makes planning hard",
+      "With falling prices people wait before they buy, so demand falls",
+      "The real value of debt rises with deflation"
+     ],
+     "modelAnswer": "High inflation hurts savers and people with fixed incomes. With deflation people put off buying, firms sell less and dismiss workers, and debts become heavier. A low, steady rate avoids both."
+    }
+   ],
+   "context": "A country has 38 million people with a job and 2 million unemployed. The price index was 120 last year and is 126 this year."
+  },
+  {
+   "topic": "3.4 Economics of inequality and poverty",
+   "title": "Taxes on two families",
+   "parts": [
+    {
+     "q": "Calculate the tax paid on an income of $60 000, and the average rate.",
+     "marks": 3,
+     "commandTerm": "Calculate",
+     "points": [
+      "20% of 30 000 = $6000",
+      "40% of 20 000 = $8000, so $14 000 in total",
+      "Average rate 23.3%"
+     ],
+     "modelAnswer": "30 000 × 0.20 = 6000 and 20 000 × 0.40 = 8000, together $14 000. 14 000 ÷ 60 000 = 23.3%."
+    },
+    {
+     "q": "Explain why this tax system is progressive.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The average rate rises as income rises",
+      "For example, $30 000 pays 13.3% and $60 000 pays 23.3%"
+     ],
+     "modelAnswer": "The share of income paid as tax grows with income. With $30 000 the tax is $4000, or 13.3%, and with $60 000 it is 23.3%."
+    },
+    {
+     "q": "Outline what the Gini coefficient shows.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "It measures inequality of income from the Lorenz curve",
+      "0 means perfect equality and 1 means that one person has everything"
+     ],
+     "modelAnswer": "The Gini coefficient is worked out from the Lorenz curve. It lies between 0 (all have the same) and 1 (one has everything)."
+    },
+    {
+     "q": "Distinguish between absolute and relative poverty.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Absolute: not enough for basic needs such as food and shelter",
+      "Relative: much less than is usual in that society"
+     ],
+     "modelAnswer": "People in absolute poverty can't pay for basic needs. People in relative poverty have much less than most others in their country."
+    }
+   ],
+   "context": "A country taxes income like this: the first $10 000 is free, income from $10 000 to $40 000 is taxed at 20%, and income above $40 000 at 40%."
+  },
+  {
+   "topic": "3.7 Supply-side policies",
+   "title": "Making an economy more productive",
+   "parts": [
+    {
+     "q": "Distinguish between market-based and interventionist supply-side policies.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Market-based: more competition and incentives, such as less regulation or lower taxes",
+      "Interventionist: the government invests, for example in education or infrastructure"
+     ],
+     "modelAnswer": "Market-based policies give markets more freedom, for example by privatization or lower business taxes. Interventionist policies use government spending, for example on schools, research and roads."
+    },
+    {
+     "q": "Explain how spending on vocational training can lead to long-term growth.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Workers get more skills, so productivity rises",
+      "Firms' costs per unit fall",
+      "Long-run aggregate supply shifts to the right"
+     ],
+     "modelAnswer": "Trained workers produce more per hour, so the economy's potential output rises. Long-run aggregate supply shifts to the right, with less pressure on prices."
+    },
+    {
+     "q": "Evaluate this policy.",
+     "marks": 3,
+     "commandTerm": "Evaluate",
+     "points": [
+      "It lowers structural unemployment and can make society more equal",
+      "It takes years before results show",
+      "It costs public money, or may train people for the wrong jobs"
+     ],
+     "modelAnswer": "Training helps growth, jobs and equality at the same time. But it takes years, costs tax money, and the government may train people for jobs that disappear. It works best when firms take part in the planning."
+    }
+   ]
+  },
+  {
+   "topic": "4.1 Benefits of international trade",
+   "title": "Who should make what?",
+   "parts": [
+    {
+     "q": "Calculate the opportunity cost of one tonne of steel in each country.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "A: 2 tonnes of wheat",
+      "B: 1 tonne of wheat"
+     ],
+     "modelAnswer": "In A one tonne of steel costs 40 ÷ 20 = 2 tonnes of wheat. In B it costs 30 ÷ 30 = 1 tonne."
+    },
+    {
+     "q": "Explain in which good each country should specialize.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "B in steel, as its opportunity cost is lower",
+      "A in wheat, as its opportunity cost is lower (0.5 against 1 tonne of steel)"
+     ],
+     "modelAnswer": "B has the lower opportunity cost for steel (1 against 2 tonnes of wheat). A has the lower one for wheat (0.5 against 1 tonne of steel)."
+    },
+    {
+     "q": "Suggest a price for steel, in tonnes of wheat, at which both countries gain.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Any value between 1 and 2 tonnes of wheat",
+      "A pays less than 2 and B gets more than 1"
+     ],
+     "modelAnswer": "For example 1.5 tonnes of wheat. A pays less than the 2 it would cost at home, and B gets more than the 1 it gives up."
+    },
+    {
+     "q": "Outline two benefits of trade besides lower costs.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "More choice",
+      "Larger markets with economies of scale, more competition or the spread of new ideas"
+     ],
+     "modelAnswer": "Consumers have a larger choice, and firms can sell to more people and use economies of scale."
+    }
+   ],
+   "context": "With one unit of resources, country A can produce 40 tonnes of wheat or 20 tonnes of steel. Country B can produce 30 tonnes of wheat or 30 tonnes of steel."
+  },
+  {
+   "topic": "4.3 Arguments for and against trade control/protection",
+   "title": "Should an industry be protected?",
+   "parts": [
+    {
+     "q": "Explain two arguments for and two against protecting a young car industry with tariffs.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "For: it gives the infant industry time to grow and lower its costs",
+      "For: it protects jobs, or brings the government income",
+      "Against: consumers pay higher prices and have less choice",
+      "Against: firms have less reason to become efficient, or other countries strike back"
+     ],
+     "modelAnswer": "For: a new industry needs time until it can compete, and jobs are created. Against: buyers pay more for cars, and protected firms may never become efficient. Other countries may also answer with tariffs on exports."
+    },
+    {
+     "q": "Explain what is meant by dumping.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Selling abroad below cost, or below the price at home",
+      "This can drive producers in the other country out of business"
+     ],
+     "modelAnswer": "Dumping is selling exports at a price below the cost of production or the price at home. Local firms can't compete with this."
+    },
+    {
+     "q": "Suggest why protection is often hard to end once it exists.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Firms and workers in the industry gain a lot and fight for it",
+      "The cost is spread over many consumers, who hardly notice it"
+     ],
+     "modelAnswer": "The protected firms and their workers would lose a lot, so they put pressure on politicians. Each consumer loses only a little, so few protest."
+    }
+   ]
+  },
+  {
+   "topic": "4.4 Economic integration",
+   "title": "Trading blocs",
+   "parts": [
+    {
+     "q": "Distinguish between a free trade area, a customs union and a common market.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Free trade area: no tariffs between members, and each keeps its own tariffs for others",
+      "Customs union: also a common external tariff",
+      "Common market: also free movement of labour and capital"
+     ],
+     "modelAnswer": "In a free trade area members drop tariffs between them but keep their own tariffs for others. A customs union adds a common external tariff. A common market also lets workers and capital move freely."
+    },
+    {
+     "q": "Explain the difference between trade creation and trade diversion.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Creation: trade moves from a high-cost home producer to a cheaper member",
+      "Diversion: trade moves from a cheap producer outside to a more expensive member",
+      "This happens because the outsider still pays the tariff"
+     ],
+     "modelAnswer": "With trade creation a country buys from a cheaper member instead of producing at a high cost itself. With trade diversion it stops buying from the cheapest producer outside, because that producer pays a tariff, and buys from a more expensive member."
+    },
+    {
+     "q": "Discuss whether a country should join a monetary union.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "No costs or risks from changing money, and prices are easy to compare",
+      "It loses its own monetary policy and exchange rate",
+      "This is a problem when its economy does differently from the others"
+     ],
+     "modelAnswer": "A common currency makes trade and travel easier and prices clear. But the country can no longer set its own interest rate or let its currency fall. If it is in a recession while the others are booming, this can hurt it a lot."
+    }
+   ]
+  },
+  {
+   "topic": "4.6 Balance of payments",
+   "title": "Reading a balance of payments",
+   "parts": [
+    {
+     "q": "Calculate the balance on the current account.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Balance of trade in goods −30",
+      "−$20 billion"
+     ],
+     "modelAnswer": "120 − 150 = −30. −30 + 12 − 5 + 3 = −$20 billion."
+    },
+    {
+     "q": "State what the sum of the capital account and the financial account must be, and why (ignore errors).",
+     "marks": 2,
+     "commandTerm": "State",
+     "points": [
+      "+$20 billion",
+      "The balance of payments always adds up to zero"
+     ],
+     "modelAnswer": "+$20 billion, because a deficit on the current account must be matched by an equal surplus on the other accounts."
+    },
+    {
+     "q": "Explain how a fall in the value of the currency could reduce the deficit.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Exports become cheaper for foreigners",
+      "Imports become more expensive at home",
+      "Net exports rise if demand is elastic enough (the Marshall-Lerner condition)"
+     ],
+     "modelAnswer": "A weaker currency makes exports cheaper abroad and imports dearer at home, so exports rise and imports fall. This works only if the elasticities of demand for exports and imports add up to more than 1, which may take some time."
+    }
+   ],
+   "context": "The table shows part of the balance of payments of a country in one year, in billions of dollars.",
+   "table": {
+    "head": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Exports of goods",
+      "120"
+     ],
+     [
+      "Imports of goods",
+      "150"
+     ],
+     [
+      "Balance of trade in services",
+      "12"
+     ],
+     [
+      "Net income",
+      "−5"
+     ],
+     [
+      "Net current transfers",
+      "3"
+     ]
+    ]
+   }
+  },
+  {
+   "topic": "4.7 Sustainable development",
+   "title": "Growth and the environment",
+   "parts": [
+    {
+     "q": "Outline what sustainable development means.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Meeting the needs of people today",
+      "Without making it impossible for future generations to meet theirs"
+     ],
+     "modelAnswer": "It is development that meets today's needs without harming the ability of future generations to meet their own."
+    },
+    {
+     "q": "Explain how poverty and damage to the environment can make each other worse.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Poor people may have to cut trees or overuse soil to survive",
+      "The land then gives less",
+      "So incomes fall further, and there is no money for better methods"
+     ],
+     "modelAnswer": "A poor family may cut down trees for fuel or farm the same soil every year. The soil wears out and harvests fall, so the family becomes poorer and has even less choice."
+    },
+    {
+     "q": "Discuss whether economic growth is always bad for the environment.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "Growth often means more energy use, waste and emissions",
+      "Richer countries can pay for clean technology and stricter laws",
+      "It depends on how the growth is produced, for example with coal or with renewable energy"
+     ],
+     "modelAnswer": "Growth based on coal and throw-away goods harms the environment. But higher incomes also pay for clean water and green technology. What counts is how growth is made and which rules are in force."
+    }
+   ]
+  },
+  {
+   "topic": "4.8 Measuring development",
+   "title": "Two countries side by side",
+   "parts": [
+    {
+     "q": "Suggest which country has the higher Human Development Index, with a reason.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Y",
+      "Its income is about the same, but life expectancy and schooling are much higher"
+     ],
+     "modelAnswer": "Y. The HDI combines income, health and education. The incomes are nearly equal, but Y does much better in the other two."
+    },
+    {
+     "q": "Explain why the incomes are given at purchasing power parity (PPP).",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Prices differ between countries",
+      "PPP shows what the income can really buy"
+     ],
+     "modelAnswer": "A dollar buys more in a country with low prices. PPP corrects for this, so living standards can be compared."
+    },
+    {
+     "q": "Suggest one reason why country X may have a low life expectancy in spite of its income.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Income may be shared very unequally",
+      "Or little is spent on health care, or there is conflict or disease"
+     ],
+     "modelAnswer": "The income may be in the hands of a few people, for example from oil, while most have poor health care."
+    },
+    {
+     "q": "Outline one advantage and one disadvantage of a composite indicator such as the HDI.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "It covers several sides of development in one number",
+      "It hides differences inside the country, or leaves out things such as freedom"
+     ],
+     "modelAnswer": "It is broader than income alone. But it is an average, so it doesn't show inequality between regions or between men and women."
+    }
+   ],
+   "context": "The table compares two countries (example data).",
+   "table": {
+    "head": [
+     "",
+     "Country X",
+     "Country Y"
+    ],
+    "rows": [
+     [
+      "GNI per person (PPP, $)",
+      "14 000",
+      "13 500"
+     ],
+     [
+      "Life expectancy (years)",
+      "64",
+      "76"
+     ],
+     [
+      "Average years of schooling",
+      "6.1",
+      "11.0"
+     ]
+    ]
+   }
+  },
+  {
+   "topic": "4.9 Barriers to economic growth and/or economic development",
+   "title": "Trapped in poverty",
+   "parts": [
+    {
+     "q": "Explain the poverty cycle.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Low income means low savings",
+      "So there is little investment in physical, human and natural capital",
+      "Productivity stays low",
+      "So growth and incomes stay low, also for the next generation"
+     ],
+     "modelAnswer": "People with low incomes can't save. Without savings there is little investment in machines, schooling or health, so productivity stays low. This keeps incomes low, and children start with the same problem."
+    },
+    {
+     "q": "Explain how three other barriers can hold back a country's development.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Dependence on one primary product, whose price changes a lot",
+      "Weak institutions or corruption, which scare investors",
+      "Bad infrastructure, conflict or being landlocked, which raises costs"
+     ],
+     "modelAnswer": "A country that lives from copper suffers when its price falls. Corruption and weak courts keep investors away. Bad roads make trade slow and expensive."
+    },
+    {
+     "q": "Outline how unequal rights for women can slow growth.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Girls get less schooling, so skills are lost",
+      "Women can't own land or get loans, so there is less work and investment"
+     ],
+     "modelAnswer": "If girls leave school early, half of the talent in the country is not used. If women can't own land or borrow money, they can't start firms."
+    }
+   ]
+  },
+  {
+   "topic": "4.10 Economic growth and/or economic development strategies",
+   "title": "Help that works",
+   "parts": [
+    {
+     "q": "Explain how microfinance can help a woman who wants to start a small sewing business.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Banks refuse her, because she has no security to offer",
+      "A small loan pays for a sewing machine",
+      "Her income rises, so she can pay the loan back and pay for school or health"
+     ],
+     "modelAnswer": "She owns nothing that a bank would accept as security. A microcredit lets her buy a machine and earn money, from which she pays back the loan and supports her family."
+    },
+    {
+     "q": "Evaluate development aid as a way to reach development.",
+     "marks": 3,
+     "commandTerm": "Evaluate",
+     "points": [
+      "It can pay for things that the market doesn't, such as vaccines or schools",
+      "Tied aid or corruption can waste it",
+      "Countries may come to depend on it, so it works best with good local plans"
+     ],
+     "modelAnswer": "Aid has paid for vaccines and schools in places where nobody else would. But some of it is tied to buying goods from the donor, and some disappears through corruption. It helps most when the country plans the projects itself."
+    },
+    {
+     "q": "Distinguish between a strategy of import substitution and one of export promotion.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Import substitution: protects home industry so that it replaces imports",
+      "Export promotion: supports firms that sell on the world market"
+     ],
+     "modelAnswer": "With import substitution a country protects its own industry, so that it makes what it used to import. With export promotion it helps its firms to sell abroad."
+    }
+   ]
+  }
+ ]
+}

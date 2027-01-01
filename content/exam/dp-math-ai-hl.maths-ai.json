@@ -1,0 +1,1371 @@
+{
+ "also": [],
+ "questions": [
+  {
+   "topic": "1.9 Logarithms, rational exponents and infinite series (HL)",
+   "title": "Logs, powers and an endless sum",
+   "parts": [
+    {
+     "q": "Express \\(2\\ln a - \\dfrac{1}{2}\\ln b + \\ln 3\\) as a single logarithm.",
+     "marks": 3,
+     "commandTerm": "Express",
+     "points": [
+      "\\(\\ln a^2\\)",
+      "\\(\\ln\\sqrt{b}\\) subtracted",
+      "\\(\\ln\\dfrac{3a^2}{\\sqrt{b}}\\)"
+     ],
+     "modelAnswer": "\\(\\ln a^2 - \\ln b^{1/2} + \\ln 3 = \\ln\\dfrac{3a^2}{\\sqrt{b}}\\)."
+    },
+    {
+     "q": "Simplify \\(\\dfrac{(27x^6)^{\\frac{2}{3}}}{x}\\).",
+     "marks": 2,
+     "commandTerm": "Simplify",
+     "points": [
+      "\\(27^{2/3} = 9\\)",
+      "\\(9x^3\\)"
+     ],
+     "modelAnswer": "\\(\\dfrac{9x^4}{x} = 9x^3\\)."
+    },
+    {
+     "q": "A patient takes 80 mg of a medicine every day. Each day the body removes 35% of the medicine in it. Find the amount just after a dose, in the long run.",
+     "marks": 4,
+     "commandTerm": "Find",
+     "points": [
+      "An infinite geometric series with first term 80",
+      "Common ratio 0.65",
+      "\\(\\dfrac{80}{1 - 0.65}\\)",
+      "229 mg"
+     ],
+     "modelAnswer": "Just after each dose the amount is \\(80 + 80(0.65) + 80(0.65)^2 + \\ldots\\), which tends to \\(\\dfrac{80}{0.35} = 229\\) mg."
+    }
+   ]
+  },
+  {
+   "topic": "1.13 Polar form and sinusoidal sums (HL)",
+   "title": "Adding two alternating voltages",
+   "parts": [
+    {
+     "q": "Write \\(V_1 + V_2\\) as the imaginary part of \\(e^{50ti}\\) times a complex number.",
+     "marks": 2,
+     "commandTerm": "Write down",
+     "points": [
+      "\\(e^{50ti}\\left(10 + 6e^{1.2i}\\right)\\)",
+      "Takes the imaginary part"
+     ],
+     "modelAnswer": "\\(V_1 + V_2 = \\text{Im}\\left(e^{50ti}(10 + 6e^{1.2i})\\right)\\)."
+    },
+    {
+     "q": "Find \\(10 + 6e^{1.2i}\\) in the form \\(re^{i\\theta}\\).",
+     "marks": 4,
+     "commandTerm": "Find",
+     "points": [
+      "\\(12.17 + 5.592i\\)",
+      "\\(r = 13.4\\)",
+      "\\(\\theta = \\tan^{-1}\\dfrac{5.592}{12.17}\\)",
+      "\\(\\theta = 0.431\\)"
+     ],
+     "modelAnswer": "\\(10 + 6\\cos 1.2 + 6i\\sin 1.2 = 12.17 + 5.592i = 13.4e^{0.431i}\\)."
+    },
+    {
+     "q": "Hence write down the largest total voltage, and the phase shift compared with \\(V_1\\).",
+     "marks": 2,
+     "commandTerm": "Hence",
+     "points": [
+      "13.4 V",
+      "0.431 radians ahead of \\(V_1\\)"
+     ],
+     "modelAnswer": "\\(V_1 + V_2 = 13.4\\sin(50t + 0.431)\\), so the largest value is 13.4 V and it is 0.431 radians ahead of \\(V_1\\)."
+    }
+   ],
+   "context": "Two voltages are \\(V_1 = 10\\sin(50t)\\) and \\(V_2 = 6\\sin(50t + 1.2)\\), with angles in radians and \\(t\\) in seconds."
+  },
+  {
+   "topic": "1.14 Matrices (HL)",
+   "title": "Orders in a bakery",
+   "parts": [
+    {
+     "q": "Find \\(PC\\) and explain what it shows.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "340",
+      "430",
+      "The money each shop takes in, in euros"
+     ],
+     "modelAnswer": "\\(PC = \\begin{pmatrix}120 + 180 + 40\\\\100 + 300 + 30\\end{pmatrix} = \\begin{pmatrix}340\\\\430\\end{pmatrix}\\). The first shop takes 340 euros and the second 430 euros."
+    },
+    {
+     "q": "Explain why \\(CP\\) doesn't exist.",
+     "marks": 1,
+     "commandTerm": "Explain",
+     "points": [
+      "\\(C\\) has 1 column but \\(P\\) has 2 rows"
+     ],
+     "modelAnswer": "\\(C\\) is 3 × 1 and \\(P\\) is 2 × 3. The inner numbers, 1 and 2, are different."
+    },
+    {
+     "q": "Use an inverse matrix to solve \\(3x + 2y = 16\\) and \\(5x + 4y = 30\\).",
+     "marks": 4,
+     "commandTerm": "Solve",
+     "points": [
+      "Writes \\(\\begin{pmatrix}3 & 2\\\\5 & 4\\end{pmatrix}\\begin{pmatrix}x\\\\y\\end{pmatrix} = \\begin{pmatrix}16\\\\30\\end{pmatrix}\\)",
+      "Determinant 2",
+      "Inverse \\(\\dfrac{1}{2}\\begin{pmatrix}4 & -2\\\\-5 & 3\\end{pmatrix}\\)",
+      "\\(x = 2\\), \\(y = 5\\)"
+     ],
+     "modelAnswer": "\\(\\begin{pmatrix}x\\\\y\\end{pmatrix} = \\dfrac{1}{2}\\begin{pmatrix}4 & -2\\\\-5 & 3\\end{pmatrix}\\begin{pmatrix}16\\\\30\\end{pmatrix} = \\dfrac{1}{2}\\begin{pmatrix}4\\\\10\\end{pmatrix} = \\begin{pmatrix}2\\\\5\\end{pmatrix}\\)."
+    }
+   ],
+   "context": "A bakery sells bread, cakes and rolls. The matrix \\(P\\) gives the numbers sold in two shops, and \\(C\\) gives the prices in euros: \\(P = \\begin{pmatrix}30 & 12 & 80\\\\25 & 20 & 60\\end{pmatrix}\\), \\(C = \\begin{pmatrix}4\\\\15\\\\0.5\\end{pmatrix}\\)."
+  },
+  {
+   "topic": "1.15 Eigenvalues and eigenvectors (HL)",
+   "title": "Long-run behaviour of a matrix",
+   "parts": [
+    {
+     "q": "Find the eigenvalues of \\(M\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\((4 - \\lambda)(3 - \\lambda) - 2 = 0\\)",
+      "\\(\\lambda^2 - 7\\lambda + 10 = 0\\)",
+      "2 and 5"
+     ],
+     "modelAnswer": "\\(\\lambda^2 - 7\\lambda + 10 = (\\lambda - 2)(\\lambda - 5) = 0\\), so \\(\\lambda = 2\\) or \\(\\lambda = 5\\)."
+    },
+    {
+     "q": "Find an eigenvector for each eigenvalue.",
+     "marks": 4,
+     "commandTerm": "Find",
+     "points": [
+      "For 5: \\(-x + y = 0\\)",
+      "\\(\\begin{pmatrix}1\\\\1\\end{pmatrix}\\)",
+      "For 2: \\(2x + y = 0\\)",
+      "\\(\\begin{pmatrix}1\\\\-2\\end{pmatrix}\\)"
+     ],
+     "modelAnswer": "For \\(\\lambda = 5\\): \\(4x + y = 5x\\), so \\(y = x\\), giving \\(\\begin{pmatrix}1\\\\1\\end{pmatrix}\\). For \\(\\lambda = 2\\): \\(4x + y = 2x\\), so \\(y = -2x\\), giving \\(\\begin{pmatrix}1\\\\-2\\end{pmatrix}\\)."
+    },
+    {
+     "q": "Write \\(M\\) in the form \\(PDP^{-1}\\), giving \\(P\\) and \\(D\\).",
+     "marks": 2,
+     "commandTerm": "Write down",
+     "points": [
+      "\\(P = \\begin{pmatrix}1 & 1\\\\1 & -2\\end{pmatrix}\\)",
+      "\\(D = \\begin{pmatrix}5 & 0\\\\0 & 2\\end{pmatrix}\\), in the same order"
+     ],
+     "modelAnswer": "\\(P = \\begin{pmatrix}1 & 1\\\\1 & -2\\end{pmatrix}\\) and \\(D = \\begin{pmatrix}5 & 0\\\\0 & 2\\end{pmatrix}\\)."
+    },
+    {
+     "q": "Explain how this helps to find \\(M^{10}\\).",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "\\(M^{10} = PD^{10}P^{-1}\\)",
+      "\\(D^{10}\\) only needs \\(5^{10}\\) and \\(2^{10}\\)"
+     ],
+     "modelAnswer": "\\(M^{10} = PD^{10}P^{-1}\\), and \\(D^{10}\\) is easy, because only the numbers on the diagonal, \\(5^{10}\\) and \\(2^{10}\\), have to be worked out."
+    }
+   ],
+   "context": "\\(M = \\begin{pmatrix}4 & 1\\\\2 & 3\\end{pmatrix}\\)."
+  },
+  {
+   "topic": "2.7 Composite functions, inverses and transformations (HL)",
+   "title": "Currency and fees",
+   "parts": [
+    {
+     "q": "Find the function that gives the number of euros for \\(x\\) pounds.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Uses \\(g(f(x))\\), with \\(f\\) first",
+      "\\(1.15x - 5.75\\)"
+     ],
+     "modelAnswer": "\\(g(f(x)) = 1.15(x - 5) = 1.15x - 5.75\\)."
+    },
+    {
+     "q": "Find the inverse of this function, and use it to find how many pounds are needed for 500 euros.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\dfrac{x + 5.75}{1.15}\\), or \\(\\dfrac{x}{1.15} + 5\\)",
+      "Substitutes 500",
+      "439.78 pounds"
+     ],
+     "modelAnswer": "\\(h^{-1}(x) = \\dfrac{x}{1.15} + 5\\), so \\(h^{-1}(500) = 434.78 + 5 = 439.78\\) pounds."
+    },
+    {
+     "q": "Describe the transformations that take the graph of \\(y = x^2\\) to the graph of \\(y = 3(x + 2)^2 - 1\\), in order.",
+     "marks": 3,
+     "commandTerm": "Describe",
+     "points": [
+      "A translation of 2 units to the left",
+      "A vertical stretch by a factor of 3",
+      "A translation of 1 unit down"
+     ],
+     "modelAnswer": "The graph moves 2 units to the left, is stretched vertically by a factor of 3 and then moves 1 unit down."
+    }
+   ],
+   "context": "A traveller changes \\(x\\) pounds. The bank first takes a fee of 5 pounds, \\(f(x) = x - 5\\), and then changes the rest into euros, \\(g(x) = 1.15x\\)."
+  },
+  {
+   "topic": "2.9 Further models (HL)",
+   "title": "Rabbits on an island",
+   "parts": [
+    {
+     "q": "Find the number of rabbits that arrived.",
+     "marks": 1,
+     "commandTerm": "Find",
+     "points": [
+      "40"
+     ],
+     "modelAnswer": "\\(R(0) = \\dfrac{1200}{30} = 40\\)."
+    },
+    {
+     "q": "State the carrying capacity of the island and say what it means.",
+     "marks": 2,
+     "commandTerm": "State",
+     "points": [
+      "1200",
+      "The largest number the island can support, which the population gets close to"
+     ],
+     "modelAnswer": "1200. It is the number of rabbits that the island can support in the long run."
+    },
+    {
+     "q": "Find how long it takes for the population to reach 600.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(1 + 29e^{-0.35t} = 2\\)",
+      "\\(e^{-0.35t} = \\dfrac{1}{29}\\)",
+      "9.62 months"
+     ],
+     "modelAnswer": "\\(29e^{-0.35t} = 1\\), so \\(t = \\dfrac{\\ln 29}{0.35} = 9.62\\) months."
+    },
+    {
+     "q": "Explain why this is a better model than \\(R(t) = 40e^{0.35t}\\) for large values of \\(t\\).",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The exponential model grows without a limit",
+      "Food and space are limited, so growth must slow down"
+     ],
+     "modelAnswer": "An exponential model keeps growing faster and faster. On an island food and space run out, so the numbers level off, as in the logistic model."
+    }
+   ],
+   "context": "The number of rabbits on an island, \\(t\\) months after the first ones arrive, is modelled by \\(R(t) = \\dfrac{1200}{1 + 29e^{-0.35t}}\\)."
+  },
+  {
+   "topic": "2.10 Log scales and linearization (HL)",
+   "title": "Finding a power law",
+   "parts": [
+    {
+     "q": "Show that \\(\\ln T = b\\ln L + \\ln a\\).",
+     "marks": 2,
+     "commandTerm": "Show that",
+     "points": [
+      "Takes logarithms of both sides",
+      "Uses \\(\\ln(aL^b) = \\ln a + b\\ln L\\)"
+     ],
+     "modelAnswer": "\\(\\ln T = \\ln(aL^b) = \\ln a + \\ln L^b = b\\ln L + \\ln a\\)."
+    },
+    {
+     "q": "Find the values of \\(a\\) and \\(b\\).",
+     "marks": 4,
+     "commandTerm": "Find",
+     "points": [
+      "The gradient is \\(b\\)",
+      "\\(b = 0.5\\)",
+      "\\(\\ln a = 0.7\\)",
+      "\\(a = 2.01\\)"
+     ],
+     "modelAnswer": "The gradient is \\(\\dfrac{1.7 - 0.7}{2} = 0.5\\), so \\(b = 0.5\\). The intercept is \\(\\ln a = 0.7\\), so \\(a = e^{0.7} = 2.01\\)."
+    },
+    {
+     "q": "Estimate \\(T\\) when \\(L = 9\\).",
+     "marks": 2,
+     "commandTerm": "Estimate",
+     "points": [
+      "\\(2.01 \\times 9^{0.5}\\)",
+      "6.04"
+     ],
+     "modelAnswer": "\\(T = 2.014 \\times \\sqrt{9} = 6.04\\)."
+    },
+    {
+     "q": "Explain which graph would be a straight line if the model were \\(T = ab^L\\) instead.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "\\(\\ln T = \\ln a + L\\ln b\\)",
+      "\\(\\ln T\\) against \\(L\\)"
+     ],
+     "modelAnswer": "\\(\\ln T = \\ln a + L\\ln b\\), so a graph of \\(\\ln T\\) against \\(L\\) would be straight, with gradient \\(\\ln b\\)."
+    }
+   ],
+   "context": "A scientist thinks that the time \\(T\\) and the length \\(L\\) are linked by \\(T = aL^b\\). A graph of \\(\\ln T\\) against \\(\\ln L\\) is a straight line through (0, 0.7) and (2, 1.7)."
+  },
+  {
+   "topic": "3.7 Radians and the unit circle (HL)",
+   "title": "Angles in radians",
+   "parts": [
+    {
+     "q": "A pendulum 1.2 m long swings through an angle of 0.35 radians. Find the length of the arc made by its end.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(s = r\\theta\\)",
+      "0.42 m"
+     ],
+     "modelAnswer": "\\(1.2 \\times 0.35 = 0.42\\) m."
+    },
+    {
+     "q": "A sector has radius 8 cm and area 40 cm². Find its angle in radians.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\dfrac{1}{2} \\times 8^2 \\times \\theta = 40\\)",
+      "1.25 radians"
+     ],
+     "modelAnswer": "\\(32\\theta = 40\\), so \\(\\theta = 1.25\\)."
+    },
+    {
+     "q": "Solve \\(\\cos x = -0.4\\) for \\(0 \\le x \\le 2\\pi\\).",
+     "marks": 3,
+     "commandTerm": "Solve",
+     "points": [
+      "\\(x = 1.98\\)",
+      "Uses the symmetry \\(2\\pi - 1.98\\)",
+      "\\(x = 4.30\\)"
+     ],
+     "modelAnswer": "\\(x = \\cos^{-1}(-0.4) = 1.98\\), and \\(x = 2\\pi - 1.982 = 4.30\\)."
+    },
+    {
+     "q": "Show that \\(\\dfrac{\\sin^2 x}{1 - \\cos x} = 1 + \\cos x\\), where \\(\\cos x \\ne 1\\).",
+     "marks": 3,
+     "commandTerm": "Prove",
+     "points": [
+      "\\(\\sin^2 x = 1 - \\cos^2 x\\)",
+      "\\((1 - \\cos x)(1 + \\cos x)\\)",
+      "Cancels \\(1 - \\cos x\\)"
+     ],
+     "modelAnswer": "\\(\\dfrac{1 - \\cos^2 x}{1 - \\cos x} = \\dfrac{(1 - \\cos x)(1 + \\cos x)}{1 - \\cos x} = 1 + \\cos x\\)."
+    }
+   ]
+  },
+  {
+   "topic": "3.9 Matrix transformations (HL)",
+   "title": "Moving a triangle with matrices",
+   "parts": [
+    {
+     "q": "Describe the transformation given by \\(A\\).",
+     "marks": 2,
+     "commandTerm": "Describe",
+     "points": [
+      "A rotation about the origin",
+      "90° anticlockwise"
+     ],
+     "modelAnswer": "\\(A\\) is a rotation of 90° anticlockwise about the origin."
+    },
+    {
+     "q": "T is transformed by \\(A\\) and then by \\(B\\). Find the single matrix for this, and the image of (4, 3).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(BA\\), in this order",
+      "\\(\\begin{pmatrix}0 & -2\\\\2 & 0\\end{pmatrix}\\)",
+      "(−6, 8)"
+     ],
+     "modelAnswer": "\\(BA = \\begin{pmatrix}0 & -2\\\\2 & 0\\end{pmatrix}\\), and \\(\\begin{pmatrix}0 & -2\\\\2 & 0\\end{pmatrix}\\begin{pmatrix}4\\\\3\\end{pmatrix} = \\begin{pmatrix}-6\\\\8\\end{pmatrix}\\)."
+    },
+    {
+     "q": "Use a determinant to find the area of the image of T.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "The area of T is 6",
+      "\\(|\\det(BA)| = 4\\)",
+      "24"
+     ],
+     "modelAnswer": "The area of T is \\(\\dfrac{1}{2} \\times 4 \\times 3 = 6\\). \\(\\det(BA) = 4\\), so the image has area \\(4 \\times 6 = 24\\)."
+    }
+   ],
+   "context": "Triangle T has the vertices (0, 0), (4, 0) and (4, 3). \\(A = \\begin{pmatrix}0 & -1\\\\1 & 0\\end{pmatrix}\\) and \\(B = \\begin{pmatrix}2 & 0\\\\0 & 2\\end{pmatrix}\\)."
+  },
+  {
+   "topic": "3.10 Vectors (HL)",
+   "title": "A drone in the wind",
+   "parts": [
+    {
+     "q": "Find the velocity of the drone in the wind.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Adds the vectors",
+      "\\(\\begin{pmatrix}9\\\\6\\\\1\\end{pmatrix}\\) m s⁻¹"
+     ],
+     "modelAnswer": "\\(\\begin{pmatrix}12\\\\5\\\\1\\end{pmatrix} + \\begin{pmatrix}-3\\\\1\\\\0\\end{pmatrix} = \\begin{pmatrix}9\\\\6\\\\1\\end{pmatrix}\\)."
+    },
+    {
+     "q": "Find the speed of the drone in the wind.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\sqrt{9^2 + 6^2 + 1^2}\\)",
+      "10.9 m s⁻¹"
+     ],
+     "modelAnswer": "\\(\\sqrt{118} = 10.9\\) m s⁻¹."
+    },
+    {
+     "q": "Find a unit vector in the direction of the wind.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "The length is \\(\\sqrt{10}\\)",
+      "\\(\\dfrac{1}{\\sqrt{10}}\\begin{pmatrix}-3\\\\1\\\\0\\end{pmatrix}\\)"
+     ],
+     "modelAnswer": "The wind speed is \\(\\sqrt{9 + 1} = \\sqrt{10}\\), so the unit vector is \\(\\dfrac{1}{\\sqrt{10}}\\begin{pmatrix}-3\\\\1\\\\0\\end{pmatrix}\\)."
+    },
+    {
+     "q": "The drone starts at (0, 0, 20). Find its position after 30 seconds.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Multiplies the velocity by 30",
+      "(270, 180, 50)"
+     ],
+     "modelAnswer": "\\(\\begin{pmatrix}0\\\\0\\\\20\\end{pmatrix} + 30\\begin{pmatrix}9\\\\6\\\\1\\end{pmatrix} = \\begin{pmatrix}270\\\\180\\\\50\\end{pmatrix}\\)."
+    }
+   ],
+   "context": "A drone flies with the velocity \\(\\begin{pmatrix}12\\\\5\\\\1\\end{pmatrix}\\) m s⁻¹ in still air. The wind has the velocity \\(\\begin{pmatrix}-3\\\\1\\\\0\\end{pmatrix}\\) m s⁻¹."
+  },
+  {
+   "topic": "3.11 Vector lines and kinematics (HL)",
+   "title": "Two ships at sea",
+   "parts": [
+    {
+     "q": "Find the speed of ship A.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\sqrt{8^2 + 4^2}\\)",
+      "8.94 km h⁻¹"
+     ],
+     "modelAnswer": "\\(\\sqrt{64 + 16} = 8.94\\) km h⁻¹."
+    },
+    {
+     "q": "Find the position of ship B relative to ship A at time \\(t\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Subtracts the position of A from the position of B",
+      "\\(\\begin{pmatrix}18 - 9t\\\\-9 + 6t\\end{pmatrix}\\)"
+     ],
+     "modelAnswer": "\\(\\begin{pmatrix}20 - t - 2 - 8t\\\\1 + 2t - 10 + 4t\\end{pmatrix} = \\begin{pmatrix}18 - 9t\\\\-9 + 6t\\end{pmatrix}\\)."
+    },
+    {
+     "q": "Find the time when the ships are closest, and the distance between them at that time.",
+     "marks": 5,
+     "commandTerm": "Find",
+     "points": [
+      "\\(d^2 = (18 - 9t)^2 + (6t - 9)^2\\)",
+      "Finds the minimum, with technology or by differentiating",
+      "\\(234t = 432\\)",
+      "\\(t = 1.85\\) hours",
+      "2.50 km"
+     ],
+     "modelAnswer": "\\(d^2 = 117t^2 - 432t + 405\\), which is smallest when \\(t = \\dfrac{432}{234} = 1.85\\) hours. Then \\(d = \\sqrt{6.23} = 2.50\\) km."
+    }
+   ],
+   "context": "At time \\(t\\) hours, ship A is at \\(\\begin{pmatrix}2\\\\10\\end{pmatrix} + t\\begin{pmatrix}8\\\\-4\\end{pmatrix}\\) and ship B is at \\(\\begin{pmatrix}20\\\\1\\end{pmatrix} + t\\begin{pmatrix}-1\\\\2\\end{pmatrix}\\). Distances are in kilometres."
+  },
+  {
+   "topic": "3.13 Scalar and vector product (HL)",
+   "title": "A force and an area",
+   "parts": [
+    {
+     "q": "Find the work done, \\(\\mathbf{F} \\cdot \\mathbf{d}\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(24 + 2 - 6\\)",
+      "20 J"
+     ],
+     "modelAnswer": "\\(6 \\times 4 + 2 \\times 1 + (-3) \\times 2 = 20\\) J."
+    },
+    {
+     "q": "Find the angle between \\(\\mathbf{F}\\) and \\(\\mathbf{d}\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(|\\mathbf{F}| = 7\\) and \\(|\\mathbf{d}| = \\sqrt{21}\\)",
+      "\\(\\cos\\theta = \\dfrac{20}{7\\sqrt{21}}\\)",
+      "51.4° (0.897 radians)"
+     ],
+     "modelAnswer": "\\(\\cos\\theta = \\dfrac{20}{7\\sqrt{21}} = 0.623\\), so \\(\\theta = 51.4°\\)."
+    },
+    {
+     "q": "Find \\(\\mathbf{F} \\times \\mathbf{d}\\), and the area of the parallelogram with sides \\(\\mathbf{F}\\) and \\(\\mathbf{d}\\).",
+     "marks": 4,
+     "commandTerm": "Find",
+     "points": [
+      "First component 7",
+      "Second component −24",
+      "Third component −2",
+      "25.1"
+     ],
+     "modelAnswer": "\\(\\mathbf{F} \\times \\mathbf{d} = \\begin{pmatrix}2(2) - (-3)(1)\\\\ (-3)(4) - 6(2)\\\\ 6(1) - 2(4)\\end{pmatrix} = \\begin{pmatrix}7\\\\-24\\\\-2\\end{pmatrix}\\). The area is \\(\\sqrt{49 + 576 + 4} = 25.1\\)."
+    }
+   ],
+   "context": "\\(\\mathbf{F} = \\begin{pmatrix}6\\\\2\\\\-3\\end{pmatrix}\\) N and \\(\\mathbf{d} = \\begin{pmatrix}4\\\\1\\\\2\\end{pmatrix}\\) m."
+  },
+  {
+   "topic": "3.14 Graph theory (HL)",
+   "title": "Roads between villages",
+   "parts": [
+    {
+     "q": "Write down the degree of each vertex.",
+     "marks": 2,
+     "commandTerm": "Write down",
+     "points": [
+      "A 2, B 3, C 4",
+      "D 3, E 2"
+     ],
+     "modelAnswer": "A 2, B 3, C 4, D 3 and E 2."
+    },
+    {
+     "q": "Determine whether the graph has an Eulerian circuit or an Eulerian trail.",
+     "marks": 3,
+     "commandTerm": "Determine",
+     "points": [
+      "An Eulerian circuit needs every degree to be even, so there is none",
+      "Exactly two vertices, B and D, have an odd degree",
+      "There is an Eulerian trail, from B to D"
+     ],
+     "modelAnswer": "B and D have an odd degree, so there is no Eulerian circuit. As exactly two vertices are odd, there is an Eulerian trail that starts at one of them and ends at the other."
+    },
+    {
+     "q": "Find a Hamiltonian cycle.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Visits every vertex once and returns to the start",
+      "For example A, B, D, E, C, A"
+     ],
+     "modelAnswer": "A, B, D, E, C, A."
+    },
+    {
+     "q": "Explain why a tree with these five vertices has four edges.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "A tree is connected and has no cycles",
+      "With \\(n\\) vertices it has \\(n - 1\\) edges"
+     ],
+     "modelAnswer": "A tree has no cycles and is connected. It takes 4 edges to join 5 vertices, and one more edge would make a cycle."
+    }
+   ],
+   "context": "A graph has the vertices A, B, C, D and E. The edges are AB, AC, BC, BD, CD, CE and DE."
+  },
+  {
+   "topic": "3.15 Adjacency matrices (HL)",
+   "title": "Walks on a network",
+   "parts": [
+    {
+     "q": "Find \\(A^2\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "At least two correct rows",
+      "\\(\\begin{pmatrix}1 & 1 & 1\\\\0 & 2 & 1\\\\1 & 0 & 1\\end{pmatrix}\\)"
+     ],
+     "modelAnswer": "\\(A^2 = \\begin{pmatrix}1 & 1 & 1\\\\0 & 2 & 1\\\\1 & 0 & 1\\end{pmatrix}\\)."
+    },
+    {
+     "q": "Interpret the number 2 in \\(A^2\\).",
+     "marks": 2,
+     "commandTerm": "Interpret",
+     "points": [
+      "It counts walks of length 2",
+      "From Q back to Q: Q, P, Q and Q, R, Q"
+     ],
+     "modelAnswer": "There are two walks of length 2 from Q back to Q: through P and through R."
+    },
+    {
+     "q": "A driver picks one of the streets at random at each junction. Write down the transition matrix, with columns for the junction the driver leaves.",
+     "marks": 3,
+     "commandTerm": "Write down",
+     "points": [
+      "Column P: 0, 0.5, 0.5",
+      "Column Q: 0.5, 0, 0.5",
+      "Column R: 0, 1, 0"
+     ],
+     "modelAnswer": "\\(T = \\begin{pmatrix}0 & 0.5 & 0\\\\0.5 & 0 & 1\\\\0.5 & 0.5 & 0\\end{pmatrix}\\)."
+    }
+   ],
+   "context": "A network of one-way streets has the adjacency matrix \\(A = \\begin{pmatrix}0 & 1 & 1\\\\1 & 0 & 1\\\\0 & 1 & 0\\end{pmatrix}\\), with rows and columns in the order P, Q, R. The entry in row \\(i\\) and column \\(j\\) is the number of streets from \\(i\\) to \\(j\\)."
+  },
+  {
+   "topic": "3.16 Graph algorithms (HL)",
+   "title": "Laying cables",
+   "parts": [
+    {
+     "q": "Use Kruskal's algorithm to find the minimum spanning tree. List the edges in the order you add them.",
+     "marks": 4,
+     "commandTerm": "Find",
+     "points": [
+      "DE (3), then AC (4)",
+      "BC (5)",
+      "BD (6)",
+      "Stops when all five buildings are joined"
+     ],
+     "modelAnswer": "DE (3), AC (4), BC (5), BD (6). All five buildings are now joined."
+    },
+    {
+     "q": "State the lowest cost.",
+     "marks": 1,
+     "commandTerm": "State",
+     "points": [
+      "18 000 dollars"
+     ],
+     "modelAnswer": "\\(3 + 4 + 5 + 6 = 18\\), so 18 000 dollars."
+    },
+    {
+     "q": "An engineer starts at A, visits every building once and returns to A. Use the nearest neighbour algorithm to find an upper bound for the total.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "A, C, B, D, E, A",
+      "30"
+     ],
+     "modelAnswer": "A to C (4), C to B (5), B to D (6), D to E (3), E to A (12). The total is 30."
+    },
+    {
+     "q": "Find a lower bound for this route by deleting vertex A.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Minimum spanning tree of B, C, D and E: 3 + 5 + 6 = 14",
+      "Adds the two shortest edges from A, 4 and 7",
+      "25"
+     ],
+     "modelAnswer": "Without A the minimum spanning tree is DE, BC and BD, with 14. Adding the two shortest edges from A gives \\(14 + 4 + 7 = 25\\)."
+    }
+   ],
+   "context": "The table shows the cost, in thousands of dollars, of joining pairs of buildings with a cable.",
+   "table": {
+    "head": [
+     "",
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ],
+    "rows": [
+     [
+      "A",
+      "-",
+      "7",
+      "4",
+      "9",
+      "12"
+     ],
+     [
+      "B",
+      "7",
+      "-",
+      "5",
+      "6",
+      "10"
+     ],
+     [
+      "C",
+      "4",
+      "5",
+      "-",
+      "8",
+      "11"
+     ],
+     [
+      "D",
+      "9",
+      "6",
+      "8",
+      "-",
+      "3"
+     ],
+     [
+      "E",
+      "12",
+      "10",
+      "11",
+      "3",
+      "-"
+     ]
+    ]
+   }
+  },
+  {
+   "topic": "4.12 Data collection, reliability and validity (HL)",
+   "title": "Is the survey any good?",
+   "parts": [
+    {
+     "q": "Suggest two reasons why the results may not represent all the students.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Students choose to answer, and those who are very stressed may be more likely to do so",
+      "The sample is small (about 4% of the students)",
+      "Students who don't use the website are left out"
+     ],
+     "modelAnswer": "The students chose themselves, so the most stressed may be over-represented. Only about 4% answered."
+    },
+    {
+     "q": "Distinguish between the reliability and the validity of the questionnaire.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Reliability: it gives consistent results when it is repeated",
+      "Validity: it measures what it is meant to measure, here stress"
+     ],
+     "modelAnswer": "It is reliable if the same students get similar results a second time. It is valid if the questions really measure stress and not something else, such as tiredness."
+    },
+    {
+     "q": "Describe one way to test the reliability.",
+     "marks": 2,
+     "commandTerm": "Describe",
+     "points": [
+      "Test-retest: give it to the same students again after a short time (or use two parallel forms)",
+      "Compare the results, for example with a correlation coefficient"
+     ],
+     "modelAnswer": "The same students answer it again two weeks later. A strong positive correlation between the two sets of scores shows that it is reliable."
+    },
+    {
+     "q": "Suggest a better way to choose the students.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "A stratified or a simple random sample from the school list",
+      "Every student, or every year group, is then fairly represented"
+     ],
+     "modelAnswer": "Take a stratified random sample from the school list, with students from each year group in proportion to its size."
+    }
+   ],
+   "context": "A school wants to know how stressed its students are. It puts a questionnaire on its website, and 40 of the 900 students answer."
+  },
+  {
+   "topic": "4.13 Non-linear regression (HL)",
+   "title": "Choosing a curve",
+   "parts": [
+    {
+     "q": "Use technology to find a power model, \\(d = av^b\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Uses power regression",
+      "\\(a = 0.00852\\)",
+      "\\(b = 1.95\\)"
+     ],
+     "modelAnswer": "Power regression gives \\(d = 0.00852v^{1.95}\\)."
+    },
+    {
+     "q": "Use your model to estimate the braking distance at 70 km h⁻¹.",
+     "marks": 2,
+     "commandTerm": "Estimate",
+     "points": [
+      "Substitutes \\(v = 70\\)",
+      "33.9 m (accept 33 to 35)"
+     ],
+     "modelAnswer": "\\(d = 0.00852 \\times 70^{1.95} = 33.9\\) m, about 34 m."
+    },
+    {
+     "q": "A quadratic model has \\(R^2 = 0.99998\\). Interpret this value.",
+     "marks": 2,
+     "commandTerm": "Interpret",
+     "points": [
+      "\\(R^2\\) is the coefficient of determination",
+      "99.998% of the variation in the braking distance is explained by the model"
+     ],
+     "modelAnswer": "99.998% of the variation in \\(d\\) is explained by the model, so the fit is almost perfect."
+    },
+    {
+     "q": "Explain why a high \\(R^2\\) alone isn't enough to choose a model.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "A model with more parameters always fits at least as well",
+      "It must also make sense in context and outside the data"
+     ],
+     "modelAnswer": "Adding parameters always raises \\(R^2\\) or keeps it the same, even when the model makes no sense. The model should also behave sensibly, such as giving 0 m at 0 km h⁻¹."
+    }
+   ],
+   "context": "The table shows the braking distance \\(d\\) of a car, in metres, at different speeds \\(v\\), in km h⁻¹.",
+   "table": {
+    "head": [
+     "v",
+     "20",
+     "40",
+     "60",
+     "80",
+     "100"
+    ],
+    "rows": [
+     [
+      "d",
+      "3",
+      "11",
+      "25",
+      "44",
+      "69"
+     ]
+    ]
+   }
+  },
+  {
+   "topic": "4.14 Combining variables and the central limit theorem (HL)",
+   "title": "Weights in a lift",
+   "parts": [
+    {
+     "q": "Eight adults get in. Find the mean and the standard deviation of their total mass.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Mean 592 kg",
+      "Variance \\(8 \\times 12^2 = 1152\\)",
+      "Standard deviation 33.9 kg"
+     ],
+     "modelAnswer": "Mean \\(8 \\times 74 = 592\\) kg. Variance \\(8 \\times 144 = 1152\\), so the standard deviation is 33.9 kg."
+    },
+    {
+     "q": "Find the probability that the lift is overloaded.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(P(T > 640)\\) with the normal distribution",
+      "0.0787"
+     ],
+     "modelAnswer": "\\(P(T > 640) = 0.0787\\)."
+    },
+    {
+     "q": "State an assumption you have made.",
+     "marks": 1,
+     "commandTerm": "State",
+     "points": [
+      "The masses of the eight adults are independent of each other"
+     ],
+     "modelAnswer": "The masses are independent. For example, they aren't one family or a rugby team."
+    },
+    {
+     "q": "The time a person waits for the lift isn't normally distributed. Its mean is 50 s and its standard deviation 30 s. Find the approximate distribution of the mean of 100 waiting times, and explain why you can.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Mean 50 s and standard deviation \\(\\dfrac{30}{\\sqrt{100}} = 3\\) s",
+      "It is approximately normal",
+      "By the central limit theorem, as the sample is large"
+     ],
+     "modelAnswer": "By the central limit theorem the mean of a large sample is approximately normal, whatever the distribution of single times. So \\(\\bar{X} \\sim N(50, 3^2)\\) approximately."
+    }
+   ],
+   "context": "The mass of an adult is normally distributed with mean 74 kg and standard deviation 12 kg. A lift may carry at most 640 kg."
+  },
+  {
+   "topic": "4.16 Confidence intervals (HL)",
+   "title": "How much coffee is in the cup?",
+   "parts": [
+    {
+     "q": "Explain why the \\(t\\)-distribution should be used for a confidence interval for the mean.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The standard deviation of the population isn't known",
+      "It is estimated from the sample"
+     ],
+     "modelAnswer": "The population standard deviation is unknown and had to be estimated from the sample, so we use the \\(t\\)-distribution, with 11 degrees of freedom."
+    },
+    {
+     "q": "Find a 95% confidence interval for the mean.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Uses 11 degrees of freedom",
+      "Standard error \\(\\dfrac{4.2}{\\sqrt{12}} = 1.212\\)",
+      "244.8 to 250.2 ml"
+     ],
+     "modelAnswer": "\\(247.5 \\pm 2.201 \\times 1.212\\), which is 244.8 ml to 250.2 ml."
+    },
+    {
+     "q": "The machine should give 250 ml on average. Comment on this, using your interval.",
+     "marks": 2,
+     "commandTerm": "Comment",
+     "points": [
+      "250 is inside the interval",
+      "So there isn't enough evidence that the mean differs from 250 ml"
+     ],
+     "modelAnswer": "250 ml lies inside the interval, so the sample doesn't show that the machine is set wrongly."
+    },
+    {
+     "q": "State two ways to make the interval narrower.",
+     "marks": 2,
+     "commandTerm": "State",
+     "points": [
+      "Take a larger sample",
+      "Use a lower confidence level, such as 90%"
+     ],
+     "modelAnswer": "Measure more cups, or use a lower level of confidence."
+    }
+   ],
+   "context": "A machine fills cups with coffee. A sample of 12 cups has a mean of 247.5 ml and an unbiased estimate of the standard deviation of \\(s_{n-1} = 4.2\\) ml. The volumes are normally distributed."
+  },
+  {
+   "topic": "4.17 Poisson distribution (HL)",
+   "title": "Calls to a help desk",
+   "parts": [
+    {
+     "q": "Find the probability of exactly 5 calls in one hour.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(X \\sim Po(3.2)\\)",
+      "0.114"
+     ],
+     "modelAnswer": "\\(P(X = 5) = 0.114\\)."
+    },
+    {
+     "q": "Find the probability of at least one call in 30 minutes.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Uses a mean of 1.6",
+      "0.798"
+     ],
+     "modelAnswer": "\\(1 - e^{-1.6} = 0.798\\)."
+    },
+    {
+     "q": "A second desk gets an average of 2.1 calls an hour. Find the probability that both desks together get more than 8 calls in one hour.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "The sum is Poisson with mean 5.3",
+      "\\(P(Y > 8) = 1 - P(Y \\le 8)\\)",
+      "0.0894"
+     ],
+     "modelAnswer": "\\(Y \\sim Po(5.3)\\) if the desks are independent, and \\(P(Y > 8) = 0.0894\\)."
+    },
+    {
+     "q": "State two conditions for a Poisson model to be suitable here.",
+     "marks": 2,
+     "commandTerm": "State",
+     "points": [
+      "Calls are independent of each other",
+      "Calls come at a constant average rate",
+      "Two calls don't come at exactly the same moment"
+     ],
+     "modelAnswer": "The calls must be independent and must come at a constant average rate during the hour."
+    }
+   ],
+   "context": "A help desk gets an average of 3.2 calls an hour. The number of calls follows a Poisson distribution."
+  },
+  {
+   "topic": "4.18 More hypothesis tests and errors (HL)",
+   "title": "Testing a new fertilizer",
+   "parts": [
+    {
+     "q": "State the null and the alternative hypothesis.",
+     "marks": 2,
+     "commandTerm": "State",
+     "points": [
+      "\\(H_0: \\mu = 30\\)",
+      "\\(H_1: \\mu > 30\\)"
+     ],
+     "modelAnswer": "\\(H_0: \\mu = 30\\) and \\(H_1: \\mu > 30\\)."
+    },
+    {
+     "q": "Find the \\(p\\)-value and state the conclusion at the 5% level.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Uses a \\(z\\)-test, with \\(z = \\dfrac{32.1 - 30}{5/\\sqrt{25}} = 2.1\\)",
+      "\\(p = 0.0179\\)",
+      "\\(p < 0.05\\), so reject \\(H_0\\): there is evidence that the plants are taller"
+     ],
+     "modelAnswer": "\\(z = 2.1\\) and \\(p = 0.0179\\). As \\(p < 0.05\\), we reject \\(H_0\\). There is evidence that the fertilizer makes the plants taller."
+    },
+    {
+     "q": "Find the critical region for the sample mean at the 5% level.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(30 + 1.645 \\times 1\\)",
+      "\\(\\bar{x} > 31.6\\) cm"
+     ],
+     "modelAnswer": "\\(\\bar{x} > 30 + 1.645 \\times \\dfrac{5}{\\sqrt{25}} = 31.6\\) cm (31.645)."
+    },
+    {
+     "q": "The true mean with the fertilizer is 32 cm. Find the probability of a type II error.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(P(\\bar{X} < 31.645)\\) with a mean of 32",
+      "0.361"
+     ],
+     "modelAnswer": "\\(P(\\bar{X} < 31.645 \\mid \\mu = 32) = 0.361\\)."
+    }
+   ],
+   "context": "Plants have a mean height of 30 cm, with a known population standard deviation of 5 cm. A gardener thinks that a new fertilizer makes them taller. A sample of 25 treated plants has a mean of 32.1 cm. Heights are normally distributed."
+  },
+  {
+   "topic": "4.19 Markov chains (HL)",
+   "title": "Two mobile networks",
+   "parts": [
+    {
+     "q": "Write down the transition matrix \\(T\\), with the columns in the order A, B.",
+     "marks": 2,
+     "commandTerm": "Write down",
+     "points": [
+      "First column 0.9 and 0.1",
+      "Second column 0.2 and 0.8"
+     ],
+     "modelAnswer": "\\(T = \\begin{pmatrix}0.9 & 0.2\\\\0.1 & 0.8\\end{pmatrix}\\)."
+    },
+    {
+     "q": "At the start A has 40% of the customers. Find its share after 2 years.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Uses \\(T^2\\) or multiplies twice",
+      "After 1 year: 0.48",
+      "0.536"
+     ],
+     "modelAnswer": "After 1 year: \\(0.9(0.4) + 0.2(0.6) = 0.48\\). After 2 years: \\(0.9(0.48) + 0.2(0.52) = 0.536\\), which is 53.6%."
+    },
+    {
+     "q": "Find the long-run share of each network.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(T\\mathbf{s} = \\mathbf{s}\\), or a high power of \\(T\\)",
+      "\\(0.1a = 0.2b\\) with \\(a + b = 1\\)",
+      "A \\(\\dfrac{2}{3}\\) and B \\(\\dfrac{1}{3}\\)"
+     ],
+     "modelAnswer": "In the steady state \\(0.1a = 0.2b\\), so \\(a = 2b\\). With \\(a + b = 1\\), A has \\(\\dfrac{2}{3}\\) and B has \\(\\dfrac{1}{3}\\)."
+    },
+    {
+     "q": "State one assumption of this model.",
+     "marks": 1,
+     "commandTerm": "State",
+     "points": [
+      "The probabilities stay the same every year, or a move depends only on the present network"
+     ],
+     "modelAnswer": "The probabilities of changing stay the same every year."
+    }
+   ],
+   "context": "Each year 10% of the customers of network A move to B, and 20% of the customers of B move to A. The rest stay."
+  },
+  {
+   "topic": "5.9 Further derivatives and related rates (HL)",
+   "title": "A ladder that slides",
+   "parts": [
+    {
+     "q": "Find \\(\\dfrac{dy}{dx}\\) for \\(y = e^{2x}\\sin x\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Uses the product rule",
+      "\\(2e^{2x}\\sin x\\)",
+      "\\(+\\,e^{2x}\\cos x\\)"
+     ],
+     "modelAnswer": "\\(\\dfrac{dy}{dx} = 2e^{2x}\\sin x + e^{2x}\\cos x\\)."
+    },
+    {
+     "q": "A ladder 5 m long leans against a wall. Its foot slides away from the wall at 0.3 m s⁻¹. Find how fast the top moves down when the foot is 3 m from the wall.",
+     "marks": 5,
+     "commandTerm": "Find",
+     "points": [
+      "\\(x^2 + y^2 = 25\\)",
+      "\\(2x\\dfrac{dx}{dt} + 2y\\dfrac{dy}{dt} = 0\\)",
+      "\\(y = 4\\)",
+      "\\(\\dfrac{dy}{dt} = -\\dfrac{3 \\times 0.3}{4}\\)",
+      "0.225 m s⁻¹ down"
+     ],
+     "modelAnswer": "\\(x\\dfrac{dx}{dt} + y\\dfrac{dy}{dt} = 0\\). At \\(x = 3\\), \\(y = 4\\), so \\(\\dfrac{dy}{dt} = -\\dfrac{0.9}{4} = -0.225\\). The top moves down at 0.225 m s⁻¹."
+    },
+    {
+     "q": "Find the gradient of \\(y = \\ln(x^2 + 1)\\) at \\(x = 2\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\dfrac{2x}{x^2 + 1}\\)",
+      "0.8"
+     ],
+     "modelAnswer": "\\(\\dfrac{2x}{x^2 + 1} = \\dfrac{4}{5} = 0.8\\)."
+    }
+   ]
+  },
+  {
+   "topic": "5.10 The second derivative (HL)",
+   "title": "How the curve bends",
+   "parts": [
+    {
+     "q": "Find the \\(x\\)-coordinates of the stationary points.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(f'(x) = 3x^2 - 12x + 9\\)",
+      "\\(3(x - 1)(x - 3) = 0\\)",
+      "\\(x = 1\\) and \\(x = 3\\)"
+     ],
+     "modelAnswer": "\\(f'(x) = 3x^2 - 12x + 9 = 3(x - 1)(x - 3)\\), so \\(x = 1\\) or \\(x = 3\\)."
+    },
+    {
+     "q": "Use the second derivative to determine the nature of each.",
+     "marks": 3,
+     "commandTerm": "Determine",
+     "points": [
+      "\\(f''(x) = 6x - 12\\)",
+      "\\(f''(1) = -6 < 0\\), a maximum",
+      "\\(f''(3) = 6 > 0\\), a minimum"
+     ],
+     "modelAnswer": "\\(f''(x) = 6x - 12\\). \\(f''(1) = -6\\), so \\(x = 1\\) is a local maximum. \\(f''(3) = 6\\), so \\(x = 3\\) is a local minimum."
+    },
+    {
+     "q": "Find the point of inflexion and say how the curve changes there.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(6x - 12 = 0\\), so \\(x = 2\\)",
+      "(2, 3)",
+      "It changes from concave down to concave up"
+     ],
+     "modelAnswer": "\\(f''(x) = 0\\) at \\(x = 2\\), and \\(f(2) = 8 - 24 + 18 + 1 = 3\\). The curve changes from concave down to concave up at (2, 3)."
+    }
+   ],
+   "context": "\\(f(x) = x^3 - 6x^2 + 9x + 1\\)."
+  },
+  {
+   "topic": "5.11 Integration, areas and volumes (HL)",
+   "title": "A vase",
+   "parts": [
+    {
+     "q": "Find the exact value of \\(\\displaystyle\\int_0^2 x e^{x^2}\\,dx\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Uses \\(u = x^2\\)",
+      "\\(\\left[\\dfrac{1}{2}e^{x^2}\\right]_0^2\\)",
+      "\\(\\dfrac{1}{2}(e^4 - 1)\\)"
+     ],
+     "modelAnswer": "\\(\\left[\\dfrac{1}{2}e^{x^2}\\right]_0^2 = \\dfrac{1}{2}(e^4 - 1)\\)."
+    },
+    {
+     "q": "The inside of a vase has the shape made when \\(y = 3 + 0.5\\sin x\\), for \\(0 \\le x \\le 20\\), is rotated through \\(2\\pi\\) about the \\(x\\)-axis. Lengths are in cm and angles in radians. Find its volume.",
+     "marks": 4,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\pi\\displaystyle\\int_0^{20} y^2\\,dx\\)",
+      "Substitutes \\(y = 3 + 0.5\\sin x\\)",
+      "Evaluates with technology",
+      "579 cm³"
+     ],
+     "modelAnswer": "\\(V = \\pi\\displaystyle\\int_0^{20}(3 + 0.5\\sin x)^2\\,dx = 579\\) cm³."
+    },
+    {
+     "q": "Find the total area between \\(y = x^2 - 4\\) and the \\(x\\)-axis for \\(0 \\le x \\le 3\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "The curve crosses the axis at \\(x = 2\\)",
+      "\\(\\displaystyle\\int_0^3 |x^2 - 4|\\,dx\\), or two separate integrals",
+      "\\(\\dfrac{23}{3}\\) (7.67)"
+     ],
+     "modelAnswer": "From 0 to 2 the area is \\(\\dfrac{16}{3}\\), and from 2 to 3 it is \\(\\dfrac{7}{3}\\). The total is \\(\\dfrac{23}{3} = 7.67\\)."
+    }
+   ]
+  },
+  {
+   "topic": "5.13 Kinematics (HL)",
+   "title": "A particle that turns round",
+   "parts": [
+    {
+     "q": "Find the times when the particle is at rest.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(3(t - 1)(t - 3) = 0\\)",
+      "1 s and 3 s"
+     ],
+     "modelAnswer": "\\(3(t - 1)(t - 3) = 0\\), so \\(t = 1\\) s and \\(t = 3\\) s."
+    },
+    {
+     "q": "Find the acceleration at \\(t = 1\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(a = 6t - 12\\)",
+      "−6 m s⁻²"
+     ],
+     "modelAnswer": "\\(a = 6t - 12\\), so \\(a(1) = -6\\) m s⁻²."
+    },
+    {
+     "q": "Find the displacement between \\(t = 0\\) and \\(t = 4\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\left[t^3 - 6t^2 + 9t\\right]_0^4\\)",
+      "4 m"
+     ],
+     "modelAnswer": "\\(64 - 96 + 36 = 4\\) m."
+    },
+    {
+     "q": "Find the total distance travelled in this time.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\displaystyle\\int_0^4 |v|\\,dt\\)",
+      "Splits it at \\(t = 1\\) and \\(t = 3\\): 4, 4 and 4",
+      "12 m"
+     ],
+     "modelAnswer": "The positions at 0, 1, 3 and 4 seconds are 0, 4, 0 and 4 m, so the distance is \\(4 + 4 + 4 = 12\\) m."
+    }
+   ],
+   "context": "A particle moves on a line with velocity \\(v(t) = 3t^2 - 12t + 9\\) m s⁻¹ for \\(0 \\le t \\le 4\\)."
+  },
+  {
+   "topic": "5.14 Differential equations (HL)",
+   "title": "A leaking tank",
+   "parts": [
+    {
+     "q": "Solve the differential equation to find \\(h\\) in terms of \\(t\\).",
+     "marks": 5,
+     "commandTerm": "Solve",
+     "points": [
+      "Separates: \\(\\displaystyle\\int h^{-1/2}\\,dh = \\int -0.2\\,dt\\)",
+      "\\(2\\sqrt{h}\\)",
+      "\\(= -0.2t + c\\)",
+      "\\(c = 4\\)",
+      "\\(h = (2 - 0.1t)^2\\)"
+     ],
+     "modelAnswer": "\\(2\\sqrt{h} = -0.2t + c\\). At \\(t = 0\\), \\(c = 2\\sqrt{4} = 4\\). So \\(\\sqrt{h} = 2 - 0.1t\\) and \\(h = (2 - 0.1t)^2\\)."
+    },
+    {
+     "q": "Find when the tank is empty.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(2 - 0.1t = 0\\)",
+      "20 hours"
+     ],
+     "modelAnswer": "\\(t = 20\\) hours."
+    },
+    {
+     "q": "Find the rate at which the depth changes when \\(h = 1\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Substitutes \\(h = 1\\)",
+      "−0.2 m per hour"
+     ],
+     "modelAnswer": "\\(\\dfrac{dh}{dt} = -0.2\\sqrt{1} = -0.2\\) m per hour. The depth falls by 0.2 m per hour."
+    }
+   ],
+   "context": "Water leaks from a tank so that the depth \\(h\\), in metres, satisfies \\(\\dfrac{dh}{dt} = -0.2\\sqrt{h}\\), with \\(t\\) in hours. At \\(t = 0\\) the depth is 4 m."
+  },
+  {
+   "topic": "5.15 Slope fields and Euler’s method (HL)",
+   "title": "Small steps along a slope field",
+   "parts": [
+    {
+     "q": "Find the gradient of the solution curve at (0, 2) and at (3, 3).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "−2",
+      "0"
+     ],
+     "modelAnswer": "At (0, 2) the gradient is \\(0 - 2 = -2\\). At (3, 3) it is \\(3 - 3 = 0\\)."
+    },
+    {
+     "q": "Use Euler's method with a step of 0.5 to estimate \\(y(1.5)\\).",
+     "marks": 4,
+     "commandTerm": "Estimate",
+     "points": [
+      "\\(y_{n+1} = y_n + 0.5(x_n - y_n)\\)",
+      "\\(y(0.5) \\approx 1\\)",
+      "\\(y(1) \\approx 0.75\\)",
+      "\\(y(1.5) \\approx 0.875\\)"
+     ],
+     "modelAnswer": "\\(2 + 0.5(-2) = 1\\). \\(1 + 0.5(0.5 - 1) = 0.75\\). \\(0.75 + 0.5(1 - 0.75) = 0.875\\)."
+    },
+    {
+     "q": "Verify that \\(y = x - 1 + 3e^{-x}\\) is the exact solution.",
+     "marks": 2,
+     "commandTerm": "Verify",
+     "points": [
+      "\\(\\dfrac{dy}{dx} = 1 - 3e^{-x}\\), and \\(x - y = 1 - 3e^{-x}\\)",
+      "\\(y(0) = -1 + 3 = 2\\)"
+     ],
+     "modelAnswer": "\\(\\dfrac{dy}{dx} = 1 - 3e^{-x}\\) and \\(x - y = x - (x - 1 + 3e^{-x}) = 1 - 3e^{-x}\\), so they are equal. Also \\(y(0) = 2\\)."
+    },
+    {
+     "q": "Find the percentage error of your estimate.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Exact value 1.17",
+      "25.2%"
+     ],
+     "modelAnswer": "\\(y(1.5) = 0.5 + 3e^{-1.5} = 1.169\\). The error is \\(\\dfrac{1.169 - 0.875}{1.169} \\times 100 = 25.2\\%\\)."
+    }
+   ],
+   "context": "Consider \\(\\dfrac{dy}{dx} = x - y\\), with \\(y(0) = 2\\)."
+  },
+  {
+   "topic": "5.17 Phase portraits and second order equations (HL)",
+   "title": "Foxes and a phase portrait",
+   "parts": [
+    {
+     "q": "Write down the general solution.",
+     "marks": 2,
+     "commandTerm": "Write down",
+     "points": [
+      "\\(Ae^{5t}\\begin{pmatrix}1\\\\1\\end{pmatrix}\\)",
+      "\\(+\\,Be^{2t}\\begin{pmatrix}1\\\\-2\\end{pmatrix}\\)"
+     ],
+     "modelAnswer": "\\(\\begin{pmatrix}x\\\\y\\end{pmatrix} = Ae^{5t}\\begin{pmatrix}1\\\\1\\end{pmatrix} + Be^{2t}\\begin{pmatrix}1\\\\-2\\end{pmatrix}\\)."
+    },
+    {
+     "q": "At \\(t = 0\\), \\(x = 5\\) and \\(y = 2\\). Find \\(A\\) and \\(B\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(A + B = 5\\)",
+      "\\(A - 2B = 2\\)",
+      "\\(A = 4\\) and \\(B = 1\\)"
+     ],
+     "modelAnswer": "\\(A + B = 5\\) and \\(A - 2B = 2\\) give \\(3B = 3\\), so \\(B = 1\\) and \\(A = 4\\)."
+    },
+    {
+     "q": "Describe the paths in the phase portrait for large values of \\(t\\).",
+     "marks": 2,
+     "commandTerm": "Describe",
+     "points": [
+      "They move away from the origin, as both eigenvalues are positive",
+      "They get closer to the direction of \\(\\begin{pmatrix}1\\\\1\\end{pmatrix}\\), the line \\(y = x\\)"
+     ],
+     "modelAnswer": "Both eigenvalues are positive, so every path moves away from the origin. The term with \\(e^{5t}\\) grows fastest, so the paths become parallel to \\(y = x\\)."
+    },
+    {
+     "q": "Write \\(\\dfrac{d^2x}{dt^2} + 3\\dfrac{dx}{dt} - 4x = 0\\) as two first-order equations, and find the eigenvalues of the system.",
+     "marks": 3,
+     "commandTerm": "Write",
+     "points": [
+      "\\(\\dfrac{dx}{dt} = y\\)",
+      "\\(\\dfrac{dy}{dt} = 4x - 3y\\)",
+      "1 and −4"
+     ],
+     "modelAnswer": "Let \\(y = \\dfrac{dx}{dt}\\). Then \\(\\dfrac{dy}{dt} = 4x - 3y\\). The matrix \\(\\begin{pmatrix}0 & 1\\\\4 & -3\\end{pmatrix}\\) has \\(\\lambda^2 + 3\\lambda - 4 = 0\\), so \\(\\lambda = 1\\) or \\(\\lambda = -4\\)."
+    }
+   ],
+   "context": "Two populations satisfy \\(\\dfrac{dx}{dt} = 4x + y\\) and \\(\\dfrac{dy}{dt} = 2x + 3y\\). The matrix \\(\\begin{pmatrix}4 & 1\\\\2 & 3\\end{pmatrix}\\) has the eigenvalues 5 and 2, with the eigenvectors \\(\\begin{pmatrix}1\\\\1\\end{pmatrix}\\) and \\(\\begin{pmatrix}1\\\\-2\\end{pmatrix}\\)."
+  }
+ ]
+}

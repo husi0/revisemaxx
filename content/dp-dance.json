@@ -1,0 +1,1777 @@
+{
+  "slug": "dp-dance",
+  "name": "Dance",
+  "description": "DP Dance, built on three areas of study: composition and analysis, world dance studies and performance. These are assessed as three components: composition and analysis (external, 40% at SL and 35% at HL), the dance investigation (external, 20% at SL and 25% at HL) and performance (internal, 40% at both levels). There is no written examination. Each topic below is mapped to the component it serves.",
+  "level": "DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/the-arts/dance/",
+  "topics": [
+    {
+      "name": "World dance studies",
+      "summary": "World dance studies: building comparative knowledge of dance styles from more than one culture or tradition, both physically and theoretically, which is the groundwork for the externally assessed dance investigation (20% at SL, 25% at HL).",
+      "notes": [
+        "World dance studies asks you to learn styles in the studio as well as read about them, because a comparison written without any physical experience of the movement tends to stay at the level of costume and setting.",
+        "The dance investigation is a formal written report comparing two dance styles drawn from different dance cultures or traditions, so choose two styles with enough contrast to sustain real comparison and enough material available to research.",
+        "Compare on consistent criteria: origins and purpose, movement vocabulary, use of the body, use of space, the relationship between dance and music, costume, how the style is taught and passed on, and the relationship between performer and audience.",
+        "Describe movement in technical language. Bharatanatyam, for example, uses adavus, hand gestures called mudras and expressive storytelling called abhinaya, while classical ballet works from turnout, verticality and a codified vocabulary of steps.",
+        "Context explains form: a grounded, polycentric West African social dance performed in a circle with live drummers works differently from a proscenium ballet made for a seated audience, and the difference is functional rather than a matter of quality.",
+        "Use sources from inside the tradition where you can, such as practitioners, recorded performances and interviews, and reference everything, since the investigation is marked partly on the quality of its research."
+      ],
+      "definitions": [
+        [
+          "Dance investigation",
+          "The externally assessed written report that compares two dance styles from different cultures or traditions, worth 20% at SL and 25% at HL."
+        ],
+        [
+          "Mudra",
+          "A codified hand gesture used in Indian classical dance to convey meaning, objects or characters."
+        ],
+        [
+          "Polycentric movement",
+          "Movement initiated from several centres of the body at once, a feature of many African and diasporic dance styles."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "The dance investigation requires students to compare:",
+          "options": [
+            "Two dance styles from different cultures or traditions",
+            "Two of their own compositions",
+            "A live performance and a recording of it",
+            "Two choreographers from the same company"
+          ],
+          "answer": 0,
+          "explanation": "The report analyses similarities and differences between two styles drawn from different dance cultures or traditions."
+        },
+        {
+          "q": "Abhinaya in Indian classical dance refers to:",
+          "options": [
+            "A rhythmic foot pattern",
+            "Expressive storytelling through gesture and face",
+            "A costume style",
+            "A type of drum"
+          ],
+          "answer": 1,
+          "explanation": "Abhinaya is the expressive, narrative side of the form, as distinct from pure rhythmic dance."
+        },
+        {
+          "q": "Which comparison point is most likely to produce weak analysis on its own?",
+          "options": [
+            "The relationship between dance and accompaniment",
+            "The way the style is transmitted to new dancers",
+            "The colour of the costumes",
+            "The organization of space and the audience's position"
+          ],
+          "answer": 2,
+          "explanation": "Costume colour is only useful when tied to meaning, function or context; the other points lead straight into analysis."
+        },
+        {
+          "q": "Turnout, verticality and a codified step vocabulary are characteristic of:",
+          "options": [
+            "Breaking",
+            "Butoh",
+            "West African social dance",
+            "Classical ballet"
+          ],
+          "answer": 3,
+          "explanation": "These are defining technical features of classical ballet."
+        }
+      ],
+      "flashcards": [
+        [
+          "Three areas of study in DP Dance",
+          "Composition and analysis, world dance studies, performance."
+        ],
+        [
+          "What the dance investigation is",
+          "An externally assessed written comparison of two dance styles from different cultures or traditions."
+        ],
+        [
+          "Eight comparison criteria",
+          "Origins, purpose, movement vocabulary, use of the body, space, music relationship, costume, transmission and audience."
+        ],
+        [
+          "Why dance styles in the studio?",
+          "Physical experience of a style produces analysis of movement rather than description of surface details."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how the context in which a dance style developed shapes the movement itself. Refer to one style you have studied.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Names a style and its context, such as its purpose, setting or community.",
+              "keywords": [
+                "ballet",
+                "bharatanatyam",
+                "flamenco",
+                "hip hop",
+                "breaking",
+                "african",
+                "kathak",
+                "butoh",
+                "temple",
+                "court",
+                "social",
+                "ritual"
+              ]
+            },
+            {
+              "point": "Describes a specific movement feature of that style.",
+              "keywords": [
+                "turnout",
+                "grounded",
+                "mudra",
+                "footwork",
+                "level",
+                "weight",
+                "spine",
+                "gesture",
+                "rhythm",
+                "isolation"
+              ]
+            },
+            {
+              "point": "Explains the link between the context and that feature.",
+              "keywords": [
+                "because",
+                "so that",
+                "in order",
+                "suited",
+                "reflect",
+                "function"
+              ]
+            }
+          ],
+          "modelAnswer": "Bharatanatyam developed in temple and court settings in South India, where dance served devotional and narrative purposes. Its movement shows this in the use of mudras and detailed facial expression, which carry the story and address a deity or a close audience rather than filling a large stage. The form stays mostly within a small floor area with rhythmic footwork marking cycles played by live musicians, because the point is intricate communication with the people watching and the music, not travel across a wide space."
+        }
+      ]
+    },
+    {
+      "name": "Composition",
+      "summary": "The creative process of making dances, which belongs to the composition and analysis component (external, 40% at SL and 35% at HL) and is judged through the student's own composed works.",
+      "notes": [
+        "Composition and analysis assesses original choreography by the student, recorded and submitted. At HL this means three works totalling 8 to 15 minutes with an analytical statement of up to 1,000 words; the SL requirement is smaller in scale, so check the current guide for your level.",
+        "Start from a stimulus. Common types are auditory (music or sound), visual (image or object), kinesthetic (a movement itself), tactile and ideational (an idea, text or issue).",
+        "Build material from a motif, a short movement idea, then develop it with devices such as repetition, retrograde, inversion, change of level, change of dynamic, fragmentation, accumulation, canon and unison.",
+        "Work consciously with the elements of dance: body, action, space, time and energy. Decisions about level, pathway, facing, formation, duration and dynamic quality are the choreographic content.",
+        "Choose a structure that suits the intention. Binary, ternary, rondo, narrative, theme and variation and chance procedures all shape how an audience reads the work.",
+        "Keep a working journal of tasks tried, versions kept and reasons for cutting material, because the analytical statement must explain the process, and memory alone gets vague after a few weeks. Rehearse safely too, warming up and building stamina gradually, since the work has to be performed cleanly on the day it is recorded."
+      ],
+      "definitions": [
+        [
+          "Motif",
+          "A short movement phrase with a clear identity that is developed and repeated to give a dance coherence."
+        ],
+        [
+          "Stimulus",
+          "The starting point for choreography, which may be auditory, visual, kinesthetic, tactile or ideational."
+        ],
+        [
+          "Canon",
+          "A device in which dancers perform the same material one after another with a set time delay."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Performing a motif backwards, from its last movement to its first, is called:",
+          "options": [
+            "Retrograde",
+            "Accumulation",
+            "Unison",
+            "Fragmentation"
+          ],
+          "answer": 0,
+          "explanation": "Retrograde reverses the order of the movements in a phrase."
+        },
+        {
+          "q": "Which of these is an ideational stimulus?",
+          "options": [
+            "A piece of recorded music",
+            "A photograph of a crowd",
+            "A poem about displacement",
+            "A length of fabric handled by the dancers"
+          ],
+          "answer": 2,
+          "explanation": "An ideational stimulus is an idea or text; the others are auditory, visual and tactile."
+        },
+        {
+          "q": "Which set lists elements of dance used to analyse choreographic choices?",
+          "options": [
+            "Plot, character, setting, theme",
+            "Pitch, harmony, timbre, texture",
+            "Line, colour, tone, form",
+            "Body, action, space, time, energy"
+          ],
+          "answer": 3,
+          "explanation": "Body, action, space, time and energy are the standard elements used to describe and analyse dance."
+        },
+        {
+          "q": "A choreographer repeats a phrase, then adds one new movement each time it returns. This device is:",
+          "options": [
+            "Inversion",
+            "Accumulation",
+            "Chance procedure",
+            "Retrograde"
+          ],
+          "answer": 1,
+          "explanation": "Accumulation builds a phrase by adding material with each repetition."
+        }
+      ],
+      "flashcards": [
+        [
+          "Five types of stimulus",
+          "Auditory, visual, kinesthetic, tactile, ideational."
+        ],
+        [
+          "Six development devices",
+          "Repetition, retrograde, inversion, fragmentation, accumulation, canon."
+        ],
+        [
+          "Elements of dance",
+          "Body, action, space, time, energy."
+        ],
+        [
+          "Why keep a choreographic journal?",
+          "The analytical statement has to explain decisions, and written records are more accurate than memory."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe how you would develop a single eight-count motif into a one-minute solo, naming at least three choreographic devices.",
+          "marks": 4,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Describes the original motif in terms of action, space or dynamics.",
+              "keywords": [
+                "motif",
+                "phrase",
+                "action",
+                "gestur",
+                "level",
+                "dynamic",
+                "reach",
+                "fall"
+              ]
+            },
+            {
+              "point": "Names and applies a first device.",
+              "keywords": [
+                "repetit",
+                "retrograde",
+                "inversion",
+                "canon",
+                "fragment",
+                "accumulat",
+                "augment",
+                "diminut"
+              ]
+            },
+            {
+              "point": "Names and applies a second and third device.",
+              "keywords": [
+                "level",
+                "direction",
+                "tempo",
+                "dynamic",
+                "size",
+                "pathway",
+                "stillness",
+                "unison"
+              ]
+            },
+            {
+              "point": "Explains how the choices serve the intention or shape of the solo.",
+              "keywords": [
+                "intention",
+                "because",
+                "build",
+                "contrast",
+                "climax",
+                "structure",
+                "mood"
+              ]
+            }
+          ],
+          "modelAnswer": "The motif is a low reach that collapses into a fall and recovers to standing, so it already contains a change of level and a dynamic contrast. I would repeat it twice to let the audience learn it, then perform it in retrograde so the solo appears to rebuild itself from the floor. Next I would fragment it, keeping only the reach and repeating it in three directions with a faster, more percussive quality, and then augment the fall so it takes four times as long. These choices suit an intention about losing and regaining balance, because the material returns in recognizable but altered forms and the slowed fall gives the solo a clear climax before a short, quiet ending."
+        }
+      ]
+    },
+    {
+      "name": "Analysis and the analytical statement",
+      "summary": "Analytical and reflective writing, assessed inside the composition and analysis component through the analytical statement, and inside the dance investigation through the comparative argument and its evaluation of sources.",
+      "notes": [
+        "The analytical statement submitted with composition documents and reflects on the process of making one of the composed dances, so it must explain decisions rather than retell the plot of the piece.",
+        "At HL the analytical statement also has to analyse and evaluate the connections made between the three components, that is, how world dance studies and performance fed into the making of one composition.",
+        "Write in the language of the subject: motif development, use of space, dynamic quality, structure and intention, with at least one specific moment from the dance for every claim you make.",
+        "Reflection means judgement, not apology. Say what worked, what did not, and what you changed in response, with the reason for each decision.",
+        "The dance investigation needs the same discipline: a clear comparative argument, evidence drawn from watching and doing the styles, correct terminology, and sources that are referenced properly.",
+        "Reflect throughout the course rather than at the end, because the connections an examiner rewards are easier to show when they were made during the work than when they are claimed afterwards."
+      ],
+      "definitions": [
+        [
+          "Analytical statement",
+          "The written document submitted with the composition that records and reflects on the process of composing and analysing one dance."
+        ],
+        [
+          "Connections",
+          "The links a student makes between composition and analysis, world dance studies and performance, which HL students must analyse and evaluate."
+        ],
+        [
+          "Intention",
+          "What the choreographer set out to communicate or explore, against which the finished dance can be judged."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "The analytical statement submitted with the composition should mainly:",
+          "options": [
+            "Summarize the story of the dance",
+            "Document and reflect on the choices made in composing it",
+            "List the rehearsals held",
+            "Review other choreographers' work"
+          ],
+          "answer": 1,
+          "explanation": "It records the process and reflects on the decisions behind the finished work."
+        },
+        {
+          "q": "At HL, the analytical statement must additionally:",
+          "options": [
+            "Include a full movement notation score",
+            "Compare three world dance styles",
+            "Analyse and evaluate connections between the three components",
+            "Provide a video commentary"
+          ],
+          "answer": 2,
+          "explanation": "HL requires analysis and evaluation of the connections made across composition, world dance studies and performance."
+        },
+        {
+          "q": "Which sentence is the strongest piece of reflective writing?",
+          "options": [
+            "The duet was successful and the audience enjoyed it.",
+            "I worked very hard on this dance for many weeks.",
+            "The music was difficult but we managed in the end.",
+            "I cut the second canon because it repeated the first without adding contrast, and replaced it with stillness to sharpen the entry of the solo."
+          ],
+          "answer": 3,
+          "explanation": "It names a decision, gives the reason and states the effect on the work, which is what reflection requires."
+        },
+        {
+          "q": "Which evidence best supports a claim about movement vocabulary in the dance investigation?",
+          "options": [
+            "A described example of a step or gesture, with its source",
+            "The number of performances a company gives",
+            "A general statement that the style is very old",
+            "The opinion of a classmate"
+          ],
+          "answer": 0,
+          "explanation": "Specific, referenced movement detail is the evidence the comparative argument needs."
+        }
+      ],
+      "flashcards": [
+        [
+          "Purpose of the analytical statement",
+          "To document and reflect on the process of composing and analysing one dance."
+        ],
+        [
+          "HL connections requirement",
+          "Analyse and evaluate how composition and analysis, world dance studies and performance informed one another."
+        ],
+        [
+          "Reflection formula",
+          "Decision, reason, effect on the work, and what you would change next time."
+        ],
+        [
+          "Common reflection error",
+          "Describing what happened instead of judging why a choice was made and whether it worked."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Discuss how studying a world dance style can influence a student's own choreography.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Names a style and a specific feature taken from it.",
+              "keywords": [
+                "style",
+                "bharatanatyam",
+                "flamenco",
+                "ballet",
+                "hip hop",
+                "breaking",
+                "african",
+                "kathak",
+                "gestur",
+                "footwork",
+                "isolation"
+              ]
+            },
+            {
+              "point": "Explains how that feature is used in new choreography.",
+              "keywords": [
+                "motif",
+                "develop",
+                "vocabular",
+                "phrase",
+                "structur",
+                "rhythm",
+                "space"
+              ]
+            },
+            {
+              "point": "Raises the question of respect, context or appropriation.",
+              "keywords": [
+                "context",
+                "respect",
+                "appropriat",
+                "meaning",
+                "tradition",
+                "credit",
+                "sacred",
+                "source"
+              ]
+            },
+            {
+              "point": "Reaches a judgement about how the influence should be handled.",
+              "keywords": [
+                "conclu",
+                "should",
+                "overall",
+                "therefore",
+                "acknowledg",
+                "understand"
+              ]
+            }
+          ],
+          "modelAnswer": "Studying a style such as Kathak gives a choreographer new material, for example rhythmic footwork patterns and fast turns, which can be used as a motif and then developed with devices like fragmentation and canon in a contemporary group work. The influence also reaches structure, because learning how a style organizes rhythm and repetition changes how a student builds phrases rather than only which steps they use. There is a question of context here, since movements carry meaning in their own tradition and some material is tied to devotional or ceremonial use, so lifting it without understanding risks emptying it out. The reasonable position is to study the style properly, acknowledge the source in the analytical statement, and borrow principles with understanding rather than copying surface shapes."
+        }
+      ]
+    },
+    {
+      "name": "Performance",
+      "summary": "Performance, the internally assessed component worth 40% at both SL and HL, in which the student performs dances in a range of styles at an open showing that is recorded and submitted.",
+      "notes": [
+        "The performance component is marked on movement skills, on clarity in relation to space, time, dynamics and movement qualities appropriate to the work, and on communicative expression towards other performers and the audience.",
+        "Technique is assessed through the work, so alignment, core support, articulation of the feet and spine, control of weight and accurate timing all show up in the recording.",
+        "Contrast matters: the showing is meant to present various styles, so a programme that mixes, for example, a contemporary group work with a solo in a studied world dance style gives more to assess than two similar pieces.",
+        "Dynamic range is often the difference between a safe performance and a strong one. Practise sustained, percussive, swinging, suspended, collapsing and vibratory qualities as deliberate choices.",
+        "Performance is communication, so projection, focus, breath and relationship with other dancers must be rehearsed rather than left to the day itself.",
+        "Treat the recording as part of the task: check framing, lighting, sound and that every dancer stays in shot, because the examiner sees only what the camera captured."
+      ],
+      "definitions": [
+        [
+          "Open showing",
+          "A public or semi-public presentation at which the student performs the dances submitted for the internally assessed performance component."
+        ],
+        [
+          "Projection",
+          "The outward energy and focus that carries a performer's intention to an audience."
+        ],
+        [
+          "Dynamic quality",
+          "The character of the energy in a movement, such as sustained, percussive, swinging, suspended, collapsing or vibratory."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "The performance component of DP Dance is:",
+          "options": [
+            "Internally assessed and worth 40% at both SL and HL",
+            "Externally assessed and worth 20%",
+            "Replaced by a written examination at HL",
+            "Optional at standard level"
+          ],
+          "answer": 0,
+          "explanation": "Performance is the internally assessed component and carries 40% at both levels."
+        },
+        {
+          "q": "Which description best fits percussive dynamic quality?",
+          "options": [
+            "Continuous and even, with no clear start or finish",
+            "Sharp and accented, with a clear stop",
+            "Held at the top of a movement before release",
+            "Giving in to gravity"
+          ],
+          "answer": 1,
+          "explanation": "Percussive movement is sharp and accented; the others describe sustained, suspended and collapsing qualities."
+        },
+        {
+          "q": "A student performs two technically similar contemporary solos. The main weakness is:",
+          "options": [
+            "Too much use of the floor",
+            "Insufficient rehearsal time",
+            "A lack of stylistic range in the programme",
+            "An over-reliance on unison"
+          ],
+          "answer": 2,
+          "explanation": "The showing is meant to present dances in various styles, so similar pieces limit what can be demonstrated."
+        },
+        {
+          "q": "Which of these is assessed as communicative expression rather than as movement skill?",
+          "options": [
+            "Alignment of the spine",
+            "Accurate turnout",
+            "Clean landings from jumps",
+            "Focus and relationship with the audience"
+          ],
+          "answer": 3,
+          "explanation": "Focus, projection and relationship with others and the audience belong to communicative expression."
+        }
+      ],
+      "flashcards": [
+        [
+          "Performance weighting",
+          "40% at both SL and HL, assessed internally and moderated by the IB."
+        ],
+        [
+          "Three strands of performance marking",
+          "Movement skills; clarity in space, time, dynamics and qualities; communicative expression."
+        ],
+        [
+          "Six dynamic qualities",
+          "Sustained, percussive, swinging, suspended, collapsing, vibratory."
+        ],
+        [
+          "Recording checklist",
+          "Framing, lighting, sound, every dancer in shot, one clear take of each work."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain two ways a dancer can improve the clarity of a performance without changing the choreography.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Identifies a spatial or timing improvement.",
+              "keywords": [
+                "space",
+                "spacing",
+                "pathway",
+                "facing",
+                "level",
+                "timing",
+                "count",
+                "music",
+                "unison"
+              ]
+            },
+            {
+              "point": "Explains how it makes the work clearer to an audience.",
+              "keywords": [
+                "audience",
+                "read",
+                "see",
+                "clear",
+                "visib",
+                "together",
+                "precise"
+              ]
+            },
+            {
+              "point": "Identifies a dynamic or expressive improvement.",
+              "keywords": [
+                "dynamic",
+                "quality",
+                "accent",
+                "contrast",
+                "breath",
+                "focus",
+                "projection",
+                "intention"
+              ]
+            },
+            {
+              "point": "Explains its effect on how the work communicates.",
+              "keywords": [
+                "communicat",
+                "mood",
+                "intention",
+                "expres",
+                "impact",
+                "meaning"
+              ]
+            }
+          ],
+          "modelAnswer": "Tightening spacing and timing is the first improvement: fixing exact start positions, pathways and facings, and matching unison to the music, lets an audience see the design of the work instead of guessing at it. Where dancers drift or land phrases at slightly different moments, the structure of the piece becomes hard to read. The second improvement is widening dynamic range, so that sustained material is fully sustained and accents are sharp, supported by breath and consistent focus. This does not alter a single step, but it tells the audience what the movement is about, so the performance communicates its intention rather than only presenting the choreography accurately."
+        }
+      ]
+    },
+    {
+      "name": "Assessment components",
+      "summary": "What is actually submitted across the three components: the recorded compositions with their analytical statement, the written dance investigation, and the recorded performance from the open showing.",
+      "notes": [
+        "There is no written examination in DP Dance. The whole grade comes from work made across the two years, which is why organization matters as much as talent.",
+        "Component one, composition and analysis: original dance works recorded and submitted with the analytical statement, worth 40% at SL and 35% at HL.",
+        "Component two, the dance investigation: a formal written report comparing two dance styles from different cultures or traditions, worth 20% at SL and 25% at HL.",
+        "Component three, performance: recorded performances of dances in various styles presented at an open showing, assessed internally and worth 40% at both levels.",
+        "Keep evidence as you go: dated journal entries, rehearsal footage, drafts of the investigation and notes on sources, since the final documents are written from this material rather than from memory.",
+        "Plan backwards from the submission deadlines, allowing time for recording, for a second take if something goes wrong, and for checking that files, names and formats meet your school's requirements."
+      ],
+      "definitions": [
+        [
+          "Composition and analysis",
+          "The external component made up of the student's original choreography and the analytical statement about it."
+        ],
+        [
+          "Internal assessment",
+          "Work marked by the teacher against IB criteria and then moderated by the IB, which in dance is the performance component."
+        ],
+        [
+          "Process journal",
+          "The running record of tasks, drafts, decisions and sources that supports the analytical statement and the investigation."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which component of DP Dance is internally assessed?",
+          "options": [
+            "The dance investigation",
+            "Composition and analysis",
+            "Performance",
+            "A written paper on dance history"
+          ],
+          "answer": 2,
+          "explanation": "Performance is marked by the teacher and moderated by the IB; the other two components are externally assessed."
+        },
+        {
+          "q": "At SL, composition and analysis is worth:",
+          "options": [
+            "40%",
+            "35%",
+            "25%",
+            "20%"
+          ],
+          "answer": 0,
+          "explanation": "At SL it is 40%, with the investigation at 20% and performance at 40%. At HL it is 35% and the investigation 25%."
+        },
+        {
+          "q": "How many written examinations does a DP Dance student sit?",
+          "options": [
+            "Two",
+            "One at HL only",
+            "None",
+            "One at each level"
+          ],
+          "answer": 2,
+          "explanation": "There is no examination paper; everything is coursework submitted as recordings and written documents."
+        },
+        {
+          "q": "Which is the best reason to keep a dated process journal?",
+          "options": [
+            "It is submitted as a fourth component",
+            "It provides the detail and reasoning the written documents require",
+            "It replaces the analytical statement",
+            "It counts towards the performance mark"
+          ],
+          "answer": 1,
+          "explanation": "The journal is not assessed by itself, but it supplies the dated decisions and sources that the analytical statement and the investigation are built from."
+        }
+      ],
+      "flashcards": [
+        [
+          "SL weightings",
+          "Composition and analysis 40%, dance investigation 20%, performance 40%."
+        ],
+        [
+          "HL weightings",
+          "Composition and analysis 35%, dance investigation 25%, performance 40%."
+        ],
+        [
+          "What is submitted",
+          "Recorded compositions plus analytical statement, the written investigation, and the recorded open showing."
+        ],
+        [
+          "Examinations in DP Dance",
+          "None. The subject is assessed entirely through coursework."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline a term-by-term plan for completing the three dance components, and explain one risk the plan reduces.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Sequences the components sensibly across the course.",
+              "keywords": [
+                "term",
+                "year",
+                "first",
+                "then",
+                "finally",
+                "deadline",
+                "schedule"
+              ]
+            },
+            {
+              "point": "Allows time for recording, drafting and revision.",
+              "keywords": [
+                "record",
+                "draft",
+                "revis",
+                "edit",
+                "rehears",
+                "second take",
+                "feedback"
+              ]
+            },
+            {
+              "point": "Identifies a risk the plan reduces, such as injury, a failed recording or a rushed investigation.",
+              "keywords": [
+                "injur",
+                "risk",
+                "fail",
+                "lost",
+                "rush",
+                "late",
+                "ill",
+                "technical"
+              ]
+            }
+          ],
+          "modelAnswer": "In the first year I would learn two contrasting world dance styles and begin choreographic tasks, drafting the comparison for the investigation by the end of that year. The first term of the second year would be spent finishing the compositions and recording them with time for a second take, and the open showing would follow, with the analytical statement written from journal notes while the work is still fresh. Finishing the investigation early reduces the risk of a rushed written report, and it also protects against injury or a failed recording near the deadline, because there is then room in the schedule to re-record or adjust the performance programme."
+        }
+      ]
+    },
+    {
+      "name": "D1 The elements of dance",
+      "summary": "Body, action, space, time, energy and relationships.",
+      "notes": [
+        "Use a clear set of words: body, action, space, time, energy (dynamics) and relationships.",
+        "Actions: travel, turn, jump, gesture, stillness, fall and balance.",
+        "Space: level, direction, size, pathway and personal or general space.",
+        "Time: speed, rhythm, accent, duration and stillness.",
+        "Energy: sharp or smooth, strong or light, bound or free.",
+        "Relationships: unison, canon, mirroring, contact, distance.",
+        "Describe what is there before you interpret it."
+      ],
+      "definitions": [
+        [
+          "Dynamics",
+          "The quality and energy of a movement."
+        ],
+        [
+          "Canon",
+          "Dancers do the same movement one after another."
+        ],
+        [
+          "Pathway",
+          "The line that a dancer makes in space."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Dancers raise their arms one after another. What is this?",
+          "options": [
+            "Canon",
+            "Unison",
+            "Mirroring",
+            "Contact"
+          ],
+          "answer": 0,
+          "explanation": "The delay makes a wave."
+        },
+        {
+          "q": "Which word describes level?",
+          "options": [
+            "Fast",
+            "Sharp",
+            "Circular",
+            "Low"
+          ],
+          "answer": 3,
+          "explanation": "Levels are low, middle and high."
+        },
+        {
+          "q": "A sudden strong punch followed by stillness shows a contrast of what?",
+          "options": [
+            "Costume",
+            "Pathway only",
+            "Dynamics",
+            "Music style"
+          ],
+          "answer": 2,
+          "explanation": "Energy changes at once."
+        },
+        {
+          "q": "Which is a description and not an interpretation?",
+          "options": [
+            "They are in love",
+            "Two dancers walk backwards in curved paths",
+            "It is about death",
+            "They regret the past"
+          ],
+          "answer": 1,
+          "explanation": "It can be seen by all."
+        },
+        {
+          "q": "What does unison often suggest?",
+          "options": [
+            "Unity or control",
+            "Disorder",
+            "Silence",
+            "Injury"
+          ],
+          "answer": 0,
+          "explanation": "Context decides."
+        },
+        {
+          "q": "What is personal space in dance?",
+          "options": [
+            "The dressing room",
+            "The whole stage",
+            "The audience's seats",
+            "The space around the body that can be reached without travel"
+          ],
+          "answer": 3,
+          "explanation": "General space is the rest."
+        }
+      ],
+      "flashcards": [
+        [
+          "Six elements of dance",
+          "Body, action, space, time, energy and relationships."
+        ],
+        [
+          "Three levels",
+          "Low, middle and high."
+        ],
+        [
+          "Bound and free flow",
+          "Controlled movement, and movement that is hard to stop."
+        ],
+        [
+          "Mirroring",
+          "Copying a partner as if in a mirror."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe a short movement phrase using four elements of dance.",
+          "marks": 4,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Action",
+              "keywords": [
+                "turn",
+                "jump"
+              ]
+            },
+            {
+              "point": "Space",
+              "keywords": [
+                "low",
+                "diagonal"
+              ]
+            },
+            {
+              "point": "Time",
+              "keywords": [
+                "slow",
+                "fast"
+              ]
+            },
+            {
+              "point": "Energy",
+              "keywords": [
+                "smooth",
+                "sharp"
+              ]
+            }
+          ],
+          "modelAnswer": "The dancer makes a slow turn into a low crouch. She travels on a diagonal with smooth steps, then makes one fast, sharp jump."
+        },
+        {
+          "q": "Explain how changes in dynamics can change meaning.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Same movement",
+              "keywords": [
+                "same"
+              ]
+            },
+            {
+              "point": "Dynamics",
+              "keywords": [
+                "light",
+                "strong"
+              ]
+            },
+            {
+              "point": "Meaning",
+              "keywords": [
+                "threat",
+                "tender"
+              ]
+            }
+          ],
+          "modelAnswer": "The same reach of an arm can be light and slow, which seems tender, or strong and sudden, which seems like a threat."
+        },
+        {
+          "q": "Compare unison and canon.",
+          "marks": 3,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Unison",
+              "keywords": [
+                "same time"
+              ]
+            },
+            {
+              "point": "Canon",
+              "keywords": [
+                "after"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "unity",
+                "wave"
+              ]
+            }
+          ],
+          "modelAnswer": "In unison dancers move at the same time, which gives unity and power. In canon they move one after another, which looks like a wave or an echo."
+        }
+      ],
+      "syllabus": "Shared language for making and analysing dance."
+    },
+    {
+      "name": "D2 Choreography",
+      "summary": "Finding movement and giving it form.",
+      "notes": [
+        "Start from a stimulus: a word, sound, image, object, memory or question.",
+        "Improvise, choose, develop, structure, refine and share.",
+        "Develop a motif by changing speed, size, level, direction, order, body part or number of dancers.",
+        "Structures: AB, ABA, rondo, narrative, theme and variation, chance.",
+        "Devices: repetition, contrast, climax, transition, retrograde (backwards).",
+        "Merce Cunningham used chance to order movement. Pina Bausch began with questions to her dancers.",
+        "Keep a record: video, notes, drawings and reasons for each choice."
+      ],
+      "definitions": [
+        [
+          "Motif",
+          "A short movement idea that is repeated and developed."
+        ],
+        [
+          "Retrograde",
+          "Doing a phrase in reverse order."
+        ],
+        [
+          "Stimulus",
+          "Something that starts creative work."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A dancer does a phrase backwards from end to start. What is this?",
+          "options": [
+            "Retrograde",
+            "Canon",
+            "Climax",
+            "Unison"
+          ],
+          "answer": 0,
+          "explanation": "It keeps the movement but reverses the order."
+        },
+        {
+          "q": "Which choreographer is known for chance methods?",
+          "options": [
+            "Pina Bausch",
+            "Marius Petipa",
+            "Merce Cunningham",
+            "Alvin Ailey"
+          ],
+          "answer": 2,
+          "explanation": "Dice or coins could fix the order."
+        },
+        {
+          "q": "Which is a way to develop a motif?",
+          "options": [
+            "Repeat it with no change for ever",
+            "Buy new shoes",
+            "Turn off the music",
+            "Do it at a low level with the legs instead of the arms"
+          ],
+          "answer": 3,
+          "explanation": "Change keeps it linked and fresh."
+        },
+        {
+          "q": "What should guide the choice of movement?",
+          "options": [
+            "The hardest trick",
+            "The intention of the dance",
+            "The longest song",
+            "The newest trend"
+          ],
+          "answer": 1,
+          "explanation": "Each choice has a reason."
+        },
+        {
+          "q": "Which structure returns to its first section?",
+          "options": [
+            "ABA",
+            "AB",
+            "ABC",
+            "Free form"
+          ],
+          "answer": 0,
+          "explanation": "The return gives closure."
+        },
+        {
+          "q": "How did Pina Bausch often begin?",
+          "options": [
+            "By rolling dice",
+            "By copying ballet scores",
+            "By asking her dancers questions",
+            "By using robots"
+          ],
+          "answer": 2,
+          "explanation": "Answers became movement."
+        }
+      ],
+      "flashcards": [
+        [
+          "Six steps of choreography",
+          "Improvise, choose, develop, structure, refine and share."
+        ],
+        [
+          "Climax",
+          "The point of highest energy or meaning."
+        ],
+        [
+          "Transition",
+          "Movement that joins two parts."
+        ],
+        [
+          "Phrase",
+          "A series of movements that forms a unit."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain three ways to develop a simple arm motif.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Time",
+              "keywords": [
+                "slow",
+                "speed"
+              ]
+            },
+            {
+              "point": "Space",
+              "keywords": [
+                "larger",
+                "level"
+              ]
+            },
+            {
+              "point": "Number or body",
+              "keywords": [
+                "leg",
+                "canon"
+              ]
+            }
+          ],
+          "modelAnswer": "Do it at half speed. Make it larger, or take it down to a low level. Then give it to the leg, or let three dancers do it in canon."
+        },
+        {
+          "q": "Suggest how to turn the word border into a dance.",
+          "marks": 3,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Improvise",
+              "keywords": [
+                "line"
+              ]
+            },
+            {
+              "point": "Relationship",
+              "keywords": [
+                "cross",
+                "push"
+              ]
+            },
+            {
+              "point": "Structure",
+              "keywords": [
+                "end",
+                "begin"
+              ]
+            }
+          ],
+          "modelAnswer": "Put a line of tape on the floor and improvise near it. One dancer tries to cross and another pushes back without touch. Begin with dancers apart and end with one of them on the line."
+        },
+        {
+          "q": "Discuss whether dance needs a story.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Story",
+              "keywords": [
+                "story",
+                "narrative"
+              ]
+            },
+            {
+              "point": "Abstract",
+              "keywords": [
+                "cunningham",
+                "abstract"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "A story helps an audience to follow, as in narrative ballet. Cunningham showed that abstract movement can hold interest by itself. I conclude that dance needs a clear intention, but it does not need a story."
+        }
+      ],
+      "syllabus": "Composing and experimenting with dance."
+    },
+    {
+      "name": "K1 Dance across cultures",
+      "summary": "Dance as history, belief and social life.",
+      "notes": [
+        "Dance can be ritual, social, theatrical, political or competitive.",
+        "Examples: ballet (Italy and France, later Russia), bharatanatyam (south India), capoeira (Brazil), flamenco (Spain), hip-hop (New York), yalli (Azerbaijan).",
+        "Study both movement and context: who dances, where, why, for whom and with what music.",
+        "Forms travel and change. Capoeira joins fight, dance and music from the history of enslaved Africans.",
+        "Bharatanatyam was reshaped in the 1900s from temple dance into a stage form.",
+        "Compare forms by body, space, time, dynamics and purpose.",
+        "Learn from people inside the tradition and credit them."
+      ],
+      "definitions": [
+        [
+          "Social dance",
+          "Dance done for taking part and not mainly for watching."
+        ],
+        [
+          "Codified",
+          "Set in fixed steps, positions or rules."
+        ],
+        [
+          "Yalli",
+          "An Azerbaijani group dance in a line or circle."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which form began among African American and Latino youth in New York in the 1970s?",
+          "options": [
+            "Hip-hop",
+            "Ballet",
+            "Flamenco",
+            "Bharatanatyam"
+          ],
+          "answer": 0,
+          "explanation": "Breaking was one of its styles."
+        },
+        {
+          "q": "What makes capoeira unusual?",
+          "options": [
+            "It has no music",
+            "It is done alone in silence",
+            "It is a type of ballet",
+            "It joins fight, dance and music"
+          ],
+          "answer": 3,
+          "explanation": "Players move inside a circle."
+        },
+        {
+          "q": "Which question is about context?",
+          "options": [
+            "Is the knee bent?",
+            "How high is the jump?",
+            "Who is allowed to dance and when?",
+            "Is the arm curved?"
+          ],
+          "answer": 2,
+          "explanation": "It is about social meaning."
+        },
+        {
+          "q": "What does codified mean?",
+          "options": [
+            "Written in computer code",
+            "Having fixed positions and rules",
+            "Made up each time",
+            "Secret"
+          ],
+          "answer": 1,
+          "explanation": "Ballet positions are an example."
+        },
+        {
+          "q": "What is typical of yalli?",
+          "options": [
+            "People hold hands and move in a line or circle",
+            "One dancer on pointe",
+            "Dancing on ice",
+            "Fighting with sticks only"
+          ],
+          "answer": 0,
+          "explanation": "It is a group dance."
+        },
+        {
+          "q": "Which source is strongest for a dance investigation?",
+          "options": [
+            "An advert for shoes",
+            "A short comment online",
+            "A guess",
+            "An interview with an experienced practitioner"
+          ],
+          "answer": 3,
+          "explanation": "Add academic sources too."
+        }
+      ],
+      "flashcards": [
+        [
+          "Purposes of dance",
+          "Ritual, social, theatrical, political or competitive."
+        ],
+        [
+          "Bharatanatyam",
+          "A south Indian classical dance with footwork, gesture and expression."
+        ],
+        [
+          "Duende",
+          "A Spanish word for deep feeling in flamenco."
+        ],
+        [
+          "Aspects for comparison",
+          "Body, space, time, dynamics and purpose."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Compare two dance forms from different cultures.",
+          "marks": 4,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "First",
+              "keywords": [
+                "ballet"
+              ]
+            },
+            {
+              "point": "Second",
+              "keywords": [
+                "bharatanatyam",
+                "flamenco",
+                "capoeira"
+              ]
+            },
+            {
+              "point": "Movement",
+              "keywords": [
+                "feet",
+                "legs",
+                "weight"
+              ]
+            },
+            {
+              "point": "Context",
+              "keywords": [
+                "temple",
+                "court",
+                "stage"
+              ]
+            }
+          ],
+          "modelAnswer": "Ballet grew at royal courts and lifts the body upwards, with turned-out legs and light jumps. Bharatanatyam has roots in temple dance, and its weight goes down, with bent knees and feet that strike the floor. Both are codified and are now seen on stage."
+        },
+        {
+          "q": "Explain how history shaped one dance form.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Form",
+              "keywords": [
+                "capoeira",
+                "hip-hop"
+              ]
+            },
+            {
+              "point": "History",
+              "keywords": [
+                "enslaved",
+                "youth"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "movement",
+                "circle"
+              ]
+            }
+          ],
+          "modelAnswer": "Capoeira grew among enslaved Africans in Brazil. Fighting skill could be hidden as play, so its movement flows with music and takes place in a circle."
+        },
+        {
+          "q": "Discuss whether a dance form should change over time.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "alive",
+                "new"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "lose",
+                "meaning"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Change keeps a form alive for new dancers. But it may lose meaning if steps are taken away from their setting. I conclude that change is normal, and that people inside the tradition should have a strong voice in it."
+        }
+      ],
+      "syllabus": "Investigating dance and world dance studies."
+    },
+    {
+      "name": "K2 Technique, health and performance",
+      "summary": "Skill, safety and stage presence.",
+      "notes": [
+        "Technique includes alignment, balance, control, flexibility, strength and coordination.",
+        "Performance skills: focus, projection, musicality, timing and expression.",
+        "Warm up to raise temperature and heart rate, then move joints through their range. Cool down after work.",
+        "Common injuries are to ankles, knees, hips and back. Overuse is a main cause.",
+        "Rest, food, water and good floors prevent injury. Do not dance through sharp pain.",
+        "Rehearse with aims: set a goal, film it, get feedback, change one thing.",
+        "Light, costume, sound and space are part of the performance."
+      ],
+      "definitions": [
+        [
+          "Alignment",
+          "The way in which parts of the body are placed in relation to each other."
+        ],
+        [
+          "Projection",
+          "Reaching the audience with energy and presence."
+        ],
+        [
+          "Overuse injury",
+          "Damage caused by repeated stress with too little rest."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What should come first in a warm-up?",
+          "options": [
+            "Easy movement that raises the heart rate",
+            "The hardest jump",
+            "Long hard stretches",
+            "The full show"
+          ],
+          "answer": 0,
+          "explanation": "Muscles work better when warm."
+        },
+        {
+          "q": "What is musicality?",
+          "options": [
+            "Playing an instrument",
+            "Dancing loudly",
+            "Showing the music's phrasing and accents through movement",
+            "Counting aloud"
+          ],
+          "answer": 2,
+          "explanation": "It is more than being on the beat."
+        },
+        {
+          "q": "Which is a sign to stop?",
+          "options": [
+            "Light sweat",
+            "Faster breath",
+            "Sharp pain in a joint",
+            "Tired legs after class"
+          ],
+          "answer": 2,
+          "explanation": "Get advice before going on."
+        },
+        {
+          "q": "How does filming help a rehearsal?",
+          "options": [
+            "It replaces practice",
+            "It prevents injury alone",
+            "It is for social media",
+            "It shows what the body does and not what it feels like"
+          ],
+          "answer": 3,
+          "explanation": "Dancers see errors in timing and line."
+        },
+        {
+          "q": "What is good alignment in a landing from a jump?",
+          "options": [
+            "Knees bend over the toes",
+            "Locked knees",
+            "Knees fall inward",
+            "Landing on the head"
+          ],
+          "answer": 0,
+          "explanation": "It spreads the force."
+        },
+        {
+          "q": "What does projection need?",
+          "options": [
+            "Louder shoes",
+            "Clear focus and energy sent beyond the body",
+            "A bigger costume",
+            "A darker stage"
+          ],
+          "answer": 1,
+          "explanation": "The audience should feel included."
+        }
+      ],
+      "flashcards": [
+        [
+          "Four aims of a warm-up",
+          "Raise heart rate, warm muscles, free joints and focus the mind."
+        ],
+        [
+          "Core strength",
+          "Strength in the middle of the body that supports balance."
+        ],
+        [
+          "Performance skills",
+          "Focus, projection, musicality, timing and expression."
+        ],
+        [
+          "SMART goal",
+          "Specific, measurable, achievable, relevant and with a time."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline a ten-minute warm-up for a dance class.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Pulse",
+              "keywords": [
+                "walk",
+                "jog"
+              ]
+            },
+            {
+              "point": "Joints",
+              "keywords": [
+                "ankle",
+                "hip",
+                "shoulder"
+              ]
+            },
+            {
+              "point": "Specific",
+              "keywords": [
+                "phrase",
+                "small jumps"
+              ]
+            }
+          ],
+          "modelAnswer": "Walk and jog lightly for three minutes. Circle ankles, hips and shoulders, and curl the spine. Then do small jumps and a slow version of the phrase."
+        },
+        {
+          "q": "Explain how a dancer can lower the risk of injury.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Load",
+              "keywords": [
+                "rest"
+              ]
+            },
+            {
+              "point": "Technique",
+              "keywords": [
+                "alignment"
+              ]
+            },
+            {
+              "point": "Body care",
+              "keywords": [
+                "sleep",
+                "food",
+                "water"
+              ]
+            }
+          ],
+          "modelAnswer": "Plan rest days so that tissue can recover. Work on alignment, above all in landings. Sleep well, eat enough food and drink water."
+        },
+        {
+          "q": "Suggest how to improve expression in a solo that looks technically correct but cold.",
+          "marks": 3,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Intention",
+              "keywords": [
+                "intention",
+                "why"
+              ]
+            },
+            {
+              "point": "Focus",
+              "keywords": [
+                "eyes",
+                "focus"
+              ]
+            },
+            {
+              "point": "Dynamics",
+              "keywords": [
+                "contrast",
+                "dynamic"
+              ]
+            }
+          ],
+          "modelAnswer": "Write down why each phrase is there. Decide where the eyes go at each moment. Add contrast in dynamics, such as one soft movement after a strong one."
+        }
+      ],
+      "syllabus": "Performing and presenting dance."
+    },
+    {
+      "name": "S1 The dance assessments",
+      "summary": "What is marked in the current and the new course.",
+      "notes": [
+        "Current course, last years: composition and analysis (SL 40, HL 35 per cent), dance investigation (SL 20, HL 25), performance (40 at both levels, internal).",
+        "New course: first taught in August 2027 and first assessed in May 2029.",
+        "New course at SL: investigating dance 30, experimenting with dance 30, presenting dance 40 per cent.",
+        "New course at HL: investigating 20, experimenting 20, presenting 25, and an HL dance project 35.",
+        "In both, link movement with intention and context, and use correct terms.",
+        "Written work needs a clear focus, evidence and references.",
+        "Film dances with a steady camera that shows the whole body."
+      ],
+      "definitions": [
+        [
+          "Investigation",
+          "A focused study using evidence."
+        ],
+        [
+          "Evidence",
+          "Facts, observations or sources that support a point."
+        ],
+        [
+          "Programme",
+          "Information about a performance for its audience."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "When is the new dance course first assessed?",
+          "options": [
+            "May 2029",
+            "May 2020",
+            "May 2025",
+            "May 2040"
+          ],
+          "answer": 0,
+          "explanation": "It is first taught in August 2027."
+        },
+        {
+          "q": "Which part of the new course is only for HL?",
+          "options": [
+            "Investigating dance",
+            "Experimenting with dance",
+            "Presenting dance",
+            "Dance project"
+          ],
+          "answer": 3,
+          "explanation": "It counts for 35 per cent."
+        },
+        {
+          "q": "What is the best camera set-up for an assessed solo?",
+          "options": [
+            "Fast cuts",
+            "Only the face",
+            "Steady and wide enough for the whole body",
+            "Filters and effects"
+          ],
+          "answer": 2,
+          "explanation": "Examiners must see the movement."
+        },
+        {
+          "q": "Which research question is best?",
+          "options": [
+            "What is dance?",
+            "How does the use of weight differ in ballet and in West African dance of Guinea?",
+            "Is dance fun?",
+            "Who is the best dancer?"
+          ],
+          "answer": 1,
+          "explanation": "It is narrow and can be observed."
+        },
+        {
+          "q": "Which sentence is analysis?",
+          "options": [
+            "The dancer goes down",
+            "I liked it",
+            "It lasts 2 minutes",
+            "The sudden drop to the floor breaks the calm and shows defeat"
+          ],
+          "answer": 3,
+          "explanation": "It links movement and meaning."
+        },
+        {
+          "q": "How much does performance count in the current course?",
+          "options": [
+            "10 per cent",
+            "40 per cent",
+            "25 per cent",
+            "80 per cent"
+          ],
+          "answer": 1,
+          "explanation": "It is marked by the teacher and moderated."
+        }
+      ],
+      "flashcards": [
+        [
+          "Four components of the new HL course",
+          "Investigating, experimenting, presenting and the dance project."
+        ],
+        [
+          "Good filming rule",
+          "Whole body, steady camera, even light."
+        ],
+        [
+          "What to ask your teacher",
+          "Which guide applies to my exam year?"
+        ],
+        [
+          "Analysis formula",
+          "Movement, quality, effect and context."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write an analytical sentence on a dance in which a group moves in tight unison and one dancer stands still.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Movement",
+              "keywords": [
+                "unison",
+                "still"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "contrast"
+              ]
+            },
+            {
+              "point": "Meaning",
+              "keywords": [
+                "outsider",
+                "resist"
+              ]
+            }
+          ],
+          "modelAnswer": "The contrast between the tight unison of the group and the still dancer makes that person look like an outsider who may resist the rules."
+        },
+        {
+          "q": "Outline a plan for investigating an unfamiliar dance form.",
+          "marks": 4,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Question",
+              "keywords": [
+                "question"
+              ]
+            },
+            {
+              "point": "Sources",
+              "keywords": [
+                "source"
+              ]
+            },
+            {
+              "point": "Practice",
+              "keywords": [
+                "practise",
+                "movement"
+              ]
+            },
+            {
+              "point": "Reference",
+              "keywords": [
+                "reference"
+              ]
+            }
+          ],
+          "modelAnswer": "Write a narrow question. Find two academic sources and one voice from inside the tradition. Practise key movement and note what you learn. Reference everything."
+        },
+        {
+          "q": "Explain how feedback can improve a composition.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Ask",
+              "keywords": [
+                "ask"
+              ]
+            },
+            {
+              "point": "Respond",
+              "keywords": [
+                "change"
+              ]
+            },
+            {
+              "point": "Intention",
+              "keywords": [
+                "intention"
+              ]
+            }
+          ],
+          "modelAnswer": "Ask viewers what they saw before you tell them the intention. If they missed it, change one element, such as speed or space. Then show it again and compare."
+        }
+      ],
+      "syllabus": "Two courses overlap: check your exam year with your teacher."
+    }
+  ]
+}

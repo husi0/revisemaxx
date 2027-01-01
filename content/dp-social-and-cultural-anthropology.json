@@ -1,0 +1,3332 @@
+{
+  "slug": "dp-social-and-cultural-anthropology",
+  "name": "Social and Cultural Anthropology",
+  "description": "The comparative study of culture and human societies as set out in the DP guide first assessed in 2019, built on nine key concepts, nine areas of inquiry, ethnographic material and the student's own fieldwork. These notes cover the three syllabus components: engaging with anthropology (Paper 1), engaging with ethnography (Paper 2) and engaging in anthropological practice (the internal assessment).",
+  "level": "DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/individuals-and-societies/social-and-cultural-anthropology/",
+  "topics": [
+    {
+      "name": "Social organization",
+      "summary": "How people organize relationships, groups and exchange, studied mainly through the key concepts society and social relations and used in Paper 2 (engaging with ethnography, 40% at SL and 45% at HL).",
+      "notes": [
+        "The guide names nine key concepts: belief and knowledge, change, culture, identity, materiality, power, social relations, society and symbolism. Society and social relations do most of the work when you write about organization.",
+        "Kinship, descent and marriage are treated as social arrangements rather than facts of biology, so a term such as matrilineal descent describes how group membership, names and property pass through the mother's line.",
+        "Mauss's account of the gift shows exchange as a set of obligations to give, to receive and to return, which builds lasting ties between people and groups.",
+        "Malinowski's work on kula exchange in the Trobriand Islands is the standard example of valuables circulating for prestige and relationship rather than for profit.",
+        "Reciprocity, redistribution and market exchange are three ways of moving goods, and most societies run several of them side by side.",
+        "Paper 2 Section A asks you to connect a key concept, an area of inquiry and a contemporary real-world issue, so practise sentences that tie social relations to inequality or mobility using one ethnography."
+      ],
+      "definitions": [
+        [
+          "Social relations",
+          "The patterned connections between people, such as kinship, friendship, work or exchange, that carry expectations and obligations."
+        ],
+        [
+          "Reciprocity",
+          "Exchange in which a gift or service creates an obligation to give something back, often after a delay."
+        ],
+        [
+          "Kinship",
+          "A culturally defined system of relatedness that places people in groups and distributes rights, duties, names and property."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Mauss argued that gift exchange rests on which set of obligations?",
+          "options": [
+            "Buying, selling and bargaining",
+            "Giving, receiving and returning",
+            "Saving, lending and repaying",
+            "Producing, storing and consuming"
+          ],
+          "answer": 1,
+          "explanation": "Mauss described the gift as three linked obligations: to give, to receive and to return."
+        },
+        {
+          "q": "Matrilineal descent means that:",
+          "options": [
+            "Group membership and property pass through the mother's line",
+            "Women hold political rule over men",
+            "Married couples must live with the husband's family",
+            "Marriage within the village is forbidden"
+          ],
+          "answer": 0,
+          "explanation": "Descent describes how membership and inheritance are traced, which is separate from who holds authority."
+        },
+        {
+          "q": "Kula exchange in the Trobriand Islands is best described as:",
+          "options": [
+            "A market for everyday food",
+            "A system of tribute paid to a chief",
+            "A circulating exchange of shell valuables that builds prestige and lasting ties",
+            "A payment made by a groom's family"
+          ],
+          "answer": 2,
+          "explanation": "Kula valuables travel between islands and create reputation and relationships rather than profit."
+        },
+        {
+          "q": "Which of these is one of the nine key concepts in the guide?",
+          "options": [
+            "Socialization",
+            "Globalization",
+            "Modernity",
+            "Materiality"
+          ],
+          "answer": 3,
+          "explanation": "Materiality is a key concept. The others are useful words but are not on the list of nine."
+        }
+      ],
+      "flashcards": [
+        [
+          "The nine key concepts",
+          "Belief and knowledge, change, culture, identity, materiality, power, social relations, society, symbolism."
+        ],
+        [
+          "Reciprocity in one line",
+          "Giving that creates an obligation to give back, which keeps a relationship going."
+        ],
+        [
+          "Why do anthropologists study kinship?",
+          "Because systems of relatedness organize groups, rights, duties and the movement of property."
+        ],
+        [
+          "Paper 2 Section A task",
+          "Connect one key concept, one area of inquiry and a real-world issue using ethnographic material."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how the key concept of social relations can be used to analyse inequality in a society you have studied.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Defines social relations as patterned ties carrying obligations.",
+              "keywords": [
+                "social relation",
+                "obligation",
+                "tie",
+                "connection"
+              ]
+            },
+            {
+              "point": "Applies the concept to a named ethnographic example.",
+              "keywords": [
+                "ethnograph",
+                "fieldwork",
+                "study of",
+                "among the",
+                "village",
+                "community"
+              ]
+            },
+            {
+              "point": "Links those relations to an unequal outcome such as access to land, work or status.",
+              "keywords": [
+                "inequal",
+                "unequal",
+                "access",
+                "status",
+                "hierarch",
+                "exclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Social relations are the patterned ties between people, such as kinship, patronage or work, and each tie carries expectations about what people owe one another. In an ethnographic case, who you are related to can decide whether you get land, credit or a job, because resources move along existing relationships rather than through open competition. Inequality then looks less like a gap between individuals and more like the outcome of which networks a person belongs to, which is why anthropologists study relationships before they study income."
+        }
+      ]
+    },
+    {
+      "name": "Cultural meaning",
+      "summary": "How people classify the world and make it meaningful, studied through the key concepts culture, symbolism, materiality and belief and knowledge, and assessed in Paper 1 (engaging with anthropology) and Paper 2.",
+      "notes": [
+        "Culture in this course is learned, shared and changing, so anthropologists look for the meanings behind behaviour rather than treating a practice as odd or irrational.",
+        "Geertz argued for thick description: recording not only what someone does but what the act means to the people involved, so a twitch and a wink are told apart.",
+        "Mary Douglas treated dirt as matter out of place, which shows that ideas of purity, danger and taboo come from a society's own system of classification.",
+        "Emic accounts describe a practice in the categories local people use; etic accounts use the analyst's categories. Strong answers show both and say which one is being used.",
+        "Cultural relativism is a method for understanding practices in their own context, which is different from approving of them, and it is the usual answer to ethnocentrism.",
+        "Materiality reminds you that objects, buildings and technologies carry meaning and shape behaviour, so a ritual object is evidence as much as a spoken belief."
+      ],
+      "definitions": [
+        [
+          "Cultural relativism",
+          "Understanding a belief or practice within the context and values of the society in which it occurs, rather than by the standards of the observer."
+        ],
+        [
+          "Thick description",
+          "An account of behaviour that records the meanings and context that make the action intelligible to participants."
+        ],
+        [
+          "Symbolism",
+          "The use of objects, words or actions to stand for meanings shared within a group, such as a flag standing for a nation."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Thick description, as Geertz used the term, means:",
+          "options": [
+            "Writing field notes at great length",
+            "Describing behaviour together with the meanings it carries for participants",
+            "Using statistics to support observations",
+            "Comparing several societies at once"
+          ],
+          "answer": 1,
+          "explanation": "Thick description captures what an act means in context, which is what distinguishes a wink from a twitch."
+        },
+        {
+          "q": "Mary Douglas explained ideas of pollution by arguing that dirt is:",
+          "options": [
+            "A sign of poverty",
+            "Always a health risk",
+            "Matter out of place in a system of classification",
+            "A universal taboo"
+          ],
+          "answer": 2,
+          "explanation": "Douglas showed that what counts as dirty depends on the categories a society uses to order the world."
+        },
+        {
+          "q": "An emic account of a healing ritual would:",
+          "options": [
+            "Use the categories and explanations of the people performing it",
+            "Measure its medical effectiveness",
+            "Compare it with rituals elsewhere",
+            "Judge it against scientific standards"
+          ],
+          "answer": 0,
+          "explanation": "Emic means working from the insiders' own categories; the other options are etic moves."
+        },
+        {
+          "q": "Which statement best describes ethnocentrism?",
+          "options": [
+            "Studying one's own society",
+            "Treating culture as learned and shared",
+            "Refusing to generalize across societies",
+            "Judging another society by the standards of your own"
+          ],
+          "answer": 3,
+          "explanation": "Ethnocentrism takes one's own culture as the measure of others, which cultural relativism is designed to avoid."
+        }
+      ],
+      "flashcards": [
+        [
+          "Emic and etic",
+          "Emic uses participants' own categories; etic uses the analyst's categories."
+        ],
+        [
+          "Cultural relativism is not...",
+          "Moral approval. It is a method for understanding practice in context."
+        ],
+        [
+          "Douglas on dirt",
+          "Dirt is matter out of place, so pollution rules reveal a society's classifications."
+        ],
+        [
+          "Why does materiality matter?",
+          "Objects and technologies carry meaning and shape what people can do, so they count as evidence."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Using one ethnographic example, explain how symbolism helps an anthropologist understand a ritual.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Defines symbolism as shared meanings carried by acts or objects.",
+              "keywords": [
+                "symbol",
+                "stand for",
+                "meaning",
+                "represent"
+              ]
+            },
+            {
+              "point": "Describes a specific ritual from ethnographic material.",
+              "keywords": [
+                "ritual",
+                "ceremon",
+                "rite",
+                "initiation",
+                "funeral",
+                "wedding"
+              ]
+            },
+            {
+              "point": "Shows what the symbols communicate about the group, such as status or belonging.",
+              "keywords": [
+                "belong",
+                "status",
+                "identit",
+                "group",
+                "communit",
+                "boundar"
+              ]
+            },
+            {
+              "point": "Notes that the meaning is local, so it must be read in context.",
+              "keywords": [
+                "context",
+                "local",
+                "relativ",
+                "insider",
+                "emic"
+              ]
+            }
+          ],
+          "modelAnswer": "Symbolism is the way acts and objects stand for meanings that a group shares, so a ritual can be read as a statement rather than as a set of empty steps. In an initiation ceremony, for example, the shaving of hair, a change of clothing and a period of seclusion all mark a person leaving one status and entering another. Reading those symbols tells the anthropologist how the group defines adulthood and who is allowed to belong to it. The reading only works in context, because the same object can carry a different meaning in another society, which is why thick description and a relativist method are needed."
+        }
+      ]
+    },
+    {
+      "name": "Ethnography",
+      "summary": "Engaging with ethnography, the largest component of the course (90 hours at SL and 135 at HL), in which areas of inquiry are studied through published ethnographic material and assessed in Paper 2.",
+      "notes": [
+        "The nine areas of inquiry sit in three groups: classifying the world, health, illness and healing, and the body; belonging, communication, expression and technology, and movement, time and space; conflict, development, and production, exchange and consumption.",
+        "SL students study one area from each of the three groups. HL students study those three and a fourth area from any group.",
+        "Ethnography is both a method and a written product, so an ethnographic monograph is evidence that can be questioned rather than a neutral record of a people.",
+        "Read every ethnography for its context: who wrote it, when, where, with which methods, and what position the anthropologist held in relation to the people described.",
+        "Paper 2 rewards precise use of material, so learn a small number of ethnographies well and keep author, place, method and one or two detailed examples for each.",
+        "Comparison is the point of the subject, so be ready to set two ethnographies side by side and show where a concept works differently in each."
+      ],
+      "definitions": [
+        [
+          "Ethnography",
+          "A detailed written account of a social group based on long-term, first-hand research, and the research practice that produces it."
+        ],
+        [
+          "Area of inquiry",
+          "One of nine themes set by the guide, such as the body or conflict, through which ethnographic material is studied."
+        ],
+        [
+          "Reflexivity",
+          "The practice of examining how the researcher's own position and presence shape the knowledge they produce."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "How many areas of inquiry does an SL student study?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Nine"
+          ],
+          "answer": 2,
+          "explanation": "SL covers one area from each of the three groups. HL adds a fourth from any group."
+        },
+        {
+          "q": "Which component is assessed by Paper 2?",
+          "options": [
+            "Engaging with ethnography",
+            "Engaging in anthropological practice",
+            "The extended essay",
+            "The HL extension only"
+          ],
+          "answer": 0,
+          "explanation": "Paper 2 assesses engaging with ethnography, worth 40% at SL and 45% at HL."
+        },
+        {
+          "q": "Which of these is an area of inquiry named in the guide?",
+          "options": [
+            "Religion and myth",
+            "Education systems",
+            "Law and order",
+            "Movement, time and space"
+          ],
+          "answer": 3,
+          "explanation": "Movement, time and space is one of the nine areas; the others are not named as areas."
+        },
+        {
+          "q": "Why do examiners expect students to question an ethnography rather than only summarize it?",
+          "options": [
+            "Because ethnographies are usually inaccurate",
+            "Because the account is shaped by the author's methods and position",
+            "Because fieldwork is always unethical",
+            "Because statistics are more reliable"
+          ],
+          "answer": 1,
+          "explanation": "Ethnographic knowledge is situated, so the author's methods, timing and position form part of the analysis."
+        }
+      ],
+      "flashcards": [
+        [
+          "Group 1 areas of inquiry",
+          "Classifying the world; health, illness and healing; the body."
+        ],
+        [
+          "Group 3 areas of inquiry",
+          "Conflict; development; production, exchange and consumption."
+        ],
+        [
+          "SL and HL coverage",
+          "SL: one area from each of three groups. HL: those three plus a fourth from any group."
+        ],
+        [
+          "What to remember per ethnography",
+          "Author, place and date, methods used, the key concept it illustrates, two detailed examples."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain why the context in which an ethnography was produced matters when you use it as evidence.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States that ethnographic knowledge is produced by a particular researcher in a particular time and place.",
+              "keywords": [
+                "context",
+                "time",
+                "period",
+                "researcher",
+                "author",
+                "situated"
+              ]
+            },
+            {
+              "point": "Links methods or access to what the account can show.",
+              "keywords": [
+                "method",
+                "participant observation",
+                "interview",
+                "access",
+                "informant",
+                "language"
+              ]
+            },
+            {
+              "point": "Notes the effect of the researcher's position, or that conditions may have changed since.",
+              "keywords": [
+                "position",
+                "reflex",
+                "bias",
+                "gender",
+                "colonial",
+                "chang",
+                "outdated"
+              ]
+            }
+          ],
+          "modelAnswer": "An ethnography is made by someone, somewhere, at a particular time, so it records a version of social life rather than the whole of it. The methods matter, because an account built from interviews with male elders will show different things from one built from months of participant observation with young women. The researcher's own position also shapes access and interpretation, and the society itself may have changed since the fieldwork, so the account should be used as situated evidence and compared with other material."
+        }
+      ]
+    },
+    {
+      "name": "Fieldwork",
+      "summary": "Engaging in anthropological practice, the internal assessment, in which students carry out their own small-scale fieldwork and reflect on it (20% at SL and 25% at HL).",
+      "notes": [
+        "Participant observation is the discipline's signature method: taking part in daily activity over time while recording what happens, which produces depth rather than breadth.",
+        "At SL the internal assessment is limited fieldwork, submitted as an observation report, an extension of the initial fieldwork, a second collection and analysis of data, and a critical reflection.",
+        "At HL the fieldwork is more extensive and is submitted with a proposal form, a critical reflection and a research report with reflection.",
+        "Ethics comes first: get informed consent, explain what the research is for, protect anonymity, avoid harm, and do not record people who have not agreed to take part.",
+        "Positionality shapes what you can see, so write about your own age, gender, language and relationship to the setting instead of pretending to be invisible.",
+        "A small study cannot be generalized to a whole population, so the reflection should state the limits of the sample and the methods honestly."
+      ],
+      "definitions": [
+        [
+          "Participant observation",
+          "Taking part in the everyday life of a group over an extended period while systematically observing and recording it."
+        ],
+        [
+          "Informed consent",
+          "Agreement to take part given freely by someone who understands the purpose of the research and how the material will be used."
+        ],
+        [
+          "Positionality",
+          "The researcher's own social position and relationships, which affect access, interpretation and what participants are willing to say."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the weighting of the internal assessment at SL?",
+          "options": [
+            "20%",
+            "25%",
+            "30%",
+            "40%"
+          ],
+          "answer": 0,
+          "explanation": "The internal assessment is 20% at SL and 25% at HL."
+        },
+        {
+          "q": "Which of these is the strongest example of participant observation?",
+          "options": [
+            "Sending a questionnaire to 200 households",
+            "Reading published statistics about a town",
+            "Helping at a community kitchen each week and keeping field notes",
+            "Interviewing one person once by phone"
+          ],
+          "answer": 2,
+          "explanation": "Participant observation means joining in the activity over time while recording systematically."
+        },
+        {
+          "q": "A student wants to record a religious service without telling the congregation. This is unacceptable mainly because it:",
+          "options": [
+            "Produces poor quality audio",
+            "Takes too long to transcribe",
+            "Is not a recognized method",
+            "Collects data without informed consent"
+          ],
+          "answer": 3,
+          "explanation": "Participants must know the research is happening and agree to it before any recording is made."
+        },
+        {
+          "q": "Writing about your own gender and language skills in the reflection is an example of:",
+          "options": [
+            "Ethnocentrism",
+            "Reflexivity",
+            "Thick description",
+            "Redistribution"
+          ],
+          "answer": 1,
+          "explanation": "Reflexivity means examining how your own position shaped the data you were able to gather."
+        }
+      ],
+      "flashcards": [
+        [
+          "SL internal assessment parts",
+          "Observation report, extension of the initial fieldwork, second data collection and analysis, critical reflection."
+        ],
+        [
+          "HL internal assessment parts",
+          "Proposal form, critical reflection, and a research report with reflection."
+        ],
+        [
+          "Three ethical musts",
+          "Informed consent, anonymity where needed, and no harm to participants."
+        ],
+        [
+          "Main limit of a school fieldwork study",
+          "A small, local sample studied briefly, so findings cannot be generalized."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe two ethical issues a student must address before starting fieldwork, and explain how each can be handled.",
+          "marks": 4,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Identifies informed consent as an issue.",
+              "keywords": [
+                "consent",
+                "permission",
+                "agree",
+                "inform"
+              ]
+            },
+            {
+              "point": "Explains how consent is obtained, such as explaining the purpose and asking before recording.",
+              "keywords": [
+                "explain",
+                "purpose",
+                "ask",
+                "before",
+                "withdraw"
+              ]
+            },
+            {
+              "point": "Identifies anonymity, privacy or harm as a second issue.",
+              "keywords": [
+                "anonym",
+                "privacy",
+                "confidential",
+                "harm",
+                "pseudonym",
+                "name"
+              ]
+            },
+            {
+              "point": "Explains how it is handled, such as using pseudonyms or storing notes securely.",
+              "keywords": [
+                "pseudonym",
+                "secure",
+                "store",
+                "remove",
+                "omit",
+                "protect"
+              ]
+            }
+          ],
+          "modelAnswer": "The first issue is consent. Participants must be told what the study is about, what will be recorded and that they can stop taking part, and they should agree before any notes or recordings are made. The second is the protection of the people who help you, since a small setting makes individuals easy to identify. This can be handled by using pseudonyms, leaving out details that would identify a person or place, and keeping field notes somewhere private. Both steps should then be described honestly in the critical reflection, including anything you would do differently."
+        }
+      ]
+    },
+    {
+      "name": "Power and change",
+      "summary": "The key concepts power and change, studied through areas of inquiry such as conflict and development, and extended at HL by anthropological theories used to evaluate ethnographic material.",
+      "notes": [
+        "Power is treated as relational rather than as a possession: it runs through institutions, language, gender and everyday routine, and it produces behaviour as well as restricting it.",
+        "Change can come from inside a society or from outside it, through migration, markets, technology, state policy or conflict, and people respond actively rather than simply receiving it.",
+        "Anthropology grew up alongside colonial rule, which is why the discipline is careful about who speaks for whom and why reflexivity is built into the course.",
+        "Development projects are a standard case study, since they show expert knowledge meeting local knowledge, and outcomes that often differ from the stated aims.",
+        "Globalization does not erase local difference: people adopt goods and ideas selectively, which is sometimes described as localization or appropriation.",
+        "At HL, theories such as functionalism, structuralism, interpretive anthropology, feminist and postcolonial approaches are used to evaluate ethnographies, and HL Paper 2 requires two Section B answers from two different areas of inquiry."
+      ],
+      "definitions": [
+        [
+          "Power",
+          "The capacity to shape the actions, choices and categories of others, exercised through relationships, institutions and knowledge."
+        ],
+        [
+          "Agency",
+          "The capacity of people to act on their own judgment within the constraints set by their social position."
+        ],
+        [
+          "Appropriation",
+          "Taking an outside object, practice or idea and reworking it so that it fits local meanings and uses."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Describing power as relational means that it is:",
+          "options": [
+            "Held only by governments",
+            "Produced within relationships and everyday practice",
+            "The same as physical force",
+            "Impossible to study ethnographically"
+          ],
+          "answer": 1,
+          "explanation": "Power is exercised in relationships and routines, not simply owned by one group at the top."
+        },
+        {
+          "q": "An ethnographer finds that villagers use a donor-funded irrigation scheme for purposes the planners never intended. This best illustrates:",
+          "options": [
+            "Ethnocentrism",
+            "Redistribution",
+            "Agency and appropriation",
+            "Thick description"
+          ],
+          "answer": 2,
+          "explanation": "People rework outside interventions to fit their own priorities, which is agency expressed through appropriation."
+        },
+        {
+          "q": "Why does the course treat the colonial history of anthropology as important?",
+          "options": [
+            "Because colonial records are the only reliable data",
+            "Because it explains why fieldwork is short",
+            "Because it shows that theory is unnecessary",
+            "Because it raises questions about who produces knowledge about whom"
+          ],
+          "answer": 3,
+          "explanation": "The discipline's colonial setting is why reflexivity and representation are part of anthropological thinking."
+        },
+        {
+          "q": "Which statement about globalization fits the anthropological evidence best?",
+          "options": [
+            "Local practice is reworked rather than simply replaced",
+            "All societies are becoming culturally identical",
+            "Only wealthy societies are affected",
+            "It has no effect on kinship or exchange"
+          ],
+          "answer": 0,
+          "explanation": "Ethnographies repeatedly show selective adoption and local reworking of global goods and ideas."
+        }
+      ],
+      "flashcards": [
+        [
+          "Power in one line",
+          "A relation, not a thing: it works through institutions, language and routine, and it shapes what seems normal."
+        ],
+        [
+          "Agency in one line",
+          "People act on their own judgment within constraints, so they are never only victims of structure."
+        ],
+        [
+          "Why is development a useful case?",
+          "It shows expert and local knowledge meeting, and outcomes that differ from the stated plan."
+        ],
+        [
+          "HL extension",
+          "Using anthropological theories, such as functionalism, structuralism, interpretive, feminist and postcolonial approaches, to evaluate ethnography."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Discuss, with reference to ethnographic material, how social change affects relations of power within a community.",
+          "marks": 5,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Identifies a source of change, such as migration, markets, technology or state policy.",
+              "keywords": [
+                "migration",
+                "market",
+                "technolog",
+                "wage",
+                "polic",
+                "road",
+                "school"
+              ]
+            },
+            {
+              "point": "Describes relations of power before or outside that change.",
+              "keywords": [
+                "elder",
+                "chief",
+                "gender",
+                "caste",
+                "class",
+                "authorit",
+                "hierarch"
+              ]
+            },
+            {
+              "point": "Uses specific ethnographic material rather than general assertion.",
+              "keywords": [
+                "ethnograph",
+                "fieldwork",
+                "among the",
+                "study",
+                "case"
+              ]
+            },
+            {
+              "point": "Shows how people respond, resist or adapt, using agency.",
+              "keywords": [
+                "agency",
+                "resist",
+                "adapt",
+                "negotiat",
+                "appropriat",
+                "strateg"
+              ]
+            },
+            {
+              "point": "Reaches a balanced conclusion about continuity as well as change.",
+              "keywords": [
+                "conclu",
+                "continuity",
+                "persist",
+                "on balance",
+                "both",
+                "overall"
+              ]
+            }
+          ],
+          "modelAnswer": "Wage labour and migration are common sources of change in ethnographic accounts, because they give young people income that does not pass through senior kin. Where authority used to rest with elders who controlled land and marriage payments, earnings from outside can loosen that control and let younger members make their own decisions about work and marriage. The ethnographic detail matters here, since the same wages can also be sent home and used to strengthen a household's standing, so change does not always reduce the power of elders. People also respond strategically, adopting new goods while keeping older obligations alive. Overall, change rearranges power rather than simply removing it, and good answers show both the shift and what has stayed in place."
+        }
+      ]
+    },
+    {
+      "name": "E1 The nine key concepts",
+      "summary": "The words you will use in every answer.",
+      "notes": [
+        "The nine key concepts are belief and knowledge, change, culture, identity, materiality, power, social relations, society and symbolism.",
+        "Culture is learned and shared, but never fully agreed. It is a process and not a box.",
+        "Social relations are the ties between people, such as kinship, friendship and work.",
+        "Symbols stand for something else, such as a flag or a wedding ring. Their meaning depends on context.",
+        "Materiality is about how things shape people, as well as people making things.",
+        "Power works through force, but also through what seems normal.",
+        "Use a concept to explain ethnography, and do not only define it."
+      ],
+      "definitions": [
+        [
+          "Culture",
+          "Learned and shared ways of living and giving meaning."
+        ],
+        [
+          "Materiality",
+          "The way in which objects and spaces shape social life."
+        ],
+        [
+          "Symbolism",
+          "The use of things, words or acts to stand for something else."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is not one of the nine key concepts?",
+          "options": [
+            "Profit",
+            "Power",
+            "Identity",
+            "Materiality"
+          ],
+          "answer": 0,
+          "explanation": "Profit can still be studied under production and exchange."
+        },
+        {
+          "q": "A phone changes how friends meet. Which concept fits best?",
+          "options": [
+            "Descent",
+            "Race",
+            "Ritual purity",
+            "Materiality"
+          ],
+          "answer": 3,
+          "explanation": "The object shapes relations."
+        },
+        {
+          "q": "Why is culture not a box?",
+          "options": [
+            "It has no content",
+            "It is only art",
+            "It changes, and its members disagree",
+            "It is written in law"
+          ],
+          "answer": 2,
+          "explanation": "Borders between cultures are open."
+        },
+        {
+          "q": "A handshake has different meanings in different places. What does this show?",
+          "options": [
+            "Symbols are natural",
+            "Symbols depend on context",
+            "Hands are the same",
+            "Culture is biology"
+          ],
+          "answer": 1,
+          "explanation": "Meaning is learned."
+        },
+        {
+          "q": "How should a key concept be used in an essay?",
+          "options": [
+            "To explain an ethnographic example",
+            "As a title only",
+            "As a list",
+            "To replace examples"
+          ],
+          "answer": 0,
+          "explanation": "Analysis links the two."
+        },
+        {
+          "q": "Which is an example of hidden power?",
+          "options": [
+            "A soldier with a gun",
+            "A fight in a street",
+            "A signed fine",
+            "People accept an unequal rule as normal"
+          ],
+          "answer": 3,
+          "explanation": "Bourdieu called this symbolic violence."
+        }
+      ],
+      "flashcards": [
+        [
+          "Social relations",
+          "Ties between people, such as kinship, friendship and work."
+        ],
+        [
+          "Difference between culture and society",
+          "Culture is about meaning; society is about how people are organized."
+        ],
+        [
+          "Identity",
+          "How people see themselves and are seen by others."
+        ],
+        [
+          "Ethnocentrism",
+          "Judging others by the standards of your own culture."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain the concept of symbolism with an example.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Definition",
+              "keywords": [
+                "stands for"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "ring",
+                "flag"
+              ]
+            },
+            {
+              "point": "Context",
+              "keywords": [
+                "context"
+              ]
+            }
+          ],
+          "modelAnswer": "A symbol is something that stands for something else. A wedding ring is metal, but it stands for a bond and its duties. The meaning depends on context: in some places the ring is worn on the right hand, and in others on the left."
+        },
+        {
+          "q": "Compare the concepts of culture and society.",
+          "marks": 3,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Culture",
+              "keywords": [
+                "meaning"
+              ]
+            },
+            {
+              "point": "Society",
+              "keywords": [
+                "organi"
+              ]
+            },
+            {
+              "point": "Link",
+              "keywords": [
+                "both"
+              ]
+            }
+          ],
+          "modelAnswer": "Culture is about shared meaning, such as beliefs and customs. Society is about how people are organized in groups and roles. Both are linked, because roles only work if people share ideas about them."
+        },
+        {
+          "q": "Discuss how the concept of power can help to understand a school.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Formal",
+              "keywords": [
+                "rules",
+                "teachers"
+              ]
+            },
+            {
+              "point": "Hidden",
+              "keywords": [
+                "normal"
+              ]
+            },
+            {
+              "point": "Resistance",
+              "keywords": [
+                "resist"
+              ]
+            }
+          ],
+          "modelAnswer": "Teachers have formal power through rules and marks. Less visible power lies in what seems normal, such as whose language counts as correct. Students also resist, for example with jokes or changes to uniform. The concept shows that a school does more than teach subjects."
+        }
+      ],
+      "syllabus": "Part 1: the language of anthropology."
+    },
+    {
+      "name": "E2 Fieldwork and methods",
+      "summary": "Living with people to understand their lives.",
+      "notes": [
+        "Participant observation means joining in daily life for a long time while watching and taking notes.",
+        "Malinowski made long fieldwork in the local language a standard after his stay in the Trobriand Islands (1915 to 1918).",
+        "Other methods: interviews, life histories, genealogies, surveys, maps, photographs and digital ethnography.",
+        "Emic means the insider's view. Etic means the analyst's view.",
+        "Reflexivity: the researcher's age, gender, class and nation affect access and results.",
+        "Ethics: informed consent, no harm, privacy and giving something back.",
+        "Multi-sited fieldwork follows people, things or ideas across places."
+      ],
+      "definitions": [
+        [
+          "Participant observation",
+          "Taking part in people's daily lives while observing them."
+        ],
+        [
+          "Emic",
+          "From the point of view of the people studied."
+        ],
+        [
+          "Etic",
+          "From the point of view of the analyst."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which method did Malinowski make central?",
+          "options": [
+            "Laboratory tests",
+            "Long participant observation",
+            "Reading travel books only",
+            "Short phone surveys"
+          ],
+          "answer": 1,
+          "explanation": "He learned the local language."
+        },
+        {
+          "q": "A villager explains a ritual in her own words. Which view is this?",
+          "options": [
+            "Etic",
+            "Emic",
+            "Statistical",
+            "Neutral"
+          ],
+          "answer": 1,
+          "explanation": "It is the insider's view."
+        },
+        {
+          "q": "Why does reflexivity matter?",
+          "options": [
+            "It makes notes shorter",
+            "It hides errors",
+            "The researcher influences what is seen and said",
+            "It proves theories"
+          ],
+          "answer": 2,
+          "explanation": "Two researchers may get different answers."
+        },
+        {
+          "q": "Which study is multi-sited?",
+          "options": [
+            "Following a T-shirt from factory to market",
+            "One year in one house",
+            "A library visit",
+            "A census"
+          ],
+          "answer": 0,
+          "explanation": "It moves with the object."
+        },
+        {
+          "q": "What does informed consent require?",
+          "options": [
+            "A police permit only",
+            "A gift",
+            "A group photo",
+            "People know the purpose and can say no"
+          ],
+          "answer": 3,
+          "explanation": "It should continue through the whole study."
+        },
+        {
+          "q": "What is a strength of participant observation?",
+          "options": [
+            "It is very fast",
+            "It shows what people do, as well as what they say",
+            "It needs no language",
+            "It covers millions of people"
+          ],
+          "answer": 1,
+          "explanation": "It gives depth and not breadth."
+        }
+      ],
+      "flashcards": [
+        [
+          "Emic and etic",
+          "The insider's view, and the analyst's view."
+        ],
+        [
+          "Ethnography",
+          "Both the research process and the book that comes from it."
+        ],
+        [
+          "Key informant",
+          "A person who gives a researcher much help and knowledge."
+        ],
+        [
+          "Digital ethnography",
+          "Fieldwork in online spaces."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline two strengths and one limit of participant observation.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Depth",
+              "keywords": [
+                "detail",
+                "depth"
+              ]
+            },
+            {
+              "point": "Trust",
+              "keywords": [
+                "trust"
+              ]
+            },
+            {
+              "point": "Limit",
+              "keywords": [
+                "time",
+                "small"
+              ]
+            }
+          ],
+          "modelAnswer": "It gives depth, because the researcher sees daily life in detail. Trust grows, so people share more. It takes much time and covers a small group."
+        },
+        {
+          "q": "Explain how the identity of a researcher can affect fieldwork.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Access",
+              "keywords": [
+                "access"
+              ]
+            },
+            {
+              "point": "Answers",
+              "keywords": [
+                "tell"
+              ]
+            },
+            {
+              "point": "Response",
+              "keywords": [
+                "reflect"
+              ]
+            }
+          ],
+          "modelAnswer": "A male researcher may have no access to women's spaces. People may tell a foreigner different things from what they tell a neighbour. The researcher should reflect on this in the text, so that readers can judge."
+        },
+        {
+          "q": "Discuss an ethical problem that can arise in fieldwork.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Problem",
+              "keywords": [
+                "illegal",
+                "secret"
+              ]
+            },
+            {
+              "point": "One side",
+              "keywords": [
+                "protect"
+              ]
+            },
+            {
+              "point": "Other side",
+              "keywords": [
+                "harm"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "A researcher may learn that a friend in the field does illegal work. They should protect people who trusted them, and names must be hidden. But if someone is at risk of serious harm, silence may also be wrong. I conclude that the main rule is to avoid harm, and that limits of privacy should be explained at the start."
+        }
+      ],
+      "syllabus": "Part 1: the practice of anthropology."
+    },
+    {
+      "name": "E3 Thinking and theory",
+      "summary": "The big ideas and debates behind the studies.",
+      "notes": [
+        "Holism looks at how parts of social life are linked. Comparison shows what is general and what is special.",
+        "Cultural relativism (Boas): understand a practice in its own context before judging it. It is a method and does not mean that everything is acceptable.",
+        "Functionalism (Malinowski, Radcliffe-Brown): institutions meet needs or keep society together.",
+        "Structuralism (Lévi-Strauss): patterns such as raw and cooked order human thought.",
+        "Interpretive anthropology (Geertz): culture is a web of meaning, and we need thick description.",
+        "Marxist, feminist and postcolonial approaches ask about power, gender and empire.",
+        "Practice theory (Bourdieu) links structure and agency through habitus. HL students use theory in more depth."
+      ],
+      "definitions": [
+        [
+          "Cultural relativism",
+          "Understanding a practice in its own cultural context."
+        ],
+        [
+          "Agency",
+          "The ability of people to act and make choices."
+        ],
+        [
+          "Habitus",
+          "Learned habits of body and mind that guide action."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Who used the term thick description?",
+          "options": [
+            "Franz Boas",
+            "Karl Marx",
+            "Clifford Geertz",
+            "Claude Lévi-Strauss"
+          ],
+          "answer": 2,
+          "explanation": "It explains the meaning of an act and not only the act."
+        },
+        {
+          "q": "A ritual is explained as keeping the group together. Which theory is this?",
+          "options": [
+            "Structuralism",
+            "Feminism",
+            "Postcolonial theory",
+            "Functionalism"
+          ],
+          "answer": 3,
+          "explanation": "It asks what the ritual does for society."
+        },
+        {
+          "q": "What does cultural relativism ask of a researcher?",
+          "options": [
+            "To agree with all customs",
+            "To avoid all questions",
+            "To understand before judging",
+            "To convert people"
+          ],
+          "answer": 2,
+          "explanation": "It is a method."
+        },
+        {
+          "q": "Which concept links upbringing with habits of taste and movement?",
+          "options": [
+            "Habitus",
+            "Totem",
+            "Potlatch",
+            "Endogamy"
+          ],
+          "answer": 0,
+          "explanation": "It is Bourdieu's term."
+        },
+        {
+          "q": "What do postcolonial critics point out?",
+          "options": [
+            "Fieldwork is too short",
+            "Early anthropology was tied to empire",
+            "Culture does not exist",
+            "Numbers are better"
+          ],
+          "answer": 1,
+          "explanation": "They ask who speaks for whom."
+        },
+        {
+          "q": "Structure and agency are about what?",
+          "options": [
+            "Buildings and offices",
+            "Social limits and people's choices",
+            "Bones and tools",
+            "Maps and dates"
+          ],
+          "answer": 1,
+          "explanation": "Most modern theories try to join them."
+        }
+      ],
+      "flashcards": [
+        [
+          "Holism",
+          "Studying how all parts of social life are linked."
+        ],
+        [
+          "Franz Boas",
+          "Argued against ranking cultures and races."
+        ],
+        [
+          "Lévi-Strauss",
+          "Looked for shared structures of thought, often in pairs of opposites."
+        ],
+        [
+          "Structure",
+          "Lasting social patterns that shape action."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain the difference between structure and agency with an example.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Structure",
+              "keywords": [
+                "class",
+                "limits"
+              ]
+            },
+            {
+              "point": "Agency",
+              "keywords": [
+                "choose",
+                "choice"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "student",
+                "girl"
+              ]
+            }
+          ],
+          "modelAnswer": "Structure means social patterns that set limits, such as class or gender rules. Agency is people's power to choose and act. A girl in a poor village may face structures that keep her at home, yet she finds a way to study by radio."
+        },
+        {
+          "q": "Evaluate functionalism as an approach.",
+          "marks": 3,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Strength",
+              "keywords": [
+                "linked",
+                "together"
+              ]
+            },
+            {
+              "point": "Weakness",
+              "keywords": [
+                "conflict",
+                "change"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "overall"
+              ]
+            }
+          ],
+          "modelAnswer": "Functionalism shows how customs that look strange are linked with other parts of life. It explains conflict and change poorly, and it can make inequality look useful. Overall it is a good first question, but not a full explanation."
+        },
+        {
+          "q": "Discuss whether cultural relativism makes moral criticism impossible.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "judge"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "method"
+              ]
+            },
+            {
+              "point": "Inside voices",
+              "keywords": [
+                "inside",
+                "members"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "If every culture sets its own standard, outsiders seem to have no right to judge. But relativism is a method for understanding, not a rule that all is right. People inside a culture often criticize it themselves. I conclude that understanding should come first, and criticism can follow with care and in support of local voices."
+        }
+      ],
+      "syllabus": "Part 1: anthropological thinking."
+    },
+    {
+      "name": "1. Belonging",
+      "summary": "Kinship, nation and who is one of us.",
+      "notes": [
+        "People belong to families, nations, religions, clubs and online groups. Belonging can be given, chosen or denied.",
+        "Kinship is more than blood. Marriage, adoption, food and care also make relatives.",
+        "Carsten studied Langkawi in Malaysia, where people become kin by living and eating together.",
+        "Anderson called nations imagined communities: members never meet most others but feel a bond, helped by print and schools.",
+        "Citizenship, passports and ID decide who has legal belonging.",
+        "Migrants and stateless people show the borders of belonging most clearly.",
+        "Belonging includes some and leaves out others."
+      ],
+      "definitions": [
+        [
+          "Kinship",
+          "Socially recognized ties of family."
+        ],
+        [
+          "Imagined community",
+          "Anderson's term for a nation whose members feel a bond without knowing each other."
+        ],
+        [
+          "Descent",
+          "Tracing membership of a group through ancestors."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What makes people kin in Carsten's study of Langkawi?",
+          "options": [
+            "Living and eating together, as well as birth",
+            "Only DNA tests",
+            "Only passports",
+            "Only names"
+          ],
+          "answer": 0,
+          "explanation": "Kinship is a process."
+        },
+        {
+          "q": "Why did Anderson call the nation imagined?",
+          "options": [
+            "Nations do not exist",
+            "It is a dream",
+            "It has no borders",
+            "Members feel a bond with people they never meet"
+          ],
+          "answer": 3,
+          "explanation": "Imagined does not mean false."
+        },
+        {
+          "q": "A group traces membership through the mother's line. What is this called?",
+          "options": [
+            "Patrilineal descent",
+            "Bilateral trade",
+            "Matrilineal descent",
+            "Exogamy"
+          ],
+          "answer": 2,
+          "explanation": "The Minangkabau of Indonesia are an example."
+        },
+        {
+          "q": "Which document marks legal belonging to a state?",
+          "options": [
+            "A menu",
+            "A passport",
+            "A photo album",
+            "A song"
+          ],
+          "answer": 1,
+          "explanation": "Those without one may lose rights."
+        },
+        {
+          "q": "What does belonging always involve?",
+          "options": [
+            "Including some people and leaving out others",
+            "Equal power",
+            "One religion",
+            "Written rules"
+          ],
+          "answer": 0,
+          "explanation": "Borders make groups."
+        },
+        {
+          "q": "What is chosen kinship?",
+          "options": [
+            "Marriage by law only",
+            "A royal title",
+            "A blood test",
+            "Close friends treated as family"
+          ],
+          "answer": 3,
+          "explanation": "Weston studied it among gay and lesbian people in the USA."
+        }
+      ],
+      "flashcards": [
+        [
+          "Janet Carsten",
+          "Studied how people become kin in Langkawi, Malaysia."
+        ],
+        [
+          "Benedict Anderson",
+          "Wrote Imagined Communities in 1983."
+        ],
+        [
+          "Exogamy",
+          "Marriage outside one's group."
+        ],
+        [
+          "Stateless person",
+          "A person whom no state accepts as a citizen."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline two ways in which belonging can be created.",
+          "marks": 2,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Kin",
+              "keywords": [
+                "food",
+                "eating"
+              ]
+            },
+            {
+              "point": "Nation",
+              "keywords": [
+                "school",
+                "flag"
+              ]
+            }
+          ],
+          "modelAnswer": "People can become kin by living in one house and eating together. Nations create belonging through school lessons, flags and holidays."
+        },
+        {
+          "q": "With reference to ethnographic material, explain how kinship is more than biology.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Study",
+              "keywords": [
+                "carsten"
+              ]
+            },
+            {
+              "point": "Evidence",
+              "keywords": [
+                "rice",
+                "house"
+              ]
+            },
+            {
+              "point": "Concept",
+              "keywords": [
+                "process",
+                "social"
+              ]
+            }
+          ],
+          "modelAnswer": "Carsten did fieldwork in Langkawi, Malaysia. People there say that shared rice and life in one house make shared blood over time, so a foster child becomes kin. Kinship is thus a social process and not only a fact of birth."
+        },
+        {
+          "q": "Discuss how migration changes belonging.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Loss",
+              "keywords": [
+                "exclu"
+              ]
+            },
+            {
+              "point": "New ties",
+              "keywords": [
+                "community",
+                "online"
+              ]
+            },
+            {
+              "point": "Two places",
+              "keywords": [
+                "both"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Migrants may be excluded by law, language or racism in the new place. They also build a new community through food, worship and work, and keep old ties online. Many feel that they belong to both places at once. I conclude that migration does not end belonging, but makes it more layered and more openly debated."
+        }
+      ],
+      "syllabus": "Area of inquiry: belonging."
+    },
+    {
+      "name": "2. Classifying the world",
+      "summary": "How people sort things, people and ideas.",
+      "notes": [
+        "All societies classify, but not in the same way. Categories feel natural, but they are learned.",
+        "Mary Douglas: dirt is matter out of place. Shoes are not dirty on the floor, but they are on the table.",
+        "Food rules, purity and taboo mark borders between groups.",
+        "Race is a social classification with no clear biological basis, yet racism has real effects.",
+        "Gender categories vary: hijra in South Asia and fa'afafine in Samoa are examples of roles beyond two.",
+        "States classify people through census, caste, tribe and nationality. This gives and removes rights.",
+        "Things that do not fit a category may be seen as dangerous or sacred."
+      ],
+      "definitions": [
+        [
+          "Taboo",
+          "A strong social ban on an act, word or thing."
+        ],
+        [
+          "Classification",
+          "Sorting things or people into categories."
+        ],
+        [
+          "Social construct",
+          "Something that exists because people agree to treat it as real."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What did Mary Douglas mean by dirt?",
+          "options": [
+            "Matter out of place",
+            "Soil",
+            "Germs only",
+            "Old objects"
+          ],
+          "answer": 0,
+          "explanation": "It shows a system of order."
+        },
+        {
+          "q": "Which statement about race fits modern anthropology?",
+          "options": [
+            "It is a fixed biological ranking",
+            "It has no effects",
+            "It is the same everywhere",
+            "It is a social category with real effects"
+          ],
+          "answer": 3,
+          "explanation": "Categories differ between Brazil and the USA."
+        },
+        {
+          "q": "Why does a census matter?",
+          "options": [
+            "It only counts houses",
+            "It has no influence",
+            "It fixes categories that affect rights and money",
+            "It is a ritual"
+          ],
+          "answer": 2,
+          "explanation": "People may be forced to choose one box."
+        },
+        {
+          "q": "What are hijra?",
+          "options": [
+            "A caste of kings",
+            "A recognized gender role in South Asia beyond man and woman",
+            "A food rule",
+            "A type of house"
+          ],
+          "answer": 1,
+          "explanation": "India's highest court recognized a third gender in 2014."
+        },
+        {
+          "q": "Why can things between categories seem powerful?",
+          "options": [
+            "They upset the normal order",
+            "They are heavy",
+            "They are common",
+            "They are cheap"
+          ],
+          "answer": 0,
+          "explanation": "They may be avoided or honoured."
+        },
+        {
+          "q": "Which rule classifies food?",
+          "options": [
+            "Water boils at 100 degrees",
+            "Apples fall",
+            "Bread is sold in shops",
+            "Pork is not eaten by many Muslims and Jews"
+          ],
+          "answer": 3,
+          "explanation": "It also marks group identity."
+        }
+      ],
+      "flashcards": [
+        [
+          "Book by Mary Douglas",
+          "Purity and Danger, 1966."
+        ],
+        [
+          "Liminal",
+          "In between two states or categories."
+        ],
+        [
+          "Emic categories",
+          "Categories used by the people themselves."
+        ],
+        [
+          "Two effects of state classification",
+          "It can give rights and take them away."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain Douglas's idea that dirt is matter out of place.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Order",
+              "keywords": [
+                "order"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "shoes",
+                "hair"
+              ]
+            },
+            {
+              "point": "Meaning",
+              "keywords": [
+                "categor"
+              ]
+            }
+          ],
+          "modelAnswer": "For Douglas, dirt is not a thing in itself but something that breaks an order. Hair is fine on a head, but dirty in soup. Reactions to dirt therefore show the categories of a society."
+        },
+        {
+          "q": "Compare how two societies classify gender.",
+          "marks": 3,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "First",
+              "keywords": [
+                "samoa"
+              ]
+            },
+            {
+              "point": "Second",
+              "keywords": [
+                "two"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "role"
+              ]
+            }
+          ],
+          "modelAnswer": "In Samoa fa'afafine have a recognized role: they are born male, live in a feminine way and often care for family. In many Western states law long allowed only two genders. The comparison shows that the number and meaning of gender roles are social."
+        },
+        {
+          "q": "Discuss how classification can be a form of power.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "State",
+              "keywords": [
+                "census",
+                "id"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "rights"
+              ]
+            },
+            {
+              "point": "Resistance",
+              "keywords": [
+                "claim",
+                "change"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "In South Africa under apartheid, the state put each person in a racial group on an ID card. The category decided rights to housing, school and marriage. People also change or claim categories, as Dalits did in India. I conclude that classification is power because it turns ideas into rules, but it can be contested."
+        }
+      ],
+      "syllabus": "Area of inquiry: classifying the world."
+    },
+    {
+      "name": "3. Communication, expression and technology",
+      "summary": "Language, art, media and digital life.",
+      "notes": [
+        "Language does things: a promise, a curse or a greeting changes relations.",
+        "How people speak shows class, region and gender. Accent can bring respect or prejudice.",
+        "Art, dance and dress express identity and protest.",
+        "Media are used differently in different places. Miller's team studied social media in nine places and found many local uses.",
+        "Abu-Lughod studied love poems among Awlad Ali Bedouin women, who could say in verse what honour did not let them say openly.",
+        "Technology is social: who has access, who controls it and who is watched?",
+        "Material objects, such as phones, carry status and feeling."
+      ],
+      "definitions": [
+        [
+          "Speech act",
+          "An utterance that does something, such as a promise."
+        ],
+        [
+          "Code-switching",
+          "Moving between languages or styles in one conversation."
+        ],
+        [
+          "Digital divide",
+          "Unequal access to digital technology."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What did Abu-Lughod find in Bedouin women's poems?",
+          "options": [
+            "Trade prices",
+            "Feelings that could not be said openly",
+            "Maps of wells",
+            "State laws"
+          ],
+          "answer": 1,
+          "explanation": "Poetry gave a safe form."
+        },
+        {
+          "q": "I now pronounce you married is an example of what?",
+          "options": [
+            "A speech act",
+            "A joke",
+            "A dialect",
+            "A loan word"
+          ],
+          "answer": 0,
+          "explanation": "The words change a status."
+        },
+        {
+          "q": "What did studies of social media in nine places show?",
+          "options": [
+            "Everyone uses them the same way",
+            "Nobody uses them",
+            "People shape platforms to local aims",
+            "They end all culture"
+          ],
+          "answer": 2,
+          "explanation": "Technology does not have one effect."
+        },
+        {
+          "q": "Which is code-switching?",
+          "options": [
+            "A teenager who mixes Azerbaijani and Russian with friends",
+            "A broken phone",
+            "A secret password",
+            "A silent film"
+          ],
+          "answer": 0,
+          "explanation": "The mix can show identity."
+        },
+        {
+          "q": "Why can an accent matter in a job interview?",
+          "options": [
+            "It changes grammar rules",
+            "It affects hearing",
+            "It is illegal",
+            "Listeners link it with class or origin"
+          ],
+          "answer": 3,
+          "explanation": "Language carries social meaning."
+        },
+        {
+          "q": "Which question about technology is anthropological?",
+          "options": [
+            "How fast is the chip?",
+            "How do grandparents use video calls to care for grandchildren?",
+            "How many pixels are there?",
+            "What does it weigh?"
+          ],
+          "answer": 1,
+          "explanation": "It looks at social relations."
+        }
+      ],
+      "flashcards": [
+        [
+          "Lila Abu-Lughod",
+          "Wrote Veiled Sentiments about Bedouin poetry in Egypt."
+        ],
+        [
+          "Daniel Miller",
+          "Led a comparative study of social media."
+        ],
+        [
+          "Performative",
+          "Doing something by saying it."
+        ],
+        [
+          "Expression of protest",
+          "Songs, murals, clothes or silence."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline how art can express identity, with one example.",
+          "marks": 2,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Art form",
+              "keywords": [
+                "carpet",
+                "dance",
+                "tattoo"
+              ]
+            },
+            {
+              "point": "Identity",
+              "keywords": [
+                "identity"
+              ]
+            }
+          ],
+          "modelAnswer": "Among Māori, tattoo (moko) shows family and status. A person who wears it today may express pride in Māori identity."
+        },
+        {
+          "q": "With reference to ethnographic material, explain how people communicate indirectly.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Study",
+              "keywords": [
+                "abu-lughod"
+              ]
+            },
+            {
+              "point": "Evidence",
+              "keywords": [
+                "poem"
+              ]
+            },
+            {
+              "point": "Reason",
+              "keywords": [
+                "honour"
+              ]
+            }
+          ],
+          "modelAnswer": "Abu-Lughod lived with Awlad Ali Bedouin in Egypt. Women recited short poems about love and pain that they would not state in normal talk. The code of honour asked for self-control, so poetry allowed feeling without shame."
+        },
+        {
+          "q": "Discuss the claim that digital technology makes cultures more alike.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "same platforms",
+                "global"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "local"
+              ]
+            },
+            {
+              "point": "Evidence",
+              "keywords": [
+                "miller"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Billions of people use the same platforms, and global trends spread fast. Yet Miller's team found local styles: posts that are normal in one town look strange in another. I conclude that tools become more alike, but meanings stay local and new differences appear."
+        }
+      ],
+      "syllabus": "Area of inquiry."
+    },
+    {
+      "name": "4. Conflict",
+      "summary": "Violence, order and making peace.",
+      "notes": [
+        "Conflict is part of social life. It may be open or hidden, violent or not.",
+        "Structural violence (Galtung, Farmer) is harm caused by unequal social systems, such as death from a disease that can be treated.",
+        "Evans-Pritchard studied feuds among the Nuer of Sudan. Leopard-skin chiefs helped to settle them, without a state.",
+        "Scott's weapons of the weak: slow work, gossip and small theft are everyday resistance.",
+        "Violence has meaning: it can send messages, build groups or mark borders.",
+        "Peace needs rituals, courts, payments, truth-telling and trust. The gacaca courts in Rwanda are one case.",
+        "Fieldwork in conflict brings special risks for researchers and people."
+      ],
+      "definitions": [
+        [
+          "Structural violence",
+          "Harm caused by unequal social systems."
+        ],
+        [
+          "Everyday resistance",
+          "Small hidden acts against those in power."
+        ],
+        [
+          "Feud",
+          "A lasting conflict between groups with repeated revenge."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is structural violence?",
+          "options": [
+            "Two men fight in a bar",
+            "A storm destroys a roof",
+            "A referee stops a game",
+            "Children die because a clinic is too expensive"
+          ],
+          "answer": 3,
+          "explanation": "The system causes the harm."
+        },
+        {
+          "q": "Which is a weapon of the weak?",
+          "options": [
+            "An air strike",
+            "A new law",
+            "Workers slow down on purpose",
+            "A royal order"
+          ],
+          "answer": 2,
+          "explanation": "It avoids open conflict."
+        },
+        {
+          "q": "Who studied feuds and order among the Nuer?",
+          "options": [
+            "Bourdieu",
+            "Evans-Pritchard",
+            "Mead",
+            "Miller"
+          ],
+          "answer": 1,
+          "explanation": "He showed order without a state."
+        },
+        {
+          "q": "What were the gacaca courts?",
+          "options": [
+            "Local courts after the genocide in Rwanda",
+            "Football clubs",
+            "Royal courts in France",
+            "Trade fairs"
+          ],
+          "answer": 0,
+          "explanation": "They heard close to two million cases."
+        },
+        {
+          "q": "How can ritual reduce conflict?",
+          "options": [
+            "It hides food",
+            "It costs nothing",
+            "It bans speech",
+            "It marks reconciliation in public"
+          ],
+          "answer": 3,
+          "explanation": "A shared meal is an example."
+        },
+        {
+          "q": "What is a special risk of fieldwork in conflict zones?",
+          "options": [
+            "Notes are too neat",
+            "Food is always better",
+            "Information may endanger people",
+            "There is nobody to talk to"
+          ],
+          "answer": 2,
+          "explanation": "Names and places must be protected."
+        }
+      ],
+      "flashcards": [
+        [
+          "James Scott",
+          "Wrote Weapons of the Weak about a Malaysian village."
+        ],
+        [
+          "Paul Farmer",
+          "Used the idea of structural violence to study illness in Haiti."
+        ],
+        [
+          "Mediation",
+          "Help from a third person to end a dispute."
+        ],
+        [
+          "Hidden transcript",
+          "What people say about the powerful behind their back."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Distinguish between direct and structural violence.",
+          "marks": 2,
+          "commandTerm": "Distinguish",
+          "markScheme": [
+            {
+              "point": "Direct",
+              "keywords": [
+                "person",
+                "act"
+              ]
+            },
+            {
+              "point": "Structural",
+              "keywords": [
+                "system"
+              ]
+            }
+          ],
+          "modelAnswer": "Direct violence is an act by a person, such as a beating. Structural violence is harm caused by a social system, such as poverty that keeps people from care."
+        },
+        {
+          "q": "Explain how people without much power can resist, using ethnographic material.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Study",
+              "keywords": [
+                "scott"
+              ]
+            },
+            {
+              "point": "Evidence",
+              "keywords": [
+                "slow",
+                "gossip"
+              ]
+            },
+            {
+              "point": "Reason",
+              "keywords": [
+                "risk"
+              ]
+            }
+          ],
+          "modelAnswer": "Scott studied a rice village in Malaysia. Poor farm workers used slow work, gossip and small theft against rich farmers who bought machines. Open protest had a high risk, so they chose hidden forms."
+        },
+        {
+          "q": "Discuss whether societies without a state are more violent.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Order",
+              "keywords": [
+                "nuer",
+                "chief"
+              ]
+            },
+            {
+              "point": "State violence",
+              "keywords": [
+                "war"
+              ]
+            },
+            {
+              "point": "Evidence limits",
+              "keywords": [
+                "evidence"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "The Nuer had feuds, but also kin ties, chiefs and payments that limited them. States reduce some violence but also make war on a huge scale. Evidence on early societies is limited and debated. I conclude that lack of a state does not mean lack of order."
+        }
+      ],
+      "syllabus": "Area of inquiry: conflict."
+    },
+    {
+      "name": "5. Development",
+      "summary": "Aid, progress and whose plans count.",
+      "notes": [
+        "Development often means planned change to improve lives. Anthropologists ask who defines improvement.",
+        "Ferguson studied a project in Lesotho. It failed in its own aims, but spread state power, and turned political problems into technical ones.",
+        "Escobar argued that the idea of underdevelopment was invented in the Cold War and gave power to outside experts.",
+        "Local knowledge can make projects work, and ignoring it can make them fail.",
+        "Projects affect women and men, rich and poor in different ways. Microcredit can help some and put others in debt.",
+        "People are not only targets: they use, change and refuse projects.",
+        "Alternatives include community-led projects and buen vivir in the Andes."
+      ],
+      "definitions": [
+        [
+          "Development",
+          "Planned change that aims to improve people's lives."
+        ],
+        [
+          "Local knowledge",
+          "Knowledge that people have from life in a place."
+        ],
+        [
+          "Buen vivir",
+          "An Andean idea of living well in balance with community and nature."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What did Ferguson find in Lesotho?",
+          "options": [
+            "It made everyone rich",
+            "It never started",
+            "The project failed in its aims but increased state power",
+            "It was run by farmers only"
+          ],
+          "answer": 2,
+          "explanation": "He called development an anti-politics machine."
+        },
+        {
+          "q": "Why may a well stay unused?",
+          "options": [
+            "Water is not needed",
+            "Planners did not ask who fetches water, or when",
+            "People dislike metal",
+            "Wells are illegal"
+          ],
+          "answer": 1,
+          "explanation": "Local practice matters."
+        },
+        {
+          "q": "What does Escobar criticize?",
+          "options": [
+            "The idea that poor countries must follow a Western path",
+            "All medicine",
+            "Free schools",
+            "Farming"
+          ],
+          "answer": 0,
+          "explanation": "Language creates a problem that experts then solve."
+        },
+        {
+          "q": "What can microcredit do to some borrowers?",
+          "options": [
+            "Remove all risk",
+            "Give free land",
+            "End trade",
+            "Lead to debt and pressure from the group"
+          ],
+          "answer": 3,
+          "explanation": "Results are mixed."
+        },
+        {
+          "q": "Who should be asked first in a community-led project?",
+          "options": [
+            "Only the donor",
+            "Only engineers",
+            "The people who will live with it",
+            "Only tourists"
+          ],
+          "answer": 2,
+          "explanation": "Also ask those with least voice."
+        },
+        {
+          "q": "What is buen vivir?",
+          "options": [
+            "Fast growth",
+            "Living well in balance with others and nature",
+            "A bank",
+            "A trade law"
+          ],
+          "answer": 1,
+          "explanation": "It is in Ecuador's constitution."
+        }
+      ],
+      "flashcards": [
+        [
+          "James Ferguson",
+          "Wrote The Anti-Politics Machine, 1990."
+        ],
+        [
+          "Arturo Escobar",
+          "Wrote Encountering Development, 1995."
+        ],
+        [
+          "NGO",
+          "A non-governmental organization."
+        ],
+        [
+          "Top-down project",
+          "A project planned from above without local people."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline why local knowledge matters in development.",
+          "marks": 2,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Fit",
+              "keywords": [
+                "fit"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "seed",
+                "well",
+                "water"
+              ]
+            }
+          ],
+          "modelAnswer": "Local people know what will fit their land and habits. For example, farmers know which seed survives a dry year, and planners who ignore this may cause a failed harvest."
+        },
+        {
+          "q": "With reference to ethnographic material, explain how a failed project can still have effects.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Study",
+              "keywords": [
+                "ferguson"
+              ]
+            },
+            {
+              "point": "Failure",
+              "keywords": [
+                "cattle",
+                "farm"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "state",
+                "road"
+              ]
+            }
+          ],
+          "modelAnswer": "Ferguson studied a project in Thaba-Tseka in Lesotho. It hoped to make farmers sell cattle, but they kept them for social reasons, so it failed. It still brought a road, offices and more state control to the area."
+        },
+        {
+          "q": "Discuss whether anthropologists should work for development organizations.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "voice",
+                "better"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "power",
+                "independen"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "if"
+              ]
+            }
+          ],
+          "modelAnswer": "They can give local people a voice and make projects better. But they may lose independence and support plans that serve those with power. They should do it if they can publish freely and if the community agrees."
+        }
+      ],
+      "syllabus": "Area of inquiry: development."
+    },
+    {
+      "name": "6. Health, illness and healing",
+      "summary": "Bodies, medicine and meaning.",
+      "notes": [
+        "Disease is the biological problem. Illness is how a person lives it. Sickness is how society sees it.",
+        "Every medical system has a culture, including hospitals. Biomedicine is one system among several.",
+        "People often use more than one system at a time (medical pluralism).",
+        "Fadiman's story of a Hmong girl with epilepsy in California shows doctors and parents with different explanations of the same condition.",
+        "Farmer worked in Haiti and showed how poverty shapes HIV and tuberculosis.",
+        "Healing rituals can help through meaning, touch and support.",
+        "Power matters: who is believed, who gets care and who is blamed."
+      ],
+      "definitions": [
+        [
+          "Medical pluralism",
+          "The use of several systems of healing side by side."
+        ],
+        [
+          "Biomedicine",
+          "Medicine based on biology and the natural sciences."
+        ],
+        [
+          "Explanatory model",
+          "A person's ideas about the cause and treatment of an illness."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the difference between disease and illness?",
+          "options": [
+            "There is none",
+            "Illness is always worse",
+            "Disease is biological, and illness is the lived experience",
+            "Disease is imaginary"
+          ],
+          "answer": 2,
+          "explanation": "The idea is linked with Kleinman."
+        },
+        {
+          "q": "A woman takes antibiotics and also visits a healer. What is this?",
+          "options": [
+            "Structural violence",
+            "Medical pluralism",
+            "Exogamy",
+            "A placebo only"
+          ],
+          "answer": 1,
+          "explanation": "She uses two systems."
+        },
+        {
+          "q": "What did Fadiman's book describe?",
+          "options": [
+            "Conflict between doctors and a Hmong family",
+            "The invention of penicillin",
+            "A war in Haiti",
+            "Trade in the Pacific"
+          ],
+          "answer": 0,
+          "explanation": "Both sides wanted to help the child."
+        },
+        {
+          "q": "How did Farmer explain high rates of disease in Haiti?",
+          "options": [
+            "Through bad luck only",
+            "Through climate only",
+            "Through lack of beliefs",
+            "Through poverty and inequality"
+          ],
+          "answer": 3,
+          "explanation": "This is structural violence."
+        },
+        {
+          "q": "Why is a hospital a cultural place?",
+          "options": [
+            "It has no rules",
+            "It is always quiet",
+            "It has its own language, clothes and rituals",
+            "It is only a building"
+          ],
+          "answer": 2,
+          "explanation": "White coats show authority."
+        },
+        {
+          "q": "How might ritual help a sick person?",
+          "options": [
+            "By killing all bacteria",
+            "By giving meaning and support",
+            "By replacing surgery",
+            "By removing all pain at once"
+          ],
+          "answer": 1,
+          "explanation": "Social support affects health."
+        }
+      ],
+      "flashcards": [
+        [
+          "Arthur Kleinman",
+          "Wrote about explanatory models of illness."
+        ],
+        [
+          "Paul Farmer",
+          "Doctor and anthropologist who worked in Haiti."
+        ],
+        [
+          "Stigma",
+          "A mark of shame that society puts on a person."
+        ],
+        [
+          "Medicalization",
+          "Treating a social matter as a medical one."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain the difference between disease, illness and sickness.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Disease",
+              "keywords": [
+                "biolog"
+              ]
+            },
+            {
+              "point": "Illness",
+              "keywords": [
+                "experience"
+              ]
+            },
+            {
+              "point": "Sickness",
+              "keywords": [
+                "society"
+              ]
+            }
+          ],
+          "modelAnswer": "Disease is a biological problem in the body. Illness is the person's experience of it. Sickness is the role that society gives, such as the right to stay home from work."
+        },
+        {
+          "q": "With reference to ethnographic material, explain how poverty shapes health.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Study",
+              "keywords": [
+                "farmer"
+              ]
+            },
+            {
+              "point": "Evidence",
+              "keywords": [
+                "haiti"
+              ]
+            },
+            {
+              "point": "Concept",
+              "keywords": [
+                "structural violence"
+              ]
+            }
+          ],
+          "modelAnswer": "Farmer worked in rural Haiti. People who lost land to a dam became poor, moved to the city for work and faced a higher risk of HIV and tuberculosis. He called this structural violence, because the social system and not a single person caused the harm."
+        },
+        {
+          "q": "Discuss how doctors could work better with patients from other cultures.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Ask",
+              "keywords": [
+                "ask"
+              ]
+            },
+            {
+              "point": "Interpreter",
+              "keywords": [
+                "interpret"
+              ]
+            },
+            {
+              "point": "Limit",
+              "keywords": [
+                "stereotype"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Doctors can ask what the patient thinks caused the illness and what they fear. A trained interpreter prevents mistakes. Lists of cultural traits are risky, because they lead to stereotypes. I conclude that good questions work better than fixed ideas about a group."
+        }
+      ],
+      "syllabus": "Area of inquiry."
+    },
+    {
+      "name": "7. Movement, time and space",
+      "summary": "Journeys, homes, borders and calendars.",
+      "notes": [
+        "Space is social: homes, markets and borders show relations of gender, class and power.",
+        "Time is also social: clock time, harvest time and prayer time order life differently.",
+        "Van Gennep: rites of passage have three stages: separation, liminality (in between) and incorporation. Turner studied liminality and the closeness (communitas) that grows in it.",
+        "Movement includes migration, pilgrimage, tourism and nomadic life.",
+        "De León studied migrants who cross the desert between Mexico and the USA, using objects they left behind.",
+        "Borders are made by practice: papers, guards, walls and waiting.",
+        "Globalization speeds up some people and goods, while others are kept waiting."
+      ],
+      "definitions": [
+        [
+          "Liminality",
+          "The in-between stage of a ritual or transition."
+        ],
+        [
+          "Communitas",
+          "A feeling of close equality among people who share a transition."
+        ],
+        [
+          "Transnational",
+          "Linking life in two or more countries."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What are the three stages of a rite of passage?",
+          "options": [
+            "Birth, school and work",
+            "Past, present and future",
+            "Entry, food and exit",
+            "Separation, liminality and incorporation"
+          ],
+          "answer": 3,
+          "explanation": "Van Gennep described them."
+        },
+        {
+          "q": "New soldiers with the same haircut share hard training. What might they feel?",
+          "options": [
+            "Exogamy",
+            "Alienation from kin only",
+            "Communitas",
+            "Descent"
+          ],
+          "answer": 2,
+          "explanation": "Status differences fade for a time."
+        },
+        {
+          "q": "What did De León study in the desert?",
+          "options": [
+            "Ancient temples",
+            "Objects left by migrants",
+            "Oil wells",
+            "Film sets"
+          ],
+          "answer": 1,
+          "explanation": "They show danger and care."
+        },
+        {
+          "q": "How can a house show social relations?",
+          "options": [
+            "Rooms may be divided by gender or status",
+            "All houses are the same",
+            "Walls are natural",
+            "Roofs have no use"
+          ],
+          "answer": 0,
+          "explanation": "Bourdieu studied the Kabyle house."
+        },
+        {
+          "q": "Why is time social?",
+          "options": [
+            "Clocks are wrong",
+            "Days have no light",
+            "Time does not exist",
+            "Groups order it in different ways"
+          ],
+          "answer": 3,
+          "explanation": "Calendars and work hours are examples."
+        },
+        {
+          "q": "Who moves most easily in a globalized world?",
+          "options": [
+            "Refugees",
+            "Stateless people",
+            "Business travellers with strong passports",
+            "Undocumented workers"
+          ],
+          "answer": 2,
+          "explanation": "Mobility is unequal."
+        }
+      ],
+      "flashcards": [
+        [
+          "Arnold van Gennep",
+          "Described the three stages of rites of passage."
+        ],
+        [
+          "Victor Turner",
+          "Studied liminality among the Ndembu of Zambia."
+        ],
+        [
+          "Jason De León",
+          "Wrote The Land of Open Graves."
+        ],
+        [
+          "Remittances",
+          "Money sent home by migrants."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe the three stages of a rite of passage using graduation as an example.",
+          "marks": 3,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Separation",
+              "keywords": [
+                "leave"
+              ]
+            },
+            {
+              "point": "Liminal",
+              "keywords": [
+                "between"
+              ]
+            },
+            {
+              "point": "Incorporation",
+              "keywords": [
+                "new status"
+              ]
+            }
+          ],
+          "modelAnswer": "First, students leave normal school life and put on gowns. During the ceremony they are in between: no longer pupils, but not yet graduates. When they receive the diploma, they return to society with a new status."
+        },
+        {
+          "q": "With reference to ethnographic material, explain how a border is more than a line.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Study",
+              "keywords": [
+                "de león"
+              ]
+            },
+            {
+              "point": "Evidence",
+              "keywords": [
+                "desert"
+              ]
+            },
+            {
+              "point": "Concept",
+              "keywords": [
+                "power"
+              ]
+            }
+          ],
+          "modelAnswer": "De León worked in the Sonoran Desert between Mexico and the USA. Policy pushes migrants into the desert, where heat does the work of a wall, and many die. The border is therefore a practice of power that covers a wide area and not only a line on a map."
+        },
+        {
+          "q": "Discuss whether globalization has made place less important.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "online",
+                "travel"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "home",
+                "passport"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "People can work online and travel fast, so place seems less important. Yet passports still decide who may move, and migrants build a home with food, shops and worship. I conclude that place matters as much as before, but people are now tied to several places."
+        }
+      ],
+      "syllabus": "Area of inquiry."
+    },
+    {
+      "name": "8. Production, exchange and consumption",
+      "summary": "Gifts, markets, work and things.",
+      "notes": [
+        "Economies are embedded in social relations. People do not trade only for profit.",
+        "Mauss: a gift is never free. It carries duties to give, to receive and to return.",
+        "Malinowski described the kula ring in the Trobriand Islands: shell necklaces and armbands move in opposite directions and create fame and ties.",
+        "Reciprocity (Sahlins): generalized (no count), balanced (equal return) and negative (trying to get more).",
+        "Work shapes identity. Factories, call centres and care work each have a culture.",
+        "Consumption shows status and values: brands, food and second-hand clothes.",
+        "Commodity chains link consumers with unseen workers."
+      ],
+      "definitions": [
+        [
+          "Reciprocity",
+          "Giving and receiving between people who are linked."
+        ],
+        [
+          "Commodity",
+          "A thing made or treated as something to sell."
+        ],
+        [
+          "Gift exchange",
+          "Exchange that creates social ties and duties."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What did Mauss say about gifts?",
+          "options": [
+            "They are free",
+            "They are taxes",
+            "They end relations",
+            "They create a duty to return"
+          ],
+          "answer": 3,
+          "explanation": "He compared many societies."
+        },
+        {
+          "q": "What moves in the kula ring?",
+          "options": [
+            "Coins and notes",
+            "Cattle and horses",
+            "Shell necklaces and armbands",
+            "Rice and salt"
+          ],
+          "answer": 2,
+          "explanation": "They go in opposite directions around the islands."
+        },
+        {
+          "q": "A mother cooks for her children without keeping count. Which reciprocity is this?",
+          "options": [
+            "Balanced",
+            "Generalized",
+            "Negative",
+            "Market"
+          ],
+          "answer": 1,
+          "explanation": "No exact return is expected."
+        },
+        {
+          "q": "What makes a thing a commodity?",
+          "options": [
+            "It is treated as something for sale",
+            "It is made of metal",
+            "It is old",
+            "It is a gift"
+          ],
+          "answer": 0,
+          "explanation": "The same thing can become a gift later."
+        },
+        {
+          "q": "Why might someone buy an expensive brand?",
+          "options": [
+            "Because it is a law",
+            "To avoid all exchange",
+            "To give back a gift",
+            "To show status or belonging"
+          ],
+          "answer": 3,
+          "explanation": "Consumption carries meaning."
+        },
+        {
+          "q": "What does a commodity chain show?",
+          "options": [
+            "The price of steel only",
+            "A family tree",
+            "Links between makers, sellers and buyers",
+            "A ritual calendar"
+          ],
+          "answer": 2,
+          "explanation": "It makes hidden work visible."
+        }
+      ],
+      "flashcards": [
+        [
+          "Marcel Mauss",
+          "Wrote The Gift, 1925."
+        ],
+        [
+          "Three kinds of reciprocity",
+          "Generalized, balanced and negative."
+        ],
+        [
+          "Potlatch",
+          "A feast of giving on the northwest coast of North America that builds rank."
+        ],
+        [
+          "Informal economy",
+          "Work that is not registered or taxed."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline Mauss's three duties of gift exchange.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Give",
+              "keywords": [
+                "give"
+              ]
+            },
+            {
+              "point": "Receive",
+              "keywords": [
+                "receive"
+              ]
+            },
+            {
+              "point": "Return",
+              "keywords": [
+                "return"
+              ]
+            }
+          ],
+          "modelAnswer": "People have a duty to give, a duty to receive and a duty to return the gift at a suitable time."
+        },
+        {
+          "q": "With reference to ethnographic material, explain how exchange can create social relations.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Study",
+              "keywords": [
+                "malinowski",
+                "kula"
+              ]
+            },
+            {
+              "point": "Evidence",
+              "keywords": [
+                "shell"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "fame",
+                "partner"
+              ]
+            }
+          ],
+          "modelAnswer": "Malinowski studied the kula in the Trobriand Islands. Men sail to give shell necklaces and armbands to partners on other islands. The shells have little use, but they bring fame, lasting partners and safe trade in other goods."
+        },
+        {
+          "q": "Discuss whether online shopping has ended the social side of exchange.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "never meet",
+                "click"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "review",
+                "gift",
+                "share"
+              ]
+            },
+            {
+              "point": "Hidden",
+              "keywords": [
+                "workers"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Buyers and sellers may never meet, and one click is enough. But people read reviews, share pictures of what they buy and send gifts. Workers in warehouses are also part of the relation, though hidden. I conclude that the social side has changed form and has not ended."
+        }
+      ],
+      "syllabus": "Area of inquiry."
+    },
+    {
+      "name": "9. The body",
+      "summary": "Bodies that are trained, marked and judged.",
+      "notes": [
+        "Bodies are biological and social. Mauss wrote of techniques of the body: ways of walking, swimming and sitting are learned.",
+        "Bodies are marked by tattoo, scars, clothes and hair to show status, belief or belonging.",
+        "Ideals of beauty differ and change, and they link with class, race and gender.",
+        "Foucault: modern power trains bodies through schools, armies and clinics.",
+        "Bodies are gendered from birth through names, colours, play and rules.",
+        "Technology changes bodies: prosthetics, surgery and fitness trackers.",
+        "Embodiment means that we know the world through the body, not only the mind."
+      ],
+      "definitions": [
+        [
+          "Embodiment",
+          "Living and knowing the world through the body."
+        ],
+        [
+          "Techniques of the body",
+          "Learned ways of using the body."
+        ],
+        [
+          "Body modification",
+          "Changing the look of the body, as with tattoos."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What did Mauss mean by techniques of the body?",
+          "options": [
+            "Medical operations",
+            "Learned ways to use the body",
+            "Genes",
+            "Bones"
+          ],
+          "answer": 1,
+          "explanation": "Even walking differs between societies."
+        },
+        {
+          "q": "What did Foucault say about modern power?",
+          "options": [
+            "It has vanished",
+            "It is only money",
+            "It works only by torture",
+            "It trains and watches bodies"
+          ],
+          "answer": 3,
+          "explanation": "Timetables and drills are examples."
+        },
+        {
+          "q": "What do changing beauty ideals show?",
+          "options": [
+            "Beauty is fixed by genes",
+            "Beauty is partly social",
+            "Nobody cares about beauty",
+            "Bodies do not change"
+          ],
+          "answer": 1,
+          "explanation": "They link with class, race and gender."
+        },
+        {
+          "q": "Which is embodiment?",
+          "options": [
+            "A dancer knows a step through movement",
+            "A list of rules",
+            "A map",
+            "A contract"
+          ],
+          "answer": 0,
+          "explanation": "The knowledge is in the body."
+        },
+        {
+          "q": "Why might a fitness tracker interest an anthropologist?",
+          "options": [
+            "It has a battery",
+            "It is small",
+            "It changes how people see and control their bodies",
+            "It is made of plastic"
+          ],
+          "answer": 2,
+          "explanation": "It turns life into numbers."
+        },
+        {
+          "q": "How do children learn gendered bodies?",
+          "options": [
+            "Through clothes, play and correction",
+            "Only through genes",
+            "Only from books",
+            "They do not"
+          ],
+          "answer": 0,
+          "explanation": "Sit like a lady is an example."
+        }
+      ],
+      "flashcards": [
+        [
+          "Marcel Mauss on the body",
+          "Ways of using the body are learned."
+        ],
+        [
+          "Michel Foucault",
+          "Wrote about discipline and power over bodies."
+        ],
+        [
+          "Moko",
+          "Māori tattoo that shows identity and family."
+        ],
+        [
+          "Two sides of the body",
+          "Biological and social."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how a way of using the body can be learned.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Learned",
+              "keywords": [
+                "learn"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "sit",
+                "swim",
+                "walk"
+              ]
+            },
+            {
+              "point": "Social",
+              "keywords": [
+                "social",
+                "society"
+              ]
+            }
+          ],
+          "modelAnswer": "Children learn how to sit from adults who show and correct them. In some places people rest in a deep squat, while in others they use chairs. After years it feels natural, but it comes from society."
+        },
+        {
+          "q": "Compare two examples of body marking and their meanings.",
+          "marks": 3,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "First",
+              "keywords": [
+                "moko"
+              ]
+            },
+            {
+              "point": "Second",
+              "keywords": [
+                "tattoo",
+                "scar"
+              ]
+            },
+            {
+              "point": "Difference",
+              "keywords": [
+                "individual",
+                "while"
+              ]
+            }
+          ],
+          "modelAnswer": "Māori moko links a person to family and ancestors. A tattoo in a European city often shows individual taste or a personal event. Both make identity visible, while the first stresses the group and the second the individual."
+        },
+        {
+          "q": "Discuss whether people freely choose how their bodies look.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Choice",
+              "keywords": [
+                "choose"
+              ]
+            },
+            {
+              "point": "Pressure",
+              "keywords": [
+                "media",
+                "norm"
+              ]
+            },
+            {
+              "point": "Theory",
+              "keywords": [
+                "foucault",
+                "bourdieu"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "People choose clothes, diets and tattoos, and some use them to resist. But media and norms set limits, and Foucault would say that we learn to watch ourselves. I conclude that there is choice, but within limits that we often do not notice."
+        }
+      ],
+      "syllabus": "Area of inquiry: the body."
+    },
+    {
+      "name": "X1 Papers and internal assessment",
+      "summary": "How to use ethnography in answers.",
+      "notes": [
+        "Paper 1, engaging with anthropology: three compulsory questions on an unseen text, using concepts, comparison and a wider question. It counts for 40 per cent at SL (1 h 30 min) and 30 per cent at HL (2 h).",
+        "Paper 2, engaging with ethnography: questions on the areas of inquiry that you studied. It counts for 40 per cent at SL (1 h 30 min) and 45 per cent at HL (2 h 30 min).",
+        "Internal assessment counts for 20 per cent at SL and 25 per cent at HL.",
+        "For each ethnography learn: author, place, people, date of fieldwork, method, argument and two details.",
+        "Support each claim with ethnographic detail, not with common sense.",
+        "Compare the text in Paper 1 with material that you know, and say why the comparison helps.",
+        "Fieldwork for school needs a small, safe topic and consent."
+      ],
+      "definitions": [
+        [
+          "Ethnographic material",
+          "Detailed evidence from fieldwork that is used in an argument."
+        ],
+        [
+          "Context",
+          "The time, place and people of a study."
+        ],
+        [
+          "Compulsory",
+          "Something that everybody has to answer."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is the best way to introduce a study?",
+          "options": [
+            "Some scientist somewhere",
+            "Scott's fieldwork in a rice village in Malaysia in the late 1970s",
+            "A book I read",
+            "People in Asia"
+          ],
+          "answer": 1,
+          "explanation": "It gives author, place and time."
+        },
+        {
+          "q": "How much is Paper 2 worth at SL?",
+          "options": [
+            "40 per cent",
+            "20 per cent",
+            "25 per cent",
+            "60 per cent"
+          ],
+          "answer": 0,
+          "explanation": "Paper 1 has the same weight at SL."
+        },
+        {
+          "q": "What earns marks in a comparison?",
+          "options": [
+            "Two separate summaries",
+            "A list of names",
+            "One long quote",
+            "Clear similarities and differences linked to a concept"
+          ],
+          "answer": 3,
+          "explanation": "The concept holds it together."
+        },
+        {
+          "q": "Which topic suits student fieldwork?",
+          "options": [
+            "Drug trade in the city",
+            "Patients in a hospital",
+            "Seating choices in the school canteen",
+            "Secret prayers of strangers"
+          ],
+          "answer": 2,
+          "explanation": "It is safe and easy to observe."
+        },
+        {
+          "q": "What should you avoid in an answer?",
+          "options": [
+            "Names of places",
+            "Claims based only on your opinion",
+            "Key concepts",
+            "Ethnographic detail"
+          ],
+          "answer": 1,
+          "explanation": "Evidence is needed."
+        },
+        {
+          "q": "What do you need from people in your fieldwork?",
+          "options": [
+            "Informed consent",
+            "Their passports",
+            "Money",
+            "Their passwords"
+          ],
+          "answer": 0,
+          "explanation": "Explain the aim and let them stop."
+        }
+      ],
+      "flashcards": [
+        [
+          "Things to learn for each ethnography",
+          "Author, place, people, date, method, argument and details."
+        ],
+        [
+          "Weight of the internal assessment",
+          "20 per cent at SL and 25 per cent at HL."
+        ],
+        [
+          "Paper 1 material",
+          "An unseen ethnographic text."
+        ],
+        [
+          "Good length of a school field study",
+          "Short, small and safe."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write one sentence that links an ethnographic detail to a key concept.",
+          "marks": 2,
+          "commandTerm": "State",
+          "markScheme": [
+            {
+              "point": "Detail",
+              "keywords": [
+                "rice",
+                "shell",
+                "poem"
+              ]
+            },
+            {
+              "point": "Concept",
+              "keywords": [
+                "symbol",
+                "social relations",
+                "power"
+              ]
+            }
+          ],
+          "modelAnswer": "In Langkawi people say that shared rice makes shared blood, which shows that food is a symbol of kinship and also creates social relations."
+        },
+        {
+          "q": "Outline a plan for a small observation in a school canteen.",
+          "marks": 4,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Question",
+              "keywords": [
+                "question"
+              ]
+            },
+            {
+              "point": "Method",
+              "keywords": [
+                "notes",
+                "map"
+              ]
+            },
+            {
+              "point": "Ethics",
+              "keywords": [
+                "consent"
+              ]
+            },
+            {
+              "point": "Reflect",
+              "keywords": [
+                "reflect"
+              ]
+            }
+          ],
+          "modelAnswer": "Ask one question, such as how groups use tables. Get consent from the school and tell students. Draw a map and take notes for twenty minutes on three days. Reflect on how your presence and friendships shaped what you saw."
+        },
+        {
+          "q": "Explain why comparison is important in anthropology.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Difference",
+              "keywords": [
+                "differ"
+              ]
+            },
+            {
+              "point": "Own society",
+              "keywords": [
+                "own"
+              ]
+            },
+            {
+              "point": "Patterns",
+              "keywords": [
+                "pattern"
+              ]
+            }
+          ],
+          "modelAnswer": "Comparison shows how practices differ between places, so nothing seems simply natural. It makes us look at our own society with new eyes. It also shows wider patterns, such as the duties that go with gifts."
+        }
+      ],
+      "syllabus": "Assessment, from the guide first assessed in 2019."
+    }
+  ]
+}

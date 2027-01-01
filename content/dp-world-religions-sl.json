@@ -1,0 +1,3119 @@
+{
+  "slug": "dp-world-religions-sl",
+  "name": "World Religions SL",
+  "description": "An analytical and empathetic study of nine living religions: Hinduism, Buddhism, Sikhism, Judaism, Christianity, Islam, Taoism, Jainism and the Baha'i Faith. The course has three parts, an introduction to five religions chosen from the nine, in-depth study of two religions through five themes, and an investigative study for the internal assessment. Standard level only. The IB is replacing world religions with religion and societies, first assessed in 2029, so check which guide your school is teaching.",
+  "level": "DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/individuals-and-societies/world-religions/",
+  "topics": [
+    {
+      "name": "Origins",
+      "summary": "Where the nine religions of the course begin: founders, early communities and formative events, which supply the background for both Paper 1 and the in-depth studies.",
+      "notes": [
+        "Part 1 covers five religions chosen from the nine, with at least one from each category: Hinduism, Buddhism and Sikhism; Judaism, Christianity and Islam; Taoism, Jainism and the Baha'i Faith.",
+        "Hinduism and Taoism have no single founder. Hinduism grew from Vedic traditions in South Asia over many centuries, and Taoism draws on the Daodejing associated with Laozi and on earlier Chinese practice.",
+        "Four traditions begin with a named teacher: Siddhartha Gautama the Buddha and Mahavira in South Asia around the fifth to sixth centuries BCE, Guru Nanak in fifteenth-century Punjab, and Baha'u'llah in nineteenth-century Persia, with the Bab as his forerunner.",
+        "The Abrahamic traditions share a line of descent: Judaism looks to the covenant with Abraham and to Moses at Sinai, Christianity to the life, death and resurrection of Jesus of Nazareth in the first century CE, and Islam to the revelation of the Qur'an to Muhammad in seventh-century Arabia.",
+        "Early movement and persecution shaped several communities, for example the hijra from Mecca to Medina in 622 CE, which opens the Islamic calendar, and the exile of Baha'u'llah from Persia to Ottoman territory.",
+        "Dates and places are worth memorizing in pairs, since Paper 1 stimulus questions often expect you to place a text or practice in its tradition quickly and accurately."
+      ],
+      "definitions": [
+        [
+          "Tirthankara",
+          "In Jainism, one of twenty-four teachers who have crossed over and show the way; Mahavira is the twenty-fourth."
+        ],
+        [
+          "Hijra",
+          "The migration of Muhammad and the early Muslim community from Mecca to Medina in 622 CE, the start of the Islamic calendar."
+        ],
+        [
+          "Progressive revelation",
+          "The Baha'i teaching that God has sent a succession of messengers, each suited to the needs of their age."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which religion traces its beginnings to Guru Nanak in fifteenth-century Punjab?",
+          "options": [
+            "Jainism",
+            "Sikhism",
+            "Hinduism",
+            "Buddhism"
+          ],
+          "answer": 1,
+          "explanation": "Guru Nanak, born in 1469, is the first of the ten Sikh Gurus."
+        },
+        {
+          "q": "Mahavira is best described as:",
+          "options": [
+            "The twenty-fourth tirthankara of Jainism",
+            "The founder of Taoism",
+            "A teacher in the Upanishads",
+            "The first Sikh Guru"
+          ],
+          "answer": 0,
+          "explanation": "Jain tradition presents Mahavira as the last of twenty-four tirthankaras rather than as the inventor of a new religion."
+        },
+        {
+          "q": "The Baha'i Faith arose in the nineteenth century in:",
+          "options": [
+            "India",
+            "Egypt",
+            "Persia",
+            "China"
+          ],
+          "answer": 2,
+          "explanation": "The Bab and Baha'u'llah both taught in Persia, from where Baha'u'llah was exiled."
+        },
+        {
+          "q": "Which pairing is correct?",
+          "options": [
+            "Daodejing and Judaism",
+            "Torah and Taoism",
+            "Qur'an and Jainism",
+            "Tipitaka and Buddhism"
+          ],
+          "answer": 3,
+          "explanation": "The Tipitaka, or Pali Canon, is the scripture of Theravada Buddhism."
+        }
+      ],
+      "flashcards": [
+        [
+          "The three categories in Part 1",
+          "Hinduism, Buddhism, Sikhism; Judaism, Christianity, Islam; Taoism, Jainism, Baha'i Faith."
+        ],
+        [
+          "Two traditions without a single founder",
+          "Hinduism and Taoism, both of which grew from older bodies of practice and text."
+        ],
+        [
+          "622 CE",
+          "The hijra, the migration to Medina, and year one of the Islamic calendar."
+        ],
+        [
+          "Who was the Bab?",
+          "The forerunner of Baha'u'llah, who announced that a greater messenger would follow."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline two differences between a religion founded by a named teacher and one that developed without a single founder.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Gives an example of each type, such as Buddhism or Sikhism against Hinduism or Taoism.",
+              "keywords": [
+                "buddh",
+                "sikh",
+                "nanak",
+                "hindu",
+                "taoi",
+                "daoi",
+                "baha"
+              ]
+            },
+            {
+              "point": "Notes that a founder provides a biography and teachings that act as a central authority.",
+              "keywords": [
+                "founder",
+                "teacher",
+                "life",
+                "biograph",
+                "authorit",
+                "example"
+              ]
+            },
+            {
+              "point": "Notes that a tradition without a founder rests on accumulated texts and practice, so it is more varied.",
+              "keywords": [
+                "text",
+                "scriptur",
+                "divers",
+                "vari",
+                "custom",
+                "local",
+                "no single"
+              ]
+            }
+          ],
+          "modelAnswer": "Sikhism begins with Guru Nanak and Buddhism with Siddhartha Gautama, while Hinduism and Taoism developed over centuries without one founder. Where there is a founder, the community has a life story and a body of teaching to measure itself against, so authority can be traced back to that person and the Gurus or teachers who followed. Where there is none, authority rests on layers of scripture, commentary and local practice, which usually produces a wider range of accepted beliefs and rituals within the same tradition."
+        }
+      ]
+    },
+    {
+      "name": "Beliefs",
+      "summary": "Doctrines and teachings across the nine religions, organized by the three questions that underpin Part 1: what is the human condition, where are we going, and how do we get there.",
+      "notes": [
+        "The three course questions are a reliable essay frame. Diagnose the human condition, state the goal, then explain the path, and do this in the tradition's own vocabulary.",
+        "In the Indian traditions the problem is bondage to rebirth: Hinduism speaks of atman caught in samsara by karma and released into moksha, Buddhism of dukkha caused by craving and ended in nirvana, and Jainism of karmic matter weighing down the jiva until liberation.",
+        "Buddhism differs sharply from Hinduism on the self, since anatta denies a permanent soul, and it adds anicca (impermanence) and dukkha as the three marks of existence.",
+        "The Abrahamic traditions centre on one God and a relationship with that God: Judaism on covenant and the commandments, Christianity on sin, grace and salvation through Christ, and Islam on tawhid, submission and accountability on the Day of Judgement.",
+        "Sikhism teaches one God beyond form (Ik Onkar), with liberation through remembrance of the divine name and life as a householder rather than through renunciation.",
+        "Taoism sets a different goal again: harmony with the Dao through wu wei and naturalness, while the Baha'i Faith teaches the unity of God, of religion and of humankind."
+      ],
+      "definitions": [
+        [
+          "Moksha",
+          "In Hinduism and Jainism, release from the cycle of rebirth and from the karma that binds a person to it."
+        ],
+        [
+          "Anatta",
+          "The Buddhist teaching that there is no permanent, unchanging self behind experience."
+        ],
+        [
+          "Tawhid",
+          "The Islamic affirmation of the absolute oneness and uniqueness of God."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which teaching distinguishes Buddhism most clearly from classical Hindu views of the person?",
+          "options": [
+            "Belief in rebirth",
+            "Anatta, the denial of a permanent self",
+            "The value of meditation",
+            "The law of karma"
+          ],
+          "answer": 1,
+          "explanation": "Both accept rebirth and karma, but Buddhism denies the permanent atman that Hindu traditions affirm."
+        },
+        {
+          "q": "In Jain teaching, karma is understood as:",
+          "options": [
+            "A subtle matter that attaches to the soul and weighs it down",
+            "A record kept by a judging God",
+            "A social duty attached to one's stage of life",
+            "An illusion with no effect on rebirth"
+          ],
+          "answer": 0,
+          "explanation": "Jainism treats karma as a fine material substance accumulated by action and shed through discipline."
+        },
+        {
+          "q": "Ik Onkar, placed at the opening of the Guru Granth Sahib, affirms:",
+          "options": [
+            "The authority of the ten Gurus",
+            "The duty of pilgrimage",
+            "There is one God",
+            "The equality of castes"
+          ],
+          "answer": 2,
+          "explanation": "Ik Onkar means one God, the opening statement of the Sikh scripture."
+        },
+        {
+          "q": "Which goal best matches Taoist teaching?",
+          "options": [
+            "Union with the Trinity",
+            "Escape from karmic matter",
+            "Submission to revealed law",
+            "Harmony with the Dao through natural, unforced action"
+          ],
+          "answer": 3,
+          "explanation": "Wu wei and ziran describe acting in step with the Dao rather than straining against it."
+        }
+      ],
+      "flashcards": [
+        [
+          "The three course questions",
+          "What is the human condition? Where are we going? How do we get there?"
+        ],
+        [
+          "Three marks of existence",
+          "Anicca (impermanence), dukkha (unsatisfactoriness), anatta (no permanent self)."
+        ],
+        [
+          "Covenant in Judaism",
+          "The binding relationship between God and Israel, carrying promise and obligation."
+        ],
+        [
+          "Baha'i unity teaching",
+          "The unity of God, the unity of religion through progressive revelation, and the unity of humankind."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Compare how two religions you have studied answer the question 'where are we going?'",
+          "marks": 4,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "States the goal in the first tradition using its own terms.",
+              "keywords": [
+                "moksha",
+                "nirvana",
+                "salvation",
+                "paradise",
+                "jannah",
+                "olam",
+                "liberation",
+                "dao"
+              ]
+            },
+            {
+              "point": "States the goal in the second tradition using its own terms.",
+              "keywords": [
+                "moksha",
+                "nirvana",
+                "salvation",
+                "paradise",
+                "jannah",
+                "heaven",
+                "liberation",
+                "dao"
+              ]
+            },
+            {
+              "point": "Identifies a genuine similarity between the two.",
+              "keywords": [
+                "both",
+                "similar",
+                "share",
+                "common",
+                "alike"
+              ]
+            },
+            {
+              "point": "Identifies a clear difference, such as release from rebirth against life with God.",
+              "keywords": [
+                "differ",
+                "whereas",
+                "unlike",
+                "contrast",
+                "however"
+              ]
+            }
+          ],
+          "modelAnswer": "Buddhism describes the goal as nirvana, the ending of craving and so of rebirth, which is release rather than arrival anywhere. Islam describes it as accountability before God on the Day of Judgement, followed by paradise or punishment, so the goal is a continuing relationship with God rather than an exit from existence. Both treat present life as consequential, since what a person does now shapes what follows, and both reject the idea that death simply ends the story. They differ on what is finally hoped for, because nirvana ends the cycle of rebirth altogether while jannah is life granted by a personal God to those he judges faithful."
+        }
+      ]
+    },
+    {
+      "name": "Practices",
+      "summary": "Rituals, sacred texts and religious experience, three of the five themes used for the in-depth studies, seen across the nine religions of the course.",
+      "notes": [
+        "Part 2 studies two religions through five themes: rituals, sacred texts, doctrines or beliefs, religious experience, and ethics and moral conduct. Three of those themes are practice-centred.",
+        "Daily and weekly rhythms anchor many traditions: salah five times a day and Friday prayer in Islam, Shabbat from Friday evening to Saturday nightfall in Judaism, and Sunday worship with the Eucharist in most Christian churches.",
+        "Festivals mark the tradition's story, for example Diwali and Holi in Hinduism, Vesak for the Buddha's birth, awakening and passing, Passover for the exodus from Egypt, and the Nineteen Day Feast in Baha'i community life.",
+        "Scriptures function differently from one religion to another: the Qur'an is recited as revelation in Arabic, the Guru Granth Sahib is treated as a living Guru and installed with ceremony, and the Vedas were transmitted orally long before being written.",
+        "Service and food are practices in their own right, as in Sikh langar, the free kitchen that seats everyone together, and in fasting at Ramadan, Yom Kippur, the Baha'i nineteen-day fast and Jain fasting.",
+        "Religious experience covers pilgrimage, meditation, prayer and mystical accounts, for example hajj, Buddhist vipassana or samatha meditation, darshan in a Hindu temple, and Sufi devotional practice in Islam."
+      ],
+      "definitions": [
+        [
+          "Puja",
+          "Hindu worship offered to a deity, in a temple or at a home shrine, often with light, water, food and flowers."
+        ],
+        [
+          "Langar",
+          "The free communal kitchen and meal in a gurdwara, open to all and served without distinction of rank or caste."
+        ],
+        [
+          "Hajj",
+          "The pilgrimage to Mecca required once in a lifetime of Muslims who are able to make it, and the fifth pillar of Islam."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which practice is one of the Five Pillars of Islam?",
+          "options": [
+            "Sawm, fasting during Ramadan",
+            "Reciting the Guru Granth Sahib",
+            "Keeping the Sabbath on Saturday",
+            "Observing the Five Precepts"
+          ],
+          "answer": 0,
+          "explanation": "The pillars are shahada, salah, zakat, sawm and hajj."
+        },
+        {
+          "q": "Langar in a gurdwara is significant mainly because it:",
+          "options": [
+            "Raises funds for the community",
+            "Marks the end of a fast",
+            "Expresses equality by seating everyone together to eat",
+            "Is offered only to initiated Sikhs"
+          ],
+          "answer": 2,
+          "explanation": "The shared meal puts the teaching of equality into practice, and it is open to visitors of any background."
+        },
+        {
+          "q": "Vesak is observed by Buddhists to mark:",
+          "options": [
+            "The founding of the monastic order",
+            "The birth, awakening and passing of the Buddha",
+            "The writing of the Pali Canon",
+            "The start of the rainy season retreat"
+          ],
+          "answer": 1,
+          "explanation": "Vesak brings together the three central events of the Buddha's life."
+        },
+        {
+          "q": "Which statement about the Guru Granth Sahib is accurate?",
+          "options": [
+            "It was written by Guru Nanak alone",
+            "It is read only by appointed priests",
+            "It replaced the need for a gurdwara",
+            "It is treated as the living Guru and installed with ceremony"
+          ],
+          "answer": 3,
+          "explanation": "Guru Gobind Singh established the scripture as the eternal Guru, and it is treated with the respect given to a living teacher."
+        }
+      ],
+      "flashcards": [
+        [
+          "The five in-depth themes",
+          "Rituals, sacred texts, doctrines and beliefs, religious experience, ethics and moral conduct."
+        ],
+        [
+          "Five Pillars of Islam",
+          "Shahada, salah, zakat, sawm, hajj."
+        ],
+        [
+          "Shabbat",
+          "The Jewish day of rest from Friday evening to Saturday nightfall, marked by candles, kiddush and refraining from work."
+        ],
+        [
+          "Darshan",
+          "Seeing and being seen by the deity in Hindu worship, a central purpose of temple visits."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how one ritual expresses a central belief of the religion that performs it.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Describes the ritual accurately, including what participants actually do.",
+              "keywords": [
+                "ritual",
+                "prayer",
+                "fast",
+                "meal",
+                "pilgrim",
+                "worship",
+                "ceremon"
+              ]
+            },
+            {
+              "point": "States the belief the ritual expresses.",
+              "keywords": [
+                "belief",
+                "teach",
+                "doctrin",
+                "god",
+                "equalit",
+                "covenant",
+                "liberation"
+              ]
+            },
+            {
+              "point": "Makes the link explicit between the action and the belief.",
+              "keywords": [
+                "because",
+                "so that",
+                "express",
+                "reminds",
+                "shows",
+                "enact"
+              ]
+            }
+          ],
+          "modelAnswer": "During Ramadan, Muslims who are able abstain from food, drink and other appetites from dawn until sunset, then break the fast and pray together in the evening. The practice expresses submission to God and gratitude for the revelation of the Qur'an, which tradition places in this month. Giving up something permitted at God's command makes the whole day an act of obedience, and the shared hunger is also meant to turn attention towards the poor, which is why zakat and extra charity usually increase at the same time."
+        }
+      ]
+    },
+    {
+      "name": "Ethics",
+      "summary": "Ethics and moral conduct, the fifth in-depth theme, covering the sources of moral authority in each tradition and how believers reason about conduct.",
+      "notes": [
+        "Each tradition draws moral authority from a different mix of scripture, law, teachers, community consensus and conscience, and naming that mix is usually the first step in a good answer.",
+        "Jainism makes ahimsa, non-violence in thought, word and deed, the governing principle, which shapes diet, occupation and even how monastics walk and drink water.",
+        "Hindu ethics work through dharma, duty that varies with role and stage of life, which is why the Bhagavad Gita can treat the right action for one person as wrong for another.",
+        "Buddhist ethics begin with intention: the Five Precepts guide lay conduct, and right speech, right action and right livelihood form the ethical section of the Noble Eightfold Path.",
+        "Judaism reasons from the mitzvot and the interpretive tradition of the Talmud, Christianity from love of God and neighbour read through scripture and church teaching, and Islam from the Qur'an and Sunnah as developed in sharia.",
+        "Sikh ethics rest on the three duties of naam japna, kirat karni and vand chakna, and Baha'i ethics on justice, unity and independent investigation of truth, while Taoist texts advise acting with restraint rather than imposing rules."
+      ],
+      "definitions": [
+        [
+          "Ahimsa",
+          "Non-violence towards all living beings in thought, speech and action, the central Jain principle and important in Hinduism and Buddhism."
+        ],
+        [
+          "Dharma",
+          "Duty, order and right conduct, which in Hindu thought depends on a person's role, stage of life and circumstances."
+        ],
+        [
+          "Mitzvot",
+          "The commandments of the Torah, traditionally counted as 613, which structure Jewish religious and moral life."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which principle most directly explains strict Jain vegetarianism and the avoidance of certain occupations?",
+          "options": [
+            "Aparigraha",
+            "Anekantavada",
+            "Ahimsa",
+            "Kevala jnana"
+          ],
+          "answer": 2,
+          "explanation": "Ahimsa, non-violence to all living beings, is the governing Jain principle in matters of diet and work."
+        },
+        {
+          "q": "The three duties of a Sikh are:",
+          "options": [
+            "Remember God, work honestly and share with others",
+            "Pray, fast and make pilgrimage",
+            "Study, meditate and renounce the world",
+            "Obey the Gurus, pay tax and avoid meat"
+          ],
+          "answer": 0,
+          "explanation": "Naam japna, kirat karni and vand chakna name these three duties."
+        },
+        {
+          "q": "Saying that Hindu ethics are situational is best supported by which idea?",
+          "options": [
+            "Karma always produces an equal result",
+            "Dharma varies with a person's role and stage of life",
+            "Moksha removes all moral duties",
+            "Ritual purity outweighs intention"
+          ],
+          "answer": 1,
+          "explanation": "Varna and ashrama make duty specific to a person's position, so the right act differs between people."
+        },
+        {
+          "q": "Which source pairing is correct for Islamic moral reasoning?",
+          "options": [
+            "Talmud and Mishnah",
+            "Daodejing and Zhuangzi",
+            "Guru Granth Sahib and rahit",
+            "Qur'an and Sunnah"
+          ],
+          "answer": 3,
+          "explanation": "Islamic law and ethics are developed from the Qur'an together with the Sunnah recorded in hadith."
+        }
+      ],
+      "flashcards": [
+        [
+          "Three Sikh duties",
+          "Naam japna (remember God), kirat karni (earn honestly), vand chakna (share with others)."
+        ],
+        [
+          "Ethical section of the Eightfold Path",
+          "Right speech, right action and right livelihood."
+        ],
+        [
+          "Anekantavada",
+          "The Jain teaching that truth has many sides, which encourages intellectual humility and tolerance."
+        ],
+        [
+          "Agape",
+          "Self-giving love of God and neighbour, the governing idea of much Christian ethics."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Evaluate the claim that scripture is the main source of moral authority in the religions you have studied.",
+          "marks": 5,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Gives a case where scripture clearly functions as the primary source.",
+              "keywords": [
+                "qur'an",
+                "quran",
+                "torah",
+                "bible",
+                "scriptur",
+                "revelation",
+                "command"
+              ]
+            },
+            {
+              "point": "Shows that scripture requires interpretation by a tradition or community.",
+              "keywords": [
+                "interpret",
+                "talmud",
+                "hadith",
+                "sunnah",
+                "church",
+                "scholar",
+                "commentar",
+                "tradition"
+              ]
+            },
+            {
+              "point": "Gives a case where another source carries more weight, such as a teacher, conscience or custom.",
+              "keywords": [
+                "guru",
+                "teacher",
+                "sangha",
+                "conscience",
+                "custom",
+                "experience",
+                "reason",
+                "community"
+              ]
+            },
+            {
+              "point": "Notes a tradition where no single scripture governs conduct.",
+              "keywords": [
+                "hindu",
+                "taoi",
+                "daoi",
+                "no single",
+                "many text",
+                "varied"
+              ]
+            },
+            {
+              "point": "Reaches a justified conclusion.",
+              "keywords": [
+                "conclu",
+                "overall",
+                "on balance",
+                "therefore"
+              ]
+            }
+          ],
+          "modelAnswer": "In Islam the Qur'an is treated as God's own words, so it does function as the primary source of moral authority, and Judaism similarly starts from the commandments of the Torah. Even there, however, scripture is applied through an interpretive tradition, the hadith and schools of law in Islam and the Talmud and rabbinic rulings in Judaism, so the text alone rarely settles a case. Other traditions weight different sources: Buddhist ethics begin with intention and the guidance of teachers and the sangha, and Sikhs read the Guru Granth Sahib as a living Guru rather than as a legal code. Hinduism and Taoism have no single governing scripture at all, which is one reason their practice varies so widely by region. Overall, scripture is central where a tradition holds it to be revealed, but in almost every case authority is shared with interpretation, teachers and community practice."
+        }
+      ]
+    },
+    {
+      "name": "Religion in society",
+      "summary": "How religions function in the modern world, and the internal assessment: an investigative study worth 25% of the final grade, in which students research a religious question for themselves.",
+      "notes": [
+        "Assessment at a glance: Paper 1 covers the introductory study of five religions through stimulus-response questions and is worth 30%, Paper 2 is essay based on the two religions studied in depth and is worth 45%, and the investigative study is worth 25%.",
+        "The investigative study is the student's own research into a chosen religious practice, group, place or question, using primary material such as an interview, a visit or a text alongside secondary sources. Check the current guide for the word limit and submission requirements.",
+        "A workable investigative study has a narrow question, accessible sources and a point of view that can be examined, for example how one local congregation understands a single festival.",
+        "Religions are internally diverse, so answers should name the branch rather than the whole tradition: Theravada and Mahayana, Sunni and Shi'a, Orthodox, Catholic and Protestant, Digambara and Shvetambara.",
+        "Standard topics for this theme include religion and the state, religion and gender roles, responses to secularization, interfaith dialogue, migration and diaspora communities, and the use of digital media for worship and teaching.",
+        "Write with empathy and precision: describe what adherents themselves say they believe and do, use sources that come from inside the tradition as well as about it, and keep judgement separate from description. A replacement course, religion and societies, is first assessed in 2029, so confirm with your teacher which guide applies to your cohort."
+      ],
+      "definitions": [
+        [
+          "Investigative study",
+          "The internal assessment task, a piece of personal research into a religious question using both primary and secondary sources, worth 25% of the final grade."
+        ],
+        [
+          "Secularization",
+          "A process in which religious institutions, practices and beliefs lose social influence, often debated rather than assumed."
+        ],
+        [
+          "Diaspora",
+          "A religious or ethnic community living away from its historic homeland, often adapting practice to a new setting."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What proportion of the final grade comes from the investigative study?",
+          "options": [
+            "20%",
+            "25%",
+            "30%",
+            "45%"
+          ],
+          "answer": 1,
+          "explanation": "The internal assessment is worth 25%, with Paper 1 at 30% and Paper 2 at 45%."
+        },
+        {
+          "q": "Which research question is best suited to an investigative study?",
+          "options": [
+            "Is religion good for society?",
+            "Why do people believe in God?",
+            "How do members of one local gurdwara describe the purpose of langar?",
+            "What are the differences between all nine religions?"
+          ],
+          "answer": 2,
+          "explanation": "A narrow, local question with reachable sources can actually be investigated within the task's limits."
+        },
+        {
+          "q": "Theravada and Mahayana are:",
+          "options": [
+            "Two Jain communities",
+            "Two Sikh institutions",
+            "Two Islamic schools of law",
+            "Two major branches of Buddhism"
+          ],
+          "answer": 3,
+          "explanation": "Naming the branch avoids treating a diverse tradition as a single block."
+        },
+        {
+          "q": "Which approach fits the subject's requirement to be both analytical and empathetic?",
+          "options": [
+            "Describing what adherents say they believe, then examining it with evidence",
+            "Ranking religions by how reasonable they are",
+            "Avoiding all criticism of religious claims",
+            "Relying only on writers outside the tradition"
+          ],
+          "answer": 0,
+          "explanation": "The course expects accurate, sympathetic description together with analysis supported by evidence."
+        }
+      ],
+      "flashcards": [
+        [
+          "Assessment weightings",
+          "Paper 1 30%, Paper 2 45%, investigative study 25%."
+        ],
+        [
+          "Paper 1 format",
+          "Stimulus-response questions on the religions studied in the introductory part of the course."
+        ],
+        [
+          "What makes an investigative study work?",
+          "A narrow question, reachable primary and secondary sources, and clear analysis rather than a summary."
+        ],
+        [
+          "Naming branches",
+          "Sunni and Shi'a, Theravada and Mahayana, Digambara and Shvetambara, Orthodox, Catholic and Protestant."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain two ways in which a religious community may adapt its practice after migrating to a new country.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Identifies a practical adaptation, such as changed timings, shared buildings or new language use.",
+              "keywords": [
+                "time",
+                "timing",
+                "building",
+                "hall",
+                "language",
+                "translat",
+                "weekend",
+                "calendar"
+              ]
+            },
+            {
+              "point": "Explains why that adaptation is needed in the new setting.",
+              "keywords": [
+                "because",
+                "work",
+                "school",
+                "law",
+                "minorit",
+                "availab",
+                "cost"
+              ]
+            },
+            {
+              "point": "Identifies a second adaptation, such as changed roles, teaching for the young or interfaith contact.",
+              "keywords": [
+                "role",
+                "women",
+                "youth",
+                "children",
+                "school",
+                "class",
+                "interfaith",
+                "online"
+              ]
+            },
+            {
+              "point": "Notes that adaptation can be contested within the community.",
+              "keywords": [
+                "debate",
+                "disagree",
+                "tension",
+                "conserv",
+                "generation",
+                "contest",
+                "resist"
+              ]
+            }
+          ],
+          "modelAnswer": "A migrant community often changes the timing and setting of worship, holding the main gathering at the weekend and renting a hall before it can build its own place of worship, because work and school patterns and the cost of property leave little choice. It may also begin teaching in the local language and running classes for children, since younger members may not read the community's older language well enough to follow scripture. Both changes are usually argued over, with some members treating them as sensible accommodation and others as a loss of authenticity, so adaptation is a live debate inside the community rather than a single decision."
+        }
+      ]
+    },
+    {
+      "name": "F1 What counts as religion",
+      "summary": "Why there is no single definition.",
+      "notes": [
+        "Substantive definitions say what religion is, for example belief in spiritual beings (Tylor).",
+        "Functional definitions say what it does, for example uniting people around the sacred (Durkheim).",
+        "Every definition includes some traditions and leaves out others. Belief in one God does not fit many Buddhists.",
+        "The word religion has a European and Christian history. Many languages had no exact word for it.",
+        "Smart named seven dimensions: ritual, story, experience, doctrine, ethics, social and material.",
+        "Definitions have effects: a group seen as a religion may gain legal rights."
+      ],
+      "definitions": [
+        [
+          "Substantive definition",
+          "A definition that says what religion is."
+        ],
+        [
+          "Functional definition",
+          "A definition that says what religion does."
+        ],
+        [
+          "Sacred",
+          "Set apart and treated with special respect."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Religion unites people into a moral community. Which kind of definition is this?",
+          "options": [
+            "Substantive",
+            "Legal only",
+            "Functional",
+            "Historical only"
+          ],
+          "answer": 2,
+          "explanation": "It says what religion does."
+        },
+        {
+          "q": "Why is belief in one God a poor general definition?",
+          "options": [
+            "It leaves out many traditions",
+            "It is too long",
+            "It includes football",
+            "It has no words"
+          ],
+          "answer": 0,
+          "explanation": "Many Buddhist and Hindu views differ."
+        },
+        {
+          "q": "Which scholar named seven dimensions of religion?",
+          "options": [
+            "Karl Marx",
+            "Ninian Smart",
+            "Charles Darwin",
+            "Max Planck"
+          ],
+          "answer": 1,
+          "explanation": "They help to compare traditions."
+        },
+        {
+          "q": "Why does a legal definition matter?",
+          "options": [
+            "It proves beliefs",
+            "It ends debate",
+            "It can give a group rights such as tax relief",
+            "It creates sacred texts"
+          ],
+          "answer": 2,
+          "explanation": "Courts have to decide in some cases."
+        },
+        {
+          "q": "Which dimension covers buildings and objects?",
+          "options": [
+            "Ethical",
+            "Doctrinal",
+            "Experiential",
+            "Material"
+          ],
+          "answer": 3,
+          "explanation": "Temples, clothes and art belong here."
+        },
+        {
+          "q": "Who defined religion as belief in spiritual beings?",
+          "options": [
+            "Edward Tylor",
+            "Émile Durkheim",
+            "Ninian Smart",
+            "Buddha"
+          ],
+          "answer": 0,
+          "explanation": "It is a substantive definition."
+        }
+      ],
+      "flashcards": [
+        [
+          "Smart's seven dimensions",
+          "Ritual, story, experience, doctrine, ethics, social and material."
+        ],
+        [
+          "Durkheim's two realms",
+          "The sacred and the profane."
+        ],
+        [
+          "Problem with broad definitions",
+          "They may include sports fans or political parties."
+        ],
+        [
+          "Problem with narrow definitions",
+          "They leave out real traditions."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline one substantive and one functional definition of religion.",
+          "marks": 2,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Substantive",
+              "keywords": [
+                "belief in"
+              ]
+            },
+            {
+              "point": "Functional",
+              "keywords": [
+                "unites"
+              ]
+            }
+          ],
+          "modelAnswer": "A substantive definition is belief in spiritual beings. A functional one is that religion unites people into one moral community around what they hold sacred."
+        },
+        {
+          "q": "Explain a limitation of defining religion as belief in a god, using an example.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Limitation",
+              "keywords": [
+                "leaves out"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "buddhis"
+              ]
+            },
+            {
+              "point": "Practice",
+              "keywords": [
+                "practice"
+              ]
+            }
+          ],
+          "modelAnswer": "It leaves out traditions in which a god is not central. In Theravada Buddhism the aim is freedom from suffering through practice, not worship of a creator. It also puts belief above practice, which matters more in many communities."
+        },
+        {
+          "q": "Discuss whether a scholar needs a definition of religion.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "compare"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "shape",
+                "exclude"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "working"
+              ]
+            }
+          ],
+          "modelAnswer": "A definition helps scholars to say what they study and to compare. But any definition can exclude groups and shape the results. The best answer is a working definition that is stated openly and changed when evidence does not fit."
+        }
+      ],
+      "syllabus": "Foundations: definitions of religion depend on context."
+    },
+    {
+      "name": "F2 Frameworks for studying traditions",
+      "summary": "Useful maps, and what they hide.",
+      "notes": [
+        "The world religions framework lists a few large traditions. It is simple, but it can hide local and mixed forms.",
+        "Each tradition is diverse inside: Sunni and Shia, Catholic, Orthodox and Protestant, Theravada and Mahayana.",
+        "Lived religion looks at what people do each day, not only at texts and leaders.",
+        "Syncretism is the mixing of traditions, as in Candomblé in Brazil.",
+        "Labels may come from outsiders. The word Hinduism as one religion became common under colonial rule.",
+        "Always place an example in time and place: Muslims in Baku in 2020, not all Muslims.",
+        "Essentializing means treating a whole group as if it had one unchanging nature."
+      ],
+      "definitions": [
+        [
+          "Syncretism",
+          "The mixing of elements from different traditions."
+        ],
+        [
+          "Lived religion",
+          "Religion as people practise it in daily life."
+        ],
+        [
+          "Essentializing",
+          "Treating a whole group as having one fixed nature."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which statement avoids essentializing?",
+          "options": [
+            "All Catholics think the same",
+            "Buddhists are always calm",
+            "Religion never changes",
+            "Some Catholic women in Mexico City honour Santa Muerte"
+          ],
+          "answer": 3,
+          "explanation": "It names a group, a place and a practice."
+        },
+        {
+          "q": "What does the study of lived religion look at most?",
+          "options": [
+            "Only holy books",
+            "Only leaders",
+            "Only statistics",
+            "Everyday practice"
+          ],
+          "answer": 3,
+          "explanation": "Home altars and food are examples."
+        },
+        {
+          "q": "Which tradition mixes West African religion with Catholic elements in Brazil?",
+          "options": [
+            "Candomblé",
+            "Shinto",
+            "Jainism",
+            "Sikhism"
+          ],
+          "answer": 0,
+          "explanation": "It developed among enslaved Africans."
+        },
+        {
+          "q": "What is a weakness of the world religions framework?",
+          "options": [
+            "It lists too many small groups",
+            "It has no names",
+            "It can hide local and mixed forms",
+            "It is only about art"
+          ],
+          "answer": 2,
+          "explanation": "It was also shaped by European ideas."
+        },
+        {
+          "q": "Which pair are branches of Buddhism?",
+          "options": [
+            "Sunni and Shia",
+            "Theravada and Mahayana",
+            "Orthodox and Reform",
+            "Digambara and Shvetambara"
+          ],
+          "answer": 1,
+          "explanation": "The last pair belongs to Jainism."
+        },
+        {
+          "q": "Why add a place and date to an example?",
+          "options": [
+            "Dates are sacred",
+            "It adds words",
+            "It hides detail",
+            "Traditions differ across time and place"
+          ],
+          "answer": 3,
+          "explanation": "It avoids false generalization."
+        }
+      ],
+      "flashcards": [
+        [
+          "Two main branches of Islam",
+          "Sunni and Shia."
+        ],
+        [
+          "Three large branches of Christianity",
+          "Catholic, Orthodox and Protestant."
+        ],
+        [
+          "Insider and outsider",
+          "A member's view, and the view of someone from outside."
+        ],
+        [
+          "Good form of an example",
+          "Group, place, time and practice."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain the idea of lived religion.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Daily life",
+              "keywords": [
+                "daily"
+              ]
+            },
+            {
+              "point": "Beyond texts",
+              "keywords": [
+                "text"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "altar",
+                "food"
+              ]
+            }
+          ],
+          "modelAnswer": "Lived religion means religion as people practise it in daily life. It goes beyond texts and leaders. An example is a family that keeps a small altar at home and offers food on special days."
+        },
+        {
+          "q": "Compare textual study and field study of a religious community.",
+          "marks": 3,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Text",
+              "keywords": [
+                "teach"
+              ]
+            },
+            {
+              "point": "Field",
+              "keywords": [
+                "practice",
+                "practise"
+              ]
+            },
+            {
+              "point": "Together",
+              "keywords": [
+                "both"
+              ]
+            }
+          ],
+          "modelAnswer": "Study of texts shows what a tradition should teach. Field study shows what people practise and how they understand it. Both are needed, because the two often differ."
+        },
+        {
+          "q": "Discuss the claim that the category Hinduism is misleading.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "divers",
+                "colonial"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "identify",
+                "shared"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "useful"
+              ]
+            }
+          ],
+          "modelAnswer": "The word covers very diverse texts, gods and practices, and its use as one religion grew under colonial rule. Many people today identify as Hindu and have shared texts, places and festivals. The category is useful if we remember the variety within it."
+        }
+      ],
+      "syllabus": "Foundations: different frameworks describe and group traditions."
+    },
+    {
+      "name": "F3 Academic and devotional approaches",
+      "summary": "Studying about religion, not teaching belief.",
+      "notes": [
+        "A devotional approach aims to deepen faith. An academic approach aims to understand and explain, without judging whether beliefs are true.",
+        "Methods include history, textual study, sociology, anthropology and psychology.",
+        "Methodological agnosticism: the scholar sets aside the question of whether the belief is true.",
+        "Insiders know a tradition from within, but may miss what seems normal. Outsiders may see patterns, but misunderstand meaning.",
+        "Reflexivity means thinking about how your own background shapes your study.",
+        "Ethics: get consent, protect privacy, use respectful words and check quotes with people.",
+        "Classic theories: Marx saw religion as linked to suffering and power, Weber linked ideas to economic life, and Durkheim stressed social unity."
+      ],
+      "definitions": [
+        [
+          "Methodological agnosticism",
+          "Leaving aside the question whether a belief is true while studying it."
+        ],
+        [
+          "Reflexivity",
+          "Thinking about how your own position shapes your work."
+        ],
+        [
+          "Confessional",
+          "Based on commitment to a faith."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which question fits an academic approach?",
+          "options": [
+            "How can I become a better believer?",
+            "How do pilgrims describe the meaning of their journey?",
+            "Which religion is true?",
+            "Why should all people pray?"
+          ],
+          "answer": 1,
+          "explanation": "It aims to understand."
+        },
+        {
+          "q": "What can be a weakness of an insider's view?",
+          "options": [
+            "Things that seem normal may go unnoticed",
+            "No access to people",
+            "No knowledge of the language",
+            "No interest"
+          ],
+          "answer": 0,
+          "explanation": "An outsider may ask about them."
+        },
+        {
+          "q": "What is reflexivity?",
+          "options": [
+            "A quick reply",
+            "A ritual",
+            "A type of prayer",
+            "Thinking about your own influence on the study"
+          ],
+          "answer": 3,
+          "explanation": "Age, gender and beliefs can matter."
+        },
+        {
+          "q": "Which thinker linked religion with social unity?",
+          "options": [
+            "Marx",
+            "Freud",
+            "Durkheim",
+            "Darwin"
+          ],
+          "answer": 2,
+          "explanation": "Rituals bind the group."
+        },
+        {
+          "q": "What must a student do before an interview with a believer?",
+          "options": [
+            "Convert",
+            "Get informed consent",
+            "Pay a fee",
+            "Hide the purpose"
+          ],
+          "answer": 1,
+          "explanation": "It is a basic rule of ethics."
+        },
+        {
+          "q": "Which source is devotional?",
+          "options": [
+            "A prayer guide for believers",
+            "A census table",
+            "A history journal",
+            "A sociological survey"
+          ],
+          "answer": 0,
+          "explanation": "It can still be used as evidence of practice."
+        }
+      ],
+      "flashcards": [
+        [
+          "Aim of an academic approach",
+          "To understand and explain."
+        ],
+        [
+          "Aim of a devotional approach",
+          "To deepen faith."
+        ],
+        [
+          "Weber's main interest",
+          "How religious ideas and economic life affect each other."
+        ],
+        [
+          "Three ethical rules",
+          "Consent, privacy and respect."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Distinguish between academic and devotional approaches to religion.",
+          "marks": 2,
+          "commandTerm": "Distinguish",
+          "markScheme": [
+            {
+              "point": "Academic",
+              "keywords": [
+                "understand"
+              ]
+            },
+            {
+              "point": "Devotional",
+              "keywords": [
+                "faith"
+              ]
+            }
+          ],
+          "modelAnswer": "An academic approach tries to understand and explain religion without judging its truth. A devotional approach comes from faith and aims to strengthen it."
+        },
+        {
+          "q": "Explain why reflexivity matters in an inquiry about religion.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Background",
+              "keywords": [
+                "background"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "questions",
+                "see"
+              ]
+            },
+            {
+              "point": "Response",
+              "keywords": [
+                "other"
+              ]
+            }
+          ],
+          "modelAnswer": "Your background affects which questions you ask and what you see. A person with no religion may miss the importance of a ritual, and a believer may avoid hard questions. Writing this down and using other views makes the inquiry fairer."
+        },
+        {
+          "q": "Evaluate the claim that only insiders can understand a religion.",
+          "marks": 3,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "experience"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "distance",
+                "compare"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "together"
+              ]
+            }
+          ],
+          "modelAnswer": "Insiders have experience and know meanings that outsiders miss. Outsiders have distance and can compare, and insiders also disagree with each other. The best understanding comes when the two work together."
+        }
+      ],
+      "syllabus": "Foundations: two ways of studying with different aims."
+    },
+    {
+      "name": "1.1 Responses and adaptations to change",
+      "summary": "How communities react when the world moves.",
+      "notes": [
+        "Pressures for change include migration, science, technology, war, new laws and new values.",
+        "Responses range from resistance to adaptation, reform and new movements.",
+        "Judaism: Reform, Conservative and Orthodox movements answer modern life in different ways, for example on driving on Shabbat.",
+        "Catholicism: the Second Vatican Council (1962 to 1965) allowed Mass in local languages.",
+        "During the COVID-19 pandemic many communities moved worship online, and Saudi Arabia limited the Hajj of 2020 to about a thousand people.",
+        "Migration changes practice: temples abroad may join several traditions in one building.",
+        "Change is often presented as a return to the true past, so leaders can accept it."
+      ],
+      "definitions": [
+        [
+          "Adaptation",
+          "A change that helps a community to continue in new conditions."
+        ],
+        [
+          "Reform",
+          "Planned change of a tradition from within."
+        ],
+        [
+          "Diaspora",
+          "A community that lives away from its homeland."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What did the Second Vatican Council allow?",
+          "options": [
+            "Married popes",
+            "The end of baptism",
+            "A new holy book",
+            "Mass in local languages"
+          ],
+          "answer": 3,
+          "explanation": "Before this, Latin was the norm."
+        },
+        {
+          "q": "What happened to the Hajj in 2020?",
+          "options": [
+            "It moved to Cairo",
+            "It had record numbers",
+            "Only about a thousand people took part",
+            "It was replaced by a text"
+          ],
+          "answer": 2,
+          "explanation": "It was limited because of the pandemic."
+        },
+        {
+          "q": "Which is an adaptation?",
+          "options": [
+            "A temple closes for ever",
+            "A temple streams a festival online for members abroad",
+            "A law bans temples",
+            "A tourist takes a photo"
+          ],
+          "answer": 1,
+          "explanation": "The practice goes on in a new form."
+        },
+        {
+          "q": "Why might leaders describe a reform as a return to the past?",
+          "options": [
+            "It makes change easier to accept",
+            "It hides the date",
+            "It is required by law",
+            "Past forms were identical"
+          ],
+          "answer": 0,
+          "explanation": "Tradition gives authority."
+        },
+        {
+          "q": "How do Reform and Orthodox Jews often differ?",
+          "options": [
+            "In belief in one God",
+            "In having synagogues",
+            "In reading the Torah",
+            "In how strictly they apply Jewish law today"
+          ],
+          "answer": 3,
+          "explanation": "Driving on Shabbat is an example."
+        },
+        {
+          "q": "What can happen to a tradition in a diaspora?",
+          "options": [
+            "Nothing ever changes",
+            "It must end",
+            "New forms and shared spaces develop",
+            "It becomes a state"
+          ],
+          "answer": 2,
+          "explanation": "Small groups often share buildings."
+        }
+      ],
+      "flashcards": [
+        [
+          "Four responses to change",
+          "Resistance, adaptation, reform and new movements."
+        ],
+        [
+          "Vatican II dates",
+          "1962 to 1965."
+        ],
+        [
+          "Shabbat",
+          "The Jewish day of rest, from Friday evening to Saturday evening."
+        ],
+        [
+          "Example of technology in religion",
+          "Prayer time apps or live streams."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain why one adaptation has taken place in a religious community.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Community",
+              "keywords": [
+                "hindu",
+                "muslim",
+                "christian",
+                "jewish"
+              ]
+            },
+            {
+              "point": "Adaptation",
+              "keywords": [
+                "online"
+              ]
+            },
+            {
+              "point": "Reason",
+              "keywords": [
+                "because"
+              ]
+            }
+          ],
+          "modelAnswer": "A Hindu temple in London began to stream its festivals online during the pandemic, because people could not meet. It kept the streams afterwards, because older members and relatives abroad could take part."
+        },
+        {
+          "q": "Compare two responses to modern life within one tradition.",
+          "marks": 3,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "First",
+              "keywords": [
+                "reform"
+              ]
+            },
+            {
+              "point": "Second",
+              "keywords": [
+                "orthodox"
+              ]
+            },
+            {
+              "point": "Reason",
+              "keywords": [
+                "authority",
+                "law"
+              ]
+            }
+          ],
+          "modelAnswer": "Many Reform Jews in the USA may drive to a synagogue on Shabbat and see Jewish law as open to change. Orthodox Jews usually walk and see the law as binding. The difference comes from different ideas of the authority of the law."
+        },
+        {
+          "q": "Discuss the claim that religions survive only if they change.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "language",
+                "young"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "strict",
+                "identity"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "both"
+              ]
+            }
+          ],
+          "modelAnswer": "Change in language or in the role of women has kept some young people in communities. But some strict groups, such as the Amish, grow while they limit change, because clear rules give a strong identity. Survival seems to need both: steady core practices and careful change around them."
+        }
+      ],
+      "syllabus": "Concept: change."
+    },
+    {
+      "name": "1.2 Religious efforts to change society",
+      "summary": "Faith as a force for reform, and for resistance to it.",
+      "notes": [
+        "Religious groups have worked for peace, equality, relief of poverty and care of nature. Some have also resisted change or supported injustice.",
+        "US civil rights: Black churches gave leaders, places and songs. Martin Luther King Jr. was a Baptist minister.",
+        "Liberation theology in Latin America from the 1960s read the Bible from the side of the poor.",
+        "Engaged Buddhism: Thich Nhat Hanh worked for peace in the war in Vietnam.",
+        "Gandhi drew on ahimsa (non-harm) from Hindu and Jain ideas.",
+        "Religious charities, such as Islamic relief funds and Sikh langar, feed many people.",
+        "Environmental action: Pope Francis's letter Laudato Si' (2015) and green mosques.",
+        "Ask who gains, which texts are used, and who disagrees inside the community."
+      ],
+      "definitions": [
+        [
+          "Liberation theology",
+          "A Christian movement that puts justice for the poor at the centre."
+        ],
+        [
+          "Ahimsa",
+          "The principle of not harming living beings."
+        ],
+        [
+          "Langar",
+          "The free shared meal in a Sikh gurdwara."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which tradition runs the langar?",
+          "options": [
+            "Shinto",
+            "Judaism",
+            "Daoism",
+            "Sikhism"
+          ],
+          "answer": 3,
+          "explanation": "Everyone sits and eats together as equals."
+        },
+        {
+          "q": "Where did liberation theology grow strongest?",
+          "options": [
+            "Scandinavia",
+            "Japan",
+            "Latin America",
+            "Australia"
+          ],
+          "answer": 2,
+          "explanation": "It answered poverty and dictatorship."
+        },
+        {
+          "q": "Who is linked with engaged Buddhism?",
+          "options": [
+            "Desmond Tutu",
+            "Thich Nhat Hanh",
+            "Martin Luther",
+            "Guru Nanak"
+          ],
+          "answer": 1,
+          "explanation": "He was a Vietnamese monk."
+        },
+        {
+          "q": "What is the subject of Laudato Si'?",
+          "options": [
+            "Care for the environment",
+            "Rules for marriage",
+            "Church music",
+            "The history of Rome"
+          ],
+          "answer": 0,
+          "explanation": "Pope Francis wrote it in 2015."
+        },
+        {
+          "q": "How did churches help the US civil rights movement?",
+          "options": [
+            "They passed the laws",
+            "They owned the buses",
+            "They stayed out of it completely",
+            "They gave leaders, places to meet and networks"
+          ],
+          "answer": 3,
+          "explanation": "Many leaders were ministers."
+        },
+        {
+          "q": "Why might members of one religion disagree about social change?",
+          "options": [
+            "They have no beliefs",
+            "They all think alike",
+            "They read texts and situations differently",
+            "They have no leaders"
+          ],
+          "answer": 2,
+          "explanation": "Debate inside traditions is normal."
+        }
+      ],
+      "flashcards": [
+        [
+          "Zakat",
+          "Giving part of one's wealth to those in need, one of the five pillars of Islam."
+        ],
+        [
+          "Desmond Tutu",
+          "An Anglican archbishop who opposed apartheid."
+        ],
+        [
+          "Seva",
+          "Selfless service in Sikhism."
+        ],
+        [
+          "Preferential option for the poor",
+          "A key idea of liberation theology."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline how one religious community has tried to change society.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Community",
+              "keywords": [
+                "church"
+              ]
+            },
+            {
+              "point": "Action",
+              "keywords": [
+                "boycott",
+                "march"
+              ]
+            },
+            {
+              "point": "Belief",
+              "keywords": [
+                "equal",
+                "justice"
+              ]
+            }
+          ],
+          "modelAnswer": "Black churches in Montgomery in 1955 supported the bus boycott. They held meetings, raised money and organized cars. Ministers used the Bible to teach that all people are equal before God."
+        },
+        {
+          "q": "Explain how a religious idea can lead to social action, with an example.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Idea",
+              "keywords": [
+                "ahimsa",
+                "service",
+                "zakat"
+              ]
+            },
+            {
+              "point": "Action",
+              "keywords": [
+                "protest",
+                "food"
+              ]
+            },
+            {
+              "point": "Link",
+              "keywords": [
+                "so",
+                "because"
+              ]
+            }
+          ],
+          "modelAnswer": "The idea of ahimsa teaches that harm to others is wrong. Gandhi therefore chose protest without violence, because the means had to fit the aim."
+        },
+        {
+          "q": "Discuss whether religion is more often a force for change or for stability.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Change",
+              "keywords": [
+                "civil rights",
+                "liberation"
+              ]
+            },
+            {
+              "point": "Stability",
+              "keywords": [
+                "order",
+                "tradition"
+              ]
+            },
+            {
+              "point": "Context",
+              "keywords": [
+                "context",
+                "depends"
+              ]
+            }
+          ],
+          "modelAnswer": "Religion helped civil rights in the USA and liberation movements in Latin America. In other cases it supported kings, castes or old roles and gave order. Which side is stronger depends on context: who leads, who suffers and how the community is linked with the state."
+        }
+      ],
+      "syllabus": "Concept: change."
+    },
+    {
+      "name": "2.1 Identity within religious communities",
+      "summary": "Belonging through belief, practice and stages of life.",
+      "notes": [
+        "Identity can be based on belief (orthodoxy), right action (orthopraxy), birth, choice or feeling.",
+        "Rites of passage mark new status: baptism, bar and bat mitzvah, Hindu samskaras, Buddhist ordination, weddings and funerals.",
+        "Clothes, food and time also mark identity: the Sikh five Ks, kosher and halal food, Ramadan.",
+        "People in one community differ by gender, age, class and region.",
+        "Conversion and leaving raise questions about who belongs.",
+        "Some people say that they belong without belief, or believe without belonging to a group.",
+        "Identity may be strong at some times of life and weak at others."
+      ],
+      "definitions": [
+        [
+          "Orthodoxy",
+          "Right belief."
+        ],
+        [
+          "Orthopraxy",
+          "Right action."
+        ],
+        [
+          "Rite of passage",
+          "A ritual that marks a change of status in life."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which are worn by many initiated Sikhs?",
+          "options": [
+            "Tefillin",
+            "The five Ks",
+            "Saffron robes only",
+            "A kippah"
+          ],
+          "answer": 1,
+          "explanation": "One is kesh, uncut hair."
+        },
+        {
+          "q": "Fasting in Ramadan is mainly an example of what?",
+          "options": [
+            "Orthopraxy",
+            "Atheism",
+            "Schism",
+            "Syncretism"
+          ],
+          "answer": 0,
+          "explanation": "It is a shared action."
+        },
+        {
+          "q": "What does a bat mitzvah mark?",
+          "options": [
+            "A Hindu wedding",
+            "A Buddhist funeral",
+            "A Christian baptism",
+            "A Jewish girl's religious coming of age"
+          ],
+          "answer": 3,
+          "explanation": "For boys it is a bar mitzvah."
+        },
+        {
+          "q": "A person goes to church for family and culture but does not believe in God. What is this called?",
+          "options": [
+            "Orthodoxy",
+            "Ordination",
+            "Belonging without believing",
+            "Conversion"
+          ],
+          "answer": 2,
+          "explanation": "The opposite is believing without belonging."
+        },
+        {
+          "q": "Which ritual makes a person a monk or nun in Buddhism?",
+          "options": [
+            "Confirmation",
+            "Ordination",
+            "Circumcision",
+            "Hajj"
+          ],
+          "answer": 1,
+          "explanation": "They take on rules of life."
+        },
+        {
+          "q": "Why do food rules strengthen identity?",
+          "options": [
+            "They are repeated daily and shared",
+            "They are secret",
+            "They change every hour",
+            "They apply to nobody"
+          ],
+          "answer": 0,
+          "explanation": "They also mark a border with others."
+        }
+      ],
+      "flashcards": [
+        [
+          "Five pillars of Islam",
+          "Faith, prayer, giving, fasting and pilgrimage."
+        ],
+        [
+          "Samskaras",
+          "Hindu rituals that mark stages of life."
+        ],
+        [
+          "Kosher and halal",
+          "Food that is permitted in Jewish and in Islamic law."
+        ],
+        [
+          "Conversion",
+          "Joining a religion that one was not part of before."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how one expectation about right action shapes group identity.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Expectation",
+              "keywords": [
+                "fast"
+              ]
+            },
+            {
+              "point": "Shared",
+              "keywords": [
+                "together"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "belong"
+              ]
+            }
+          ],
+          "modelAnswer": "Many Muslims fast from dawn to sunset in Ramadan. Families and neighbours break the fast together each evening. The shared effort gives people a feeling that they belong to a community that reaches around the world."
+        },
+        {
+          "q": "Compare two rites of passage from different traditions.",
+          "marks": 4,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "First",
+              "keywords": [
+                "baptism"
+              ]
+            },
+            {
+              "point": "Second",
+              "keywords": [
+                "mitzvah",
+                "ordination"
+              ]
+            },
+            {
+              "point": "Similarity",
+              "keywords": [
+                "both"
+              ]
+            },
+            {
+              "point": "Difference",
+              "keywords": [
+                "while"
+              ]
+            }
+          ],
+          "modelAnswer": "Baptism of a baby in the Catholic Church and a bar mitzvah both mark a new place in the community. In infant baptism parents speak for the child, while at a bar mitzvah a thirteen-year-old reads from the Torah and takes on duties himself."
+        },
+        {
+          "q": "Discuss the claim: personal belief is the most important expression of religious identity.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "faith"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "practice",
+                "birth"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "depends"
+              ]
+            }
+          ],
+          "modelAnswer": "In many Protestant churches personal faith is central. In Judaism and Hinduism practice, family and birth often count as much or more, and some people practise without firm belief. The answer depends on the tradition and on the person, so belief is not the most important expression for all."
+        }
+      ],
+      "syllabus": "Concept: identity."
+    },
+    {
+      "name": "2.2 Identity in relation to others",
+      "summary": "Meeting, sharing and drawing lines.",
+      "notes": [
+        "Groups define themselves partly by contrast with others.",
+        "Attitudes to other religions: exclusivism (only ours is true or saves), inclusivism (others share part of it) and pluralism (many valid paths).",
+        "Relations range from friendship and marriage to rivalry, discrimination and violence.",
+        "Interfaith work includes shared meals, dialogue, and joint aid.",
+        "Minorities face questions of dress, holidays and safety. Antisemitism and Islamophobia are forms of hatred that target people.",
+        "Religious identity mixes with nation, language and class, so conflicts called religious often have other causes too.",
+        "Shared places, such as Jerusalem, matter to several traditions."
+      ],
+      "definitions": [
+        [
+          "Pluralism",
+          "The view that several religions can be valid paths."
+        ],
+        [
+          "Exclusivism",
+          "The view that only one religion is true or saves."
+        ],
+        [
+          "Interfaith dialogue",
+          "Respectful talks between people of different religions."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A person says that other faiths contain some truth, but the fullness is in their own. Which view is this?",
+          "options": [
+            "Exclusivism",
+            "Atheism",
+            "Pluralism",
+            "Inclusivism"
+          ],
+          "answer": 3,
+          "explanation": "It sits between the other two."
+        },
+        {
+          "q": "Which city is holy to Jews, Christians and Muslims?",
+          "options": [
+            "Jerusalem",
+            "Varanasi",
+            "Amritsar",
+            "Kyoto"
+          ],
+          "answer": 0,
+          "explanation": "Each has important places there."
+        },
+        {
+          "q": "What is antisemitism?",
+          "options": [
+            "Criticism of any religion",
+            "Hatred of or prejudice against Jews",
+            "A Jewish festival",
+            "A form of dialogue"
+          ],
+          "answer": 1,
+          "explanation": "It has a long and deadly history."
+        },
+        {
+          "q": "Why is it risky to call a conflict simply religious?",
+          "options": [
+            "Religion never matters",
+            "All conflicts are the same",
+            "There are no believers",
+            "Land, power and history may also be causes"
+          ],
+          "answer": 3,
+          "explanation": "Northern Ireland is an example."
+        },
+        {
+          "q": "Which is an example of interfaith action?",
+          "options": [
+            "Two choirs from one parish",
+            "A lone prayer",
+            "A tax form",
+            "A mosque and a church run a food bank together"
+          ],
+          "answer": 3,
+          "explanation": "Shared work builds trust."
+        },
+        {
+          "q": "How does a group often define itself?",
+          "options": [
+            "Only by its numbers",
+            "Only by its building",
+            "By what it shares and how it differs from others",
+            "By chance"
+          ],
+          "answer": 2,
+          "explanation": "Borders help to form identity."
+        }
+      ],
+      "flashcards": [
+        [
+          "Three attitudes to other religions",
+          "Exclusivism, inclusivism and pluralism."
+        ],
+        [
+          "Islamophobia",
+          "Hatred of or prejudice against Muslims."
+        ],
+        [
+          "Minority",
+          "A group with fewer people or less power in a society."
+        ],
+        [
+          "Bahai view of religions",
+          "Many teach one unfolding truth from the same God."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline two ways in which religious communities can build good relations.",
+          "marks": 2,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Meet",
+              "keywords": [
+                "meal",
+                "dialogue"
+              ]
+            },
+            {
+              "point": "Work",
+              "keywords": [
+                "together"
+              ]
+            }
+          ],
+          "modelAnswer": "They can invite each other to a shared meal and dialogue. They can also work together, for example at a food bank."
+        },
+        {
+          "q": "Explain how being a minority can affect religious identity.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Stronger",
+              "keywords": [
+                "stronger"
+              ]
+            },
+            {
+              "point": "Weaker or hidden",
+              "keywords": [
+                "hide"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "school",
+                "festival"
+              ]
+            }
+          ],
+          "modelAnswer": "It may become stronger, because people meet and keep their customs with care. Others may hide signs of faith to avoid trouble. A child whose festival is not a school holiday has to explain or choose, which makes identity more conscious."
+        },
+        {
+          "q": "Discuss whether pluralism respects religious differences.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "peace",
+                "equal"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "ignore",
+                "claims"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Pluralism treats traditions as equal and can support peace. But it may ignore the claims of believers who hold that their path is the only true one, and so change what they say. I conclude that people can respect each other as equals without saying that all beliefs are the same."
+        }
+      ],
+      "syllabus": "Concept: identity."
+    },
+    {
+      "name": "3.1 Interpreting texts and stories",
+      "summary": "How sacred words are read, heard and argued over.",
+      "notes": [
+        "Sacred texts include the Torah and Talmud, the Bible, the Quran and hadith, the Vedas and Bhagavad Gita, the Pali Canon and the Guru Granth Sahib.",
+        "Some traditions are mainly oral: stories, songs and memory carry authority.",
+        "Approaches: literal, allegorical, historical-critical and feminist.",
+        "Who may interpret? Priests, rabbis, scholars (ulama), monks, or every believer.",
+        "Context matters: the same verse has been used to defend and to attack slavery.",
+        "Translation is interpretation. Many Muslims treat the Arabic text as the Quran itself, and a translation as an explanation.",
+        "New readings, such as those by Amina Wadud on women in the Quran, show that debate continues."
+      ],
+      "definitions": [
+        [
+          "Hermeneutics",
+          "The study of how texts are interpreted."
+        ],
+        [
+          "Allegory",
+          "A story in which people and events stand for deeper meanings."
+        ],
+        [
+          "Hadith",
+          "Reports of the words and actions of the Prophet Muhammad."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which text do Sikhs treat as a living Guru?",
+          "options": [
+            "The Talmud",
+            "The Pali Canon",
+            "The Guru Granth Sahib",
+            "The Vedas"
+          ],
+          "answer": 2,
+          "explanation": "It is honoured in the gurdwara."
+        },
+        {
+          "q": "What is a historical-critical approach?",
+          "options": [
+            "Reading it as a code",
+            "Asking how, when and why a text was written",
+            "Refusing to read it",
+            "Reading only aloud"
+          ],
+          "answer": 1,
+          "explanation": "It uses tools of history."
+        },
+        {
+          "q": "Why is translation a form of interpretation?",
+          "options": [
+            "The translator must choose between meanings",
+            "Words are equal in all languages",
+            "It adds pictures",
+            "It is always false"
+          ],
+          "answer": 0,
+          "explanation": "Different choices give different readings."
+        },
+        {
+          "q": "Which work records debates of rabbis on Jewish law?",
+          "options": [
+            "The Gita",
+            "The hadith",
+            "The Tripitaka",
+            "The Talmud"
+          ],
+          "answer": 3,
+          "explanation": "It keeps several views side by side."
+        },
+        {
+          "q": "How do feminist readings work?",
+          "options": [
+            "They remove all texts",
+            "They ignore history",
+            "They ask how gender shaped the text and its readers",
+            "They count verses only"
+          ],
+          "answer": 2,
+          "explanation": "They may find voices that were ignored."
+        },
+        {
+          "q": "What gives authority in a mainly oral tradition?",
+          "options": [
+            "A printed book only",
+            "Elders, stories and shared memory",
+            "A website",
+            "A court"
+          ],
+          "answer": 1,
+          "explanation": "Oral does not mean simple."
+        }
+      ],
+      "flashcards": [
+        [
+          "Four ways to read a sacred text",
+          "Literal, allegorical, historical-critical and feminist."
+        ],
+        [
+          "Tanakh",
+          "The Hebrew Bible: Torah, Prophets and Writings."
+        ],
+        [
+          "Bhagavad Gita",
+          "A Hindu text in which Krishna speaks with Arjuna."
+        ],
+        [
+          "Ulama",
+          "Muslim scholars of religious law and teaching."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how the same text can lead to different practices.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Interpretation",
+              "keywords": [
+                "interpret"
+              ]
+            },
+            {
+              "point": "Context",
+              "keywords": [
+                "context"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "women",
+                "music"
+              ]
+            }
+          ],
+          "modelAnswer": "Readers interpret words through their own context and teachers. Some Christians use verses in Paul's letters to say that women should not lead churches. Others say that the verses spoke to one situation, and they ordain women."
+        },
+        {
+          "q": "Compare literal and allegorical readings of a creation story.",
+          "marks": 3,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Literal",
+              "keywords": [
+                "days"
+              ]
+            },
+            {
+              "point": "Allegorical",
+              "keywords": [
+                "meaning"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "science"
+              ]
+            }
+          ],
+          "modelAnswer": "A literal reading takes the six days in Genesis as real days. An allegorical reading looks for meaning, such as that the world has order and worth. The first may conflict with science, while the second usually does not."
+        },
+        {
+          "q": "Discuss who should have the authority to interpret sacred texts.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Experts",
+              "keywords": [
+                "training"
+              ]
+            },
+            {
+              "point": "All believers",
+              "keywords": [
+                "everyone"
+              ]
+            },
+            {
+              "point": "Risk",
+              "keywords": [
+                "power",
+                "misuse"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "dialogue",
+                "balance"
+              ]
+            }
+          ],
+          "modelAnswer": "Experts have training in language and history, which prevents simple errors. If everyone can read and speak, women and minorities may be heard. Experts can misuse power, and untrained readers can take verses out of context. A balance is best: open reading in dialogue with scholars."
+        }
+      ],
+      "syllabus": "Concept: interpretation."
+    },
+    {
+      "name": "3.2 Interpreting the world",
+      "summary": "Suffering, nature, time and the good life.",
+      "notes": [
+        "Religions offer ways to understand suffering, death, nature, time and purpose.",
+        "Buddhism: the four noble truths say that life involves suffering, that craving causes it, that it can end, and that a path leads there.",
+        "Hindu, Buddhist, Jain and Sikh traditions speak of karma and rebirth in different ways. Abrahamic traditions often speak of one life and judgement.",
+        "Rituals turn beliefs into experience: pilgrimage, prayer, meditation and festivals.",
+        "Sacred places give the world a map: rivers, mountains, temples and shrines.",
+        "Ethics follow from world views, such as stewardship of the Earth or non-harm.",
+        "Religion and science may conflict, be separate or be in dialogue."
+      ],
+      "definitions": [
+        [
+          "Karma",
+          "The idea that actions have results that shape a person's future."
+        ],
+        [
+          "Stewardship",
+          "Care for the world as something entrusted to humans."
+        ],
+        [
+          "World view",
+          "A general way of understanding reality and life."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What causes suffering according to the four noble truths?",
+          "options": [
+            "Bad weather",
+            "A judge",
+            "Craving",
+            "Other people only"
+          ],
+          "answer": 2,
+          "explanation": "Letting go of craving leads to its end."
+        },
+        {
+          "q": "Which river is sacred to many Hindus?",
+          "options": [
+            "The Nile",
+            "The Ganges",
+            "The Volga",
+            "The Amazon"
+          ],
+          "answer": 1,
+          "explanation": "Many bathe in it at Varanasi."
+        },
+        {
+          "q": "What does stewardship suggest about nature?",
+          "options": [
+            "Humans should care for it",
+            "Humans may use it without limit",
+            "Nature is evil",
+            "Nature does not change"
+          ],
+          "answer": 0,
+          "explanation": "It is common in Jewish, Christian and Muslim ethics."
+        },
+        {
+          "q": "What does pilgrimage do for many believers?",
+          "options": [
+            "Ends all duties",
+            "Replaces the holy text",
+            "Removes the need for others",
+            "Turns belief into a shared physical experience"
+          ],
+          "answer": 3,
+          "explanation": "The Hajj is one example."
+        },
+        {
+          "q": "Which view sees science and religion as answering different questions?",
+          "options": [
+            "Conflict",
+            "Identity",
+            "Separate realms",
+            "Rejection of both"
+          ],
+          "answer": 2,
+          "explanation": "Stephen Jay Gould defended it."
+        },
+        {
+          "q": "What is moksha?",
+          "options": [
+            "A holy city",
+            "Release from the cycle of rebirth",
+            "A food rule",
+            "A type of priest"
+          ],
+          "answer": 1,
+          "explanation": "It is an aim in Hindu traditions."
+        }
+      ],
+      "flashcards": [
+        [
+          "Four noble truths",
+          "Suffering, its cause, its end and the path."
+        ],
+        [
+          "Nirvana",
+          "The end of craving and suffering in Buddhism."
+        ],
+        [
+          "Three relations between science and religion",
+          "Conflict, separation and dialogue."
+        ],
+        [
+          "Khalifa",
+          "In Islam, the human role as caretaker on Earth."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline how one tradition explains suffering.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Tradition",
+              "keywords": [
+                "buddhis"
+              ]
+            },
+            {
+              "point": "Cause",
+              "keywords": [
+                "craving"
+              ]
+            },
+            {
+              "point": "Path",
+              "keywords": [
+                "path"
+              ]
+            }
+          ],
+          "modelAnswer": "In Buddhism suffering comes from craving and from not seeing that all things change. It can end by following the eightfold path of right understanding, action and meditation."
+        },
+        {
+          "q": "Explain how a world view can shape behaviour towards animals.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "World view",
+              "keywords": [
+                "ahimsa",
+                "soul"
+              ]
+            },
+            {
+              "point": "Behaviour",
+              "keywords": [
+                "vegetarian"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "jain"
+              ]
+            }
+          ],
+          "modelAnswer": "Jains believe that every living being has a soul and that harm causes bad karma. Because of ahimsa, most are vegetarian, and some monks sweep the ground so that they do not step on insects."
+        },
+        {
+          "q": "Discuss: individuals in religious communities have a shared understanding of the world.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Shared",
+              "keywords": [
+                "ritual",
+                "teaching"
+              ]
+            },
+            {
+              "point": "Different",
+              "keywords": [
+                "gender",
+                "class",
+                "region"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "partly"
+              ]
+            }
+          ],
+          "modelAnswer": "Shared rituals, teaching and stories give members a common language. But people differ by gender, class, region and experience, and they may explain the same ritual in different ways. The understanding is only partly shared, and it is kept alive by debate."
+        }
+      ],
+      "syllabus": "Concept: interpretation."
+    },
+    {
+      "name": "4.1 Power within communities",
+      "summary": "Who leads, who decides and who is heard.",
+      "notes": [
+        "Weber named three kinds of authority: traditional, charismatic and legal-rational.",
+        "Structures differ: the Catholic Church has a hierarchy under the Pope, Sunni Islam has no single head, and Quakers have no clergy in many groups.",
+        "Gender: some traditions ordain women, such as Anglican churches and Reform Judaism. Others do not. Women may also hold informal power.",
+        "Caste has shaped power in South Asia. Ambedkar led many Dalits to Buddhism in 1956.",
+        "Power can protect and guide, and can also be abused. Safeguards and open rules matter.",
+        "Knowledge is power: control of education and texts decides who may speak.",
+        "Online preachers and influencers create new kinds of authority."
+      ],
+      "definitions": [
+        [
+          "Hierarchy",
+          "A structure with levels of authority."
+        ],
+        [
+          "Charismatic authority",
+          "Authority based on the special qualities of a person."
+        ],
+        [
+          "Clergy",
+          "People with an official religious role."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A new prophet gains followers by personal gifts. Which authority is this?",
+          "options": [
+            "Traditional",
+            "Charismatic",
+            "Legal-rational",
+            "Royal"
+          ],
+          "answer": 1,
+          "explanation": "It is hard to pass on after the leader's death."
+        },
+        {
+          "q": "Which community has a single worldwide head?",
+          "options": [
+            "Sunni Islam",
+            "Hinduism",
+            "Quakers",
+            "The Catholic Church"
+          ],
+          "answer": 3,
+          "explanation": "The Pope leads it."
+        },
+        {
+          "q": "What did Ambedkar do in 1956?",
+          "options": [
+            "He became Pope",
+            "He banned temples",
+            "He wrote the Vedas",
+            "He became a Buddhist with a large number of followers"
+          ],
+          "answer": 3,
+          "explanation": "It was a protest against caste."
+        },
+        {
+          "q": "What is informal power?",
+          "options": [
+            "Influence without an official title",
+            "A law",
+            "An army rank",
+            "A signed contract"
+          ],
+          "answer": 0,
+          "explanation": "Mothers who pass on practice are an example."
+        },
+        {
+          "q": "Why can control of education give religious power?",
+          "options": [
+            "Schools have big buildings",
+            "It raises taxes",
+            "It decides who can interpret and teach",
+            "It ends debate for good"
+          ],
+          "answer": 2,
+          "explanation": "Those who cannot read depend on others."
+        },
+        {
+          "q": "What is a challenge of online preachers for older authorities?",
+          "options": [
+            "They have no words",
+            "They gain followers without official training",
+            "They live in temples",
+            "They are always wrong"
+          ],
+          "answer": 1,
+          "explanation": "Authority becomes more open and less controlled."
+        }
+      ],
+      "flashcards": [
+        [
+          "Weber's three kinds of authority",
+          "Traditional, charismatic and legal-rational."
+        ],
+        [
+          "Dalit",
+          "A name used by people formerly treated as outside the caste system."
+        ],
+        [
+          "Ordination of women",
+          "Allowed in some traditions and not in others."
+        ],
+        [
+          "Laity",
+          "Members of a religion who are not clergy."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline two sources of authority in a religious community.",
+          "marks": 2,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Office",
+              "keywords": [
+                "office",
+                "trained"
+              ]
+            },
+            {
+              "point": "Text or person",
+              "keywords": [
+                "text",
+                "personal"
+              ]
+            }
+          ],
+          "modelAnswer": "One source is an office, such as a bishop who has been trained and chosen. Another is knowledge of a sacred text, as with a respected scholar."
+        },
+        {
+          "q": "Explain how women may hold power in a community where they cannot be clergy.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Home",
+              "keywords": [
+                "home",
+                "children"
+              ]
+            },
+            {
+              "point": "Organization",
+              "keywords": [
+                "organiz",
+                "charity"
+              ]
+            },
+            {
+              "point": "Knowledge",
+              "keywords": [
+                "teach"
+              ]
+            }
+          ],
+          "modelAnswer": "Women often lead rituals at home and pass on faith to children. They may run charity work and raise money, on which the community depends. Some teach and write, and so shape opinion without a title."
+        },
+        {
+          "q": "Discuss whether religious communities need leaders.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "unity",
+                "guid"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "abuse",
+                "equal"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Leaders can guide, teach and give unity. They can also abuse power, and groups such as many Quaker meetings work on equal terms with shared silence and decisions. I conclude that communities need some way to decide, but it does not have to be a single leader."
+        }
+      ],
+      "syllabus": "Concept: power."
+    },
+    {
+      "name": "4.2 Religion and political power",
+      "summary": "State, law and faith.",
+      "notes": [
+        "Relations differ: theocracy (Iran has a supreme religious leader), state church (England), secular state (France, Turkey, Azerbaijan) and state atheism (the former USSR).",
+        "Secularism can mean neutrality towards all religions, or keeping religion out of public life. French laïcité leans to the second.",
+        "States may use religion for unity and support. Religious groups may seek influence on law, schools and family life.",
+        "Freedom of religion is in Article 18 of the Universal Declaration of Human Rights. It includes the right to change religion or to have none.",
+        "Persecution: the Rohingya in Myanmar and the Uyghurs in China are cases where religion, ethnicity and power meet.",
+        "Religious nationalism joins faith and nation, as in some movements in India, Israel and the USA.",
+        "Colonial rule and missions changed religions around the world, and people also used religion to resist."
+      ],
+      "definitions": [
+        [
+          "Theocracy",
+          "Rule by religious leaders or religious law."
+        ],
+        [
+          "Secular state",
+          "A state that is officially neutral in religion."
+        ],
+        [
+          "Religious nationalism",
+          "The joining of a religious identity with a national one."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which article of the Universal Declaration protects freedom of religion?",
+          "options": [
+            "Article 18",
+            "Article 1",
+            "Article 5",
+            "Article 30"
+          ],
+          "answer": 0,
+          "explanation": "It covers thought, conscience and religion."
+        },
+        {
+          "q": "Which country has a religious supreme leader?",
+          "options": [
+            "France",
+            "Turkey",
+            "Brazil",
+            "Iran"
+          ],
+          "answer": 3,
+          "explanation": "The office was created after the revolution of 1979."
+        },
+        {
+          "q": "What does French laïcité stress?",
+          "options": [
+            "A state church",
+            "Rule by priests",
+            "Keeping religion out of state institutions",
+            "Compulsory prayer"
+          ],
+          "answer": 2,
+          "explanation": "Pupils may not wear large religious signs in state schools."
+        },
+        {
+          "q": "Which statement describes freedom of religion fully?",
+          "options": [
+            "It protects only the majority",
+            "It includes the right to change religion or have none",
+            "It allows any act",
+            "It bans criticism"
+          ],
+          "answer": 1,
+          "explanation": "Limits exist to protect the rights of others."
+        },
+        {
+          "q": "How might a government use religion?",
+          "options": [
+            "To build unity and support",
+            "To stop all elections in every case",
+            "To change the weather",
+            "To avoid having citizens"
+          ],
+          "answer": 0,
+          "explanation": "Leaders may appear at festivals and shrines."
+        },
+        {
+          "q": "Why are the Rohingya often discussed in this theme?",
+          "options": [
+            "They rule a theocracy",
+            "They founded a state church",
+            "They have no religion",
+            "They face persecution in which religion and ethnicity are linked"
+          ],
+          "answer": 3,
+          "explanation": "Most are Muslims in a mainly Buddhist country."
+        }
+      ],
+      "flashcards": [
+        [
+          "Four models of state and religion",
+          "Theocracy, state church, secular state and state atheism."
+        ],
+        [
+          "Head of the Church of England",
+          "The British monarch is its supreme governor."
+        ],
+        [
+          "Two meanings of secularism",
+          "Neutral to all religions, or religion kept out of public life."
+        ],
+        [
+          "Example of resistance through religion",
+          "Buddhist monks in the protests in Myanmar in 2007."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Distinguish between a theocracy and a secular state.",
+          "marks": 2,
+          "commandTerm": "Distinguish",
+          "markScheme": [
+            {
+              "point": "Theocracy",
+              "keywords": [
+                "religious"
+              ]
+            },
+            {
+              "point": "Secular",
+              "keywords": [
+                "neutral"
+              ]
+            }
+          ],
+          "modelAnswer": "In a theocracy religious leaders or law have the highest authority. A secular state is officially neutral and does not base its laws on one religion."
+        },
+        {
+          "q": "Explain how a government can use religion to gain support.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Symbols",
+              "keywords": [
+                "symbol",
+                "festival"
+              ]
+            },
+            {
+              "point": "Policy",
+              "keywords": [
+                "law",
+                "school"
+              ]
+            },
+            {
+              "point": "Risk",
+              "keywords": [
+                "minorit"
+              ]
+            }
+          ],
+          "modelAnswer": "Leaders use symbols and visit festivals to show that they share the faith of the majority. They may pass a law or change school books to please believers. The risk is that minorities feel excluded."
+        },
+        {
+          "q": "Discuss whether states should ban religious clothing in schools.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "neutral",
+                "pressure"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "freedom"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "girls",
+                "leave"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Supporters say that a ban keeps schools neutral and protects pupils from pressure. Opponents say that it limits freedom and often hits Muslim girls hardest, and some may leave state schools. I conclude that limits need a strong reason, such as safety, and that pupils' own views should be heard."
+        }
+      ],
+      "syllabus": "Concept: power."
+    },
+    {
+      "name": "X1 Papers and inquiry",
+      "summary": "How to answer, whichever course you take.",
+      "notes": [
+        "The new course, religion and society, is first taught in August 2027 and first examined in May 2029. Before that, students take world religions SL. Ask your teacher which one is yours.",
+        "Religion and society, Paper 1 (1 h 15 min, 25 marks, 30 per cent): three short questions on a stimulus, and one longer answer on a text.",
+        "Paper 2 (1 h 30 min, 27 marks, 40 per cent): two extended answers from four, and one essay from two.",
+        "Inquiry report (25 marks, 30 per cent): an inquiry on the identity, expressions or experiences of a group or person.",
+        "At least three traditions are studied through change, identity, interpretation and power.",
+        "Use exact examples: name the group, place and time.",
+        "Write with respect and use neutral words. Say many Muslims believe, not Muslims think."
+      ],
+      "definitions": [
+        [
+          "Stimulus",
+          "A short text or image that starts a question."
+        ],
+        [
+          "Generalization",
+          "A claim about a whole group."
+        ],
+        [
+          "Inquiry focus",
+          "The clear question or aim that guides a report."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which sentence is best in an exam answer?",
+          "options": [
+            "Buddhists are peaceful",
+            "Many Theravada monks in Thailand follow 227 rules",
+            "All monks are the same",
+            "Religion is old"
+          ],
+          "answer": 1,
+          "explanation": "It is exact and avoids a general claim."
+        },
+        {
+          "q": "Which four concepts structure religion and society?",
+          "options": [
+            "Change, identity, interpretation and power",
+            "Belief, texts, food and art",
+            "Past, present, future and time",
+            "God, world, soul and state"
+          ],
+          "answer": 0,
+          "explanation": "Each has two themes."
+        },
+        {
+          "q": "Which inquiry focus is best?",
+          "options": [
+            "What is Sikhism?",
+            "Is religion good?",
+            "All about Asia",
+            "How do young Sikhs in Leeds explain wearing the turban?"
+          ],
+          "answer": 3,
+          "explanation": "It has a group, a place and a clear aim."
+        },
+        {
+          "q": "How many marks does Paper 2 of religion and society have?",
+          "options": [
+            "15",
+            "50",
+            "27",
+            "100"
+          ],
+          "answer": 2,
+          "explanation": "It counts for 40 per cent."
+        },
+        {
+          "q": "What should a discuss answer include?",
+          "options": [
+            "One fact",
+            "Different views and a reasoned conclusion",
+            "A list of dates",
+            "Only your belief"
+          ],
+          "answer": 1,
+          "explanation": "Support each view with an example."
+        },
+        {
+          "q": "When is religion and society first examined?",
+          "options": [
+            "May 2029",
+            "May 2025",
+            "November 2026",
+            "May 2035"
+          ],
+          "answer": 0,
+          "explanation": "Teaching begins in August 2027."
+        }
+      ],
+      "flashcards": [
+        [
+          "Minimum number of traditions in the new course",
+          "Three."
+        ],
+        [
+          "Parts of an exact example",
+          "Group, place, time and practice."
+        ],
+        [
+          "Weight of the inquiry report",
+          "30 per cent."
+        ],
+        [
+          "Careful wording",
+          "Many, some or most, and not all."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Rewrite this sentence so that it is accurate and respectful: Hindus worship cows.",
+          "marks": 2,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Quantity",
+              "keywords": [
+                "many",
+                "some"
+              ]
+            },
+            {
+              "point": "Meaning",
+              "keywords": [
+                "respect",
+                "sacred"
+              ]
+            }
+          ],
+          "modelAnswer": "Many Hindus treat the cow as sacred and show it respect as a giver of life, although practice differs between regions and families."
+        },
+        {
+          "q": "Outline a plan for an inquiry into how a local community marks a festival.",
+          "marks": 4,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Focus",
+              "keywords": [
+                "question"
+              ]
+            },
+            {
+              "point": "Sources",
+              "keywords": [
+                "interview"
+              ]
+            },
+            {
+              "point": "Ethics",
+              "keywords": [
+                "consent"
+              ]
+            },
+            {
+              "point": "Reflect",
+              "keywords": [
+                "reflect"
+              ]
+            }
+          ],
+          "modelAnswer": "Write a clear question, such as how the festival shapes the identity of young members. Read two academic sources, visit and interview four people. Get consent and hide names. Analyse the answers with the concept of identity and reflect on your own influence."
+        },
+        {
+          "q": "Explain how to analyse a short academic text in an exam.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Claim",
+              "keywords": [
+                "claim"
+              ]
+            },
+            {
+              "point": "Test",
+              "keywords": [
+                "example"
+              ]
+            },
+            {
+              "point": "Concept",
+              "keywords": [
+                "concept"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "judge"
+              ]
+            }
+          ],
+          "modelAnswer": "Find the main claim and the reasons for it. Test it with an example from a tradition that you have studied. Use one concept, such as power, to explain what the author sees or misses. Then judge how far the claim holds."
+        }
+      ],
+      "syllabus": "Assessment. Which course applies depends on your exam year."
+    }
+  ]
+}

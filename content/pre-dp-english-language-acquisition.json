@@ -1,0 +1,879 @@
+{
+  "slug": "pre-dp-english-language-acquisition",
+  "name": "English (Language Acquisition)",
+  "description": "The four units of the school's Pre-DP English course. They prepare the themes, writing and listening skills of DP English B.",
+  "level": "Pre-DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/language-acquisition/",
+  "topics": [
+    {
+      "name": "Unit 1: Identities",
+      "summary": "Talking and writing about who we are: life stories, migration, leisure and travel, customs, language and the effect of globalization on identity.",
+      "syllabus": "School plan: Unit 1. Starts week 4 of August, 10 weeks.",
+      "notes": [
+        "Identity has several layers. Personal identity is what makes you different, social identity comes from the groups you belong to, and cultural identity comes from shared language, customs and beliefs.",
+        "To sketch a life, choose a few telling details instead of listing every fact: one habit, one object, one turning point. Use past tenses for events and the present for what is still true.",
+        "People migrate for push factors (war, unemployment, drought) and pull factors (jobs, safety, family). Life stories often mix both.",
+        "Leisure and travel habits show values. Say what people do, how often, with whom and why it matters, using phrases such as 'tend to', 'would rather' and 'be keen on'.",
+        "Customs and traditions pass from one generation to the next, but they also change. Useful verbs are celebrate, observe, pass down, adapt and die out.",
+        "Globalization spreads films, food and English around the world. Some people feel it weakens local identity, while others say it lets them have more than one.",
+        "Language carries identity: an accent, a dialect or a mother tongue can show where you belong. Many bilingual people say they feel slightly different in each language.",
+        "Command terms: comment (give a judgement based on evidence), discuss (weigh several views), compare (show similarities), explore (look at a question from different sides).",
+        "For a comparison, use linking words such as similarly, whereas, in contrast and on the other hand, and compare the same point in both texts."
+      ],
+      "definitions": [
+        [
+          "Cultural identity",
+          "The sense of belonging to a group that shares a language, customs, beliefs or history."
+        ],
+        [
+          "Push factor",
+          "A reason that makes people want to leave a place, such as war or lack of work."
+        ],
+        [
+          "Turning point",
+          "A moment in a life or a story when something important changes."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is a pull factor?",
+          "options": [
+            "A war at home",
+            "A long drought",
+            "Better jobs in another country",
+            "Losing your home in a flood"
+          ],
+          "answer": 2,
+          "explanation": "Pull factors attract people to a new place. The other three push people away."
+        },
+        {
+          "q": "Which sentence compares two people?",
+          "options": [
+            "Aysel loves crowds because they are lively.",
+            "Aysel loves crowds, whereas her brother prefers quiet places.",
+            "Aysel loves crowds, so she lives in a city.",
+            "Aysel loves crowds and concerts."
+          ],
+          "answer": 1,
+          "explanation": "'Whereas' sets one person against the other. The other sentences give a reason, a result and a list."
+        },
+        {
+          "q": "What does the command term 'discuss' ask you to do?",
+          "options": [
+            "Weigh different views on a question",
+            "List as many facts as you can",
+            "Copy the main sentence",
+            "Give a one-word answer"
+          ],
+          "answer": 0,
+          "explanation": "Discuss asks for a balanced look at several arguments, supported by evidence."
+        },
+        {
+          "q": "Choose the correct sentence.",
+          "options": [
+            "She lives in Baku since 2019.",
+            "She is living in Baku since 2019.",
+            "She has lived in Baku since six years.",
+            "She has lived in Baku since 2019."
+          ],
+          "answer": 3,
+          "explanation": "Use the present perfect for something that began in the past and is still true. Use since with a starting point and for with a length of time."
+        },
+        {
+          "q": "Being a member of a football club is mainly part of your...",
+          "options": [
+            "push factors",
+            "mother tongue",
+            "social identity",
+            "life expectancy"
+          ],
+          "answer": 2,
+          "explanation": "Social identity comes from the groups you belong to."
+        },
+        {
+          "q": "Which detail works best in a short life sketch?",
+          "options": [
+            "He was born and then he grew up.",
+            "He still keeps the train ticket that brought him here.",
+            "He is a person with many qualities.",
+            "He has done many things in life."
+          ],
+          "answer": 1,
+          "explanation": "A concrete object says something about the person. The others could describe anyone."
+        }
+      ],
+      "flashcards": [
+        [
+          "Push or pull: safety in a new country?",
+          "Pull factor"
+        ],
+        [
+          "What does 'pass down' mean?",
+          "To give something, such as a tradition, to the next generation."
+        ],
+        [
+          "Give two linking words for contrast.",
+          "Whereas, however, in contrast or on the other hand (any two)."
+        ],
+        [
+          "Since or for: '___ three years'?",
+          "For"
+        ],
+        [
+          "What does the command term 'compare' ask for?",
+          "The similarities between two things, referring to both throughout."
+        ],
+        [
+          "What is a mother tongue?",
+          "The first language you learn at home."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Discuss whether globalization weakens cultural identity. Write a short paragraph.",
+          "marks": 5,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Gives a way that globalization may weaken identity",
+              "keywords": [
+                "weaken",
+                "disappear",
+                "die out",
+                "same films",
+                "same food",
+                "lose"
+              ]
+            },
+            {
+              "point": "Gives a way that it may support or add to identity",
+              "keywords": [
+                "share",
+                "more than one",
+                "online",
+                "spread"
+              ]
+            },
+            {
+              "point": "Uses an example",
+              "keywords": [
+                "for example",
+                "for instance",
+                "such as"
+              ]
+            },
+            {
+              "point": "Uses a contrast linker",
+              "keywords": [
+                "however",
+                "on the other hand",
+                "whereas",
+                "although"
+              ]
+            },
+            {
+              "point": "Reaches a conclusion",
+              "keywords": [
+                "overall",
+                "in conclusion",
+                "on balance"
+              ]
+            }
+          ],
+          "modelAnswer": "Globalization can weaken cultural identity because young people everywhere watch the same films and may lose interest in local customs. However, it can also help cultures to spread. For example, a small community can share its music and language online with people who moved abroad. Overall, I think globalization changes identity more than it destroys it, because people can belong to more than one culture."
+        },
+        {
+          "q": "Explore how language can be part of a person's identity.",
+          "marks": 3,
+          "commandTerm": "Explore",
+          "markScheme": [
+            {
+              "point": "Links language to belonging, family or place",
+              "keywords": [
+                "belong",
+                "family",
+                "where you come from",
+                "home"
+              ]
+            },
+            {
+              "point": "Mentions accent, dialect or mother tongue",
+              "keywords": [
+                "accent",
+                "dialect",
+                "mother tongue"
+              ]
+            },
+            {
+              "point": "Mentions speaking more than one language",
+              "keywords": [
+                "bilingual",
+                "two languages",
+                "second language",
+                "another language"
+              ]
+            }
+          ],
+          "modelAnswer": "The language we speak at home connects us with our family and gives a feeling that we belong. An accent or a dialect can show where a person grew up, and some people are proud of it while others try to hide it. A bilingual person may joke more easily in one language and argue better in the other, so each language shows a different side."
+        }
+      ]
+    },
+    {
+      "name": "Unit 2: Social Organization - Human Relationships: \"Of Mice and Men\"",
+      "summary": "John Steinbeck's short novel about two ranch workers in 1930s California, and what it says about dreams, friendship, loneliness and power.",
+      "syllabus": "School plan: Unit 2. Starts week 1 of November, 10 weeks.",
+      "notes": [
+        "The novel was published in 1937 and is set in California during the Great Depression, when many men travelled from ranch to ranch looking for work.",
+        "George is small and quick-minded. Lennie is large, very strong and has a learning disability. They travel together, which other workers find unusual.",
+        "They dream of owning a small farm where Lennie can look after rabbits. The dream gives them hope and draws in Candy, and for a moment Crooks.",
+        "Loneliness affects almost everyone. Candy fears being thrown out when he is too old to work, Crooks is kept apart because he is Black, and Curley's wife has nobody to talk to.",
+        "Power on the ranch depends on class, race, gender, age and strength. People with little power sometimes hurt those who have even less, as when Curley's wife threatens Crooks.",
+        "Curley's wife is never given a name, which suggests that the others see her only as Curley's property. She had a dream of her own, to act in films.",
+        "Lennie accidentally kills Curley's wife. George then shoots Lennie, to spare him from Curley's revenge. Readers still argue about whether this was an act of love.",
+        "The death of Candy's old dog prepares the reader for the ending. This is foreshadowing. The story also begins and ends at the same pool by the river, which gives it a circular structure.",
+        "The American Dream is the belief that anyone can succeed through hard work. The novel shows how poverty and prejudice put that dream out of reach.",
+        "To analyse, make a point, give a short piece of evidence from the text, explain its effect, and link it to the theme."
+      ],
+      "definitions": [
+        [
+          "Foreshadowing",
+          "A hint early in a story about something that will happen later."
+        ],
+        [
+          "American Dream",
+          "The belief that anyone in the United States can have a better life through hard work."
+        ],
+        [
+          "Social hierarchy",
+          "A system that ranks people, giving some more power and status than others."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "When and where is the novel set?",
+          "options": [
+            "California during the Great Depression",
+            "New York in the 1960s",
+            "London after the Second World War",
+            "Texas in the 1850s"
+          ],
+          "answer": 0,
+          "explanation": "The 1930s setting explains why the men are poor and always moving to find work."
+        },
+        {
+          "q": "Why does Crooks live apart from the other workers?",
+          "options": [
+            "Because he owns the ranch",
+            "Because he arrived last",
+            "Because he asked for a larger room",
+            "Because of racial discrimination"
+          ],
+          "answer": 3,
+          "explanation": "Crooks is the only Black worker, and the others do not allow him in the bunkhouse."
+        },
+        {
+          "q": "What does the shooting of Candy's dog foreshadow?",
+          "options": [
+            "The sale of the ranch",
+            "Curley's wedding",
+            "Lennie's death",
+            "George becoming rich"
+          ],
+          "answer": 2,
+          "explanation": "The old dog is shot by someone else to end its suffering. Candy later wishes that he had done it himself, which prepares us for George's choice."
+        },
+        {
+          "q": "What is suggested by never naming Curley's wife?",
+          "options": [
+            "The author forgot her name",
+            "The others see her as a possession, not a person",
+            "She is not in the story much",
+            "She asked for it to be secret"
+          ],
+          "answer": 1,
+          "explanation": "Being known only as somebody's wife shows how little status she has."
+        },
+        {
+          "q": "What does the farm mean to George and Lennie?",
+          "options": [
+            "Freedom, safety and a place to belong",
+            "Revenge on Curley",
+            "A way to become famous",
+            "A job for the boss"
+          ],
+          "answer": 0,
+          "explanation": "On their own land nobody could send them away, which is why the dream matters so much."
+        },
+        {
+          "q": "Which is the best analytical sentence?",
+          "options": [
+            "Candy is an old man who has a dog.",
+            "I like Candy because he is kind.",
+            "Candy appears in several chapters.",
+            "Candy's fear of being sent away shows how the ranch values people only while they can work."
+          ],
+          "answer": 3,
+          "explanation": "It makes a point about a theme and links it to a detail. The others only describe or give a personal opinion."
+        }
+      ],
+      "flashcards": [
+        [
+          "Who wrote Of Mice and Men, and when was it published?",
+          "John Steinbeck, 1937."
+        ],
+        [
+          "What does Lennie want to look after on the farm?",
+          "Rabbits"
+        ],
+        [
+          "Who offers his savings to help buy the farm?",
+          "Candy"
+        ],
+        [
+          "What was Curley's wife's dream?",
+          "To act in films."
+        ],
+        [
+          "How is the structure circular?",
+          "It begins and ends at the same place, a pool by the river."
+        ],
+        [
+          "Name three characters who are lonely.",
+          "Any three of Candy, Crooks, Curley's wife and George."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Analyze how Steinbeck presents loneliness through one character.",
+          "marks": 4,
+          "commandTerm": "Analyze",
+          "markScheme": [
+            {
+              "point": "Names a suitable character",
+              "keywords": [
+                "crooks",
+                "candy",
+                "curley's wife"
+              ]
+            },
+            {
+              "point": "Gives evidence from the story",
+              "keywords": [
+                "alone",
+                "harness room",
+                "old",
+                "dog",
+                "nobody to talk to",
+                "apart",
+                "books"
+              ]
+            },
+            {
+              "point": "Explains the cause, such as race, age or gender",
+              "keywords": [
+                "black",
+                "race",
+                "racis",
+                "age",
+                "woman",
+                "disab"
+              ]
+            },
+            {
+              "point": "Links to a wider theme or to society",
+              "keywords": [
+                "society",
+                "theme",
+                "hierarchy",
+                "dream",
+                "depression"
+              ]
+            }
+          ],
+          "modelAnswer": "Steinbeck presents loneliness through Crooks, who lives apart in the harness room with his books for company. He is kept away because he is Black, so his loneliness is caused by racism and not by choice. At first he is unfriendly to Lennie, which suggests that he protects himself from being hurt. When he shows interest in the farm for a moment, we see how much he wants to belong. Through him the novel criticises a society that divides people."
+        },
+        {
+          "q": "Compare and contrast George and Lennie.",
+          "marks": 4,
+          "commandTerm": "Contrast",
+          "markScheme": [
+            {
+              "point": "Describes George",
+              "keywords": [
+                "small",
+                "quick",
+                "clever",
+                "careful"
+              ]
+            },
+            {
+              "point": "Describes Lennie",
+              "keywords": [
+                "large",
+                "strong",
+                "childlike",
+                "forget"
+              ]
+            },
+            {
+              "point": "Gives a similarity",
+              "keywords": [
+                "both",
+                "share"
+              ]
+            },
+            {
+              "point": "Explains what the friendship gives them",
+              "keywords": [
+                "lonel",
+                "protect",
+                "hope",
+                "company"
+              ]
+            }
+          ],
+          "modelAnswer": "George is small, quick and careful, while Lennie is large, very strong and often forgets what he is told. George makes the plans and Lennie depends on him. However, both share the same dream of a farm, and both need company. George protects Lennie, and in return Lennie gives him hope and saves him from loneliness."
+        }
+      ]
+    },
+    {
+      "name": "Unit 3: Sharing the Planet",
+      "summary": "Discussing the environment, human rights, peace, equality and city and country life, and listening for meaning in Paper 2.",
+      "syllabus": "School plan: Unit 3. Starts week 1 of February, 10 weeks. Includes Paper 2 listening practice.",
+      "notes": [
+        "The theme covers the challenges people share: the environment, human rights, peace and conflict, equality, globalization, ethics, and life in urban and rural areas.",
+        "Sustainability means using resources so that future generations have enough. Useful phrases are cut emissions, run out of, renewable energy, throwaway culture and carbon footprint.",
+        "Ethical consumption means thinking about who made a product, how they were treated and what it did to the environment. A lower price can hide a human or environmental cost.",
+        "A global citizen cares about people beyond their own country and acts on it, for example by volunteering, voting, reporting facts carefully or changing habits.",
+        "To write about a problem, use cause and effect: 'due to', 'leads to', 'as a result', 'consequently'. Then offer a solution with 'should', 'could' or 'unless'.",
+        "Urban areas offer jobs, services and public transport but can be crowded and polluted. Rural areas offer space and nature but may lack work, doctors and transport. Avoid saying that one is simply better.",
+        "Before you listen, read the questions, underline key words and predict what kind of answer you need: a name, a number, a reason or an opinion.",
+        "While you listen, expect the speaker to use synonyms instead of the words in the question. Watch for corrections ('no, sorry, Tuesday') and for 'but', which often comes before the real answer.",
+        "On the second listening, check details, spelling and plural endings, and fill every gap. Never leave a blank."
+      ],
+      "definitions": [
+        [
+          "Sustainability",
+          "Using resources in a way that leaves enough for future generations."
+        ],
+        [
+          "Ethical consumption",
+          "Choosing products with thought for people, animals and the environment."
+        ],
+        [
+          "Global citizen",
+          "A person who sees themselves as part of the world community and acts responsibly in it."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Complete the sentence: 'The river is polluted. ___, fish have disappeared.'",
+          "options": [
+            "Although",
+            "Unless",
+            "As a result",
+            "In spite of"
+          ],
+          "answer": 2,
+          "explanation": "The second sentence is the effect of the first, so a result linker is needed."
+        },
+        {
+          "q": "You hear: 'We were going to meet on Monday, but the hall was closed, so we chose Thursday.' When did they meet?",
+          "options": [
+            "Monday",
+            "Thursday",
+            "Both days",
+            "They did not meet"
+          ],
+          "answer": 1,
+          "explanation": "The first day is a distractor. The word 'but' warns you that the plan changed."
+        },
+        {
+          "q": "Which is an example of ethical consumption?",
+          "options": [
+            "Checking whether workers were paid fairly before buying a shirt",
+            "Buying the cheapest shirt without looking",
+            "Buying five shirts and wearing one",
+            "Throwing away a shirt after one use"
+          ],
+          "answer": 0,
+          "explanation": "Ethical consumption thinks about the people and resources behind a product."
+        },
+        {
+          "q": "Which sentence is correct?",
+          "options": [
+            "Unless we will act now, the forest disappears.",
+            "Unless we don't act now, the forest will disappear.",
+            "Unless we acted now, the forest will disappear.",
+            "Unless we act now, the forest will disappear."
+          ],
+          "answer": 3,
+          "explanation": "Unless means 'if not', so it takes a positive verb in the present, with will in the other half."
+        },
+        {
+          "q": "What should you do before the recording starts?",
+          "options": [
+            "Close your eyes and relax",
+            "Write a full essay plan",
+            "Read the questions and predict the kind of answer",
+            "Guess all the answers and stop"
+          ],
+          "answer": 2,
+          "explanation": "Predicting helps you to notice the answer when it comes."
+        },
+        {
+          "q": "The question says 'cheap'. Which words might the speaker use instead?",
+          "options": [
+            "It was very heavy",
+            "It hardly cost anything",
+            "It cost a fortune",
+            "It took all day"
+          ],
+          "answer": 1,
+          "explanation": "Listening tasks often use a phrase with the same meaning. 'Cost a fortune' means expensive."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does 'run out of' mean?",
+          "To use all of something so that none is left."
+        ],
+        [
+          "Give two linkers for effect.",
+          "As a result, consequently, therefore (any two)."
+        ],
+        [
+          "What does 'unless' mean?",
+          "If not."
+        ],
+        [
+          "What is a distractor in a listening test?",
+          "A detail that sounds like the answer but is wrong."
+        ],
+        [
+          "Give one advantage of rural life.",
+          "More space, cleaner air or closer contact with nature."
+        ],
+        [
+          "What is a carbon footprint?",
+          "The total greenhouse gases caused by a person, product or activity."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a short speech for your school about one environmental problem. Give a cause, an effect and a solution.",
+          "marks": 5,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Names a problem",
+              "keywords": [
+                "plastic",
+                "waste",
+                "water",
+                "energy",
+                "pollution",
+                "air"
+              ]
+            },
+            {
+              "point": "Gives a cause",
+              "keywords": [
+                "because",
+                "due to",
+                "caused by"
+              ]
+            },
+            {
+              "point": "Gives an effect",
+              "keywords": [
+                "as a result",
+                "leads to",
+                "consequently",
+                "so "
+              ]
+            },
+            {
+              "point": "Offers a solution",
+              "keywords": [
+                "should",
+                "could",
+                "let's",
+                "let us"
+              ]
+            },
+            {
+              "point": "Speaks to an audience",
+              "keywords": [
+                "we ",
+                "you ",
+                "friends",
+                "everyone"
+              ]
+            }
+          ],
+          "modelAnswer": "Good morning, everyone. Look in our bins after lunch and you will see hundreds of plastic bottles. This happens because water is sold only in plastic. As a result, we create waste that will last longer than we will. We should bring our own bottles, and the school could add two more water fountains. It is a small change, but we can start tomorrow."
+        },
+        {
+          "q": "Compare life in a city with life in the countryside.",
+          "marks": 4,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Gives a point about the city",
+              "keywords": [
+                "city",
+                "urban"
+              ]
+            },
+            {
+              "point": "Gives a point about the countryside",
+              "keywords": [
+                "countryside",
+                "rural",
+                "village"
+              ]
+            },
+            {
+              "point": "Uses comparison language",
+              "keywords": [
+                "whereas",
+                "while",
+                "more",
+                "similarly",
+                "both"
+              ]
+            },
+            {
+              "point": "Gives a similarity or a balanced comment",
+              "keywords": [
+                "both",
+                "depends",
+                "similar"
+              ]
+            }
+          ],
+          "modelAnswer": "City life offers more jobs and better public transport, whereas people in the countryside often need a car to reach a doctor. The countryside is quieter and has cleaner air, while many urban areas are crowded. In both places people need friends and good services. Which one suits you depends on your work and your personality."
+        }
+      ]
+    },
+    {
+      "name": "Unit 4: Human Ingenuity",
+      "summary": "What drives people to invent and create, how it shows in different fields and cultures, and the responsibility that comes with it.",
+      "syllabus": "School plan: Unit 4. Starts week 1 of April, 9 weeks.",
+      "notes": [
+        "Ingenuity means clever, original thinking that solves a problem. It appears in science, technology, art, medicine, sport and everyday life.",
+        "What drives it? Need, curiosity, competition, profit, chance and the wish to help. Many inventions combine several of these.",
+        "Culture shapes ingenuity. People use the materials and knowledge around them, such as wind towers that cool houses in hot, dry places.",
+        "New ideas can improve health, communication and safety, but they can also take jobs, harm privacy or widen the gap between rich and poor.",
+        "Ethical questions to ask: who benefits, who might be harmed, who decides, and what happens if it is misused?",
+        "Power and responsibility go together. Inventors, companies, governments and users share responsibility for how something is used.",
+        "To describe an invention, use the passive: 'was invented by', 'is used for', 'has been improved'. To guess about the future, use 'may', 'might', 'is likely to' and 'is bound to'.",
+        "To evaluate, give a benefit, a drawback and a judgement with a reason. Avoid big claims such as 'technology has changed everything' unless you can say what and how."
+      ],
+      "definitions": [
+        [
+          "Ingenuity",
+          "The ability to solve problems or make things in a clever, original way."
+        ],
+        [
+          "Innovation",
+          "A new idea or an improvement that is put into use."
+        ],
+        [
+          "Ethical implication",
+          "A question about right and wrong that follows from an action or invention."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Choose the correct passive sentence.",
+          "options": [
+            "The first telephone patent granted in 1876.",
+            "The first telephone patent was grant in 1876.",
+            "The first telephone patent has granted in 1876.",
+            "The first telephone patent was granted in 1876."
+          ],
+          "answer": 3,
+          "explanation": "The past passive is was or were plus the past participle: was granted."
+        },
+        {
+          "q": "Which shows the most certainty?",
+          "options": [
+            "It might change how we work.",
+            "It may change how we work.",
+            "It is bound to change how we work.",
+            "It could change how we work."
+          ],
+          "answer": 2,
+          "explanation": "'Is bound to' means that you are almost sure. The others show only possibility."
+        },
+        {
+          "q": "Which question is about ethics?",
+          "options": [
+            "How heavy is it?",
+            "Who might be harmed if this is misused?",
+            "What colour is it?",
+            "When was it first sold?"
+          ],
+          "answer": 1,
+          "explanation": "It asks about right, wrong and harm. The others ask for facts."
+        },
+        {
+          "q": "A company invents a cheap water filter after seeing villages without clean water. What is the main driver?",
+          "options": [
+            "Need",
+            "Chance",
+            "Fashion",
+            "Boredom"
+          ],
+          "answer": 0,
+          "explanation": "The invention answers a clear problem in people's lives."
+        },
+        {
+          "q": "Which is the most precise claim?",
+          "options": [
+            "Technology has changed everything.",
+            "Technology is very good these days.",
+            "Nowadays, everybody uses technology.",
+            "Video calls let doctors see patients who live far away."
+          ],
+          "answer": 3,
+          "explanation": "It says what the technology does and for whom, so it can be supported with evidence."
+        },
+        {
+          "q": "Which word is closest in meaning to 'ingenious'?",
+          "options": [
+            "Honest and simple",
+            "Old and broken",
+            "Clever and original",
+            "Rude and loud"
+          ],
+          "answer": 2,
+          "explanation": "Do not confuse ingenious (clever) with ingenuous (innocent and trusting)."
+        }
+      ],
+      "flashcards": [
+        [
+          "Give three drivers of ingenuity.",
+          "Any three of need, curiosity, competition, profit, chance and the wish to help."
+        ],
+        [
+          "Active to passive: 'A student designed the app.'",
+          "The app was designed by a student."
+        ],
+        [
+          "What does 'a drawback' mean?",
+          "A disadvantage."
+        ],
+        [
+          "Invention or innovation: which can be an improvement on something that exists?",
+          "Innovation"
+        ],
+        [
+          "What does 'is likely to' show?",
+          "That something will probably happen."
+        ],
+        [
+          "Who shares responsibility for how a technology is used?",
+          "Inventors, companies, governments and users."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Evaluate one invention that you use every day.",
+          "marks": 4,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Names an invention",
+              "keywords": [
+                "phone",
+                "internet",
+                "bicycle",
+                "computer",
+                "electric",
+                "app"
+              ]
+            },
+            {
+              "point": "Gives a benefit",
+              "keywords": [
+                "helps",
+                "allows",
+                "lets",
+                "easier",
+                "saves"
+              ]
+            },
+            {
+              "point": "Gives a drawback",
+              "keywords": [
+                "however",
+                "but",
+                "drawback",
+                "disadvantage"
+              ]
+            },
+            {
+              "point": "Reaches a judgement with a reason",
+              "keywords": [
+                "overall",
+                "on balance",
+                "because"
+              ]
+            }
+          ],
+          "modelAnswer": "The mobile phone helps me to talk to my grandparents, find my way and study on the bus. However, it also interrupts me, and I sleep badly when I use it late at night. Overall, I think its benefits are greater, because most of the problems come from my habits and not from the phone itself."
+        },
+        {
+          "q": "'Inventors are responsible for how their inventions are used.' Discuss.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Gives an argument in favour",
+              "keywords": [
+                "foresee",
+                "predict",
+                "know the risks",
+                "should think",
+                "warn"
+              ]
+            },
+            {
+              "point": "Gives an argument against",
+              "keywords": [
+                "cannot control",
+                "cannot know",
+                "other people",
+                "users"
+              ]
+            },
+            {
+              "point": "Mentions governments, companies or laws",
+              "keywords": [
+                "government",
+                "law",
+                "compan"
+              ]
+            },
+            {
+              "point": "Reaches a conclusion",
+              "keywords": [
+                "overall",
+                "in conclusion",
+                "on balance"
+              ]
+            }
+          ],
+          "modelAnswer": "Inventors often know the risks of their work better than anyone, so they should think about misuse and warn the public. On the other hand, they cannot control what users do years later. Governments can make laws, and companies choose how to sell a product. Overall, responsibility is shared, but inventors should speak up early, when change is still possible."
+        }
+      ]
+    }
+  ]
+}

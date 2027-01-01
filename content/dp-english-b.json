@@ -1,0 +1,2435 @@
+{
+  "slug": "dp-english-b",
+  "name": "English B",
+  "description": "English B is a language acquisition course for students with some prior English, built around five themes and the receptive, productive and interactive skills. It covers Paper 1 writing, Paper 2 listening and reading, and the individual oral, with literature at HL (current guide, first assessment 2020).",
+  "level": "DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/language-acquisition/language-b/",
+  "topics": [
+    {
+      "name": "Identities",
+      "summary": "This theme explores who we are: lifestyles, health and well-being, beliefs and values, subcultures, and the link between language and identity.",
+      "notes": [
+        "English B is organised around five prescribed themes: identities, experiences, human ingenuity, social organization and sharing the planet; all five are studied at SL and HL.",
+        "Recommended topics for identities include lifestyles, health and well-being, beliefs and values, subcultures, and language and identity.",
+        "Typical questions: what shapes my identity, how do I express it, and how does speaking more than one language change how I see myself?",
+        "Useful vocabulary covers personality, feelings, habits and belonging: self-esteem, peer pressure, heritage, stereotype, multilingual, well-being.",
+        "Every theme should be explored through a range of authentic texts, and you should link it to your own culture and to English-speaking cultures.",
+        "Themes give the content; the five concepts of audience, context, purpose, meaning and variation guide how you read and produce texts."
+      ],
+      "definitions": [
+        [
+          "Subculture",
+          "A group within a larger culture whose members share distinctive interests, styles or values, such as skaters or gamers."
+        ],
+        [
+          "Stereotype",
+          "A fixed, oversimplified idea about a group of people that ignores individual differences."
+        ],
+        [
+          "Bilingual identity",
+          "A sense of self shaped by using two languages, often linked to two cultures or communities."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which of these is NOT one of the five English B themes?",
+          "options": [
+            "Identities",
+            "Sharing the planet",
+            "Human ingenuity",
+            "Global politics"
+          ],
+          "answer": 3,
+          "explanation": "The five themes are identities, experiences, human ingenuity, social organization and sharing the planet."
+        },
+        {
+          "q": "Read: 'At home I am Mei, who speaks Cantonese with her grandmother. At school I am May, who argues in English.' What is the writer mainly exploring?",
+          "options": [
+            "Language and identity",
+            "Environmental change",
+            "Working conditions",
+            "Scientific innovation"
+          ],
+          "answer": 0,
+          "explanation": "The writer has a different name and voice in each language, showing how language shapes identity."
+        },
+        {
+          "q": "Which word best completes the sentence: 'Teenagers often feel ___ to dress like their friends.'",
+          "options": [
+            "pressure",
+            "pressured",
+            "pressuring",
+            "pressures"
+          ],
+          "answer": 1,
+          "explanation": "'Feel pressured to' uses the past participle as an adjective after 'feel'."
+        },
+        {
+          "q": "Which recommended topic belongs to the identities theme?",
+          "options": [
+            "Law and order",
+            "Migration",
+            "Health and well-being",
+            "Urban and rural environment"
+          ],
+          "answer": 2,
+          "explanation": "Health and well-being sits under identities; law and order is social organization, migration is experiences, and urban and rural environment is sharing the planet."
+        }
+      ],
+      "flashcards": [
+        [
+          "The five themes",
+          "Identities, experiences, human ingenuity, social organization, sharing the planet."
+        ],
+        [
+          "Identities recommended topics",
+          "Lifestyles, health and well-being, beliefs and values, subcultures, language and identity."
+        ],
+        [
+          "Five conceptual understandings",
+          "Audience, context, purpose, meaning, variation."
+        ],
+        [
+          "Useful identity phrases",
+          "'I identify as...', 'I feel torn between...', 'It is part of who I am', 'to fit in', 'to stand out'."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a short paragraph (about 80 words) for a school blog explaining how a hobby has shaped your identity. State two features of your paragraph that make it suitable for a blog.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Uses a personal, first-person voice.",
+              "keywords": [
+                "first person",
+                "personal",
+                " i ",
+                "my "
+              ]
+            },
+            {
+              "point": "Uses an informal or conversational register suitable for peers.",
+              "keywords": [
+                "informal",
+                "conversational",
+                "friendly",
+                "chatty",
+                "register"
+              ]
+            },
+            {
+              "point": "Explains a clear link between the hobby and identity or values.",
+              "keywords": [
+                "identity",
+                "who i am",
+                "confiden",
+                "values",
+                "shaped",
+                "taught me"
+              ]
+            },
+            {
+              "point": "Includes a blog feature such as a title, direct address to readers or a question to invite comments.",
+              "keywords": [
+                "title",
+                "heading",
+                "readers",
+                "you",
+                "comment",
+                "question"
+              ]
+            }
+          ],
+          "modelAnswer": "Title: Why the drums made me braver. When I started drumming at twelve, I was the shy kid at the back. Now I play in front of the whole school, and honestly, it has changed who I am. Drumming taught me that mistakes are part of the music, and that confidence comes from practice. What hobby has shaped you? Tell me in the comments! The paragraph suits a blog because it uses a personal first-person voice and an informal, friendly register, and it has a title and a question that invites readers to comment."
+        }
+      ]
+    },
+    {
+      "name": "Experiences",
+      "summary": "This theme explores the events and journeys that shape our lives: leisure, travel, life stories, rites of passage, customs and traditions, and migration.",
+      "notes": [
+        "Recommended topics include leisure activities, holidays and travel, life stories, rites of passage, customs and traditions, and migration.",
+        "This theme suits narrative and reflective writing, so practise past tenses: past simple, past continuous and past perfect ('By the time we arrived, the ferry had left').",
+        "Paper 1 is the writing paper: you choose one of three tasks, each asking for a different text type, and it is worth 25%.",
+        "Paper 1 word ranges are 250 to 400 words at SL in 1 hour 15 minutes, and 450 to 600 words at HL in 1 hour 30 minutes.",
+        "Paper 1 is marked out of 30: criterion A language (12), criterion B message (12) and criterion C conceptual understanding (6), which rewards the right text type, register and format.",
+        "Text types fall into three groups: personal (blog, diary, personal letter), professional (formal letter, email, report, proposal) and mass media (article, review, speech, brochure, interview)."
+      ],
+      "definitions": [
+        [
+          "Rite of passage",
+          "A ceremony or event that marks a move from one stage of life to another, such as a graduation or coming-of-age celebration."
+        ],
+        [
+          "Text type",
+          "A recognised kind of text, such as a diary entry, review or speech, with typical conventions of layout, register and structure."
+        ],
+        [
+          "Register",
+          "The level of formality in language, chosen to suit the audience, purpose and context."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "How long is the HL Paper 1 writing response?",
+          "options": [
+            "250 to 400 words",
+            "450 to 600 words",
+            "600 to 800 words",
+            "150 to 250 words"
+          ],
+          "answer": 1,
+          "explanation": "HL students write 450 to 600 words; SL students write 250 to 400 words."
+        },
+        {
+          "q": "Choose the correct verb: 'By the time I reached the station, the last train ___.'",
+          "options": [
+            "has left",
+            "leaves",
+            "is leaving",
+            "had left"
+          ],
+          "answer": 3,
+          "explanation": "The past perfect 'had left' shows that the train left before the moment of arriving."
+        },
+        {
+          "q": "A Paper 1 task asks you to share your exchange-year experiences with other students online. Which text type fits best?",
+          "options": [
+            "A blog post",
+            "A formal report",
+            "A set of instructions",
+            "A job application letter"
+          ],
+          "answer": 0,
+          "explanation": "A blog post is a personal text type suited to sharing experiences with a wide, informal audience."
+        },
+        {
+          "q": "Which criterion in Paper 1 rewards choosing the correct text type, register and format for the task?",
+          "options": [
+            "Criterion A: language",
+            "Criterion B: message",
+            "Criterion C: conceptual understanding",
+            "Criterion D: interaction"
+          ],
+          "answer": 2,
+          "explanation": "Criterion C (6 marks) assesses whether the response suits the audience, purpose and context through text type and register."
+        }
+      ],
+      "flashcards": [
+        [
+          "Experiences recommended topics",
+          "Leisure activities, holidays and travel, life stories, rites of passage, customs and traditions, migration."
+        ],
+        [
+          "Paper 1 format",
+          "Choose one of three tasks. SL: 250 to 400 words, 1 h 15. HL: 450 to 600 words, 1 h 30. 25%."
+        ],
+        [
+          "Paper 1 criteria",
+          "A language (12), B message (12), C conceptual understanding (6) = 30 marks."
+        ],
+        [
+          "Diary entry conventions",
+          "Date, informal first person, reflective tone, feelings, past and present tenses, possibly 'Dear Diary'."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline four conventions of a travel review written for a tourism website.",
+          "marks": 4,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Has a title or headline and names the place reviewed.",
+              "keywords": [
+                "title",
+                "headline",
+                "name of"
+              ]
+            },
+            {
+              "point": "Gives a rating or clear judgement.",
+              "keywords": [
+                "rating",
+                "stars",
+                "score",
+                "judgement",
+                "judgment",
+                "verdict"
+              ]
+            },
+            {
+              "point": "Describes positive and negative points with specific details.",
+              "keywords": [
+                "positive",
+                "negative",
+                "detail",
+                "pros",
+                "cons",
+                "describ"
+              ]
+            },
+            {
+              "point": "Ends with a recommendation for readers.",
+              "keywords": [
+                "recommend",
+                "advice",
+                "advise",
+                "suggest"
+              ]
+            }
+          ],
+          "modelAnswer": "A travel review has a catchy title that names the place, such as 'Riverside Hostel: cheap, cheerful, a bit noisy'. It gives a clear judgement, often a star rating. The body describes specific positive and negative points, for example friendly staff but thin walls. It ends with a recommendation that tells readers who would enjoy the place and whether it is worth booking."
+        }
+      ]
+    },
+    {
+      "name": "Human ingenuity",
+      "summary": "This theme explores how human creativity and innovation affect the world: entertainment, artistic expression, communication and media, technology and scientific innovation.",
+      "notes": [
+        "Recommended topics include entertainment, artistic expressions, communication and media, technology, and scientific innovation.",
+        "Typical questions: how do the arts express who we are, how does technology change the way we communicate, and what are the ethical limits of science?",
+        "Paper 2 tests receptive skills in two sections: listening and reading, together worth 50% of the final grade.",
+        "The listening section lasts 45 minutes at SL and 1 hour at HL (25 marks) and uses three audio passages; the reading section lasts 1 hour (40 marks) and uses three written texts.",
+        "Paper 2 question types include multiple choice, short answers, true or false with justification, matching and finding words that mean the same as a given word.",
+        "Useful vocabulary: innovation, breakthrough, artificial intelligence, screen time, misinformation, streaming, privacy, invention."
+      ],
+      "definitions": [
+        [
+          "Innovation",
+          "A new idea, method or product that changes how something is done."
+        ],
+        [
+          "Receptive skills",
+          "Skills used to understand language, mainly listening and reading."
+        ],
+        [
+          "Misinformation",
+          "False or inaccurate information that spreads, often online, whether or not it is meant to deceive."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Read: 'Since the app launched, ticket sales at local cinemas have fallen by a third, although film festivals report record crowds.' Which statement is TRUE according to the text?",
+          "options": [
+            "Cinema ticket sales have doubled",
+            "Film festivals are losing visitors",
+            "Local cinema ticket sales have dropped",
+            "The app was banned"
+          ],
+          "answer": 2,
+          "explanation": "'Fallen by a third' means ticket sales have dropped; festivals have record crowds, so the other options are false."
+        },
+        {
+          "q": "What percentage of the final English B grade is Paper 2 (listening and reading)?",
+          "options": [
+            "50%",
+            "25%",
+            "35%",
+            "75%"
+          ],
+          "answer": 0,
+          "explanation": "Paper 2 has a listening section and a reading section, together worth 50%."
+        },
+        {
+          "q": "Which word in this sentence means 'a sudden important discovery'? 'The team's breakthrough came after years of failed experiments.'",
+          "options": [
+            "team",
+            "failed",
+            "experiments",
+            "breakthrough"
+          ],
+          "answer": 3,
+          "explanation": "A breakthrough is a sudden, important discovery or development."
+        },
+        {
+          "q": "Which recommended topic belongs to the human ingenuity theme?",
+          "options": [
+            "Rites of passage",
+            "Communication and media",
+            "Human rights",
+            "Social relationships"
+          ],
+          "answer": 1,
+          "explanation": "Communication and media sits under human ingenuity, along with entertainment, artistic expressions, technology and scientific innovation."
+        }
+      ],
+      "flashcards": [
+        [
+          "Human ingenuity recommended topics",
+          "Entertainment, artistic expressions, communication and media, technology, scientific innovation."
+        ],
+        [
+          "Paper 2 structure",
+          "Listening (SL 45 min, HL 1 h, 25 marks) and reading (1 h, 40 marks). 50% in total."
+        ],
+        [
+          "Reading tip for true/false questions",
+          "Quote the exact words from the text that justify your answer; both parts are usually needed for the mark."
+        ],
+        [
+          "Listening tip",
+          "Read the questions before the audio, predict the type of answer, and listen for paraphrases rather than the exact question words."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Read this extract: 'Critics say the new translation earbuds will make learning languages pointless. Yet teachers point out that a machine can swap words, but it cannot share a joke, read a mood or build a friendship.' Explain the teachers' view of the earbuds, using evidence from the text.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States that teachers believe language learning is still worthwhile.",
+              "keywords": [
+                "still",
+                "worth",
+                "not pointless",
+                "useful",
+                "valuable",
+                "important"
+              ]
+            },
+            {
+              "point": "Explains that machines can only translate words.",
+              "keywords": [
+                "swap words",
+                "only translate",
+                "words",
+                "literal"
+              ]
+            },
+            {
+              "point": "Explains that human communication involves emotion, humour or relationships, with evidence.",
+              "keywords": [
+                "joke",
+                "mood",
+                "friendship",
+                "emotion",
+                "relationship",
+                "humour",
+                "humor"
+              ]
+            }
+          ],
+          "modelAnswer": "The teachers believe learning languages is still worthwhile, disagreeing with the critics. They argue that the earbuds can only 'swap words', meaning they translate literally. Real communication needs humans to 'share a joke, read a mood or build a friendship', so emotion, humour and relationships still depend on actually knowing the language."
+        }
+      ]
+    },
+    {
+      "name": "Social organization",
+      "summary": "This theme explores how people organise themselves in groups and systems: social relationships, community, social engagement, education, the working world, and law and order.",
+      "notes": [
+        "Recommended topics include social relationships, community, social engagement, education, the working world, and law and order.",
+        "Typical questions: what makes a strong community, what should schools teach, and how is the world of work changing?",
+        "The individual oral is internally assessed, lasts 12 to 15 minutes after 15 minutes of preparation, and is worth 25% of the grade.",
+        "At SL the oral is based on a visual stimulus linked to one of the themes; at HL it is based on an extract from one of the two literary works studied.",
+        "The oral has three parts: a 3 to 4 minute presentation, a 4 to 5 minute follow-up discussion of the stimulus, then a 5 to 6 minute general conversation on at least one other theme.",
+        "It is marked out of 30: A language (12), B1 message about the stimulus or extract (6), B2 message in the conversation (6) and C interactive skills (6)."
+      ],
+      "definitions": [
+        [
+          "Social engagement",
+          "Taking an active part in the life of a community, for example through volunteering, campaigns or local decision-making."
+        ],
+        [
+          "Visual stimulus",
+          "An image, such as a photograph or poster, used as the starting point for the SL individual oral."
+        ],
+        [
+          "Interactive skills",
+          "The ability to keep a conversation going: understanding questions, responding naturally, asking for clarification and developing ideas."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the stimulus for the individual oral at HL?",
+          "options": [
+            "A visual stimulus",
+            "A news article chosen by the student",
+            "An extract from one of the literary works studied",
+            "A recorded podcast"
+          ],
+          "answer": 2,
+          "explanation": "HL students discuss an extract from one of their two literary works; SL students use a visual stimulus."
+        },
+        {
+          "q": "Which phrase is most useful for asking for clarification in the oral?",
+          "options": [
+            "'Could you rephrase the question, please?'",
+            "'I don't care.'",
+            "'Next question.'",
+            "'That is wrong.'"
+          ],
+          "answer": 0,
+          "explanation": "Politely asking for a rephrase keeps the conversation going and shows interactive skills."
+        },
+        {
+          "q": "Choose the correct form: 'If schools ___ more practical skills, students would be better prepared for work.'",
+          "options": [
+            "teach",
+            "will teach",
+            "teaching",
+            "taught"
+          ],
+          "answer": 3,
+          "explanation": "The second conditional uses the past simple in the if-clause and 'would' in the main clause."
+        },
+        {
+          "q": "How long is the presentation section of the individual oral?",
+          "options": [
+            "1 to 2 minutes",
+            "3 to 4 minutes",
+            "8 to 10 minutes",
+            "15 minutes"
+          ],
+          "answer": 1,
+          "explanation": "The presentation is 3 to 4 minutes, followed by a follow-up discussion and a general conversation."
+        }
+      ],
+      "flashcards": [
+        [
+          "Social organization recommended topics",
+          "Social relationships, community, social engagement, education, the working world, law and order."
+        ],
+        [
+          "IO stimulus",
+          "SL: visual stimulus linked to a theme. HL: extract from a literary work studied."
+        ],
+        [
+          "IO structure",
+          "15 min preparation, then 3 to 4 min presentation, 4 to 5 min follow-up, 5 to 6 min general conversation."
+        ],
+        [
+          "IO criteria",
+          "A language (12), B1 message on stimulus (6), B2 message in conversation (6), C interactive skills (6) = 30."
+        ]
+      ],
+      "free": [
+        {
+          "q": "An SL oral stimulus shows teenagers planting trees in a city park, with the caption 'Our street, our responsibility'. Outline three points a student could make in the presentation, linking the image to the theme of social organization.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Describes the image and its caption.",
+              "keywords": [
+                "picture",
+                "image",
+                "photo",
+                "caption",
+                "shows",
+                "teenagers"
+              ]
+            },
+            {
+              "point": "Links the image to community or social engagement.",
+              "keywords": [
+                "community",
+                "engagement",
+                "volunteer",
+                "responsib",
+                "local"
+              ]
+            },
+            {
+              "point": "Relates it to an English-speaking or the student's own culture or experience.",
+              "keywords": [
+                "my country",
+                "my own",
+                "in my",
+                "culture",
+                "experience",
+                "english-speaking"
+              ]
+            }
+          ],
+          "modelAnswer": "First, I would describe the image: a group of teenagers planting trees in a city park, with the caption 'Our street, our responsibility', which uses the possessive 'our' to suggest shared ownership. Second, I would link it to social engagement, explaining that young people can strengthen their community by volunteering locally rather than waiting for the government. Third, I would compare it with my own experience, such as the clean-up days my school organises in my town, and with similar youth projects in English-speaking countries."
+        }
+      ]
+    },
+    {
+      "name": "Sharing the planet",
+      "summary": "This theme explores the challenges and opportunities facing people and the planet: the environment, human rights, peace and conflict, equality, globalization, ethics, and urban and rural life.",
+      "notes": [
+        "Recommended topics include the environment, human rights, peace and conflict, equality, globalization, ethics, and urban and rural environment.",
+        "Typical questions: what are our responsibilities to future generations, how does globalization affect local cultures, and what does fairness look like?",
+        "These topics suit persuasive text types such as speeches, opinion articles, proposals and letters to the editor, so practise rhetorical questions, statistics, inclusive 'we' and modal verbs ('we must', 'we should').",
+        "HL students also read two literary works in English, which can be linked to any theme and are the basis of the HL individual oral.",
+        "Conceptual understanding means thinking about audience, context, purpose, meaning and variation every time you read or write a text.",
+        "Useful vocabulary: sustainability, carbon footprint, inequality, refugee, globalisation, fair trade, biodiversity, urbanisation."
+      ],
+      "definitions": [
+        [
+          "Globalization",
+          "The growing connection of countries through trade, travel, media and technology, which affects economies and cultures worldwide."
+        ],
+        [
+          "Sustainability",
+          "Meeting present needs without damaging the ability of future generations to meet theirs."
+        ],
+        [
+          "Variation",
+          "One of the five concepts: the differences in how a language is used across regions, groups and situations, such as British and American English."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which recommended topic belongs to the sharing the planet theme?",
+          "options": [
+            "Subcultures",
+            "Life stories",
+            "Artistic expressions",
+            "Globalization"
+          ],
+          "answer": 3,
+          "explanation": "Globalization is under sharing the planet; subcultures is identities, life stories is experiences, and artistic expressions is human ingenuity."
+        },
+        {
+          "q": "A student is asked to persuade the town council to ban single-use plastic bags. Which text type and register fit best?",
+          "options": [
+            "A diary entry in informal register",
+            "A formal letter or proposal in formal register",
+            "A text message in slang",
+            "A recipe in neutral register"
+          ],
+          "answer": 1,
+          "explanation": "The council is an official audience, so a formal letter or proposal with a formal register is most appropriate."
+        },
+        {
+          "q": "Which sentence is the most effective persuasive opening for a speech on food waste?",
+          "options": [
+            "Imagine throwing away one bag of shopping in every three you buy. That is what many households do every week.",
+            "Food waste is a topic.",
+            "I am going to talk about food.",
+            "Some people waste food and some people do not."
+          ],
+          "answer": 0,
+          "explanation": "It addresses the audience directly, uses a vivid, concrete image and creates impact, which suits a speech."
+        },
+        {
+          "q": "How many literary works do HL English B students study?",
+          "options": [
+            "None",
+            "One",
+            "Two",
+            "Four"
+          ],
+          "answer": 2,
+          "explanation": "HL students study two literary works, which form the basis of the HL individual oral."
+        }
+      ],
+      "flashcards": [
+        [
+          "Sharing the planet recommended topics",
+          "Environment, human rights, peace and conflict, equality, globalization, ethics, urban and rural environment."
+        ],
+        [
+          "Persuasive techniques",
+          "Rhetorical questions, statistics, inclusive 'we', modal verbs, rule of three, call to action."
+        ],
+        [
+          "HL literature in English B",
+          "Two literary works, used for the HL individual oral and linked to the themes."
+        ],
+        [
+          "Formal letter conventions",
+          "Address and date, 'Dear Sir or Madam', clear purpose in the first paragraph, formal register, 'Yours faithfully'."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write the opening paragraph (about 80 words) of a speech to your school assembly encouraging students to reduce food waste. Then identify two persuasive techniques you used.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Greets or addresses the audience as a speech.",
+              "keywords": [
+                "good morning",
+                "dear",
+                "fellow students",
+                "everyone",
+                "classmates"
+              ]
+            },
+            {
+              "point": "Uses a rhetorical question.",
+              "keywords": [
+                "rhetorical question",
+                "?"
+              ]
+            },
+            {
+              "point": "Uses a statistic, fact or concrete example.",
+              "keywords": [
+                "statistic",
+                "%",
+                "percent",
+                "fact",
+                "every day",
+                "tonnes",
+                "kilos"
+              ]
+            },
+            {
+              "point": "Includes a call to action or inclusive 'we'.",
+              "keywords": [
+                "call to action",
+                "inclusive",
+                "we can",
+                "we must",
+                "let us",
+                "let's",
+                "together"
+              ]
+            }
+          ],
+          "modelAnswer": "Good morning, everyone. How many of you threw food away after lunch yesterday? Last week our canteen staff weighed the leftovers: 40 kilos in just one day. That food was grown, transported and cooked, only to end up in the bin. Together, we can change this. Take only what you will eat, and share what you do not need. I used a rhetorical question to involve the audience, and a statistic to make the problem concrete, ending with an inclusive call to action."
+        }
+      ]
+    },
+    {
+      "name": "G1 Tenses that examiners notice",
+      "summary": "Choosing the right time.",
+      "notes": [
+        "Present simple is for habits and facts. Present continuous is for now and for plans.",
+        "Present perfect links past and present: I have lived here since 2020. Past simple is for finished time: I moved in 2020.",
+        "Past continuous sets the scene: I was reading when the bell rang.",
+        "Past perfect is for the earlier of two past events: The train had left when we arrived.",
+        "Future: will for decisions and predictions, going to for plans and signs.",
+        "State verbs such as know, believe and own are rarely continuous.",
+        "Keep the same time frame unless there is a reason to change."
+      ],
+      "definitions": [
+        [
+          "Present perfect",
+          "Have or has with a past participle, linking past and present."
+        ],
+        [
+          "State verb",
+          "A verb for a condition and not an action, such as know."
+        ],
+        [
+          "Past participle",
+          "The verb form used after have, such as written."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Choose: She ___ in Baku since 2019.",
+          "options": [
+            "lives",
+            "lived",
+            "is living in",
+            "has lived"
+          ],
+          "answer": 3,
+          "explanation": "Since with a starting point needs the present perfect."
+        },
+        {
+          "q": "Choose: When I opened the door, the dog ___ already.",
+          "options": [
+            "escapes",
+            "has escaped",
+            "had escaped",
+            "is escaping"
+          ],
+          "answer": 2,
+          "explanation": "The escape came first."
+        },
+        {
+          "q": "Which sentence is correct?",
+          "options": [
+            "I am knowing the answer",
+            "I know the answer",
+            "I knowing the answer",
+            "I am know the answer"
+          ],
+          "answer": 1,
+          "explanation": "Know is a state verb."
+        },
+        {
+          "q": "Choose: Look at those clouds! It ___ rain.",
+          "options": [
+            "is going to",
+            "will to",
+            "goes to",
+            "rains to"
+          ],
+          "answer": 0,
+          "explanation": "There is a sign now."
+        },
+        {
+          "q": "Choose: We ___ dinner when the lights went out.",
+          "options": [
+            "have had",
+            "are having",
+            "have",
+            "were having"
+          ],
+          "answer": 3,
+          "explanation": "The action was in progress."
+        },
+        {
+          "q": "Choose: Last year we ___ to Georgia.",
+          "options": [
+            "have gone",
+            "had go",
+            "went",
+            "go"
+          ],
+          "answer": 2,
+          "explanation": "Last year is finished time."
+        }
+      ],
+      "flashcards": [
+        [
+          "Signal words for the present perfect",
+          "Since, for, already, yet, ever and never."
+        ],
+        [
+          "Signal words for the past simple",
+          "Yesterday, last week, ago and in 2020."
+        ],
+        [
+          "Used to",
+          "A past habit that is over: I used to swim."
+        ],
+        [
+          "Irregular verbs to know",
+          "Bring, brought, brought; choose, chose, chosen."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write two sentences about your school: one with present perfect and one with past simple.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Present perfect",
+              "keywords": [
+                "have",
+                "has"
+              ]
+            },
+            {
+              "point": "Past simple",
+              "keywords": [
+                "last",
+                "in 20",
+                "ago"
+              ]
+            }
+          ],
+          "modelAnswer": "Our school has opened a new library. Last month we moved the old books there."
+        },
+        {
+          "q": "Explain the difference between I have lost my key and I lost my key.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Now",
+              "keywords": [
+                "now"
+              ]
+            },
+            {
+              "point": "Finished",
+              "keywords": [
+                "finished",
+                "past"
+              ]
+            }
+          ],
+          "modelAnswer": "I have lost my key means that it is missing now. I lost my key puts the event in the past and does not say if I have it again."
+        },
+        {
+          "q": "Correct this text and explain one change: I am living here since three years and I am knowing everyone.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "First",
+              "keywords": [
+                "have been living",
+                "have lived"
+              ]
+            },
+            {
+              "point": "For",
+              "keywords": [
+                "for three years"
+              ]
+            },
+            {
+              "point": "State",
+              "keywords": [
+                "i know"
+              ]
+            }
+          ],
+          "modelAnswer": "I have been living here for three years and I know everyone. We use for with a length of time, and know is a state verb."
+        }
+      ],
+      "syllabus": "Language: grammar for Papers 1 and 2 and the oral."
+    },
+    {
+      "name": "G2 Conditionals, passives and reported speech",
+      "summary": "Structures that raise your level.",
+      "notes": [
+        "Zero conditional: If you heat ice, it melts. First: If it rains, we will stay.",
+        "Second: If I had more time, I would volunteer. Third: If we had acted, we would have saved it.",
+        "Do not use would after if in these forms.",
+        "Passive: be plus past participle. Use it when the action matters more than the person: The law was changed.",
+        "Reported speech often moves one tense back: She said that she was tired.",
+        "Reported questions have normal word order: He asked where I lived.",
+        "Use modals to be polite or careful: could, might, should."
+      ],
+      "definitions": [
+        [
+          "Conditional",
+          "A sentence that shows a condition and its result."
+        ],
+        [
+          "Passive voice",
+          "A form in which the subject receives the action."
+        ],
+        [
+          "Reported speech",
+          "Telling what someone said without their exact words."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Choose: If I ___ the mayor, I would ban cars here.",
+          "options": [
+            "am",
+            "will be",
+            "would be",
+            "were"
+          ],
+          "answer": 3,
+          "explanation": "The second conditional is for unreal present cases."
+        },
+        {
+          "q": "Which sentence is a third conditional?",
+          "options": [
+            "If she studies, she will pass",
+            "If she studied, she would pass",
+            "If she had studied, she would have passed",
+            "If you study, you pass"
+          ],
+          "answer": 2,
+          "explanation": "It is about an unreal past."
+        },
+        {
+          "q": "Change to passive: They built the bridge in 1990.",
+          "options": [
+            "The bridge was built in 1990",
+            "The bridge built in 1990",
+            "The bridge has build in 1990",
+            "They were built the bridge"
+          ],
+          "answer": 0,
+          "explanation": "Use was with the past participle."
+        },
+        {
+          "q": "Report: Where do you live? he asked me.",
+          "options": [
+            "He asked me where did I live",
+            "He asked me where I lived",
+            "He asked me where do I live",
+            "He asked where lived I"
+          ],
+          "answer": 1,
+          "explanation": "Word order is normal."
+        },
+        {
+          "q": "Which sentence is most polite?",
+          "options": [
+            "Send me the form",
+            "You must send the form",
+            "I want the form",
+            "Could you send me the form?"
+          ],
+          "answer": 3,
+          "explanation": "Could softens a request."
+        },
+        {
+          "q": "Find the correct sentence.",
+          "options": [
+            "If it will rain, we cancel",
+            "If it would rain, we will cancel",
+            "If it rains, we will cancel",
+            "If it rained, we will cancel"
+          ],
+          "answer": 2,
+          "explanation": "Use present simple after if in the first conditional."
+        }
+      ],
+      "flashcards": [
+        [
+          "Second conditional",
+          "If plus past simple, would plus verb."
+        ],
+        [
+          "Third conditional",
+          "If plus past perfect, would have plus past participle."
+        ],
+        [
+          "When to use the passive",
+          "When the doer is unknown, unimportant or hidden."
+        ],
+        [
+          "Mixed conditional",
+          "If I had saved money, I would be rich now."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a second conditional about the environment.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "If clause",
+              "keywords": [
+                "if"
+              ]
+            },
+            {
+              "point": "Result",
+              "keywords": [
+                "would"
+              ]
+            }
+          ],
+          "modelAnswer": "If more people cycled to work, the air in our city would be cleaner."
+        },
+        {
+          "q": "Rewrite in the passive and say why it fits a report: Someone stole forty bikes last month.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Passive",
+              "keywords": [
+                "were stolen"
+              ]
+            },
+            {
+              "point": "Reason",
+              "keywords": [
+                "unknown"
+              ]
+            }
+          ],
+          "modelAnswer": "Forty bikes were stolen last month. The passive fits because the thief is unknown and the bikes are the news."
+        },
+        {
+          "q": "Report this speech: I will finish the project tomorrow, said Leyla.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Would",
+              "keywords": [
+                "would"
+              ]
+            },
+            {
+              "point": "Time",
+              "keywords": [
+                "next day",
+                "following day"
+              ]
+            }
+          ],
+          "modelAnswer": "Leyla said that she would finish the project the next day."
+        }
+      ],
+      "syllabus": "Language: more complex structures."
+    },
+    {
+      "name": "G3 Linking ideas and building sentences",
+      "summary": "Making a text flow.",
+      "notes": [
+        "Add: moreover, in addition, also. Contrast: however, although, whereas, despite.",
+        "Cause: because, since, due to. Result: therefore, as a result, so.",
+        "Although is followed by a clause. Despite is followed by a noun or an -ing form.",
+        "Relative clauses join ideas: The girl who won, the city where I was born.",
+        "A comma alone cannot join two full sentences. Use a full stop, semicolon or linking word.",
+        "Vary openings: start with time, place, an -ing phrase or a condition.",
+        "Do not use the same linker again and again."
+      ],
+      "definitions": [
+        [
+          "Cohesion",
+          "The way parts of a text are linked."
+        ],
+        [
+          "Relative clause",
+          "A clause that adds information to a noun, using who, which, that or where."
+        ],
+        [
+          "Comma splice",
+          "The error of joining two sentences with only a comma."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Choose: ___ the rain, we went out.",
+          "options": [
+            "Although",
+            "However",
+            "Because",
+            "Despite"
+          ],
+          "answer": 3,
+          "explanation": "A noun follows."
+        },
+        {
+          "q": "Choose: The bus was late. ___, I missed the test.",
+          "options": [
+            "Although",
+            "Despite",
+            "As a result",
+            "Whereas"
+          ],
+          "answer": 2,
+          "explanation": "It shows result."
+        },
+        {
+          "q": "Which sentence has a comma splice?",
+          "options": [
+            "I was tired, so I went home",
+            "I was tired, I went home",
+            "I was tired; I went home",
+            "Because I was tired, I went home"
+          ],
+          "answer": 1,
+          "explanation": "Two sentences are joined by only a comma."
+        },
+        {
+          "q": "Choose: The man ___ car was stolen called the police.",
+          "options": [
+            "whose",
+            "who",
+            "which",
+            "whom"
+          ],
+          "answer": 0,
+          "explanation": "Whose shows possession."
+        },
+        {
+          "q": "Choose: Some people love cities, ___ others prefer villages.",
+          "options": [
+            "therefore",
+            "due to",
+            "in addition",
+            "whereas"
+          ],
+          "answer": 3,
+          "explanation": "It shows contrast."
+        },
+        {
+          "q": "Which opening adds variety?",
+          "options": [
+            "I walked home",
+            "I heard a cry",
+            "Walking home, I heard a cry",
+            "I was walking"
+          ],
+          "answer": 2,
+          "explanation": "It starts with an -ing phrase."
+        }
+      ],
+      "flashcards": [
+        [
+          "Linkers of contrast",
+          "However, although, whereas and despite."
+        ],
+        [
+          "Linkers of result",
+          "Therefore, as a result and so."
+        ],
+        [
+          "Although and despite",
+          "Although with a clause; despite with a noun or -ing form."
+        ],
+        [
+          "Pronoun reference",
+          "Making clear which noun it, this or they refers to."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Join these ideas in one sentence with although: The app is free. It collects data.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Although",
+              "keywords": [
+                "although"
+              ]
+            },
+            {
+              "point": "Both ideas",
+              "keywords": [
+                "free",
+                "data"
+              ]
+            }
+          ],
+          "modelAnswer": "Although the app is free, it collects a lot of data."
+        },
+        {
+          "q": "Improve this text: I like my town. It is small. It has a river. The river is dirty.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Relative or link",
+              "keywords": [
+                "which",
+                "that"
+              ]
+            },
+            {
+              "point": "Contrast",
+              "keywords": [
+                "although",
+                "but",
+                "however"
+              ]
+            }
+          ],
+          "modelAnswer": "I like my small town, which lies on a river, although the water is dirty."
+        },
+        {
+          "q": "Explain how to fix a comma splice in three ways.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Full stop",
+              "keywords": [
+                "full stop"
+              ]
+            },
+            {
+              "point": "Linking word",
+              "keywords": [
+                "linking word",
+                "because"
+              ]
+            },
+            {
+              "point": "Semicolon",
+              "keywords": [
+                "semicolon"
+              ]
+            }
+          ],
+          "modelAnswer": "Use a full stop to make two sentences. Add a linking word such as because or so. Or use a semicolon if the ideas are close."
+        }
+      ],
+      "syllabus": "Language: cohesion and variety."
+    },
+    {
+      "name": "V1 Vocabulary for the five themes",
+      "summary": "Words and phrases to use, and not only to know.",
+      "notes": [
+        "Identities: background, sense of belonging, peer pressure, self-esteem, stereotype, well-being.",
+        "Experiences: journey, milestone, custom, abroad, homesick, memorable, overcome.",
+        "Human ingenuity: breakthrough, device, artificial intelligence, social media, creativity, side effect.",
+        "Social organization: community, volunteer, inequality, workplace, law, neighbourhood, to take part.",
+        "Sharing the planet: climate change, renewable, waste, biodiversity, poverty, human rights, to run out of.",
+        "Learn words in partners: raise awareness, take action, meet a need, face a challenge.",
+        "Review new words after one day, one week and one month."
+      ],
+      "definitions": [
+        [
+          "Collocation",
+          "Words that often go together, such as heavy rain."
+        ],
+        [
+          "Synonym",
+          "A word with a similar meaning."
+        ],
+        [
+          "Word family",
+          "Words with one root, such as equal, equality and unequal."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Choose: The campaign aims to ___ awareness of plastic waste.",
+          "options": [
+            "rise",
+            "raise",
+            "grow up",
+            "lift"
+          ],
+          "answer": 1,
+          "explanation": "Raise awareness is a fixed pair."
+        },
+        {
+          "q": "Which word means missing home when you are away?",
+          "options": [
+            "Homesick",
+            "Homeless",
+            "Homemade",
+            "Homely"
+          ],
+          "answer": 0,
+          "explanation": "It fits the theme of experiences."
+        },
+        {
+          "q": "Choose: We must take ___ now.",
+          "options": [
+            "act",
+            "active",
+            "activity to",
+            "action"
+          ],
+          "answer": 3,
+          "explanation": "Take action is the usual phrase."
+        },
+        {
+          "q": "What does renewable mean?",
+          "options": [
+            "That is expensive",
+            "That is broken",
+            "That can be replaced naturally",
+            "That is old"
+          ],
+          "answer": 2,
+          "explanation": "Wind and sun are examples."
+        },
+        {
+          "q": "Choose the noun: There is great ___ between rich and poor.",
+          "options": [
+            "unequal",
+            "inequality",
+            "unequally",
+            "equal"
+          ],
+          "answer": 1,
+          "explanation": "A noun is needed after great."
+        },
+        {
+          "q": "What is a breakthrough?",
+          "options": [
+            "An important discovery or advance",
+            "A broken window",
+            "A short holiday",
+            "A traffic rule"
+          ],
+          "answer": 0,
+          "explanation": "It fits human ingenuity."
+        }
+      ],
+      "flashcards": [
+        [
+          "Verb partners for problem",
+          "Face, solve, cause and tackle a problem."
+        ],
+        [
+          "Better words for good",
+          "Valuable, effective, rewarding and memorable."
+        ],
+        [
+          "Better words for bad",
+          "Harmful, serious, unfair and disappointing."
+        ],
+        [
+          "When to review new words",
+          "After one day, one week and one month."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write two sentences on volunteering using three theme words.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Word one",
+              "keywords": [
+                "community",
+                "neighbourhood"
+              ]
+            },
+            {
+              "point": "Word two",
+              "keywords": [
+                "volunteer",
+                "take part"
+              ]
+            },
+            {
+              "point": "Word three",
+              "keywords": [
+                "awareness",
+                "need",
+                "inequality"
+              ]
+            }
+          ],
+          "modelAnswer": "Every Saturday I volunteer in my neighbourhood kitchen. We meet a real need and raise awareness of food waste."
+        },
+        {
+          "q": "Explain why learning collocations helps your writing.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Natural",
+              "keywords": [
+                "natural"
+              ]
+            },
+            {
+              "point": "Errors",
+              "keywords": [
+                "error",
+                "mistake"
+              ]
+            }
+          ],
+          "modelAnswer": "Words that go together sound natural to readers. If you learn take action as one unit, you avoid mistakes such as make action."
+        },
+        {
+          "q": "Replace the weak words: The bad weather gave us a big problem.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Weather",
+              "keywords": [
+                "severe",
+                "storm",
+                "harsh"
+              ]
+            },
+            {
+              "point": "Problem",
+              "keywords": [
+                "serious",
+                "face"
+              ]
+            }
+          ],
+          "modelAnswer": "The severe storm left us facing a serious problem."
+        }
+      ],
+      "syllabus": "Identities, experiences, human ingenuity, social organization, sharing the planet."
+    },
+    {
+      "name": "T1 Personal and public text types",
+      "summary": "Letters, emails, diaries, blogs, reviews, speeches and more.",
+      "notes": [
+        "Text types are often grouped as personal (diary, blog, email to a friend, letter), professional (formal letter, report, proposal, questionnaire) and mass media (article, review, speech, leaflet, interview).",
+        "Diary: date, first person, feelings, informal. Blog: title, greeting to readers, personal tone, request for comments.",
+        "Formal letter or email: greeting, clear purpose, polite language, closing formula.",
+        "Article: headline, opening hook, paragraphs, perhaps a quote. Review: facts, opinion, recommendation.",
+        "Speech: greeting, direct address, repetition, strong close. Report: title, sections, facts, recommendations.",
+        "Ask: who writes, to whom, why and in what tone?",
+        "The right text type with the wrong tone loses marks."
+      ],
+      "definitions": [
+        [
+          "Convention",
+          "A usual feature of a text type."
+        ],
+        [
+          "Register",
+          "The level of formality."
+        ],
+        [
+          "Audience",
+          "The people who will read or hear a text."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which text needs a headline?",
+          "options": [
+            "Diary entry",
+            "Article",
+            "Private letter",
+            "Email to a friend"
+          ],
+          "answer": 1,
+          "explanation": "It should attract readers."
+        },
+        {
+          "q": "Which closing fits a formal letter to a person whose name you do not know?",
+          "options": [
+            "Yours faithfully",
+            "Hugs",
+            "See ya",
+            "Love"
+          ],
+          "answer": 0,
+          "explanation": "Yours sincerely is used with a name."
+        },
+        {
+          "q": "You must tell the head teacher about a problem and suggest changes. Which text is best?",
+          "options": [
+            "Diary",
+            "Blog",
+            "Poem",
+            "Proposal"
+          ],
+          "answer": 3,
+          "explanation": "It is formal and has a plan."
+        },
+        {
+          "q": "Which line fits a blog?",
+          "options": [
+            "Dear Sir or Madam",
+            "Section 2: Findings",
+            "Have you had the same experience? Tell me in the comments",
+            "Yours faithfully"
+          ],
+          "answer": 2,
+          "explanation": "It speaks to readers."
+        },
+        {
+          "q": "What should a review include?",
+          "options": [
+            "Only facts",
+            "Facts, opinion and a recommendation",
+            "Only the ending",
+            "A formal greeting"
+          ],
+          "answer": 1,
+          "explanation": "Readers want to decide."
+        },
+        {
+          "q": "Which feature helps a speech?",
+          "options": [
+            "Direct address and repetition",
+            "Footnotes",
+            "Long tables",
+            "A list of links"
+          ],
+          "answer": 0,
+          "explanation": "Listeners cannot read back."
+        }
+      ],
+      "flashcards": [
+        [
+          "Three groups of text types",
+          "Personal, professional and mass media."
+        ],
+        [
+          "Parts of a formal letter",
+          "Greeting, purpose, details, request and closing."
+        ],
+        [
+          "Parts of a report",
+          "Title, introduction, sections, conclusion and recommendations."
+        ],
+        [
+          "Hook",
+          "An opening that makes people want to read on."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write the opening of a formal email that asks a museum for a school visit.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Greeting",
+              "keywords": [
+                "dear"
+              ]
+            },
+            {
+              "point": "Purpose",
+              "keywords": [
+                "i am writing"
+              ]
+            },
+            {
+              "point": "Polite",
+              "keywords": [
+                "would",
+                "could"
+              ]
+            }
+          ],
+          "modelAnswer": "Dear Sir or Madam, I am writing on behalf of our student council. We would like to bring thirty students to your museum in May."
+        },
+        {
+          "q": "Explain how a diary entry and a report on the same accident would differ.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Diary",
+              "keywords": [
+                "feel",
+                "informal"
+              ]
+            },
+            {
+              "point": "Report",
+              "keywords": [
+                "facts",
+                "formal"
+              ]
+            }
+          ],
+          "modelAnswer": "The diary is informal and tells how the writer feels, with the word I. The report is formal, gives facts in order and ends with advice."
+        },
+        {
+          "q": "Choose a text type for telling young people about safe cycling and justify it.",
+          "marks": 3,
+          "commandTerm": "Justify",
+          "markScheme": [
+            {
+              "point": "Choice",
+              "keywords": [
+                "leaflet",
+                "blog",
+                "speech",
+                "article"
+              ]
+            },
+            {
+              "point": "Audience",
+              "keywords": [
+                "young",
+                "students"
+              ]
+            },
+            {
+              "point": "Reason",
+              "keywords": [
+                "because"
+              ]
+            }
+          ],
+          "modelAnswer": "I would choose a leaflet, because young people can read short tips fast, and it can be handed out at the school gate."
+        }
+      ],
+      "syllabus": "Paper 1: text types and their conventions."
+    },
+    {
+      "name": "S1 Listening and reading",
+      "summary": "Finding information and meaning.",
+      "notes": [
+        "Paper 2 has three audio texts and three written texts, linked to the five themes.",
+        "SL: listening 45 minutes, reading 1 hour. HL: listening 1 hour, reading 1 hour.",
+        "Listening is worth 25 marks and reading 40 marks. Each half counts for 25 per cent.",
+        "Before listening, read the questions and underline key words. Texts are played twice.",
+        "Expect other words for the same idea (paraphrase).",
+        "In reading, use skimming for the main idea and scanning for details.",
+        "Common tasks: multiple choice, short answers, true or false with a reason, matching and what a pronoun refers to."
+      ],
+      "definitions": [
+        [
+          "Skimming",
+          "Reading fast to get the main idea."
+        ],
+        [
+          "Scanning",
+          "Looking quickly for one detail."
+        ],
+        [
+          "Paraphrase",
+          "Saying the same thing in other words."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What should you do before the audio starts?",
+          "options": [
+            "Close your eyes",
+            "Write an essay",
+            "Check your phone",
+            "Read the questions and mark key words"
+          ],
+          "answer": 3,
+          "explanation": "You know what to listen for."
+        },
+        {
+          "q": "The question says cheap. The speaker says it did not cost much. What is this?",
+          "options": [
+            "Paraphrase",
+            "A mistake",
+            "A new topic",
+            "A greeting"
+          ],
+          "answer": 0,
+          "explanation": "Test writers use it often."
+        },
+        {
+          "q": "Which skill finds a date in a long text fastest?",
+          "options": [
+            "Skimming",
+            "Translating all",
+            "Scanning",
+            "Reading aloud"
+          ],
+          "answer": 2,
+          "explanation": "You look for numbers."
+        },
+        {
+          "q": "True or false with justification: what must you add?",
+          "options": [
+            "Your opinion",
+            "The words from the text that prove it",
+            "A drawing",
+            "A new example"
+          ],
+          "answer": 1,
+          "explanation": "Without them the mark is often lost."
+        },
+        {
+          "q": "You miss an answer in the first playing. What should you do?",
+          "options": [
+            "Go on and catch it in the second",
+            "Stop listening",
+            "Leave the room",
+            "Ask a friend"
+          ],
+          "answer": 0,
+          "explanation": "Texts are played twice."
+        },
+        {
+          "q": "In They said it was unfair, how do you find what it refers to?",
+          "options": [
+            "Look at the last page",
+            "Look at the idea just before",
+            "Guess",
+            "Count the words"
+          ],
+          "answer": 1,
+          "explanation": "Pronouns usually point back."
+        }
+      ],
+      "flashcards": [
+        [
+          "Marks in Paper 2",
+          "25 for listening and 40 for reading."
+        ],
+        [
+          "False friend",
+          "A word that looks like one in your language but means something else."
+        ],
+        [
+          "Distractor",
+          "A wrong option that looks right."
+        ],
+        [
+          "Context clue",
+          "Words near an unknown word that help you to guess it."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how to guess the meaning of an unknown word.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Around",
+              "keywords": [
+                "around",
+                "before and after"
+              ]
+            },
+            {
+              "point": "Form",
+              "keywords": [
+                "prefix",
+                "verb",
+                "noun"
+              ]
+            },
+            {
+              "point": "Check",
+              "keywords": [
+                "check",
+                "makes sense"
+              ]
+            }
+          ],
+          "modelAnswer": "Look at the words around it and at the topic. Decide if it is a noun or verb, and look for a known part such as a prefix. Then check that your guess makes sense in the sentence."
+        },
+        {
+          "q": "Outline a method for a true or false question with justification.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Key words",
+              "keywords": [
+                "key word"
+              ]
+            },
+            {
+              "point": "Find",
+              "keywords": [
+                "find"
+              ]
+            },
+            {
+              "point": "Copy",
+              "keywords": [
+                "copy",
+                "quote"
+              ]
+            }
+          ],
+          "modelAnswer": "Underline the key words of the statement. Find the same idea in the text. Tick true or false and copy only the words that prove it."
+        },
+        {
+          "q": "Suggest a weekly plan to improve listening.",
+          "marks": 3,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Regular",
+              "keywords": [
+                "each day",
+                "daily",
+                "times a week"
+              ]
+            },
+            {
+              "point": "Active",
+              "keywords": [
+                "write",
+                "summar"
+              ]
+            },
+            {
+              "point": "Variety",
+              "keywords": [
+                "accent",
+                "news",
+                "podcast"
+              ]
+            }
+          ],
+          "modelAnswer": "Listen for ten minutes each day to a podcast or the news with different accents. Write down five key words and one sentence to summarize it. Listen again with the transcript."
+        }
+      ],
+      "syllabus": "Paper 2: 50%. Listening 25% and reading 25%."
+    },
+    {
+      "name": "S2 Paper 1 writing",
+      "summary": "One task, the right text type, a clear message.",
+      "notes": [
+        "SL: 1 h 15 min, 250 to 400 words. HL: 1 h 30 min, 450 to 600 words.",
+        "Choose one task of three, and one text type from the three offered.",
+        "Marks (30): language 12, message 12, conceptual understanding 6.",
+        "Conceptual understanding means that text type, tone and register fit audience, context and purpose.",
+        "Plan: audience, purpose, text type, three ideas, useful structures.",
+        "Answer every part of the task and develop each idea with an example.",
+        "Keep 10 minutes to check verbs, articles, agreement and spelling."
+      ],
+      "definitions": [
+        [
+          "Message",
+          "How well the ideas answer the task."
+        ],
+        [
+          "Conceptual understanding",
+          "Fitting text type, tone and register to audience and purpose."
+        ],
+        [
+          "Development",
+          "Adding reasons, details and examples to an idea."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "How many tasks do you write in Paper 1?",
+          "options": [
+            "Two",
+            "One",
+            "Three",
+            "Five"
+          ],
+          "answer": 1,
+          "explanation": "You choose from three."
+        },
+        {
+          "q": "What is the word range at HL?",
+          "options": [
+            "100 to 150 words",
+            "250 to 400 words",
+            "450 to 600 words",
+            "1,000 words"
+          ],
+          "answer": 2,
+          "explanation": "SL has 250 to 400."
+        },
+        {
+          "q": "Which error harms conceptual understanding most?",
+          "options": [
+            "Slang in a letter to the mayor",
+            "One missing comma",
+            "A long title",
+            "A spelling slip"
+          ],
+          "answer": 0,
+          "explanation": "Register does not fit the audience."
+        },
+        {
+          "q": "Two of the three points in the task are missing. Which mark suffers most?",
+          "options": [
+            "Message",
+            "Handwriting",
+            "Listening",
+            "Speaking"
+          ],
+          "answer": 0,
+          "explanation": "The task is not fully answered."
+        },
+        {
+          "q": "What is the best use of the last ten minutes?",
+          "options": [
+            "Start a new text",
+            "Count letters",
+            "Draw a picture",
+            "Check verbs, agreement and spelling"
+          ],
+          "answer": 3,
+          "explanation": "Small errors are easy to fix."
+        },
+        {
+          "q": "Which sentence develops an idea?",
+          "options": [
+            "Trees are good",
+            "Trees cool the street; ours is five degrees cooler since the planting",
+            "I like trees",
+            "Trees exist"
+          ],
+          "answer": 1,
+          "explanation": "It gives a reason and an example."
+        }
+      ],
+      "flashcards": [
+        [
+          "Marks in Paper 1",
+          "Language 12, message 12, conceptual understanding 6."
+        ],
+        [
+          "SL word range",
+          "250 to 400 words."
+        ],
+        [
+          "Three questions before you write",
+          "Who reads it, why, and in what tone?"
+        ],
+        [
+          "Checklist for errors",
+          "Verbs, articles, agreement, word order and spelling."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Plan a task: persuade students at your school to use less paper. Name text type, audience and three ideas.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Type",
+              "keywords": [
+                "speech",
+                "article",
+                "leaflet"
+              ]
+            },
+            {
+              "point": "Audience",
+              "keywords": [
+                "students"
+              ]
+            },
+            {
+              "point": "Ideas",
+              "keywords": [
+                "print",
+                "both sides",
+                "online"
+              ]
+            }
+          ],
+          "modelAnswer": "Text type: a speech at assembly. Audience: students aged 12 to 18. Ideas: print only when needed, use both sides, and hand in homework online. I will use we and repeat a short slogan."
+        },
+        {
+          "q": "Develop this idea in three sentences: Sport helps teenagers.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Reason",
+              "keywords": [
+                "because",
+                "since"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "for example",
+                "team"
+              ]
+            },
+            {
+              "point": "Result",
+              "keywords": [
+                "so",
+                "as a result"
+              ]
+            }
+          ],
+          "modelAnswer": "Sport helps teenagers because it gives them a break from screens. For example, my cousin joined a volleyball team and made friends in a month. As a result, she sleeps better and enjoys school more."
+        },
+        {
+          "q": "Explain why text type matters for marks.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Concept",
+              "keywords": [
+                "conceptual",
+                "audience"
+              ]
+            },
+            {
+              "point": "Conventions",
+              "keywords": [
+                "convention",
+                "tone"
+              ]
+            }
+          ],
+          "modelAnswer": "It is part of conceptual understanding. The type must fit the audience and purpose, and its conventions and tone must be right. A good text in the wrong form loses these marks."
+        }
+      ],
+      "syllabus": "Paper 1: 25%."
+    },
+    {
+      "name": "S3 Individual oral",
+      "summary": "Present, discuss and connect.",
+      "notes": [
+        "SL: 15 minutes to prepare with a photo linked to a theme. Present for 3 to 4 minutes, then two conversations of 4 to 5 minutes each.",
+        "HL: 20 minutes to prepare with an extract of up to 300 words from a literary work read in class. The presentation is on the extract.",
+        "Part 2 is about the theme or extract. Part 3 is a general talk on other themes.",
+        "Marks (30): language 12, message in the presentation 6, message in the conversation 6, interactive skills 6.",
+        "Link the photo to the culture of English-speaking places, not only to general ideas.",
+        "Use notes of up to 10 short points. Do not read aloud.",
+        "Ask, give examples, react and ask for repetition if needed."
+      ],
+      "definitions": [
+        [
+          "Interactive skills",
+          "The ability to understand, answer and keep a conversation going."
+        ],
+        [
+          "Visual stimulus",
+          "The photo that starts the SL oral."
+        ],
+        [
+          "Extract",
+          "A short part of a literary work, used in the HL oral."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the starting point of the HL oral?",
+          "options": [
+            "An extract from a literary work",
+            "A photo",
+            "A song of your choice",
+            "A news video"
+          ],
+          "answer": 0,
+          "explanation": "SL uses a photo."
+        },
+        {
+          "q": "How long is the presentation?",
+          "options": [
+            "1 minute",
+            "10 minutes",
+            "3 to 4 minutes",
+            "15 minutes"
+          ],
+          "answer": 2,
+          "explanation": "The conversations follow."
+        },
+        {
+          "q": "Which start is best for a photo of a protest?",
+          "options": [
+            "I see people",
+            "This photo shows young people at a climate march, which links with sharing the planet",
+            "It is a photo",
+            "Hello"
+          ],
+          "answer": 1,
+          "explanation": "It describes and links to a theme."
+        },
+        {
+          "q": "You do not understand a question. What should you do?",
+          "options": [
+            "Ask politely for it in other words",
+            "Say nothing",
+            "Change the topic",
+            "Say yes"
+          ],
+          "answer": 0,
+          "explanation": "It shows interactive skill."
+        },
+        {
+          "q": "What earns marks for culture?",
+          "options": [
+            "Only your own home",
+            "A list of capitals",
+            "The price of tickets",
+            "An example from an English-speaking community"
+          ],
+          "answer": 3,
+          "explanation": "Link the image with the target culture."
+        },
+        {
+          "q": "Which answer shows interaction?",
+          "options": [
+            "Yes, and at my school we tried this. Do you think it could work in a big city?",
+            "Yes",
+            "No",
+            "I do not know"
+          ],
+          "answer": 0,
+          "explanation": "It develops and asks back."
+        }
+      ],
+      "flashcards": [
+        [
+          "Phrases to describe a photo",
+          "In the foreground, in the background, on the left, it seems that."
+        ],
+        [
+          "Phrases to win time",
+          "That is an interesting question; let me think."
+        ],
+        [
+          "Four parts of a photo talk",
+          "Describe, interpret, link to theme and culture, give opinion."
+        ],
+        [
+          "Marks in the oral",
+          "Language 12, message 12 in two parts, interaction 6."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a 60-word opening for a photo of an old man learning to use a tablet with a teenager.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Describe",
+              "keywords": [
+                "in the photo",
+                "foreground"
+              ]
+            },
+            {
+              "point": "Theme",
+              "keywords": [
+                "human ingenuity",
+                "social organization"
+              ]
+            },
+            {
+              "point": "Opinion",
+              "keywords": [
+                "i think",
+                "in my view"
+              ]
+            }
+          ],
+          "modelAnswer": "In the photo an elderly man holds a tablet while a teenager points at the screen. Both are smiling. It links with human ingenuity, because technology can join generations. In many British libraries, volunteers teach older people online skills. In my view, the teenager also learns something here: patience."
+        },
+        {
+          "q": "Outline how to prepare notes in the preparation time.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Words",
+              "keywords": [
+                "key words"
+              ]
+            },
+            {
+              "point": "Order",
+              "keywords": [
+                "order",
+                "intro"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "example"
+              ]
+            }
+          ],
+          "modelAnswer": "Write key words, not sentences. Put them in order: intro, description, theme, culture, opinion. Add one example and two linkers that you want to use."
+        },
+        {
+          "q": "Suggest three ways to keep a conversation going.",
+          "marks": 3,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Example",
+              "keywords": [
+                "example"
+              ]
+            },
+            {
+              "point": "Question",
+              "keywords": [
+                "ask"
+              ]
+            },
+            {
+              "point": "React",
+              "keywords": [
+                "agree",
+                "react"
+              ]
+            }
+          ],
+          "modelAnswer": "Give an example from your life. Ask the teacher a question back. React with phrases such as I agree up to a point."
+        }
+      ],
+      "syllabus": "Internal: 25%. A photo at SL, a literary extract at HL."
+    },
+    {
+      "name": "S4 Literature at HL and as a source of ideas",
+      "summary": "Reading stories and plays in English with confidence.",
+      "notes": [
+        "HL students read two works written in English. SL students may read literature but are not assessed on it.",
+        "The HL oral starts from an extract. You explain events, ideas and message, and place it in the work.",
+        "It is not a course in literary criticism, so clear ideas matter more than technical terms.",
+        "Know for each work: plot, setting, characters, themes and five key moments.",
+        "Link a work to the course themes, such as identity or social organization.",
+        "Read once for the story and a second time with notes.",
+        "Use the present tense to talk about a story: Lena leaves home."
+      ],
+      "definitions": [
+        [
+          "Plot",
+          "The events of a story in order."
+        ],
+        [
+          "Theme",
+          "A main idea in a work."
+        ],
+        [
+          "Protagonist",
+          "The main character."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which tense is normally used to talk about a story?",
+          "options": [
+            "Present simple",
+            "Past perfect",
+            "Future",
+            "Past continuous only"
+          ],
+          "answer": 0,
+          "explanation": "Lena leaves home at the end."
+        },
+        {
+          "q": "What should you do with an extract in the oral?",
+          "options": [
+            "Read it aloud for four minutes",
+            "Translate each word",
+            "Criticize the printing",
+            "Explain it and place it in the whole work"
+          ],
+          "answer": 3,
+          "explanation": "Say what happens before and after."
+        },
+        {
+          "q": "How many literary works do HL students study?",
+          "options": [
+            "None",
+            "One",
+            "Two",
+            "Six"
+          ],
+          "answer": 2,
+          "explanation": "Both are written originally in English."
+        },
+        {
+          "q": "Which sentence gives a theme?",
+          "options": [
+            "Lena takes a bus",
+            "The story shows how hard it is to leave home",
+            "It has 120 pages",
+            "The bus is red"
+          ],
+          "answer": 1,
+          "explanation": "It states an idea and not an event."
+        },
+        {
+          "q": "What is a good way to read a longer work?",
+          "options": [
+            "First for the story, then again with notes",
+            "Look up every word at once",
+            "Read only the end",
+            "Watch the film only"
+          ],
+          "answer": 0,
+          "explanation": "You keep the pleasure and then add depth."
+        },
+        {
+          "q": "Which notes help most before the oral?",
+          "options": [
+            "All names of streets",
+            "The full text",
+            "The price of the book",
+            "Five key moments with why they matter"
+          ],
+          "answer": 3,
+          "explanation": "They let you link any extract."
+        }
+      ],
+      "flashcards": [
+        [
+          "Four things to know for a work",
+          "Plot, characters, setting and themes."
+        ],
+        [
+          "Phrase for placing an extract",
+          "This extract comes just after..."
+        ],
+        [
+          "Phrase for a message",
+          "The writer seems to suggest that..."
+        ],
+        [
+          "Antagonist",
+          "The character or force against the main character."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write three sentences that introduce an extract in which a girl hides a letter.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Place",
+              "keywords": [
+                "after",
+                "before"
+              ]
+            },
+            {
+              "point": "Event",
+              "keywords": [
+                "hides"
+              ]
+            },
+            {
+              "point": "Meaning",
+              "keywords": [
+                "shows",
+                "suggests"
+              ]
+            }
+          ],
+          "modelAnswer": "This extract comes just after Mina's father has lost his job. She hides a letter from her new school. The scene shows that she is afraid to leave her family at a hard time."
+        },
+        {
+          "q": "Explain how a story can be linked with the theme of identities.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Character",
+              "keywords": [
+                "character",
+                "she",
+                "he"
+              ]
+            },
+            {
+              "point": "Identity",
+              "keywords": [
+                "belong",
+                "language",
+                "name"
+              ]
+            }
+          ],
+          "modelAnswer": "A character may change her name so that classmates can say it. We see how she feels between two languages and wants to belong. This leads to a talk about identity and respect."
+        },
+        {
+          "q": "Suggest how to remember a book for the oral.",
+          "marks": 2,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Chart",
+              "keywords": [
+                "chart",
+                "table",
+                "timeline"
+              ]
+            },
+            {
+              "point": "Practise",
+              "keywords": [
+                "practise",
+                "aloud"
+              ]
+            }
+          ],
+          "modelAnswer": "Make a timeline with five key scenes and one short phrase for each. Practise by talking aloud about one scene for three minutes."
+        }
+      ],
+      "syllabus": "HL students study two literary works."
+    }
+  ]
+}

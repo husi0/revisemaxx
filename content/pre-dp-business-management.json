@@ -1,0 +1,890 @@
+{
+  "slug": "pre-dp-business-management",
+  "name": "Business Management",
+  "description": "The four units of the school's Pre-DP business course: what a business is, finance, people and marketing. They follow the same order of ideas as DP Business Management.",
+  "level": "Pre-DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/individuals-and-societies/business-management/",
+  "topics": [
+    {
+      "name": "Unit 1: Introduction to Business Management",
+      "summary": "What businesses do, the legal forms they take, what they aim for, who has a stake in them, and two tools for planning: SWOT and Ansoff's matrix.",
+      "syllabus": "School plan: Unit 1. Starts week 4 of August, 6 weeks.",
+      "notes": [
+        "A business uses inputs (land, labour, capital and enterprise) to make goods or services that satisfy needs and wants. The value it creates on the way is called added value.",
+        "The primary sector takes raw materials from nature, the secondary sector makes or builds things, the tertiary sector provides services, and the quaternary sector sells knowledge, such as research and IT.",
+        "An entrepreneur spots an opportunity, organises the resources and takes the financial risk. Common problems for a new business are too little cash, too few customers and strong competitors.",
+        "A sole trader is owned by one person and a partnership by two or more. Both are easy to set up, but the owners usually have unlimited liability, so their personal belongings can be used to pay business debts.",
+        "Private and public limited companies are separate legal bodies whose shareholders have limited liability. A private company sells shares only to chosen people, while a public company can sell them to anyone on a stock exchange.",
+        "Objectives include profit maximisation, growth, a larger market share, and ethical or social goals. They can clash: a cheaper supplier may raise profit but harm workers or the environment. The key concepts here are change, creativity, ethics and sustainability.",
+        "Internal stakeholders work inside the business (employees, managers). External stakeholders are outside it (the community, government, pressure groups). Connected stakeholders deal with it directly (shareholders, customers, suppliers, banks).",
+        "Stakeholders often want different things. Workers may want higher pay while shareholders want higher dividends, so managers look for a compromise or decide whose needs matter most.",
+        "SWOT covers strengths and weaknesses (internal) and opportunities and threats (external). A new rival is a threat, while a weak website is a weakness.",
+        "Ansoff's matrix lists four growth strategies: market penetration (existing product, existing market), product development (new product), market development (new market) and diversification (both new, the riskiest)."
+      ],
+      "definitions": [
+        [
+          "Limited liability",
+          "Shareholders can lose only the money they invested, not their personal belongings."
+        ],
+        [
+          "Stakeholder",
+          "Any person or group affected by a business or interested in what it does."
+        ],
+        [
+          "Market share",
+          "One business's sales as a percentage of the total sales in its market."
+        ]
+      ],
+      "formulas": [
+        "Market share (%) = business sales / total market sales × 100"
+      ],
+      "mcq": [
+        {
+          "q": "Which business works in the secondary sector?",
+          "options": [
+            "A fishing boat",
+            "A bank",
+            "A software research lab",
+            "A furniture factory"
+          ],
+          "answer": 3,
+          "explanation": "The secondary sector turns materials into goods. Fishing is primary, banking is tertiary and research is quaternary."
+        },
+        {
+          "q": "Which feature do private and public limited companies share?",
+          "options": [
+            "Shares sold on a stock exchange",
+            "Only one owner",
+            "Limited liability for shareholders",
+            "No separate legal identity"
+          ],
+          "answer": 2,
+          "explanation": "Both are separate legal bodies whose owners have limited liability. Only a public company sells shares on a stock exchange."
+        },
+        {
+          "q": "A café that sells only in Baku starts selling the same menu in Ganja. Which Ansoff strategy is this?",
+          "options": [
+            "Market penetration",
+            "Market development",
+            "Product development",
+            "Diversification"
+          ],
+          "answer": 1,
+          "explanation": "The product stays the same but the market is new."
+        },
+        {
+          "q": "In a SWOT analysis, a new law that raises costs for the whole industry is...",
+          "options": [
+            "a threat",
+            "a weakness",
+            "an opportunity",
+            "a strength"
+          ],
+          "answer": 0,
+          "explanation": "The law comes from outside the business and is harmful, so it is a threat. Weaknesses are internal."
+        },
+        {
+          "q": "A business sells $3 million in a market worth $20 million. What is its market share?",
+          "options": [
+            "6.7%",
+            "17%",
+            "60%",
+            "15%"
+          ],
+          "answer": 3,
+          "explanation": "Market share = 3 ÷ 20 × 100 = 15%."
+        },
+        {
+          "q": "Which is the most likely conflict between stakeholders?",
+          "options": [
+            "Customers and employees both want safe products",
+            "Managers and shareholders both want growth",
+            "Shareholders want lower wage costs and employees want higher pay",
+            "Suppliers and the business both want regular orders"
+          ],
+          "answer": 2,
+          "explanation": "A conflict needs two groups whose aims pull in different directions, here over how money is shared."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is unlimited liability?",
+          "The owner is personally responsible for all the debts of the business."
+        ],
+        [
+          "Name the four business sectors.",
+          "Primary, secondary, tertiary and quaternary."
+        ],
+        [
+          "Which two parts of SWOT are external?",
+          "Opportunities and threats."
+        ],
+        [
+          "Which Ansoff strategy carries the most risk, and why?",
+          "Diversification, because both the product and the market are new."
+        ],
+        [
+          "Give one advantage of a partnership over a sole trader.",
+          "More capital, shared work or a wider range of skills."
+        ],
+        [
+          "What is added value?",
+          "The selling price minus the cost of the materials used."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain two advantages to a sole trader of becoming a private limited company.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Names limited liability",
+              "keywords": [
+                "limited liability"
+              ]
+            },
+            {
+              "point": "Explains that personal belongings are protected",
+              "keywords": [
+                "personal",
+                "only lose what",
+                "savings"
+              ]
+            },
+            {
+              "point": "Names easier access to capital by selling shares",
+              "keywords": [
+                "shares",
+                "shareholders"
+              ]
+            },
+            {
+              "point": "Explains how the extra capital helps, for example with growth",
+              "keywords": [
+                "expand",
+                "grow",
+                "invest in"
+              ]
+            }
+          ],
+          "modelAnswer": "First, the owner gains limited liability, so if the company fails the owner's personal belongings and savings are protected. Second, the company can sell shares to family, friends or other chosen investors. This brings in capital that does not have to be repaid, which can be used to expand the business."
+        },
+        {
+          "q": "A clothing company is thinking of moving production to a cheaper country. Discuss how this could affect two groups of stakeholders.",
+          "marks": 5,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Identifies a group that may gain, such as shareholders or customers",
+              "keywords": [
+                "shareholders",
+                "customers"
+              ]
+            },
+            {
+              "point": "Explains the gain through lower costs, higher profit or lower prices",
+              "keywords": [
+                "lower costs",
+                "profit",
+                "lower prices",
+                "dividends"
+              ]
+            },
+            {
+              "point": "Identifies a group that may lose, such as local employees or the community",
+              "keywords": [
+                "employees",
+                "workers",
+                "community"
+              ]
+            },
+            {
+              "point": "Explains the harm, such as job losses",
+              "keywords": [
+                "lose their jobs",
+                "job losses",
+                "unemploy",
+                "redundan"
+              ]
+            },
+            {
+              "point": "Gives a judgement on balance",
+              "keywords": [
+                "overall",
+                "on balance",
+                "in conclusion"
+              ]
+            }
+          ],
+          "modelAnswer": "Shareholders are likely to gain, because lower costs can raise profit and dividends. Local employees may lose their jobs, and shops near the factory would lose their custom. Overall, the move helps the owners in the short term, but the company could damage its reputation unless it supports the workers who leave."
+        }
+      ]
+    },
+    {
+      "name": "Introduction to Finance",
+      "summary": "Where businesses get money, how costs and revenue lead to break-even, how cash flow differs from profit, and what the main accounts and ratios show.",
+      "syllabus": "School plan: Finance and Accounts (Unit 3). Starts week 2 of November, 8 weeks.",
+      "notes": [
+        "Businesses need finance to start up, to run day to day and to grow. Capital expenditure buys items that last, such as machinery. Revenue expenditure pays for daily running, such as wages and rent.",
+        "Internal sources come from inside the business: the owner's savings, retained profit and selling assets. External sources come from outside: share capital, loans, overdrafts, trade credit, leasing and grants.",
+        "Match the source to the need. An overdraft or trade credit suits a short gap in cash, while a new building needs long-term finance such as a mortgage or share capital.",
+        "Fixed costs, such as rent, stay the same whatever the output. Variable costs, such as materials, rise with output. Total cost is the two added together, and profit is total revenue minus total cost.",
+        "Break-even is the output where total revenue equals total cost. Each unit sold gives a contribution of price minus variable cost, so divide fixed costs by the contribution per unit.",
+        "The margin of safety is how far actual sales are above break-even. A break-even chart assumes that everything made is sold and that the price does not change, so treat it as a guide.",
+        "Cash is not profit. A profitable business can run out of cash if customers pay late, so a cash flow forecast lists the money expected in and out each month and shows when an overdraft may be needed.",
+        "In a cash flow forecast, net cash flow = cash in − cash out, and closing balance = opening balance + net cash flow. The closing balance becomes the next month's opening balance.",
+        "The income statement shows revenue, costs and profit over a period. The statement of financial position (balance sheet) shows what a business owns and owes on one date.",
+        "Profitability ratios compare profit with sales or capital, and liquidity ratios check whether short-term debts can be paid. For investments, payback measures how quickly the money returns, ARR gives the average yearly return, and NPV puts future cash in today's value. HL students also study budgets."
+      ],
+      "definitions": [
+        [
+          "Retained profit",
+          "Profit kept in the business after tax and dividends, used to pay for future activity."
+        ],
+        [
+          "Contribution per unit",
+          "The selling price of one unit minus its variable cost. It goes towards fixed costs first, then profit."
+        ],
+        [
+          "Liquidity",
+          "How easily a business can turn assets into cash to pay its short-term debts."
+        ]
+      ],
+      "formulas": [
+        "Total cost = fixed costs + variable costs",
+        "Profit = total revenue − total cost",
+        "Break-even output = fixed costs / (price − variable cost per unit)",
+        "Margin of safety = actual output − break-even output",
+        "Closing balance = opening balance + net cash flow",
+        "Gross profit margin (%) = gross profit / sales revenue × 100",
+        "Current ratio = current assets / current liabilities",
+        "\\(\\text{ARR} = \\frac{(\\text{total returns} - \\text{cost}) \\div \\text{years}}{\\text{cost}} \\times 100\\)"
+      ],
+      "mcq": [
+        {
+          "q": "Which is an internal source of finance?",
+          "options": [
+            "A bank loan",
+            "Trade credit",
+            "Issuing new shares",
+            "Selling an old delivery van"
+          ],
+          "answer": 3,
+          "explanation": "Selling an asset the business already owns raises money from inside. The others bring in money from outside."
+        },
+        {
+          "q": "Fixed costs are $12,000, the price is $25 and the variable cost is $10 per unit. What is the break-even output?",
+          "options": [
+            "480 units",
+            "1,200 units",
+            "800 units",
+            "343 units"
+          ],
+          "answer": 2,
+          "explanation": "Contribution = 25 − 10 = $15. Break-even = 12,000 ÷ 15 = 800 units."
+        },
+        {
+          "q": "With the same figures (break-even at 800 units), the business sells 1,000 units. What is its profit?",
+          "options": [
+            "$15,000",
+            "$3,000",
+            "$25,000",
+            "$5,000"
+          ],
+          "answer": 1,
+          "explanation": "It sells 200 units above break-even, and each adds $15: 200 × 15 = $3,000. Check: 1,000 × 15 − 12,000 = $3,000."
+        },
+        {
+          "q": "A shop opens the month with $2,000. Cash in is $9,500 and cash out is $10,800. What is the closing balance?",
+          "options": [
+            "$700",
+            "−$1,300",
+            "$3,300",
+            "$1,300"
+          ],
+          "answer": 0,
+          "explanation": "Net cash flow = 9,500 − 10,800 = −$1,300. Closing balance = 2,000 − 1,300 = $700."
+        },
+        {
+          "q": "Why might a profitable business run out of cash?",
+          "options": [
+            "Its fixed costs are zero",
+            "Its price is above its variable cost",
+            "It has a high margin of safety",
+            "Its customers buy on credit and pay late"
+          ],
+          "answer": 3,
+          "explanation": "A credit sale counts as revenue straight away, but the cash arrives later, while wages and suppliers must be paid now."
+        },
+        {
+          "q": "Current assets are $60,000 and current liabilities are $40,000. What is the current ratio?",
+          "options": [
+            "0.67 : 1",
+            "2.4 : 1",
+            "1.5 : 1",
+            "20,000 : 1"
+          ],
+          "answer": 2,
+          "explanation": "Current ratio = 60,000 ÷ 40,000 = 1.5, so there is $1.50 of current assets for each $1 owed soon."
+        },
+        {
+          "q": "A machine costs $24,000 and brings in $8,000 of net cash each year. What is the payback period?",
+          "options": [
+            "2 years",
+            "3 years",
+            "4 years",
+            "8 years"
+          ],
+          "answer": 1,
+          "explanation": "24,000 ÷ 8,000 = 3 years."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is an overdraft?",
+          "An agreement that lets a business take more out of its bank account than it holds, for a short time."
+        ],
+        [
+          "Give two examples of fixed costs.",
+          "Rent and insurance (also salaries that do not depend on output)."
+        ],
+        [
+          "Break-even formula?",
+          "Fixed costs ÷ (price − variable cost per unit)"
+        ],
+        [
+          "What does the income statement show?",
+          "Revenue, costs and profit over a period of time."
+        ],
+        [
+          "What does the statement of financial position show?",
+          "Assets, liabilities and equity on one date."
+        ],
+        [
+          "What does NPV do that payback does not?",
+          "It puts all future cash flows into today's value."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A bakery has fixed costs of $6,000 a month. Each cake sells for $20 and has variable costs of $8. It sells 650 cakes a month. Calculate the break-even output, the margin of safety and the monthly profit.",
+          "marks": 4,
+          "commandTerm": "Calculate",
+          "markScheme": [
+            {
+              "point": "Contribution per unit is $12",
+              "keywords": [
+                "$12",
+                "= 12"
+              ]
+            },
+            {
+              "point": "Break-even is 500 cakes",
+              "keywords": [
+                "500"
+              ]
+            },
+            {
+              "point": "Margin of safety is 150 cakes",
+              "keywords": [
+                "150"
+              ]
+            },
+            {
+              "point": "Profit is $1,800",
+              "keywords": [
+                "1,800",
+                "1800"
+              ]
+            }
+          ],
+          "modelAnswer": "Contribution per cake = 20 − 8 = $12. Break-even output = 6,000 ÷ 12 = 500 cakes. Margin of safety = 650 − 500 = 150 cakes. Profit = 150 × 12 = $1,800 a month."
+        },
+        {
+          "q": "A small company needs $80,000 for new machinery. Evaluate a bank loan and retained profit as sources of finance.",
+          "marks": 5,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Gives an advantage of a loan, such as getting the full amount now or keeping ownership",
+              "keywords": [
+                "ownership",
+                "control",
+                "spread",
+                "straight away"
+              ]
+            },
+            {
+              "point": "Gives a disadvantage of a loan, such as interest or fixed repayments",
+              "keywords": [
+                "interest",
+                "repay"
+              ]
+            },
+            {
+              "point": "Gives an advantage of retained profit, such as no interest or no repayment",
+              "keywords": [
+                "no interest",
+                "free",
+                "does not have to be paid back"
+              ]
+            },
+            {
+              "point": "Gives a disadvantage of retained profit, such as not having enough or lower dividends",
+              "keywords": [
+                "not have enough",
+                "dividends",
+                "may be too small",
+                "run down"
+              ]
+            },
+            {
+              "point": "Reaches a judgement",
+              "keywords": [
+                "overall",
+                "best",
+                "on balance",
+                "therefore"
+              ]
+            }
+          ],
+          "modelAnswer": "A bank loan gives the company the money straight away and the owners keep control, but it must be repaid with interest even in bad months. Retained profit has no interest and does not have to be paid back, but a small company may not have enough, and using it leaves less for dividends or emergencies. Overall, a mix is often best: use some retained profit to keep the loan, and so the interest, smaller."
+        }
+      ]
+    },
+    {
+      "name": "Unit 2: Human Resource Management",
+      "summary": "How businesses find, train, assess, pay and look after the people who work for them.",
+      "syllabus": "School plan: Unit 2. Starts week 4 of February, 8 weeks.",
+      "notes": [
+        "Human resource management plans how many workers a business needs and with which skills, then recruits, trains, pays and supports them.",
+        "Recruitment starts with a job description (the tasks) and a person specification (the skills and qualities needed). The job is then advertised and the best applicants are shortlisted.",
+        "Internal recruitment is quicker, cheaper and motivating, but it leaves another job to fill. External recruitment brings new ideas and a wider choice, but costs more and takes longer.",
+        "Selection methods include application forms, interviews, tests and references. Decisions must be based on the job, not on gender, race, age or religion.",
+        "Induction training introduces new staff to the business. On-the-job training happens while working and is cheap. Off-the-job training happens away from the workplace and can teach wider skills, but costs more.",
+        "In an appraisal, a manager and an employee review past work and set targets. It can show who needs training or is ready for promotion, but an unfair appraisal lowers motivation.",
+        "Pay can be a salary (a fixed yearly amount), a wage by the hour (time rate) or by output (piece rate), or commission on sales. Fringe benefits, such as health insurance, are part of the reward too.",
+        "Good employee relations depend on clear communication and on following labour law about contracts, hours, safety and pay. Disputes can be settled by talking, through a union, by conciliation or by arbitration.",
+        "Labour turnover shows how many workers leave each year. High turnover raises recruitment and training costs and often points to poor pay, conditions or management."
+      ],
+      "definitions": [
+        [
+          "Person specification",
+          "A list of the skills, qualifications and qualities a person needs to do a job."
+        ],
+        [
+          "Appraisal",
+          "A formal review of how well an employee is doing, usually ending with new targets."
+        ],
+        [
+          "Labour turnover",
+          "The percentage of the workforce that leaves in a period, usually a year."
+        ]
+      ],
+      "formulas": [
+        "Labour turnover (%) = number leaving in a year / average number employed × 100"
+      ],
+      "mcq": [
+        {
+          "q": "Which document lists the duties of a job?",
+          "options": [
+            "Person specification",
+            "Job description",
+            "Reference",
+            "Contract of sale"
+          ],
+          "answer": 1,
+          "explanation": "The job description covers the tasks. The person specification covers the person needed to do them."
+        },
+        {
+          "q": "Which is a benefit of internal recruitment?",
+          "options": [
+            "The person already knows the business",
+            "It brings in new ideas",
+            "It gives the widest choice of applicants",
+            "It never leaves another job to fill"
+          ],
+          "answer": 0,
+          "explanation": "An existing employee needs less induction. New ideas and a wide choice are benefits of recruiting from outside."
+        },
+        {
+          "q": "A trainee barista learns by working next to an experienced colleague. What kind of training is this?",
+          "options": [
+            "Off-the-job training",
+            "Induction only",
+            "Appraisal",
+            "On-the-job training"
+          ],
+          "answer": 3,
+          "explanation": "The training happens at the workplace while doing the work."
+        },
+        {
+          "q": "A company has 80 workers on average and 12 leave in a year. What is its labour turnover?",
+          "options": [
+            "12%",
+            "6.7%",
+            "15%",
+            "68%"
+          ],
+          "answer": 2,
+          "explanation": "12 ÷ 80 × 100 = 15%."
+        },
+        {
+          "q": "A worker is paid $4 for every shirt sewn. Which payment method is this?",
+          "options": [
+            "Time rate",
+            "Piece rate",
+            "Salary",
+            "Commission"
+          ],
+          "answer": 1,
+          "explanation": "Piece rate pays for each unit made. Commission is a share of sales value."
+        },
+        {
+          "q": "In arbitration, what does the independent person do?",
+          "options": [
+            "Listens to both sides and makes a decision",
+            "Only passes messages",
+            "Represents the workers",
+            "Dismisses the manager"
+          ],
+          "answer": 0,
+          "explanation": "An arbitrator decides. A conciliator only helps the two sides reach their own agreement."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is induction training?",
+          "Training that introduces a new employee to the business, its people and its rules."
+        ],
+        [
+          "Give one drawback of piece rate.",
+          "Workers may rush, so quality falls."
+        ],
+        [
+          "What is the difference between recruitment and selection?",
+          "Recruitment attracts applicants. Selection chooses between them."
+        ],
+        [
+          "Name three selection methods.",
+          "Interviews, tests and references (application forms also count)."
+        ],
+        [
+          "What is a fringe benefit?",
+          "A reward other than pay, such as health insurance or a company car."
+        ],
+        [
+          "Why does high labour turnover cost money?",
+          "The business must keep recruiting and training new staff."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain one advantage and one disadvantage of off-the-job training for a hotel.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States an advantage, such as expert trainers or wider skills",
+              "keywords": [
+                "expert",
+                "specialist",
+                "new skills",
+                "wider skills"
+              ]
+            },
+            {
+              "point": "Explains how this helps the hotel, such as better service",
+              "keywords": [
+                "service",
+                "quality",
+                "guests"
+              ]
+            },
+            {
+              "point": "States a disadvantage, such as cost or lost working time",
+              "keywords": [
+                "cost",
+                "expensive",
+                "away from work"
+              ]
+            },
+            {
+              "point": "Explains the effect on the hotel, such as being short of staff",
+              "keywords": [
+                "cover",
+                "short of staff",
+                "fewer staff",
+                "lower output"
+              ]
+            }
+          ],
+          "modelAnswer": "One advantage is that staff learn from expert trainers and bring back new skills, which can improve the service that guests receive. One disadvantage is the cost of the course. Staff are also away from work while they train, so the hotel may be short of staff or have to pay others to cover."
+        },
+        {
+          "q": "Recommend whether a growing technology company should fill a senior manager's job internally or externally.",
+          "marks": 4,
+          "commandTerm": "Recommend",
+          "markScheme": [
+            {
+              "point": "Gives a point for internal recruitment",
+              "keywords": [
+                "already knows",
+                "motivat",
+                "cheaper",
+                "quicker"
+              ]
+            },
+            {
+              "point": "Gives a point for external recruitment",
+              "keywords": [
+                "new ideas",
+                "wider choice",
+                "experience from other"
+              ]
+            },
+            {
+              "point": "Gives a drawback of one method",
+              "keywords": [
+                "another job to fill",
+                "takes longer",
+                "more expensive",
+                "costs more"
+              ]
+            },
+            {
+              "point": "Makes a clear recommendation with a reason",
+              "keywords": [
+                "recommend",
+                "should recruit"
+              ]
+            }
+          ],
+          "modelAnswer": "An internal candidate already knows the company, and promotion motivates other staff, but it leaves another job to fill. External recruitment brings new ideas and a wider choice of applicants, although it takes longer. I recommend external recruitment here, because a growing company needs experience that its present staff may not have yet."
+        }
+      ]
+    },
+    {
+      "name": "Introduction To Marketing",
+      "summary": "How businesses find out what customers need, plan how to meet it, and combine the 7 Ps to do it.",
+      "syllabus": "School plan: Marketing (Unit 4). Starts week 2 of March, 10 weeks.",
+      "notes": [
+        "Marketing finds out what customers need, then designs, prices, promotes and delivers products that meet that need at a profit. It is much more than advertising.",
+        "A market-oriented business starts with what customers want. A product-oriented business starts with what it can make well, then looks for buyers.",
+        "A marketing plan sets objectives, picks a target market, chooses a marketing mix and a budget, and says how success will be measured.",
+        "Segmentation divides a market into groups by age, income, location, lifestyle or behaviour. The business then targets one or more segments and positions its product against its rivals.",
+        "Primary research collects new data for your purpose, through surveys, interviews, focus groups or observation. Secondary research uses data that already exists, such as government statistics. Primary data is more specific, secondary data is cheaper and faster.",
+        "Quantitative data is numbers and shows how many. Qualitative data is opinions and reasons and shows why. A small or biased sample makes either kind misleading.",
+        "The 7 Ps are product, price, promotion, place, people, processes and physical evidence. The last three matter most for services, where customers judge the staff, the steps and the surroundings.",
+        "Pricing methods include cost-plus, penetration (start low to win customers), skimming (start high while the product is new), loss leader and competitive pricing.",
+        "Promotion can be above the line, through paid mass media, or below the line, such as sales promotions, direct mail and personal selling. Place is how the product reaches the customer: directly, through shops or online.",
+        "At HL you also forecast sales, for example with a moving average or a trend line, and study international marketing, where language, culture, law and income decide how far a product must be adapted."
+      ],
+      "definitions": [
+        [
+          "Market segmentation",
+          "Dividing a market into groups of customers with similar needs or features."
+        ],
+        [
+          "Penetration pricing",
+          "Setting a low price at first to win customers quickly, then raising it later."
+        ],
+        [
+          "Primary research",
+          "Collecting new, first-hand data for a specific purpose."
+        ]
+      ],
+      "formulas": [
+        "Cost-plus price = cost per unit + (cost per unit × mark-up %)"
+      ],
+      "mcq": [
+        {
+          "q": "A company reads a government report on household spending. What kind of research is this?",
+          "options": [
+            "Primary research",
+            "Secondary research",
+            "A focus group",
+            "Observation"
+          ],
+          "answer": 1,
+          "explanation": "The data was already collected by somebody else for another purpose."
+        },
+        {
+          "q": "A new phone is launched at $1,200 and drops to $800 a year later. Which pricing strategy is this?",
+          "options": [
+            "Price skimming",
+            "Penetration pricing",
+            "Cost-plus pricing",
+            "Loss leader"
+          ],
+          "answer": 0,
+          "explanation": "Skimming starts high while early buyers are willing to pay, then lowers the price to reach more people."
+        },
+        {
+          "q": "Which of the 7 Ps do a hotel's clean lobby and staff uniforms belong to?",
+          "options": [
+            "Processes",
+            "Place",
+            "Promotion",
+            "Physical evidence"
+          ],
+          "answer": 3,
+          "explanation": "Physical evidence is what customers can see that shows the quality of a service. A clean lobby and smart uniforms are both visible signs."
+        },
+        {
+          "q": "Which survey question gives qualitative data?",
+          "options": [
+            "How many times a week do you buy it?",
+            "How old are you?",
+            "Why did you choose this brand?",
+            "How much do you spend each month?"
+          ],
+          "answer": 2,
+          "explanation": "'Why' asks for reasons and opinions. The other answers are numbers."
+        },
+        {
+          "q": "A product costs $40 to make and the business adds a 25% mark-up. What is the price?",
+          "options": [
+            "$65",
+            "$50",
+            "$45",
+            "$53.33"
+          ],
+          "answer": 1,
+          "explanation": "25% of 40 is 10, so the price is 40 + 10 = $50."
+        },
+        {
+          "q": "Which is an example of below-the-line promotion?",
+          "options": [
+            "A loyalty card",
+            "A television advert",
+            "A national radio advert",
+            "A newspaper advert"
+          ],
+          "answer": 0,
+          "explanation": "A loyalty card reaches customers directly. The others are paid mass media, which is above the line."
+        },
+        {
+          "q": "Sales over three months were 120, 150 and 180 units. What is the three-month moving average?",
+          "options": [
+            "450",
+            "165",
+            "180",
+            "150"
+          ],
+          "answer": 3,
+          "explanation": "(120 + 150 + 180) ÷ 3 = 450 ÷ 3 = 150."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name the 7 Ps.",
+          "Product, price, promotion, place, people, processes and physical evidence."
+        ],
+        [
+          "Difference between primary and secondary research?",
+          "Primary is new data collected by you. Secondary is data that already exists."
+        ],
+        [
+          "What is a target market?",
+          "The group of customers a business aims its product at."
+        ],
+        [
+          "What is a loss leader?",
+          "A product sold below cost to bring customers in, hoping they buy other things."
+        ],
+        [
+          "Give two ways to segment a market.",
+          "By age and by income (also location, lifestyle or behaviour)."
+        ],
+        [
+          "Which Ps matter most for services?",
+          "People, processes and physical evidence."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A new gym wants to find out what local people want. Explain one method of primary research it could use and one limitation of that method.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Names a primary method",
+              "keywords": [
+                "survey",
+                "questionnaire",
+                "interview",
+                "focus group",
+                "observation"
+              ]
+            },
+            {
+              "point": "Explains how it helps the gym",
+              "keywords": [
+                "opening times",
+                "classes",
+                "price",
+                "what local people"
+              ]
+            },
+            {
+              "point": "Gives a limitation, such as bias, sample size, cost or dishonest answers",
+              "keywords": [
+                "bias",
+                "small sample",
+                "sample",
+                "cost",
+                "time",
+                "honest"
+              ]
+            }
+          ],
+          "modelAnswer": "The gym could give a questionnaire to local people, asking which classes, opening times and price would suit them. This gives up-to-date data about its own area. A limitation is that a small sample, or one made up only of people who already exercise, would be biased and could mislead the gym."
+        },
+        {
+          "q": "Choose a suitable pricing strategy and a suitable form of promotion for a new smoothie bar near a school. Justify your choices.",
+          "marks": 4,
+          "commandTerm": "Justify",
+          "markScheme": [
+            {
+              "point": "Chooses a suitable pricing strategy",
+              "keywords": [
+                "penetration",
+                "competitive pric"
+              ]
+            },
+            {
+              "point": "Justifies it for this market",
+              "keywords": [
+                "students",
+                "limited money",
+                "low price",
+                "pocket money"
+              ]
+            },
+            {
+              "point": "Chooses a suitable form of promotion",
+              "keywords": [
+                "social media",
+                "loyalty card",
+                "free sample",
+                "leaflet"
+              ]
+            },
+            {
+              "point": "Justifies the promotion",
+              "keywords": [
+                "cheap",
+                "reach",
+                "come back",
+                "return"
+              ]
+            }
+          ],
+          "modelAnswer": "The bar should use penetration pricing. Students have limited money, so a low price at the start will bring them in and build a habit. It should promote itself on social media, which is cheap and used by teenagers, and give out a loyalty card so that customers come back."
+        }
+      ]
+    }
+  ]
+}

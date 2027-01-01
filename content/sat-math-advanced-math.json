@@ -1,0 +1,660 @@
+{
+  "slug": "sat-math-advanced-math",
+  "name": "SAT Math: Advanced Math",
+  "description": "The Digital SAT domain that moves past straight lines: quadratic equations and their graphs, exponential growth and decay with rational exponents, and polynomial expressions, zeros and equivalent forms. The built-in graphing calculator is available for every question in the 70-minute, 44-question Math section.",
+  "level": "SAT",
+  "officialUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test",
+  "topics": [
+    {
+      "name": "Equivalent expressions",
+      "summary": "Rewriting polynomial, rational, radical and exponential expressions in equivalent forms, and matching coefficients to find unknown constants.",
+      "notes": [
+        "Two expressions are equivalent if they give the same value for every allowed x. Expanding, factoring, combining like terms and using exponent rules all produce equivalent forms.",
+        "Expand brackets carefully: (2x + 3)(x − 4) = 2x² − 8x + 3x − 12 = 2x² − 5x − 12. A common error is dropping the sign of the last term.",
+        "Learn the patterns: a² − b² = (a − b)(a + b), (a + b)² = a² + 2ab + b², and (a − b)² = a² − 2ab + b².",
+        "If two polynomials are equal for all x, their coefficients match. To find an unknown constant, expand one side and set the coefficients of x², x and the constant equal to the other side.",
+        "Exponent rules: xᵃ · xᵇ = xᵃ⁺ᵇ, (xᵃ)ᵇ = xᵃᵇ, x⁻ᵃ = 1 ÷ xᵃ, and the nth root of xᵐ is x^(m/n), so √(x³) = x^(3/2).",
+        "A rational expression can often be simplified by factoring and cancelling a common factor, but the cancelled value is still excluded: (x² − 4) ÷ (x − 2) = x + 2 only for x ≠ 2."
+      ],
+      "definitions": [
+        [
+          "Equivalent expressions",
+          "Expressions that have the same value for every value of the variable for which both are defined."
+        ],
+        [
+          "Coefficient",
+          "The number multiplying a variable term, such as 5 in 5x²."
+        ],
+        [
+          "Difference of squares",
+          "The identity a² − b² = (a − b)(a + b)."
+        ]
+      ],
+      "formulas": [
+        "(a + b)² = a² + 2ab + b² and (a − b)² = a² − 2ab + b²",
+        "a² − b² = (a − b)(a + b)",
+        "xᵃ · xᵇ = xᵃ⁺ᵇ, xᵃ ÷ xᵇ = xᵃ⁻ᵇ, (xᵃ)ᵇ = xᵃᵇ",
+        "x^(m/n) = ⁿ√(xᵐ), and x⁻ᵃ = 1 ÷ xᵃ"
+      ],
+      "mcq": [
+        {
+          "q": "Which expression is equivalent to (2x + 3)(x − 4)?",
+          "options": [
+            "2x² − 12",
+            "2x² + 5x − 12",
+            "2x² − 5x − 12",
+            "2x² − 11x − 12"
+          ],
+          "answer": 2,
+          "explanation": "2x² − 8x + 3x − 12 = 2x² − 5x − 12."
+        },
+        {
+          "q": "Which is a factored form of x² − 49?",
+          "options": [
+            "(x − 7)(x + 7)",
+            "(x − 7)²",
+            "(x + 7)²",
+            "(x − 49)(x + 1)"
+          ],
+          "answer": 0,
+          "explanation": "This is a difference of squares: x² − 7²."
+        },
+        {
+          "q": "If (ax + 3)(2x − 1) = 6x² + 3x − 3 for all x, what is the value of a?",
+          "options": [
+            "2",
+            "6",
+            "−3",
+            "3"
+          ],
+          "answer": 3,
+          "explanation": "The x² coefficient is 2a = 6, so a = 3. Check: x terms −3x + 6x = 3x."
+        },
+        {
+          "q": "Which expression is equivalent to √(x³) for x > 0?",
+          "options": [
+            "x³ᐟ²",
+            "x^(3/2)",
+            "x^(2/3)",
+            "3x"
+          ],
+          "answer": 1,
+          "explanation": "The square root is the power 1/2, so √(x³) = x^(3/2)."
+        }
+      ],
+      "flashcards": [
+        [
+          "Difference of squares",
+          "a² − b² = (a − b)(a + b)."
+        ],
+        [
+          "Matching coefficients",
+          "If two polynomials are equal for all x, each power of x has the same coefficient on both sides."
+        ],
+        [
+          "Fractional exponent",
+          "x^(m/n) is the nth root of x to the power m."
+        ],
+        [
+          "Cancelling in rational expressions",
+          "Factor first, cancel common factors, and keep the excluded values."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Show that (x + 5)² − (x − 5)² is equivalent to 20x.",
+          "marks": 3,
+          "commandTerm": "Show that",
+          "markScheme": [
+            {
+              "point": "Expands (x + 5)² as x² + 10x + 25",
+              "keywords": [
+                "x² + 10x + 25",
+                "x^2 + 10x + 25"
+              ]
+            },
+            {
+              "point": "Expands (x − 5)² as x² − 10x + 25",
+              "keywords": [
+                "x² − 10x + 25",
+                "x^2 - 10x + 25",
+                "x² - 10x + 25"
+              ]
+            },
+            {
+              "point": "Subtracts correctly to reach 20x",
+              "keywords": [
+                "20x"
+              ]
+            }
+          ],
+          "modelAnswer": "(x + 5)² = x² + 10x + 25 and (x − 5)² = x² − 10x + 25. Subtracting gives x² + 10x + 25 − x² + 10x − 25 = 20x."
+        }
+      ]
+    },
+    {
+      "name": "Quadratics",
+      "summary": "Solving quadratic equations by factoring, the quadratic formula and completing the square, and reading the vertex, intercepts and number of real solutions from a quadratic in any of its forms.",
+      "notes": [
+        "Each form of a quadratic shows you something different: standard form y = ax² + bx + c gives the y-intercept c, factored form gives the x-intercepts, and vertex form y = a(x − h)² + k gives the turning point straight away.",
+        "Use the discriminant b² − 4ac to answer any question about the number of real solutions without solving: positive gives two, zero gives one repeated solution, negative gives none.",
+        "The axis of symmetry is always x = −b/2a, and the vertex sits on it, so substitute that x back in to get the maximum or minimum value.",
+        "Graph the quadratic in the built-in calculator when a question asks for zeros, a vertex or an intersection, since reading the point off the graph avoids a page of algebra.",
+        "When the answer choices are numbers, substituting them back into the original equation is a fast check, and it catches sign errors that the quadratic formula hides.",
+        "In a projectile or profit context, keep track of what each variable measures: the vertex gives the greatest height or profit, while the positive zero usually gives the time or quantity at which it drops to nothing."
+      ],
+      "definitions": [
+        [
+          "Vertex",
+          "The turning point of a parabola, the lowest point when a > 0 and the highest point when a < 0, located at x = −b/2a."
+        ],
+        [
+          "Discriminant",
+          "The quantity b² − 4ac, whose sign tells you how many real solutions the quadratic equation ax² + bx + c = 0 has."
+        ],
+        [
+          "Completing the square",
+          "Rewriting ax² + bx + c as a(x − h)² + k so the vertex can be read off directly."
+        ]
+      ],
+      "formulas": [
+        "x = (−b ± √(b² − 4ac)) / 2a",
+        "Axis of symmetry: x = −b / 2a",
+        "Vertex form: y = a(x − h)² + k with vertex (h, k)",
+        "Factored form: y = a(x − p)(x − q) with x-intercepts p and q",
+        "Sum of roots = −b/a, product of roots = c/a",
+        "Vertical motion in feet: h(t) = −16t² + v₀t + h₀, with t in seconds"
+      ],
+      "mcq": [
+        {
+          "q": "What is the vertex of the graph of y = x² − 8x + 11?",
+          "options": [
+            "(4, −5)",
+            "(−4, −5)",
+            "(4, 11)",
+            "(8, −5)"
+          ],
+          "answer": 0,
+          "explanation": "The axis of symmetry is x = −(−8)/(2 × 1) = 4, and y = 16 − 32 + 11 = −5. Completing the square gives the same result: y = (x − 4)² − 5, so the vertex is (4, −5)."
+        },
+        {
+          "q": "For what value of c does x² + 6x + c = 0 have exactly one real solution?",
+          "options": [
+            "3",
+            "6",
+            "9",
+            "36"
+          ],
+          "answer": 2,
+          "explanation": "One repeated solution means the discriminant is zero: 6² − 4(1)(c) = 0, so 36 = 4c and c = 9. The equation becomes x² + 6x + 9 = (x + 3)², with the single solution x = −3."
+        },
+        {
+          "q": "Solve 2x² + 5x − 3 = 0.",
+          "options": [
+            "x = −1/2 and x = 3",
+            "x = 1/2 and x = −3",
+            "x = 1 and x = −3",
+            "x = −2 and x = 3/2"
+          ],
+          "answer": 1,
+          "explanation": "Factoring gives (2x − 1)(x + 3) = 0, so x = 1/2 or x = −3. Check x = 1/2: 2(0.25) + 2.5 − 3 = 0, and check x = −3: 18 − 15 − 3 = 0."
+        },
+        {
+          "q": "Which statement about the graph of y = 3x² − 12x + 7 is true?",
+          "options": [
+            "It opens downward and has a maximum value",
+            "It has no x-intercepts",
+            "Its axis of symmetry is x = −2",
+            "It opens upward and its minimum is at x = 2"
+          ],
+          "answer": 3,
+          "explanation": "Since a = 3 is positive the parabola opens upward, so it has a minimum. The axis of symmetry is x = −(−12)/(2 × 3) = 2, where y = 12 − 24 + 7 = −5. The discriminant is 144 − 84 = 60, which is positive, so there are two x-intercepts."
+        }
+      ],
+      "flashcards": [
+        [
+          "Axis of symmetry of y = ax² + bx + c",
+          "x = −b/2a, and the vertex lies on it."
+        ],
+        [
+          "What does a negative discriminant mean?",
+          "The equation has no real solutions, so the parabola never crosses the x-axis."
+        ],
+        [
+          "Vertex of y = 2(x − 3)² + 7",
+          "(3, 7), read straight from vertex form."
+        ],
+        [
+          "Fastest way to find the zeros of a messy quadratic in the test",
+          "Graph it in the built-in calculator and read off where it crosses the x-axis."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Solve x² − 10x + 18 = 0, giving your answers in exact form.",
+          "marks": 3,
+          "commandTerm": "Solve",
+          "markScheme": [
+            {
+              "point": "Finds the discriminant 100 − 72 = 28",
+              "keywords": [
+                "28",
+                "100 − 72",
+                "100 - 72"
+              ]
+            },
+            {
+              "point": "Simplifies √28 to 2√7",
+              "keywords": [
+                "2√7",
+                "2 √7",
+                "2sqrt7",
+                "2 sqrt 7",
+                "2root7"
+              ]
+            },
+            {
+              "point": "States x = 5 ± √7",
+              "keywords": [
+                "5 ± √7",
+                "5±√7",
+                "5 + √7",
+                "5+√7",
+                "5 - √7",
+                "5 − √7"
+              ]
+            }
+          ],
+          "modelAnswer": "With a = 1, b = −10 and c = 18, the discriminant is 100 − 72 = 28, so x = (10 ± √28) / 2. Since √28 = 2√7, this becomes x = (10 ± 2√7) / 2 = 5 ± √7. The two solutions are about 7.65 and 2.35, which add to 10 as the sum of roots −b/a predicts."
+        },
+        {
+          "q": "A rectangular garden is 3 m longer than it is wide and has an area of 88 m². Calculate its width.",
+          "marks": 3,
+          "commandTerm": "Calculate",
+          "markScheme": [
+            {
+              "point": "Sets up w(w + 3) = 88 or w² + 3w − 88 = 0",
+              "keywords": [
+                "w(w + 3)",
+                "w(w+3)",
+                "w² + 3w − 88",
+                "w^2 + 3w - 88",
+                "x(x + 3)",
+                "x(x+3)"
+              ]
+            },
+            {
+              "point": "Factors to (w + 11)(w − 8) = 0",
+              "keywords": [
+                "(w + 11)(w − 8)",
+                "(w+11)(w-8)",
+                "(x + 11)(x − 8)",
+                "(x+11)(x-8)",
+                "w = 8 or w = −11",
+                "-11"
+              ]
+            },
+            {
+              "point": "Rejects the negative root and states the width is 8 m",
+              "keywords": [
+                "8 m",
+                "8m",
+                "8 metres",
+                "8 meters",
+                "width is 8"
+              ]
+            }
+          ],
+          "modelAnswer": "Let the width be w metres, so the length is w + 3 and w(w + 3) = 88. Expanding gives w² + 3w − 88 = 0, which factors as (w + 11)(w − 8) = 0, so w = −11 or w = 8. A width cannot be negative, so the width is 8 m, and the garden is 8 m by 11 m, which does give 88 m²."
+        }
+      ]
+    },
+    {
+      "name": "Exponentials",
+      "summary": "Exponential growth and decay models, percentage change written as a growth or decay factor, rational exponents and radicals, and solving simple exponential equations.",
+      "notes": [
+        "Every exponential model has the form y = a·bˣ, where a is the starting amount and b is the factor the quantity is multiplied by in each period: b > 1 is growth and 0 < b < 1 is decay.",
+        "Convert percentages to factors before you do anything else: a 6% increase is a factor of 1.06, a 12% decrease is a factor of 0.88, and a 15% decrease is 0.85.",
+        "When the quantity doubles or halves over a fixed period, put the period in the exponent's denominator, as in P = P₀·2^(t/3) for doubling every 3 hours.",
+        "A rational exponent is a root: \\(a^{m/n} = \\sqrt[n]{a^m}\\), so x^(1/2) is √x and x^(3/4) is the fourth root of x³.",
+        "Solve a simple exponential equation by writing both sides as powers of the same base and matching the exponents, for example 4^(x+1) = 2^(2x+2).",
+        "Watch the time units: if the model is per year but the question asks about 18 months, use t = 1.5, and if it is per month but the question asks about 2 years, use t = 24."
+      ],
+      "definitions": [
+        [
+          "Exponential function",
+          "A function of the form f(x) = a·bˣ with b > 0 and b ≠ 1, in which the output is multiplied by the same factor for every unit increase in x."
+        ],
+        [
+          "Growth factor",
+          "The number the quantity is multiplied by each period, equal to 1 + r for a growth rate r and 1 − r for a decay rate r."
+        ],
+        [
+          "Rational exponent",
+          "An exponent written as a fraction, where the denominator gives the root and the numerator gives the power."
+        ]
+      ],
+      "formulas": [
+        "y = a·bˣ, where a is the initial value and b is the growth or decay factor",
+        "Growth: b = 1 + r; decay: b = 1 − r, with r written as a decimal",
+        "Compound interest: \\(A = P\\left(1 + \\frac{r}{n}\\right)^{nt}\\), with n compounds per year",
+        "Doubling every k periods: y = a·2^(t/k); half-life k: y = a·(1/2)^(t/k)",
+        "\\(a^{m/n} = \\sqrt[n]{a^m}\\),  a⁻ⁿ = 1/aⁿ,  aᵐ × aⁿ = aᵐ⁺ⁿ"
+      ],
+      "mcq": [
+        {
+          "q": "A culture starts with 500 bacteria and doubles every 3 hours. Which function gives the number of bacteria after t hours?",
+          "options": [
+            "P = 500(2)^(3t)",
+            "P = 500(2)^(t/3)",
+            "P = 500(3)^(t/2)",
+            "P = 500 + 2t"
+          ],
+          "answer": 1,
+          "explanation": "The number of doublings after t hours is t/3, so P = 500(2)^(t/3). Checking t = 3 gives 500 × 2 = 1000, one doubling, while P = 500(2)^(3t) would already be 500 × 512 at t = 3."
+        },
+        {
+          "q": "The value of a machine is modelled by V = 24000(0.85)ᵗ, where t is the number of years since purchase. By what percentage does the value fall each year?",
+          "options": [
+            "0.85%",
+            "8.5%",
+            "15%",
+            "85%"
+          ],
+          "answer": 2,
+          "explanation": "A decay factor of 0.85 means the machine keeps 85% of its value, so it loses 1 − 0.85 = 0.15, which is 15% each year."
+        },
+        {
+          "q": "Which expression is equivalent to \\(x^{3/4}\\) for x > 0?",
+          "options": [
+            "\\(\\sqrt[4]{x^3}\\)",
+            "\\(\\sqrt[3]{x^4}\\)",
+            "\\(x^{12}\\)",
+            "\\(\\frac{1}{\\sqrt[4]{x^3}}\\)"
+          ],
+          "answer": 0,
+          "explanation": "The denominator of the exponent is the root and the numerator is the power, so x^(3/4) is the fourth root of x³. The third option would need the exponents multiplied, and the last is x^(−3/4)."
+        },
+        {
+          "q": "An investment of $4,000 earns 6% interest per year, compounded annually. Which expression gives its value after 10 years?",
+          "options": [
+            "4000(1.06)(10)",
+            "4000(0.06)¹⁰",
+            "4000(1.6)¹⁰",
+            "4000(1.06)¹⁰"
+          ],
+          "answer": 3,
+          "explanation": "Each year the balance is multiplied by 1 + 0.06 = 1.06, and this happens 10 times, so the value is 4000(1.06)¹⁰, which is about $7,163. The first option is simple interest reasoning, and the second would shrink the investment."
+        }
+      ],
+      "flashcards": [
+        [
+          "Write a 7% annual increase as a growth factor.",
+          "1.07"
+        ],
+        [
+          "Write a 20% annual decrease as a decay factor.",
+          "0.80"
+        ],
+        [
+          "What does \\(x^{2/3}\\) mean as a root?",
+          "The cube root of x², or \\(\\sqrt[3]{x^2}\\)."
+        ],
+        [
+          "Model for halving every 5 days",
+          "y = a(1/2)^(t/5), with t in days."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A car bought for $28,000 loses 12% of its value each year. Write a function for its value V after t years, then calculate its value after 4 years to the nearest dollar.",
+          "marks": 3,
+          "commandTerm": "Calculate",
+          "markScheme": [
+            {
+              "point": "Identifies the decay factor as 0.88",
+              "keywords": [
+                "0.88",
+                "88%"
+              ]
+            },
+            {
+              "point": "Writes V = 28000(0.88)ᵗ or an equivalent function",
+              "keywords": [
+                "28000(0.88)",
+                "28,000(0.88)",
+                "28000 × 0.88",
+                "28000*0.88",
+                "28000 (0.88)"
+              ]
+            },
+            {
+              "point": "Calculates about $16,791",
+              "keywords": [
+                "16,791",
+                "16791",
+                "16790",
+                "16,790"
+              ]
+            }
+          ],
+          "modelAnswer": "Losing 12% means keeping 88%, so the decay factor is 0.88 and V = 28000(0.88)ᵗ. After 4 years, V = 28000 × 0.88⁴ = 28000 × 0.5997 = 16791.47, so the car is worth about $16,791. That is a little under 60% of the purchase price, which fits four years of 12% losses."
+        },
+        {
+          "q": "Solve 4^(x + 1) = 32.",
+          "marks": 3,
+          "commandTerm": "Solve",
+          "markScheme": [
+            {
+              "point": "Writes both sides as powers of 2, for example 2^(2x + 2) = 2⁵",
+              "keywords": [
+                "2^(2x",
+                "2^{2x",
+                "2x + 2",
+                "2x+2",
+                "2⁵",
+                "2^5",
+                "base 2"
+              ]
+            },
+            {
+              "point": "Equates the exponents to get 2x + 2 = 5",
+              "keywords": [
+                "2x + 2 = 5",
+                "2x+2=5",
+                "2x = 3",
+                "2x=3"
+              ]
+            },
+            {
+              "point": "States x = 1.5 or 3/2",
+              "keywords": [
+                "1.5",
+                "3/2",
+                "x = 1.5"
+              ]
+            }
+          ],
+          "modelAnswer": "Since 4 = 2² and 32 = 2⁵, the equation becomes 2^(2x + 2) = 2⁵. With the same base the exponents must match, so 2x + 2 = 5, giving 2x = 3 and x = 1.5. Checking, 4^2.5 = 32, so the answer is correct."
+        }
+      ]
+    },
+    {
+      "name": "Polynomials",
+      "summary": "Working with polynomial expressions: multiplying and factoring them, finding and interpreting zeros, using the factor and remainder theorems, and recognising equivalent forms.",
+      "notes": [
+        "Factor in a fixed order: pull out the greatest common factor first, then look for a difference of two squares, then try to factor the remaining quadratic.",
+        "The factor theorem links zeros and factors: p(a) = 0 exactly when (x − a) is a factor, so testing small values of x is a quick way into a cubic.",
+        "The remainder theorem says the remainder when p(x) is divided by (x − a) is just p(a), so you can answer a division question with one substitution.",
+        "A zero from a squared factor makes the graph touch the x-axis and turn back, while a zero from a single factor makes the graph cross it.",
+        "A polynomial of degree n has at most n real zeros and at most n − 1 turning points, which is a quick sanity check on a sketch or a graph on screen.",
+        "To test whether two expressions are equivalent, graph both in the built-in calculator or substitute a value such as x = 2 into each: different outputs rule the pair out at once."
+      ],
+      "definitions": [
+        [
+          "Zero of a polynomial",
+          "A value of x for which p(x) = 0, which appears on the graph as an x-intercept."
+        ],
+        [
+          "Degree",
+          "The highest power of the variable in a polynomial, which sets the maximum number of real zeros."
+        ],
+        [
+          "Remainder theorem",
+          "The rule that dividing p(x) by (x − a) leaves a remainder equal to p(a)."
+        ]
+      ],
+      "formulas": [
+        "Factor theorem: (x − a) is a factor of p(x) exactly when p(a) = 0",
+        "Remainder theorem: p(x) ÷ (x − a) leaves remainder p(a)",
+        "a² − b² = (a − b)(a + b)",
+        "a³ − b³ = (a − b)(a² + ab + b²),  a³ + b³ = (a + b)(a² − ab + b²)",
+        "A polynomial of degree n has at most n real zeros"
+      ],
+      "mcq": [
+        {
+          "q": "For the polynomial p(x) = x³ − 4x² + x + 6, p(3) = 0. Which expression must be a factor of p(x)?",
+          "options": [
+            "(x + 3)",
+            "(x − 3)",
+            "(x − 6)",
+            "(3x − 1)"
+          ],
+          "answer": 1,
+          "explanation": "By the factor theorem, p(a) = 0 means (x − a) is a factor, so p(3) = 0 gives the factor (x − 3). Checking: 27 − 36 + 3 + 6 = 0."
+        },
+        {
+          "q": "What is the remainder when x³ + 2x² − 5x + 1 is divided by (x − 2)?",
+          "options": [
+            "−1",
+            "3",
+            "7",
+            "11"
+          ],
+          "answer": 2,
+          "explanation": "By the remainder theorem the remainder is p(2) = 8 + 8 − 10 + 1 = 7. No long division is needed."
+        },
+        {
+          "q": "Which expression is equivalent to (2x − 3)(x² + 4x − 1)?",
+          "options": [
+            "2x³ + 5x² − 14x + 3",
+            "2x³ + 5x² − 14x − 3",
+            "2x³ + 11x² − 14x + 3",
+            "2x³ + 5x² + 10x + 3"
+          ],
+          "answer": 0,
+          "explanation": "Multiplying out: 2x(x² + 4x − 1) = 2x³ + 8x² − 2x, and −3(x² + 4x − 1) = −3x² − 12x + 3. Adding gives 2x³ + 5x² − 14x + 3. Substituting x = 1 is a fast check: (−1)(4) = −4, and 2 + 5 − 14 + 3 = −4."
+        },
+        {
+          "q": "Which statement describes the graph of f(x) = (x + 2)²(x − 5)?",
+          "options": [
+            "It crosses the x-axis at x = −2 and touches it at x = 5",
+            "It has three distinct x-intercepts",
+            "It has no real zeros",
+            "It touches the x-axis at x = −2 and crosses it at x = 5"
+          ],
+          "answer": 3,
+          "explanation": "The zero at x = −2 comes from a squared factor, so the graph touches the axis there and turns back. The zero at x = 5 comes from a single factor, so the graph crosses. There are only two distinct intercepts, at x = −2 and x = 5."
+        }
+      ],
+      "flashcards": [
+        [
+          "If p(−4) = 0, what factor does p(x) have?",
+          "(x + 4)"
+        ],
+        [
+          "Remainder when p(x) is divided by (x − 5)",
+          "p(5), by the remainder theorem."
+        ],
+        [
+          "What does a repeated zero look like on a graph?",
+          "The curve touches the x-axis there and turns back instead of crossing."
+        ],
+        [
+          "First step when factoring 2x³ − 18x",
+          "Take out the common factor 2x to get 2x(x² − 9)."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Factor 2x³ − 18x completely.",
+          "marks": 3,
+          "commandTerm": "Factor",
+          "markScheme": [
+            {
+              "point": "Takes out the common factor 2x",
+              "keywords": [
+                "2x(",
+                "2x (",
+                "common factor"
+              ]
+            },
+            {
+              "point": "Recognises x² − 9 as a difference of two squares",
+              "keywords": [
+                "x² − 9",
+                "x^2 - 9",
+                "x2 - 9",
+                "difference of"
+              ]
+            },
+            {
+              "point": "States 2x(x − 3)(x + 3)",
+              "keywords": [
+                "2x(x − 3)(x + 3)",
+                "2x(x-3)(x+3)",
+                "2x(x + 3)(x − 3)",
+                "2x(x+3)(x-3)"
+              ]
+            }
+          ],
+          "modelAnswer": "Both terms share a factor of 2x, so 2x³ − 18x = 2x(x² − 9). The bracket is a difference of two squares, so it factors as (x − 3)(x + 3). The complete factorization is 2x(x − 3)(x + 3), and the zeros are x = 0, 3 and −3."
+        },
+        {
+          "q": "The polynomial p(x) = x³ − 2x² − 9x + 18 has a zero at x = 2. Factor p(x) completely and state all of its zeros.",
+          "marks": 4,
+          "commandTerm": "Factor",
+          "markScheme": [
+            {
+              "point": "Uses the factor theorem to write (x − 2) as a factor",
+              "keywords": [
+                "(x − 2)",
+                "(x - 2)",
+                "(x-2)",
+                "factor theorem"
+              ]
+            },
+            {
+              "point": "Divides to obtain the quotient x² − 9",
+              "keywords": [
+                "x² − 9",
+                "x^2 - 9",
+                "x2 - 9"
+              ]
+            },
+            {
+              "point": "Factors fully as (x − 2)(x − 3)(x + 3)",
+              "keywords": [
+                "(x − 2)(x − 3)(x + 3)",
+                "(x-2)(x-3)(x+3)",
+                "(x − 2)(x + 3)(x − 3)",
+                "(x-2)(x+3)(x-3)"
+              ]
+            },
+            {
+              "point": "States the zeros 2, 3 and −3",
+              "keywords": [
+                "2, 3",
+                "2, 3 and −3",
+                "2, 3 and -3",
+                "−3",
+                "-3"
+              ]
+            }
+          ],
+          "modelAnswer": "Since p(2) = 8 − 8 − 18 + 18 = 0, the factor theorem gives (x − 2) as a factor. Dividing p(x) by (x − 2) leaves the quotient x² − 9, so p(x) = (x − 2)(x² − 9) = (x − 2)(x − 3)(x + 3). The zeros are x = 2, x = 3 and x = −3, and each comes from a single factor, so the graph crosses the x-axis at all three."
+        }
+      ]
+    }
+  ]
+}

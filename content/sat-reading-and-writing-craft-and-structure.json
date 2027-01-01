@@ -1,0 +1,304 @@
+{
+  "slug": "sat-reading-and-writing-craft-and-structure",
+  "name": "SAT Reading and Writing: Craft and Structure",
+  "description": "The Digital SAT Reading and Writing domain that tests vocabulary in context, the structure and purpose of a text, and connections between two short texts on the same topic. It accounts for about 28% of the Reading and Writing questions.",
+  "level": "SAT",
+  "officialUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test",
+  "topics": [
+    {
+      "name": "Words in context",
+      "summary": "Choosing the most logical and precise word for a blank, or working out what a word means in the particular sentence where it appears rather than in general.",
+      "notes": [
+        "Cover the choices, read the sentence, and write your own word in the blank first, then pick the choice closest to it; this stops a familiar word from pulling you off course.",
+        "The sentence almost always contains a clue: a definition, an example, a contrast signalled by although or however, or a restatement after a colon.",
+        "On meaning in context items, a common word is often used in a less common sense, so a choice giving the word's everyday meaning is frequently the trap.",
+        "Match the tone and the strength of the sentence, since a neutral or admiring passage will not take a word that carries criticism.",
+        "Check the grammar as well as the meaning, because a choice can fit the sense of the sentence but take the wrong preposition or the wrong part of speech.",
+        "Test your chosen word by reading the whole sentence back with it in place, including any clause after the blank, which is where many near-misses break down."
+      ],
+      "definitions": [
+        ["Context clue", "Information in the surrounding sentence, such as a definition, an example or a contrast, that fixes the meaning of the missing or tested word."],
+        ["Connotation", "The attitude a word carries beyond its literal meaning, for example the difference between thrifty and stingy."],
+        ["Denotation", "The literal dictionary meaning of a word, independent of the feelings attached to it."]
+      ],
+      "formulas": [
+        "Predict first: cover the choices → read the sentence → write your own word → match the closest choice",
+        "Contrast clue: although / however / yet / despite means the blank opposes the idea next to it",
+        "Restatement clue: a colon, a pair of commas or the phrase for example means the blank is restated or illustrated nearby"
+      ],
+      "mcq": [
+        {
+          "q": "Although the fossil was first described in 1904, the single crushed specimen left the animal's position in the family tree ______ for more than a century, until a second and far more complete skeleton was found.\n\nWhich choice completes the text with the most logical and precise word?",
+          "options": [
+            "settled",
+            "uncertain",
+            "exaggerated",
+            "apparent"
+          ],
+          "answer": 1,
+          "explanation": "A crushed specimen gave too little information, and the question was only resolved when a better skeleton turned up, so the position stayed unclear. Settled and apparent say the opposite, and exaggerated does not fit a position in a family tree."
+        },
+        {
+          "q": "The violinist's reading of the sonata was spare: she took the repeats slowly and let silences stand where other players add ornament.\n\nAs used in the text, what does the word \"spare\" most nearly mean?",
+          "options": [
+            "additional",
+            "feeble",
+            "restrained",
+            "generous"
+          ],
+          "answer": 2,
+          "explanation": "The colon explains the word: she adds nothing where others add ornament, so spare means held back and uncluttered. Additional and generous reverse the sense, and nothing in the description calls the playing weak."
+        },
+        {
+          "q": "Early charts of the ocean floor showed a broad, featureless plain. Sonar surveys in the 1950s ______ that picture, revealing a chain of ridges, deep trenches and thousands of undersea volcanoes.\n\nWhich choice completes the text with the most logical and precise word?",
+          "options": [
+            "overturned",
+            "confirmed",
+            "illustrated",
+            "echoed"
+          ],
+          "answer": 0,
+          "explanation": "The surveys found a landscape nothing like a featureless plain, so they replaced the old picture. Confirmed, illustrated and echoed all suggest the surveys agreed with what the early charts showed."
+        },
+        {
+          "q": "Although the committee's report ran to more than three hundred pages, its recommendations were ______: raise the fee, publish the data and review the rule in two years.\n\nWhich choice completes the text with the most logical and precise word?",
+          "options": [
+            "verbose",
+            "ambiguous",
+            "contradictory",
+            "succinct"
+          ],
+          "answer": 3,
+          "explanation": "Although sets up a contrast with the report's length, and the colon shows three short, plain recommendations. Verbose repeats the length instead of contrasting with it, and the list is neither unclear nor self-contradictory."
+        }
+      ],
+      "flashcards": [
+        ["What is the first step on a words in context question?", "Cover the choices and put your own word in the blank, using the sentence's clue."],
+        ["What does a colon after a blank usually signal?", "The words after it restate or illustrate the missing idea, so they define what you need."],
+        ["Why is the everyday meaning of a word often the trap?", "The SAT frequently tests a common word in a less common sense that the sentence makes clear."],
+        ["Name three common types of context clue.", "Definition or restatement, example, and contrast (although, however, yet, despite)."]
+      ],
+      "free": [
+        {
+          "q": "Explain why predicting your own word before reading the choices improves accuracy on words in context questions.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "States that predicting forces you to use the sentence's own clue", "keywords": ["clue", "context", "the sentence", "evidence", "signal"] },
+            { "point": "Explains that it stops a familiar or attractive wrong choice from influencing the decision", "keywords": ["familiar", "attractive", "tempt", "influenc", "bias", "sway", "trap", "distract"] },
+            { "point": "Notes that the prediction gives a standard to measure each choice against, so elimination becomes faster", "keywords": ["compare", "measure", "eliminat", "standard", "match", "faster", "quick"] }
+          ],
+          "modelAnswer": "Predicting makes you read the clue in the sentence, such as the contrast after although or the restatement after a colon, before any option can interfere. Without a prediction, a familiar word that fits the topic can look right simply because you recognise it. Having your own word in mind also gives you something concrete to compare each choice against, so you can eliminate the near-misses quickly instead of rereading all four."
+        },
+        {
+          "q": "Describe two ways the sentence around a blank can tell you the meaning the missing word must have, with an example of each.",
+          "marks": 4,
+          "commandTerm": "Describe",
+          "markScheme": [
+            { "point": "Identifies a contrast clue signalled by words such as although, however, yet or but", "keywords": ["although", "however", "yet", "but ", "despite", "contrast", "whereas"] },
+            { "point": "Explains that a contrast clue means the blank opposes the nearby idea", "keywords": ["opposite", "oppose", "contrary", "against", "reverse", "different from"] },
+            { "point": "Identifies a restatement or example clue, such as a colon or the phrase for example", "keywords": ["colon", "restate", "for example", "for instance", "such as", "definition", "explains"] },
+            { "point": "Gives a worked example of at least one clue type", "keywords": ["for example", "for instance", "such as", "e.g"] }
+          ],
+          "modelAnswer": "A contrast clue appears when the sentence uses although, however, yet or despite, which tells you the missing word has to push against the idea beside it. For example, in \"Although the report ran to three hundred pages, its recommendations were ______\", the blank must mean short, so verbose can be crossed out at once. A restatement clue works the other way: a colon or a phrase such as for example tells you the words that follow spell out the blank, so in \"her reading was ______: she let silences stand where others add ornament\", the second half defines the word as restrained."
+        }
+      ]
+    },
+    {
+      "name": "Text structure",
+      "summary": "Describing how a short passage is organised and what a particular sentence or the text as a whole is there to do.",
+      "notes": [
+        "Three question types sit here: the overall structure of the text, the main purpose of the text, and the function of one underlined or marked sentence.",
+        "Read for the shape rather than the content: note where the passage introduces something, where it shifts, and what it finishes on.",
+        "A very common structure is old view, then evidence against it, then revised view, and the passage normally ends on the new position.",
+        "To find the function of one sentence, cover it and ask what the passage would lose without it, then look for the choice that names that job.",
+        "Check the verb in each choice, since describes, argues, questions, illustrates and qualifies are all different jobs and the wrong verb makes the whole choice wrong.",
+        "A choice that accurately summarises the content can still be wrong if it names a structure or purpose the passage does not have."
+      ],
+      "definitions": [
+        ["Text structure", "The way a passage is organised, for example claim then counterevidence, general statement then example, or problem then solution."],
+        ["Function", "The job a particular sentence does for the passage, such as introducing a problem, giving an example or qualifying a claim."],
+        ["Main purpose", "What the passage as a whole is written to do, for example to explain a finding, to argue for a reading or to describe a process."]
+      ],
+      "formulas": [
+        "Structure map: opening move → shift → closing position",
+        "Function test: cover the sentence and ask what the passage loses",
+        "Check the verb in each choice: describe ≠ argue ≠ question ≠ qualify ≠ illustrate"
+      ],
+      "mcq": [
+        {
+          "q": "For decades, highway engineers assumed that adding a lane to a congested road would shorten journey times. Traffic studies in several cities then found that new lanes filled within a few years, as drivers who had been avoiding the route returned to it. Planners now treat road capacity as something that shapes demand rather than simply meeting it.\n\nWhich choice best describes the overall structure of the text?",
+          "options": [
+            "It states a long-held assumption, presents evidence that challenged it, and describes the revised view.",
+            "It describes a problem and then proposes an engineering solution to it.",
+            "It compares the approaches taken by two different cities.",
+            "It lists the stages of a traffic study in the order they are carried out."
+          ],
+          "answer": 0,
+          "explanation": "The three sentences move from an old assumption, to studies that contradicted it, to the position planners hold now. No solution is proposed, no two cities are compared and no study method is set out."
+        },
+        {
+          "q": "Sea otters eat enormous numbers of sea urchins. Where otters vanished from a stretch of coast, urchin populations grew and kelp forests were grazed down to bare rock. (These kelp forests shelter young fish and absorb much of the energy of incoming waves before it reaches the shore.) Reintroducing otters has brought the kelp back in several bays.\n\nWhat is the main purpose of the sentence in parentheses?",
+          "options": [
+            "To describe how otters catch and eat sea urchins.",
+            "To cast doubt on the link between otters and urchin numbers.",
+            "To explain why the loss of kelp matters beyond the kelp itself.",
+            "To identify the bays in which otters have been reintroduced."
+          ],
+          "answer": 2,
+          "explanation": "The sentence lists what kelp forests do for fish and for the shoreline, which shows what else is at stake when they disappear. It does not describe hunting, raise a doubt or name any location."
+        },
+        {
+          "q": "Poets writing in Japanese have used the thirty-one syllable tanka for more than a thousand years. Its five-line shape leaves room for a turn in the middle, where the poem can change direction. That is why poets writing about contemporary city life often keep the old form while dropping the seasonal words that once came with it.\n\nWhich choice best states the main purpose of the text?",
+          "options": [
+            "To argue that tanka should be written only in Japanese.",
+            "To explain why a traditional form remains useful to poets writing about modern subjects.",
+            "To compare the tanka with other short poetic forms.",
+            "To trace the history of seasonal words in Japanese poetry."
+          ],
+          "answer": 1,
+          "explanation": "The passage names a feature of the form and then says why modern poets keep it, which is an explanation of its continuing usefulness. No other form is discussed and no history of seasonal words is given."
+        },
+        {
+          "q": "Begin with the conclusion. A report that opens with its finding lets a busy reader stop after one paragraph and still know what you learned. Method, detail and caveats belong after that, arranged in the order a sceptical reader would ask for them.\n\nWhich choice best describes the function of the first sentence in the text as a whole?",
+          "options": [
+            "It raises a question that the rest of the text goes on to answer.",
+            "It gives an example of a report that has been written badly.",
+            "It qualifies a piece of advice offered later in the text.",
+            "It states the advice that the rest of the text explains and justifies."
+          ],
+          "answer": 3,
+          "explanation": "\"Begin with the conclusion\" is an instruction, and the following sentences say why it works and what comes next. It is not phrased as a question, gives no example and adds no qualification."
+        }
+      ],
+      "flashcards": [
+        ["What are the three question types in this topic?", "Overall structure of the text, main purpose of the text, and the function of one marked sentence."],
+        ["What is a very common structure in these passages?", "An older view, then evidence that challenged it, then the revised view the passage ends on."],
+        ["How do you test the function of a sentence?", "Cover it and ask what the passage would lose without it."],
+        ["Why read the verb in each answer choice?", "Describing, arguing, questioning, illustrating and qualifying are different jobs, so the wrong verb makes the choice wrong."]
+      ],
+      "free": [
+        {
+          "q": "Explain the difference between a question asking for the main purpose of a text and one asking for its overall structure.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "States that main purpose asks what the text is written to do", "keywords": ["purpose", "written to", "aim", "goal", "intend", "in order to", "what it does"] },
+            { "point": "States that overall structure asks how the text is organised or ordered", "keywords": ["organis", "organiz", "arrang", "order", "sequence", "structure", "laid out", "shape"] },
+            { "point": "Notes that a structure answer must track the sequence of moves while a purpose answer need not", "keywords": ["sequence", "then", "first", "move", "step", "part by part", "order of"] }
+          ],
+          "modelAnswer": "A main purpose question asks what the passage is for, so the answer names the job it does, such as explaining a finding or arguing for a reading. An overall structure question asks how the passage is put together, so the answer has to track the order of its moves. That difference matters when eliminating choices: a structure answer must describe each stage in the order the passage takes it, while a purpose answer only has to capture the point of the whole thing."
+        },
+        {
+          "q": "Describe how you would answer a question asking for the function of one underlined sentence in a passage.",
+          "marks": 3,
+          "commandTerm": "Describe",
+          "markScheme": [
+            { "point": "Reads the sentences around the underlined one to see what it connects to", "keywords": ["before", "after", "around", "surround", "context", "next to", "previous", "either side", "nearby", "surrounding"] },
+            { "point": "Asks what the passage would lose if the sentence were removed", "keywords": ["remove", "cover", "without", "lose", "take out", "delete", "missing"] },
+            { "point": "Matches the job to a choice, checking the verb and rejecting choices that merely restate the content", "keywords": ["verb", "restate", "summar", "paraphras", "repeat", "content", "match"] }
+          ],
+          "modelAnswer": "I read the sentences on either side first, since the function of a sentence is always a relationship to the rest of the passage. Then I cover the underlined sentence and ask what the passage would be missing without it, which gives me a prediction such as it explains why this matters. Finally I compare that prediction with the choices, watching the verb in each one and rejecting any choice that only restates what the sentence says instead of naming the job it does."
+        }
+      ]
+    },
+    {
+      "name": "Cross-text connections",
+      "summary": "Comparing two short texts on the same topic and working out how the second author would respond to, support or complicate the claim made in the first.",
+      "notes": [
+        "Read Text 1 and summarise its claim in a few words before you read Text 2, so you have something fixed to compare against.",
+        "Then ask one question of Text 2: does it agree, disagree, partly agree, or explain the same evidence a different way?",
+        "The disagreement is usually about the interpretation of shared evidence rather than about the facts, so look for the point where the two authors part company.",
+        "Most wrong choices describe a position neither author holds, or give a view the second author might hold but the text never shows.",
+        "If the question asks how one author would respond, the answer has to be a response to the specific claim named in the question, not to the topic in general.",
+        "Keep each author's level of certainty: a cautious suggestion in Text 2 will not support a choice that has the author flatly rejecting Text 1."
+      ],
+      "definitions": [
+        ["Cross-text connection", "A question that asks how the author of one short text would respond to, support or qualify a claim made in a second text on the same topic."],
+        ["Qualify", "To accept part of a claim while limiting it, for example by agreeing with a finding but denying the explanation given for it."],
+        ["Rival explanation", "A different account of the same evidence, which weakens a claim without disputing the evidence itself."]
+      ],
+      "formulas": [
+        "Step 1: summarise Text 1's claim in your own words → Step 2: label Text 2 as agree, disagree, qualify or reinterpret → Step 3: match the label to a choice",
+        "Disagreement is usually about interpretation, not about the facts"
+      ],
+      "mcq": [
+        {
+          "q": "Text 1: A city council argues that its new tram line will cut car use. Residents who live within 400 metres of a tram stop in comparable cities drive noticeably less than residents who live farther from one.\n\nText 2: A transport economist points out that people who dislike driving tend to move close to tram stops in the first place. Comparing those residents with everyone else, she argues, measures where people have chosen to live more than it measures what the tram itself changes.\n\nBased on the texts, how would the economist in Text 2 most likely respond to the council's argument in Text 1?",
+          "options": [
+            "By agreeing that trams cut car use but questioning whether the line is worth its cost.",
+            "By arguing that the comparison confuses the effect of the tram with the choices of the people who live near it.",
+            "By claiming that residents living near tram stops in fact drive more than other residents.",
+            "By proposing that the line be extended farther from the city centre."
+          ],
+          "answer": 1,
+          "explanation": "Text 2 does not dispute the driving figures; it says the two groups differ before the tram arrives, so the comparison cannot isolate the tram's effect. Cost, extensions and a reversed finding are not in Text 2."
+        },
+        {
+          "q": "Text 1: A biographer writes that the painter's late works, with their thin washes and large areas of bare canvas, reveal failing eyesight and a hand that could no longer be fully controlled.\n\nText 2: A curator draws attention to letters from exactly those years in which the painter describes leaving canvas bare on purpose so that the pale ground would read as light, and to preparatory sketches in which the same effect is planned in advance.\n\nWhich choice best describes how Text 2 relates to Text 1?",
+          "options": [
+            "It presents evidence that the features Text 1 treats as symptoms were deliberate choices.",
+            "It confirms the biographer's account by adding further detail to it.",
+            "It raises doubts about whether the late works are by the same painter.",
+            "It argues that the painter's eyesight was even worse than the biographer claims."
+          ],
+          "answer": 0,
+          "explanation": "Letters describing the bare canvas as intended, plus sketches planning it, explain the same features as decisions rather than decline. Text 2 contradicts the biographer rather than confirming or extending him, and attribution is never questioned."
+        },
+        {
+          "q": "Text 1: One archaeologist argues that the stone beads found at the site must have been traded over long distances, because the stone they are cut from does not outcrop anywhere within 500 kilometres.\n\nText 2: Another archaeologist notes that cobbles of the same stone occur in river gravels only a few kilometres away, carried there by glaciers during the last ice age, and that local craftspeople still collect them today.\n\nBased on the texts, the archaeologist in Text 2 would most likely argue that the conclusion in Text 1",
+          "options": [
+            "is confirmed by the glacial evidence from the river gravels.",
+            "underestimates how far the beads are likely to have travelled.",
+            "overlooks a much nearer source of the same stone.",
+            "applies only to beads made from materials other than stone."
+          ],
+          "answer": 2,
+          "explanation": "Text 1 rests on there being no nearby source; Text 2 supplies one, so the trade conclusion no longer follows. The glacial cobbles work against Text 1 rather than confirming it, and nothing suggests a longer journey or other materials."
+        },
+        {
+          "q": "Text 1: A teacher writes that taking notes by hand helps students remember a lecture because writing by hand is slow, which forces them to summarise ideas instead of copying out every word.\n\nText 2: In a recent study, students who typed their notes remembered as much a week later as students who wrote by hand, provided both groups had been told to record the lecture in their own words rather than verbatim.\n\nWhich choice best states how Text 2 bears on the explanation offered in Text 1?",
+          "options": [
+            "It shows that typing produces better recall than handwriting does.",
+            "It supports Text 1 by confirming that handwriting aids memory.",
+            "It shows that students rarely follow instructions about how to take notes.",
+            "It suggests that the benefit comes from summarising rather than from writing by hand."
+          ],
+          "answer": 3,
+          "explanation": "When both groups summarised, the advantage disappeared, which points to summarising as the active ingredient. The study found the groups equal rather than typing better, and it does not confirm Text 1 or test whether students follow instructions."
+        }
+      ],
+      "flashcards": [
+        ["What do you do before reading Text 2?", "Summarise Text 1's claim in a few words so you have a fixed point to compare against."],
+        ["What four labels cover most cross-text relationships?", "Agree, disagree, qualify, or reinterpret the same evidence."],
+        ["Where do the two authors usually differ?", "In how they interpret shared evidence, not in the facts themselves."],
+        ["What is the most common kind of wrong choice?", "One describing a position neither author actually takes."]
+      ],
+      "free": [
+        {
+          "q": "Explain why two authors in a cross-text pair can accept the same evidence and still reach different conclusions, using an example.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "States that the disagreement concerns the interpretation or explanation of the evidence", "keywords": ["interpret", "explanation", "explain", "account", "read the", "meaning"] },
+            { "point": "Notes that one author may offer a rival cause or a different mechanism for the same observation", "keywords": ["rival", "alternative", "another cause", "different cause", "other explanation", "mechanism", "instead"] },
+            { "point": "Gives a relevant example of such a disagreement", "keywords": ["for example", "for instance", "such as", "e.g"] }
+          ],
+          "modelAnswer": "The facts in a cross-text pair are often agreed; what divides the authors is what those facts show. One author may accept the observation but offer a rival cause for it, which removes the support the first author drew from it. For example, both may accept that people living near tram stops drive less, while the second author explains it by saying that people who dislike driving choose to live near stops, so the figures measure a choice rather than an effect of the tram."
+        },
+        {
+          "q": "Describe the steps you would take to answer a question asking how the author of Text 2 would respond to a claim in Text 1.",
+          "marks": 4,
+          "commandTerm": "Describe",
+          "markScheme": [
+            { "point": "Summarises the specific claim in Text 1 that the question names", "keywords": ["summar", "claim", "own words", "paraphras", "main point", "argument"] },
+            { "point": "Reads Text 2 to decide whether it agrees, disagrees, qualifies or reinterprets", "keywords": ["agree", "disagree", "qualif", "reinterpret", "partly", "oppose", "support"] },
+            { "point": "Predicts the response before reading the choices", "keywords": ["predict", "before", "anticipat", "own answer", "in advance"] },
+            { "point": "Eliminates choices that state a view neither author holds or that respond to the wrong claim", "keywords": ["eliminat", "neither", "not stated", "wrong claim", "cross out", "rule out", "never say"] }
+          ],
+          "modelAnswer": "First I put the claim the question names into my own words, taking care to use the claim rather than the general topic of Text 1. Next I read Text 2 and decide which of agree, disagree, qualify or reinterpret fits it. Then I predict the response in a short phrase, such as he would say there is a nearer source for the stone. Finally I compare that prediction with the four choices and eliminate any that attribute a view neither author states, or that answer a different claim from the one in the question."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,678 @@
+{
+  "slug": "pre-dp-azerbaijani-language-and-literature",
+  "name": "Azerbaijani (Language and Literature)",
+  "description": "The three units of the school's Pre-DP Azerbaijani course: stories, poetry and drama. The notes are in English, with the Azerbaijani titles and literary terms you need in class.",
+  "level": "Pre-DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/language-and-literature/",
+  "topics": [
+    {
+      "name": "Story analysis",
+      "summary": "Reading short stories closely: works by Mammadguluzada, Mammadkhanli, Jabbarli, Maupassant and O. Henry, and how to summarise, analyse and argue about them.",
+      "syllabus": "School plan: starts week 4 of August, 15 weeks.",
+      "notes": [
+        "Start with the parts of a story (süjet): exposition (ekspozisiya), rising conflict, climax (kulminasiya) and resolution. Then ask who tells it (təhkiyəçi) and what that person knows or hides.",
+        "C. Mammadguluzada, \"Buz\": a man remembers being sent for ice for his sick aunt when he was about ten. He stops to throw stones at a dog and to fight, the ice melts, and she dies days later. He still asks who was to blame. The contrast between the poor and the rich, who cool their champagne with ice, makes it social criticism.",
+        "A. Mammadkhanli, \"Buz heykəl\" (1944): on a freezing wartime night a mother wraps her baby in her own clothes and freezes. Scouts find the child alive at dawn. Her body, like a statue of ice, becomes a symbol of a mother's courage.",
+        "J. Jabbarli, \"Dilarə\" (1924): a poor father buys second-hand boots so that his small daughter can go to school, is hurt carrying her through flooded streets, and loses his leg because treatment comes too late. The boots become a symbol of a lost education.",
+        "J. Jabbarli, \"Gülzar\" (1924): a young woman who has been the victim of an attack tells her husband the truth, and he and the village reject her. The writer puts the blame on a society that punishes the victim.",
+        "J. Jabbarli, \"Gülər\": a film-maker finds a girl who wants to act, but her fiancé, who calls himself modern, forbids it. The gap between his words and actions is irony, and the theme is women's freedom.",
+        "Maupassant, \"Boyunbağı\" (The Necklace): Mathilde borrows a necklace, loses it and spends ten years paying for a new one, then learns that the first was a cheap imitation. The surprise ending exposes her pride and the power of appearances.",
+        "O. Henry, \"Qiymətli hədiyyə\" (The Gift of the Magi): Della sells her hair to buy a chain for Jim's watch, while Jim sells the watch to buy combs for her hair. In \"Son yarpaq\" (The Last Leaf), old Behrman paints a leaf that gives sick Johnsy the will to live, and dies of pneumonia himself.",
+        "A summary (xülasə) gives the main events in order, in your own words, without opinions. An analysis (təhlil) explains how details, symbols and structure create meaning.",
+        "An argument needs a claim (iddia), evidence from the text (sübut), an explanation, and an answer to another view."
+      ],
+      "definitions": [
+        [
+          "Kulminasiya",
+          "Climax: the most tense moment of a story, when the conflict reaches its highest point."
+        ],
+        [
+          "Təhkiyəçi",
+          "Narrator: the voice that tells the story, which is not always the author."
+        ],
+        [
+          "Simvol",
+          "Symbol: an object or image that stands for a larger idea, such as the boots in \"Dilarə\"."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "In \"Buz\", why does the ice not reach the aunt in time?",
+          "options": [
+            "The shop is closed",
+            "The doctor takes it",
+            "The boy stops to play and fight, and it melts",
+            "A thief steals it"
+          ],
+          "answer": 2,
+          "explanation": "The adult narrator remembers this with guilt and asks who was really to blame."
+        },
+        {
+          "q": "What is ironic about Kamal in \"Gülər\"?",
+          "options": [
+            "He is a famous film-maker",
+            "He calls himself progressive but forbids his fiancée to act",
+            "He wants Gülər to act, but she refuses",
+            "He has never met Gülər"
+          ],
+          "answer": 1,
+          "explanation": "His words and his actions do not match, and the author uses this to show hypocrisy."
+        },
+        {
+          "q": "What does Mathilde learn at the end of \"Boyunbağı\"?",
+          "options": [
+            "The necklace she lost was an imitation",
+            "The necklace was never lost",
+            "Her friend had stolen it",
+            "Her husband had sold it"
+          ],
+          "answer": 0,
+          "explanation": "Ten years of hard work were spent replacing something of little value."
+        },
+        {
+          "q": "In \"Dilarə\", what do the boots come to stand for?",
+          "options": [
+            "The father's wealth",
+            "A holiday by the sea",
+            "The doctor's kindness",
+            "The daughter's lost chance of an education"
+          ],
+          "answer": 3,
+          "explanation": "He bought them so that she could go to school, and the price he paid was terrible."
+        },
+        {
+          "q": "Which two O. Henry stories in this unit show love through sacrifice?",
+          "options": [
+            "\"Buz\" and \"Buz heykəl\"",
+            "\"Gülər\" and \"Gülzar\"",
+            "\"Qiymətli hədiyyə\" and \"Son yarpaq\"",
+            "\"Boyunbağı\" and \"Dilarə\""
+          ],
+          "answer": 2,
+          "explanation": "In the first a couple give up their treasures for each other, and in the second an old painter saves a young woman. The other stories are by different writers."
+        },
+        {
+          "q": "Which sentence belongs in a summary?",
+          "options": [
+            "The melting ice is a symbol of lost time.",
+            "A boy is sent for ice for his sick aunt, but it melts on the way.",
+            "I think the boy is not guilty.",
+            "The best part is the ending."
+          ],
+          "answer": 1,
+          "explanation": "A summary reports events. The others are analysis, opinion and evaluation."
+        },
+        {
+          "q": "What links \"Buz heykəl\" and \"Son yarpaq\"?",
+          "options": [
+            "Someone gives up their own life or health to save another person",
+            "Both are set in a school",
+            "Both end with a wedding",
+            "Both are comedies"
+          ],
+          "answer": 0,
+          "explanation": "The mother and the old painter both die after protecting someone else. This is a good starting point for a comparison."
+        }
+      ],
+      "flashcards": [
+        [
+          "Who wrote \"Buz\"?",
+          "Jalil Mammadguluzada (Cəlil Məmmədquluzadə)"
+        ],
+        [
+          "Who wrote \"Gülzar\", \"Dilarə\" and \"Gülər\"?",
+          "Jafar Jabbarli (Cəfər Cabbarlı)"
+        ],
+        [
+          "When does \"Buz heykəl\" take place?",
+          "On a freezing night during the Second World War."
+        ],
+        [
+          "What does Della sell in \"Qiymətli hədiyyə\"?",
+          "Her hair"
+        ],
+        [
+          "What does Behrman paint in \"Son yarpaq\"?",
+          "A leaf on the wall, so that Johnsy thinks the last leaf has not fallen."
+        ],
+        [
+          "Summary or analysis: which gives no opinion?",
+          "Summary (xülasə)"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Analyze how the writer of \"Buz\" criticises society through a child's story.",
+          "marks": 4,
+          "commandTerm": "Analyze",
+          "markScheme": [
+            {
+              "point": "Refers to the boy and the melted ice",
+              "keywords": [
+                "ice",
+                "melt"
+              ]
+            },
+            {
+              "point": "Refers to the adult narrator's memory or guilt",
+              "keywords": [
+                "guilt",
+                "remember",
+                "memory",
+                "blame"
+              ]
+            },
+            {
+              "point": "Refers to poverty or lack of medical care",
+              "keywords": [
+                "poor",
+                "poverty",
+                "doctor"
+              ]
+            },
+            {
+              "point": "Explains the contrast with the rich",
+              "keywords": [
+                "rich",
+                "champagne"
+              ]
+            }
+          ],
+          "modelAnswer": "The narrator remembers how he let the ice melt, and his guilt makes the story personal. However, by asking who is to blame, the writer turns our attention to society. A poor family depends on one small piece of ice and a child, because good care from a doctor is out of reach. The contrast with rich people, who use ice for champagne, shows how unfair this is."
+        },
+        {
+          "q": "Compare the theme of sacrifice in two stories from this unit.",
+          "marks": 5,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Names two suitable stories",
+              "keywords": [
+                "buz heykəl",
+                "son yarpaq",
+                "qiymətli hədiyyə",
+                "dilarə"
+              ]
+            },
+            {
+              "point": "Describes the first sacrifice",
+              "keywords": [
+                "mother",
+                "baby",
+                "hair",
+                "watch"
+              ]
+            },
+            {
+              "point": "Describes the second sacrifice",
+              "keywords": [
+                "leaf",
+                "behrman",
+                "boots",
+                "father"
+              ]
+            },
+            {
+              "point": "Uses comparison language",
+              "keywords": [
+                "both",
+                "whereas",
+                "while",
+                "similarly"
+              ]
+            },
+            {
+              "point": "Explains what it shows",
+              "keywords": [
+                "love",
+                "courage",
+                "shows",
+                "hope"
+              ]
+            }
+          ],
+          "modelAnswer": "Both \"Buz heykəl\" and \"Son yarpaq\" show a person who dies to save someone else. In the first, a mother gives her clothes to her baby and freezes. In the second, Behrman paints a leaf in the cold rain so that a sick girl keeps her hope. The mother acts from love for her own child, whereas Behrman helps a neighbour. Both stories show that courage can be quiet."
+        }
+      ]
+    },
+    {
+      "name": "Poetry",
+      "summary": "How poems make meaning through sound, image and form, with S. Vurgun, M. Mushfig, B. Vahabzade, Mammad Araz and N. Hasanzade.",
+      "syllabus": "School plan: starts week 2 of January, 11 weeks.",
+      "notes": [
+        "Read a poem several times: first for the general feeling, then for who speaks and to whom, then for images, sounds and structure.",
+        "Harmony (ahəng) is the music of a poem. It comes from rhythm, rhyme (qafiyə), repetition and the length of lines. In Azerbaijani syllabic verse (heca vəzni), lines have a set number of syllables, often 7, 8 or 11.",
+        "Alliteration (alliterasiya) repeats consonant sounds. Assonance (assonans) repeats vowel sounds. Name the sound, then say what it adds, such as softness, speed or force.",
+        "Imagery appeals to the senses. A simile (təşbeh) compares with a word such as kimi (like). A metaphor (metafora) says that one thing is another. Personification gives human qualities to things.",
+        "Səməd Vurğun (1906 to 1956) wrote the well-known poem \"Azərbaycan\", which joins love of nature with love of country. He also wrote the verse play \"Vaqif\".",
+        "Mikayıl Müşfiq (1908 to 1938) wrote lyrical poems such as \"Oxu, tar\", which defends the traditional tar. He was arrested in 1937, executed in 1938 and cleared in 1956.",
+        "Bəxtiyar Vahabzadə (1925 to 2009) wrote about freedom, language and national memory. \"Gülüstan\" is about a country divided along the Araz river.",
+        "Məmməd Araz (1933 to 2004) took his pen name from the Araz. His themes are homeland, nature and conscience, as in \"Dünya sənin, dünya mənim\". Nəriman Həsənzadə, born in 1931, wrote about people, memory and duty.",
+        "Structure carries meaning too. Look at the stanzas (bənd), where the tone changes, what is repeated and how the poem ends."
+      ],
+      "definitions": [
+        [
+          "Alliterasiya",
+          "Alliteration: the repetition of consonant sounds in nearby words."
+        ],
+        [
+          "Assonans",
+          "Assonance: the repetition of vowel sounds in nearby words."
+        ],
+        [
+          "Heca vəzni",
+          "Syllabic verse: a form in which the lines have a set number of syllables."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which device repeats vowel sounds?",
+          "options": [
+            "Alliteration",
+            "Simile",
+            "Assonance",
+            "Irony"
+          ],
+          "answer": 2,
+          "explanation": "Assonance repeats vowels and alliteration repeats consonants."
+        },
+        {
+          "q": "What is Müşfiq's \"Oxu, tar\" about?",
+          "options": [
+            "A journey by train",
+            "The value of a traditional musical instrument",
+            "A football match",
+            "The discovery of oil"
+          ],
+          "answer": 1,
+          "explanation": "The poem speaks to the tar and defends it at a time when it was under attack."
+        },
+        {
+          "q": "Which river gives Məmməd Araz his pen name and is central to Vahabzadə's \"Gülüstan\"?",
+          "options": [
+            "The Araz",
+            "The Kür",
+            "The Volga",
+            "The Nile"
+          ],
+          "answer": 0,
+          "explanation": "The river marks the border that divides Azerbaijan in the poem."
+        },
+        {
+          "q": "'The night closed its eyes.' Which device is this?",
+          "options": [
+            "Simile",
+            "Rhyme",
+            "Alliteration",
+            "Personification"
+          ],
+          "answer": 3,
+          "explanation": "Night is given a human action. There is no word such as 'like', so it is not a simile."
+        },
+        {
+          "q": "Which is the best comment on sound in a poem?",
+          "options": [
+            "There is alliteration.",
+            "The poem has many letters.",
+            "The repeated s sounds are soft, so the scene feels calm.",
+            "The poet likes the letter s."
+          ],
+          "answer": 2,
+          "explanation": "It names the sound and explains its effect. Naming a device alone is not analysis."
+        },
+        {
+          "q": "What does heca vəzni count?",
+          "options": [
+            "Words in the title",
+            "Syllables in a line",
+            "Rhymes in a book",
+            "Commas in a stanza"
+          ],
+          "answer": 1,
+          "explanation": "Heca means syllable. Lines in this form follow a set count."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is 'təşbeh'?",
+          "Simile: a comparison, often with the word kimi."
+        ],
+        [
+          "Who wrote \"Azərbaycan\"?",
+          "Səməd Vurğun"
+        ],
+        [
+          "Who wrote \"Gülüstan\"?",
+          "Bəxtiyar Vahabzadə"
+        ],
+        [
+          "What is a bənd?",
+          "A stanza"
+        ],
+        [
+          "Name one theme of Məmməd Araz.",
+          "Homeland, nature or conscience."
+        ],
+        [
+          "What does a change of tone show?",
+          "A change in the speaker's feeling or thinking."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how sound can create harmony in a poem. Refer to at least two devices.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Names a first device",
+              "keywords": [
+                "alliteration",
+                "alliterasiya"
+              ]
+            },
+            {
+              "point": "Names a second device",
+              "keywords": [
+                "assonance",
+                "assonans",
+                "rhyme",
+                "rhythm"
+              ]
+            },
+            {
+              "point": "Explains the effect on mood",
+              "keywords": [
+                "mood",
+                "calm",
+                "soft",
+                "feel",
+                "speed",
+                "force"
+              ]
+            },
+            {
+              "point": "Links sound to meaning",
+              "keywords": [
+                "meaning",
+                "theme",
+                "support",
+                "match"
+              ]
+            }
+          ],
+          "modelAnswer": "Alliteration repeats consonants, so soft sounds such as s and l can make a scene feel calm, while hard sounds can add force. Rhyme and a regular rhythm join the lines together and make them easy to remember. The effect is strongest when the sound supports the meaning, for example when a poem about a river moves smoothly."
+        },
+        {
+          "q": "Choose one poet from this unit and explain how love of homeland appears in the poetry.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Names a poet",
+              "keywords": [
+                "vurğun",
+                "vurgun",
+                "vahabzad",
+                "araz",
+                "müşfiq",
+                "mushfig",
+                "həsənzadə",
+                "hasanzade"
+              ]
+            },
+            {
+              "point": "Names a poem or a subject",
+              "keywords": [
+                "azərbaycan",
+                "gülüstan",
+                "oxu, tar",
+                "dünya"
+              ]
+            },
+            {
+              "point": "Mentions an image or idea",
+              "keywords": [
+                "mountain",
+                "river",
+                "nature",
+                "land",
+                "music",
+                "border"
+              ]
+            },
+            {
+              "point": "Explains the feeling or message",
+              "keywords": [
+                "pride",
+                "pain",
+                "love",
+                "sorrow",
+                "belong"
+              ]
+            }
+          ],
+          "modelAnswer": "In \"Azərbaycan\", Səməd Vurğun moves through the mountains, rivers and shores of the country. The images of nature are not only decoration: they show pride and make the land feel like a person he loves. The direct way in which he speaks to his country also makes the reader feel that they belong to it."
+        }
+      ]
+    },
+    {
+      "name": "Drama: Exploring Conflict, Character, and Culture",
+      "summary": "Reading plays as texts for the stage: character, dialogue, stage directions, conflict, dramatic irony and cultural context.",
+      "syllabus": "School plan: starts week 1 of April, 7 weeks.",
+      "notes": [
+        "A play is written to be performed, so ask what the audience sees and hears as well as what the words say.",
+        "Dialogue (dialoq) shows character through what people say, how they say it and what they avoid. A monologue (monoloq) lets one person speak at length and shows thoughts and feelings.",
+        "Stage directions (remarka) describe setting, movement and tone. They can change the meaning of a line: 'Come in' with an open door is different from 'Come in' with the lights turned off.",
+        "Conflict (konflikt) drives a play. It can be between people, inside one person, or between a person and society.",
+        "The usual structure is exposition, rising action, climax, falling action and resolution (həll). Note where each act or scene ends and why the writer stops there.",
+        "Dramatic irony means that the audience knows something a character does not. It can create tension, humour or pity.",
+        "Tone is the attitude behind the words: angry, bitter, playful, solemn. Support it with word choice, sentence length and stage directions.",
+        "Historical and cultural context explains the rules that characters obey or break, such as ideas about honour, family, class and the role of women. The plays of Mirzə Fətəli Axundzadə, from the 1850s, are the start of modern Azerbaijani drama.",
+        "To compare plays from different periods, choose one question, such as who has power in the family, and answer it for both texts using the same points."
+      ],
+      "definitions": [
+        [
+          "Remarka",
+          "Stage direction: the writer's instruction about setting, movement or tone."
+        ],
+        [
+          "Dramatic irony",
+          "When the audience knows something that a character on stage does not."
+        ],
+        [
+          "Konflikt",
+          "Conflict: the struggle between people, ideas or feelings that drives a play."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "The audience knows that a letter is false, but the hero believes it. What is this?",
+          "options": [
+            "A monologue",
+            "Dramatic irony",
+            "A stage direction",
+            "A resolution"
+          ],
+          "answer": 1,
+          "explanation": "The gap between what we know and what the hero knows creates tension."
+        },
+        {
+          "q": "A daughter wants to study, but the customs of her town forbid it. What kind of conflict is this?",
+          "options": [
+            "Person against society",
+            "Person against nature",
+            "A conflict of stage directions",
+            "No conflict"
+          ],
+          "answer": 0,
+          "explanation": "She is fighting a rule that the whole community supports."
+        },
+        {
+          "q": "What is the main job of a stage direction?",
+          "options": [
+            "To list the ticket prices",
+            "To give the author's life story",
+            "To replace all the dialogue",
+            "To show setting, movement or tone"
+          ],
+          "answer": 3,
+          "explanation": "Stage directions tell actors and readers what happens apart from the spoken words."
+        },
+        {
+          "q": "When does the climax come?",
+          "options": [
+            "In the list of characters",
+            "Before the conflict begins",
+            "When the conflict is most tense",
+            "After the resolution"
+          ],
+          "answer": 2,
+          "explanation": "The climax is the turning point, and the tension falls after it."
+        },
+        {
+          "q": "Who is seen as the founder of modern Azerbaijani drama?",
+          "options": [
+            "Guy de Maupassant",
+            "Mirzə Fətəli Axundzadə",
+            "O. Henry",
+            "John Steinbeck"
+          ],
+          "answer": 1,
+          "explanation": "He wrote his comedies in the 1850s. The other three are known for prose in other languages."
+        },
+        {
+          "q": "Which is the best question for comparing two plays from different periods?",
+          "options": [
+            "How does each play show a father's power over his children?",
+            "Which play is longer?",
+            "Which book has a nicer cover?",
+            "Who read it first?"
+          ],
+          "answer": 0,
+          "explanation": "It is about a theme that both plays share, so the comparison can lead to a real point."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is a monoloq?",
+          "A long speech by one character."
+        ],
+        [
+          "Give the parts of a plot in order.",
+          "Exposition, rising action, climax, falling action, resolution."
+        ],
+        [
+          "What is həll in a play?",
+          "The resolution, where the conflict ends."
+        ],
+        [
+          "Name three kinds of conflict.",
+          "Between people, inside one person, and between a person and society."
+        ],
+        [
+          "Why does context matter in drama?",
+          "It explains the rules and values that shape what the characters do."
+        ],
+        [
+          "What can show tone in a script?",
+          "Word choice, sentence length and stage directions."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how a writer can show conflict between two characters without a fight.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Refers to dialogue, such as short or interrupted lines",
+              "keywords": [
+                "dialogue",
+                "interrupt",
+                "short",
+                "silence"
+              ]
+            },
+            {
+              "point": "Refers to stage directions or movement",
+              "keywords": [
+                "stage direction",
+                "turns away",
+                "movement",
+                "distance",
+                "remarka"
+              ]
+            },
+            {
+              "point": "Refers to tone or word choice",
+              "keywords": [
+                "tone",
+                "polite",
+                "cold",
+                "words"
+              ]
+            },
+            {
+              "point": "Explains the effect on the audience",
+              "keywords": [
+                "audience",
+                "tension"
+              ]
+            }
+          ],
+          "modelAnswer": "The writer can use dialogue in which the two people interrupt each other or answer with one cold word. A stage direction, such as 'she turns away and folds the letter', shows distance through movement. The tone may stay polite while the words hide anger. The audience feels the tension because it sees what the characters refuse to say."
+        },
+        {
+          "q": "Explain how cultural context can change the way an audience understands a character's choice.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Refers to customs, values or period",
+              "keywords": [
+                "custom",
+                "value",
+                "period",
+                "time",
+                "tradition"
+              ]
+            },
+            {
+              "point": "Gives an example of a choice",
+              "keywords": [
+                "marry",
+                "leave",
+                "obey",
+                "refuse",
+                "study"
+              ]
+            },
+            {
+              "point": "Explains how it looked at the time",
+              "keywords": [
+                "at the time",
+                "then",
+                "shame",
+                "honour",
+                "brave"
+              ]
+            },
+            {
+              "point": "Contrasts it with a modern view",
+              "keywords": [
+                "today",
+                "modern",
+                "now"
+              ]
+            }
+          ],
+          "modelAnswer": "If a young woman in an old play refuses to marry the man her father has chosen, the choice has to be read through the customs of the period. At the time it could bring shame on the whole family, so her refusal was brave and dangerous. An audience today may see it as normal. Knowing the context helps us to understand how much she risks."
+        }
+      ]
+    }
+  ]
+}

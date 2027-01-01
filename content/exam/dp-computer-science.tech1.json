@@ -1,0 +1,1120 @@
+{
+ "also": [],
+ "questions": [
+  {
+   "topic": "A1.1 Computer hardware and operation",
+   "title": "What the processor does",
+   "parts": [
+    {
+     "q": "Outline the roles of the control unit, the arithmetic logic unit and the registers in a CPU.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Control unit: fetches and decodes instructions and directs the other parts",
+      "ALU: does arithmetic and logic operations",
+      "Registers: very small, very fast stores inside the CPU for the current data and addresses"
+     ],
+     "modelAnswer": "The control unit manages the fetch-decode-execute cycle and sends control signals. The ALU does calculations and comparisons. The registers hold the instruction, address or data that is in use at the moment."
+    },
+    {
+     "q": "Describe what happens in one fetch-decode-execute cycle.",
+     "marks": 4,
+     "commandTerm": "Describe",
+     "points": [
+      "The address in the program counter is copied to the memory address register",
+      "The instruction is fetched from memory over the data bus, and the program counter goes up",
+      "The control unit decodes the instruction",
+      "The instruction is executed, for example by the ALU, and the result is stored"
+     ],
+     "modelAnswer": "The program counter gives the address of the next instruction, which goes to the MAR. The instruction is copied from memory to the CPU, and the program counter is increased. The control unit decodes it, and the right part of the CPU carries it out and stores the result."
+    },
+    {
+     "q": "Explain how cache memory makes a computer faster.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "It is faster than RAM and closer to the CPU",
+      "Data and instructions that are used often are kept there, so the CPU waits less"
+     ],
+     "modelAnswer": "Cache is small, fast memory in or near the CPU. It keeps copies of data that is used often, so the CPU doesn't have to wait for slower RAM."
+    },
+    {
+     "q": "Explain why training a machine learning model is often done on a GPU and not on a CPU.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "A GPU has thousands of small cores",
+      "The same simple operation is done on many numbers at once",
+      "Training uses many matrix multiplications, which can be split up in this way"
+     ],
+     "modelAnswer": "Training needs huge numbers of similar multiplications and additions. A GPU has many cores that do them in parallel, while a CPU has a few powerful cores that suit varied tasks one after another."
+    }
+   ]
+  },
+  {
+   "topic": "A1.2 Data representation and computer logic",
+   "title": "Binary, hexadecimal and logic",
+   "parts": [
+    {
+     "q": "Convert the binary number 10110110 to decimal and to hexadecimal.",
+     "marks": 2,
+     "commandTerm": "Convert",
+     "points": [
+      "182",
+      "B6"
+     ],
+     "modelAnswer": "128 + 32 + 16 + 4 + 2 = 182. 1011 = B and 0110 = 6, so it is B6."
+    },
+    {
+     "q": "An image is 800 pixels wide and 600 pixels high, with 24 bits per pixel. Calculate its size in megabytes without compression, using 1 MB = 1 000 000 bytes.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "800 × 600 × 24 ÷ 8 = 1 440 000 bytes",
+      "1.44 MB"
+     ],
+     "modelAnswer": "800 × 600 × 24 = 11 520 000 bits = 1 440 000 bytes = 1.44 MB."
+    },
+    {
+     "q": "Construct the truth table of A AND (NOT B). List the output for AB = 00, 01, 10 and 11.",
+     "marks": 2,
+     "commandTerm": "Construct",
+     "points": [
+      "0 for 00, 01 and 11",
+      "1 only for 10"
+     ],
+     "modelAnswer": "00 gives 0, 01 gives 0, 10 gives 1 and 11 gives 0."
+    },
+    {
+     "q": "Explain why a picture of a landscape is often saved with lossy compression, but a program file never is.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Lossy compression removes details that people hardly notice, so the file is much smaller",
+      "A program must be restored exactly, or it may not run"
+     ],
+     "modelAnswer": "Small losses of colour in a photo are hard to see, and the file gets much smaller. If one bit of a program changes, it may fail, so only lossless compression can be used."
+    }
+   ]
+  },
+  {
+   "topic": "A1.3 Operating systems and control systems",
+   "title": "Many programs at once",
+   "parts": [
+    {
+     "q": "Outline three jobs of an operating system.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Managing memory: giving each process its own part",
+      "Scheduling processes on the CPU",
+      "Managing files, devices or users"
+     ],
+     "modelAnswer": "It shares out memory between programs, decides which process may use the CPU, and controls files and devices such as printers."
+    },
+    {
+     "q": "Compare first-come first-served scheduling with round robin scheduling.",
+     "marks": 3,
+     "commandTerm": "Compare",
+     "points": [
+      "First-come first-served runs each process to its end in order of arrival",
+      "So a long job makes short ones wait",
+      "Round robin gives each process a short time slice in turn, so all make progress, but switching takes time"
+     ],
+     "modelAnswer": "With first-come first-served a long process can block all others behind it. Round robin gives every process a small slice of time, so the system reacts quickly, at the cost of more switching between processes."
+    },
+    {
+     "q": "Describe how a thermostat uses input, processing and output with feedback.",
+     "marks": 3,
+     "commandTerm": "Describe",
+     "points": [
+      "A sensor measures the room temperature (input)",
+      "The controller compares it with the set value (processing)",
+      "It switches the heater on or off (output), and the new temperature is measured again (feedback)"
+     ],
+     "modelAnswer": "A sensor sends the temperature to the controller. This compares it with the target and turns the heating on or off. The change in temperature is measured again, so the output affects the next input."
+    },
+    {
+     "q": "Explain when interrupts are better than polling.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "When events are rare or can't be predicted",
+      "The CPU can do other work until a signal arrives, instead of checking again and again"
+     ],
+     "modelAnswer": "If a key is pressed only now and then, polling wastes CPU time on checks. With interrupts the CPU works on other tasks until the device sends a signal."
+    }
+   ]
+  },
+  {
+   "topic": "A1.4 Translation (HL)",
+   "title": "From source code to machine code",
+   "parts": [
+    {
+     "q": "Compare a compiler with an interpreter.",
+     "marks": 3,
+     "commandTerm": "Compare",
+     "points": [
+      "A compiler translates the whole program before it runs, and an interpreter translates and runs it step by step",
+      "Compiled programs usually run faster",
+      "An interpreter makes testing easier, as the program runs at once up to the first error"
+     ],
+     "modelAnswer": "A compiler turns the whole source code into machine code (or another low-level form) first, so the result runs fast without the source code. An interpreter works through the program while it runs, which is slower but handy for testing."
+    },
+    {
+     "q": "Explain how bytecode lets the same Java program run on different computers.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The compiler makes bytecode, which doesn't depend on the hardware",
+      "A virtual machine for each platform translates it into the machine code of that computer"
+     ],
+     "modelAnswer": "The source is compiled to bytecode. Every type of computer has its own Java virtual machine, which runs the bytecode on that hardware."
+    },
+    {
+     "q": "Suggest, with a reason, whether a compiler or an interpreter is better for a game that needs fast graphics.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "A compiler",
+      "The machine code runs directly and can be optimized for speed"
+     ],
+     "modelAnswer": "A compiler, because the translation is done before the game starts and the code can be optimized, so each frame is computed faster."
+    }
+   ]
+  },
+  {
+   "topic": "A2.1 Network fundamentals",
+   "title": "Protocols and devices",
+   "parts": [
+    {
+     "q": "Distinguish between a switch, a router and a wireless access point.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Switch: connects devices in one network and sends frames to the right device by MAC address",
+      "Router: joins different networks and forwards packets by IP address",
+      "Access point: lets wireless devices join a wired network"
+     ],
+     "modelAnswer": "A switch passes data between devices in one local network by their MAC addresses. A router sends packets from one network to another by their IP addresses. An access point connects Wi-Fi devices to the network."
+    },
+    {
+     "q": "Compare TCP with UDP, and give a use for each.",
+     "marks": 3,
+     "commandTerm": "Compare",
+     "points": [
+      "TCP makes a connection, checks that packets arrive and puts them in order",
+      "UDP sends without checks, so it is faster, but packets can be lost",
+      "TCP for web pages or files, UDP for live video, calls or games"
+     ],
+     "modelAnswer": "TCP numbers the packets, asks for lost ones again and keeps them in order, so it suits web pages and downloads. UDP has less overhead but no guarantee, which suits video calls, where a late packet is of no use."
+    },
+    {
+     "q": "Outline the job of DNS and of DHCP.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "DNS turns domain names into IP addresses",
+      "DHCP gives IP addresses to devices automatically when they join a network"
+     ],
+     "modelAnswer": "DNS looks up the IP address that belongs to a name such as example.com. DHCP gives each new device an IP address and other settings."
+    }
+   ]
+  },
+  {
+   "topic": "A2.2 Network architecture",
+   "title": "Choosing a network design",
+   "parts": [
+    {
+     "q": "Compare a client-server network with a peer-to-peer network.",
+     "marks": 3,
+     "commandTerm": "Compare",
+     "points": [
+      "Client-server: a central server gives services, stores data and controls access",
+      "Peer-to-peer: all devices are equal and share directly",
+      "The server makes control and backup easier but is a single point of failure, while peer-to-peer is cheap but harder to manage"
+     ],
+     "modelAnswer": "In a client-server network clients ask a central server for data, so access and backups are easy to control, but if the server fails all are affected. In a peer-to-peer network each device is both client and server. This is cheap and robust but harder to keep secure."
+    },
+    {
+     "q": "Outline one advantage and one disadvantage of a star topology.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "If one cable fails, only that device is cut off",
+      "If the central switch fails, the whole network stops"
+     ],
+     "modelAnswer": "A broken cable affects only one device. But all devices depend on the central switch."
+    },
+    {
+     "q": "Explain why a school may divide its network into segments for staff, students and guests.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Security: guests or students can't reach staff files",
+      "Less traffic in each part, so performance is better",
+      "Problems or malware stay in one segment"
+     ],
+     "modelAnswer": "Each group sees only its own part, so student devices can't reach staff records. Broadcast traffic stays in one segment, and an infected guest laptop can't easily spread malware to the rest."
+    }
+   ]
+  },
+  {
+   "topic": "A2.3 Data transmissions",
+   "title": "A packet's journey",
+   "parts": [
+    {
+     "q": "Describe how a file is sent across the internet by packet switching.",
+     "marks": 3,
+     "commandTerm": "Describe",
+     "points": [
+      "The file is split into packets, each with a header with the addresses and a number",
+      "Routers forward each packet, and packets can take different routes",
+      "The receiver puts them in order and asks for missing ones again"
+     ],
+     "modelAnswer": "The file is cut into packets with source, destination and sequence number. Each router chooses the next step for each packet, so routes can differ. The receiving device puts the packets in order and, with TCP, asks for lost ones again."
+    },
+    {
+     "q": "A file of 45 MB is sent at 100 Mbit per second. Calculate the shortest possible time, using 1 MB = 1 000 000 bytes.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "45 × 8 = 360 Mbit",
+      "3.6 s"
+     ],
+     "modelAnswer": "45 MB = 360 Mbit. 360 ÷ 100 = 3.6 s."
+    },
+    {
+     "q": "Suggest two reasons why the file takes longer than this in practice.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Headers and other overhead are sent too",
+      "Congestion, sharing with others, lost packets or interference"
+     ],
+     "modelAnswer": "Each packet carries extra header data, and other users share the connection. Lost packets also have to be sent again."
+    },
+    {
+     "q": "Compare static and dynamic routing.",
+     "marks": 2,
+     "commandTerm": "Compare",
+     "points": [
+      "Static: routes are entered by hand and don't change by themselves",
+      "Dynamic: routers exchange information and adapt when a link fails or is busy"
+     ],
+     "modelAnswer": "With static routing a person sets the routes, which is simple and predictable for small networks. With dynamic routing the routers update routes themselves, so the network adapts to failures."
+    }
+   ]
+  },
+  {
+   "topic": "A2.4 Network security",
+   "title": "Keeping a network safe",
+   "parts": [
+    {
+     "q": "Outline how three different attacks on a network work.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Phishing: a fake message tricks users into giving passwords",
+      "Denial of service: a flood of requests makes a server unavailable",
+      "Man in the middle: an attacker secretly reads or changes data between two devices",
+      "SQL injection: harmful commands are typed into an input field"
+     ],
+     "modelAnswer": "Phishing uses fake messages to steal passwords. A denial-of-service attack sends so many requests that real users can't get through. In a man-in-the-middle attack someone secretly sits between two devices and reads their messages."
+    },
+    {
+     "q": "Explain how a browser and a website use asymmetric and symmetric encryption together in HTTPS.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "The site sends a digital certificate with its public key, checked with a certificate authority",
+      "Asymmetric cryptography is used at the start to prove identity and agree on a shared key",
+      "The shared (session) key then encrypts the data symmetrically",
+      "This is because symmetric encryption is much faster"
+     ],
+     "modelAnswer": "The website sends its certificate, and the browser checks that a trusted authority has signed it. With public-key methods both sides agree on a session key that nobody else can work out. The data itself is then encrypted with this symmetric key, because this is much faster."
+    },
+    {
+     "q": "Explain why two-factor authentication helps even when a password has been stolen.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "A second proof is needed, such as a code on a phone or a fingerprint",
+      "The thief has the password but not the second factor"
+     ],
+     "modelAnswer": "The attacker also needs something the user has or is, such as a code from the phone. The password alone isn't enough."
+    }
+   ]
+  },
+  {
+   "topic": "A3.1 Database fundamentals",
+   "title": "Keys and tables",
+   "parts": [
+    {
+     "q": "Identify the primary key and explain why MemberID can't be the primary key.",
+     "marks": 2,
+     "commandTerm": "Identify",
+     "points": [
+      "LoanID",
+      "MemberID isn't unique, as M07 occurs twice"
+     ],
+     "modelAnswer": "LoanID is the primary key. A member can borrow several books, so MemberID appears more than once and doesn't identify a row."
+    },
+    {
+     "q": "Outline what a foreign key is, with an example from this table.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "A field that refers to the primary key of another table",
+      "MemberID (table of members) or BookID (table of books)"
+     ],
+     "modelAnswer": "A foreign key links to the primary key of another table. MemberID links each loan to a row in the table of members."
+    },
+    {
+     "q": "Explain three advantages of a relational database over one large spreadsheet for this library.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Less duplicated data, as each member's details are stored once",
+      "Links and rules keep data consistent (referential integrity)",
+      "Many users can work at once, with different access rights",
+      "Complex questions can be asked with SQL"
+     ],
+     "modelAnswer": "Each member's address is stored once, so there is less repetition and a change is made in one place. The database can refuse a loan for a member who doesn't exist. Several librarians can work at the same time with different rights."
+    }
+   ],
+   "context": "A library stores this table, LOAN.",
+   "table": {
+    "head": [
+     "LoanID",
+     "MemberID",
+     "BookID",
+     "Date"
+    ],
+    "rows": [
+     [
+      "1",
+      "M07",
+      "B112",
+      "2027-03-01"
+     ],
+     [
+      "2",
+      "M03",
+      "B040",
+      "2027-03-01"
+     ],
+     [
+      "3",
+      "M07",
+      "B056",
+      "2027-03-04"
+     ]
+    ]
+   }
+  },
+  {
+   "topic": "A3.2 Database design",
+   "title": "Tidying up a database",
+   "parts": [
+    {
+     "q": "Outline two problems that this design can cause.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "The name of a student or club is stored many times (redundancy)",
+      "Update anomaly: a change of teacher must be made in many rows",
+      "Deletion anomaly: if the last student leaves, the data about the club is lost"
+     ],
+     "modelAnswer": "If a club changes its teacher, many rows have to be changed, and one may be forgotten. If the only member of a club leaves, the information about the club is lost."
+    },
+    {
+     "q": "State the type of relationship between student and club.",
+     "marks": 1,
+     "commandTerm": "State",
+     "points": [
+      "Many-to-many"
+     ],
+     "modelAnswer": "Many-to-many."
+    },
+    {
+     "q": "Construct a set of tables in third normal form.",
+     "marks": 3,
+     "commandTerm": "Construct",
+     "points": [
+      "STUDENT(StudentID, StudentName)",
+      "CLUB(ClubID, ClubName, Teacher)",
+      "MEMBERSHIP(StudentID, ClubID) with both fields as a compound key"
+     ],
+     "modelAnswer": "STUDENT(StudentID, StudentName), CLUB(ClubID, ClubName, Teacher) and MEMBERSHIP(StudentID, ClubID). In MEMBERSHIP both fields together form the primary key, and each is a foreign key."
+    },
+    {
+     "q": "Explain why the designers of a large online shop may sometimes denormalize a database.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Fewer joins are needed, so reading is faster",
+      "This is worth the repeated data when data is read far more often than it is changed"
+     ],
+     "modelAnswer": "Joining many tables takes time. If pages are read very often, storing some data twice makes queries faster, at the cost of extra work when data changes."
+    }
+   ],
+   "context": "A school keeps one table: STUDENT_CLUB(StudentID, StudentName, ClubID, ClubName, Teacher). A student can join many clubs and a club has many students. Each club has one teacher."
+  },
+  {
+   "topic": "A3.3 Database programming",
+   "title": "Asking questions with SQL",
+   "parts": [
+    {
+     "q": "Construct an SQL query that lists the name and price of all products in the category \"Toys\" that cost less than 20, with the cheapest first.",
+     "marks": 3,
+     "commandTerm": "Construct",
+     "points": [
+      "`SELECT Name, Price FROM PRODUCT`",
+      "`WHERE Category = 'Toys' AND Price < 20`",
+      "`ORDER BY Price`"
+     ],
+     "modelAnswer": "`SELECT Name, Price FROM PRODUCT WHERE Category = 'Toys' AND Price < 20 ORDER BY Price ASC;`"
+    },
+    {
+     "q": "Construct an SQL query that shows the name of each product and the total quantity sold.",
+     "marks": 4,
+     "commandTerm": "Construct",
+     "points": [
+      "`SELECT PRODUCT.Name, SUM(SALE.Quantity)`",
+      "A join of PRODUCT and SALE",
+      "The join condition on ProductID",
+      "`GROUP BY` the product"
+     ],
+     "modelAnswer": "`SELECT PRODUCT.Name, SUM(SALE.Quantity) FROM PRODUCT JOIN SALE ON PRODUCT.ProductID = SALE.ProductID GROUP BY PRODUCT.ProductID, PRODUCT.Name;`"
+    },
+    {
+     "q": "Explain what is wrong with the command `DELETE FROM SALE;` if only sale 17 should be removed, and correct it.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Without WHERE, all rows are deleted",
+      "`DELETE FROM SALE WHERE SaleID = 17;`"
+     ],
+     "modelAnswer": "It removes every row in the table. The correct command is `DELETE FROM SALE WHERE SaleID = 17;`"
+    }
+   ],
+   "context": "A shop has the tables PRODUCT(ProductID, Name, Price, Category) and SALE(SaleID, ProductID, Quantity)."
+  },
+  {
+   "topic": "A3.4 Alternative databases and data warehouses (HL)",
+   "title": "Beyond the relational database",
+   "parts": [
+    {
+     "q": "Compare a relational database with a NoSQL document database.",
+     "marks": 3,
+     "commandTerm": "Compare",
+     "points": [
+      "Relational: fixed tables with a schema and links by keys",
+      "Document: flexible records, which can have different fields",
+      "Relational suits consistent, structured data such as payments, and document databases suit changing or very large data spread over many servers"
+     ],
+     "modelAnswer": "A relational database has fixed columns and strong rules, which suits bank data. A document database stores records that can differ in structure and spreads easily over many servers, which suits, for example, posts in a social network."
+    },
+    {
+     "q": "Outline three features of a data warehouse.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "It brings together data from many sources",
+      "It keeps historical data over a long time, and the data isn't changed",
+      "It is organized by subject and made for analysis, not for daily transactions"
+     ],
+     "modelAnswer": "A data warehouse collects data from many systems, keeps it over years and organizes it by subject, such as customers. It is built for analysis and not for daily transactions."
+    },
+    {
+     "q": "Suggest how a supermarket could use data mining on its warehouse.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Find patterns, such as products that are often bought together",
+      "Use them for layout, offers or stock"
+     ],
+     "modelAnswer": "It can find products that are often bought together, and place them close to each other or make an offer."
+    }
+   ]
+  },
+  {
+   "topic": "A4.1 Machine learning fundamentals",
+   "title": "Ways to learn from data",
+   "parts": [
+    {
+     "q": "Distinguish between supervised, unsupervised and reinforcement learning.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Supervised: learns from data with known labels",
+      "Unsupervised: finds patterns or groups in data without labels",
+      "Reinforcement: an agent learns by trying actions and getting rewards or penalties"
+     ],
+     "modelAnswer": "Supervised learning uses examples with the right answers, such as emails marked as spam. Unsupervised learning looks for groups in data without labels. In reinforcement learning an agent tries actions and learns from rewards."
+    },
+    {
+     "q": "Identify the type of learning for each task: predicting house prices from past sales, grouping customers by habits, teaching a robot to walk.",
+     "marks": 3,
+     "commandTerm": "Identify",
+     "points": [
+      "House prices: supervised",
+      "Customers: unsupervised",
+      "Robot: reinforcement"
+     ],
+     "modelAnswer": "House prices are supervised learning (regression). Grouping customers is unsupervised (clustering). The robot uses reinforcement learning."
+    },
+    {
+     "q": "Outline why running a trained model on a phone needs less computing power than training it.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Training repeats many calculations over a large set of data to adjust the weights",
+      "Using it (inference) needs one pass with fixed weights"
+     ],
+     "modelAnswer": "Training goes through millions of examples again and again. A finished model only has to calculate one answer at a time."
+    }
+   ]
+  },
+  {
+   "topic": "A4.2 Data preprocessing (HL)",
+   "title": "Cleaning the data",
+   "parts": [
+    {
+     "q": "Suggest how to deal with each of the three problems.",
+     "marks": 3,
+     "commandTerm": "Suggest",
+     "points": [
+      "Missing prices: remove the rows, or fill in a typical value",
+      "Outlier: check it, then correct or remove it",
+      "Duplicates: remove them, so that they don't count twice"
+     ],
+     "modelAnswer": "Rows without a price can be removed, as the price is what should be predicted. The area is clearly an error and should be corrected or removed. Duplicate rows should be deleted."
+    },
+    {
+     "q": "Explain why area and number of rooms may have to be scaled (normalized).",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Their ranges are very different, such as 20 to 200 and 1 to 6",
+      "Methods based on distance would give the larger numbers too much weight"
+     ],
+     "modelAnswer": "Area has much larger numbers than the number of rooms. In a method such as k-nearest neighbours area would decide almost everything, so both are brought to the same scale."
+    },
+    {
+     "q": "Explain what feature selection is, and why it can improve a model.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Choosing only the inputs that help to predict the result",
+      "Less noise and overfitting, and faster training"
+     ],
+     "modelAnswer": "It means keeping the useful columns and leaving out the others. The model trains faster and is less likely to learn from random noise."
+    }
+   ],
+   "context": "A data set about 5000 flats has the columns area, price, number of rooms and city. Some prices are missing, one flat has an area of 9 000 000 m² and some rows occur twice."
+  },
+  {
+   "topic": "A4.3 Machine learning approaches (HL)",
+   "title": "How good is the classifier?",
+   "parts": [
+    {
+     "q": "Calculate the accuracy, the precision, the recall and the F1 score.",
+     "marks": 4,
+     "commandTerm": "Calculate",
+     "points": [
+      "Accuracy 180 ÷ 200 = 0.90",
+      "Precision 45 ÷ 60 = 0.75",
+      "Recall 45 ÷ 50 = 0.90",
+      "F1 = 2 × 0.75 × 0.90 ÷ 1.65 = 0.82"
+     ],
+     "modelAnswer": "Accuracy = (45 + 135) ÷ 200 = 0.90. Precision = 45 ÷ (45 + 15) = 0.75. Recall = 45 ÷ (45 + 5) = 0.90. F1 = 2 × 0.75 × 0.90 ÷ (0.75 + 0.90) = 0.82."
+    },
+    {
+     "q": "Explain why precision matters a lot to the users of this filter.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "A low precision means that real emails end up as spam",
+      "The user may miss an important message"
+     ],
+     "modelAnswer": "A quarter of the emails in the spam folder are real messages. Missing one of these can be worse than seeing a spam email."
+    },
+    {
+     "q": "Outline how k-nearest neighbours would classify a new email.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "It finds the k examples in the data that are most similar",
+      "The most common label among them is chosen"
+     ],
+     "modelAnswer": "It measures the distance to all known emails, takes the k closest, and gives the new email the label that most of them have."
+    },
+    {
+     "q": "Explain what overfitting is and how it can be noticed.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The model learns the training data too closely, with its noise",
+      "It does well on training data but badly on new (test) data"
+     ],
+     "modelAnswer": "The model has learnt the training examples by heart. Its results are very good on the training data and much worse on data that it hasn't seen."
+    }
+   ],
+   "context": "A model labels 200 emails. These are the results.",
+   "table": {
+    "head": [
+     "",
+     "Predicted spam",
+     "Predicted not spam"
+    ],
+    "rows": [
+     [
+      "Really spam",
+      "45",
+      "5"
+     ],
+     [
+      "Really not spam",
+      "15",
+      "135"
+     ]
+    ]
+   }
+  },
+  {
+   "topic": "A4.4 Ethical considerations",
+   "title": "A model that picks applicants",
+   "parts": [
+    {
+     "q": "Explain how this model can be unfair even if nobody wants it to be.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "It learns from past decisions, which may have favoured some groups",
+      "So it repeats the bias in the data",
+      "Other data, such as a school or a postcode, can stand for a group even when that group isn't named"
+     ],
+     "modelAnswer": "If the company mostly hired men in the past, the model learns that pattern. Even without the field \"gender\" it can use signs such as hobbies or schools, so the old bias goes on."
+    },
+    {
+     "q": "Suggest three things the company should do before it uses the model.",
+     "marks": 3,
+     "commandTerm": "Suggest",
+     "points": [
+      "Test the results for different groups",
+      "Tell applicants that a model is used, and explain decisions",
+      "Let a person check and change decisions",
+      "Get consent and protect personal data"
+     ],
+     "modelAnswer": "Compare how often applicants from different groups are chosen. Tell applicants about the model and give reasons. Have a person check the results, and store personal data safely."
+    },
+    {
+     "q": "Discuss who is responsible if the model rejects someone unfairly.",
+     "marks": 2,
+     "commandTerm": "Discuss",
+     "points": [
+      "The company decides to use it, so it is responsible for the result",
+      "The developers also share responsibility for the data and the tests"
+     ],
+     "modelAnswer": "The company chose to use the model and can't hide behind it. The developers may share responsibility if they knew about weaknesses and didn't warn the company. The model itself can't be responsible."
+    }
+   ],
+   "context": "A company trains a model on its hiring decisions of the last ten years. It then uses the model to choose who gets an interview."
+  },
+  {
+   "topic": "B1.1 Approaches to computational thinking",
+   "title": "Planning a school trip app",
+   "parts": [
+    {
+     "q": "Outline how abstraction, decomposition, pattern recognition and algorithmic design could be used to plan an app for school trips.",
+     "marks": 4,
+     "commandTerm": "Outline",
+     "points": [
+      "Abstraction: keep only what matters, such as names, date and cost",
+      "Decomposition: split the problem into parts, such as sign-up, payment and lists",
+      "Pattern recognition: notice that all trips need the same steps, so one solution can be reused",
+      "Algorithmic design: write the steps in order, for example how to check whether a trip is full"
+     ],
+     "modelAnswer": "Abstraction leaves out details that don't matter, such as the colour of the bus. Decomposition splits the app into sign-up, payments and lists. Pattern recognition shows that each trip has the same data and steps. Algorithmic design sets out the exact steps, such as \"if places are left, add the student\"."
+    },
+    {
+     "q": "Construct a problem specification for the app with one input, one output and one criterion for success.",
+     "marks": 3,
+     "commandTerm": "Construct",
+     "points": [
+      "Input, such as the name and class of the student",
+      "Output, such as a list of all students on a trip",
+      "A success criterion that can be tested, such as \"no more than 45 students can sign up\""
+     ],
+     "modelAnswer": "Input: the student's name and the chosen trip. Output: a list of students for each trip. Success: the app refuses the 46th student when a trip has 45 places."
+    }
+   ]
+  },
+  {
+   "topic": "B2.1 Programming fundamentals",
+   "title": "Tracing a program",
+   "parts": [
+    {
+     "q": "Determine the value of `total` at the end.",
+     "marks": 2,
+     "commandTerm": "Determine",
+     "points": [
+      "Three letters add 1 and two letters add 2",
+      "7"
+     ],
+     "modelAnswer": "The letters l, v and l add 1 each and the two letters e add 2 each, so total is 3 + 4 = 7."
+    },
+    {
+     "q": "Identify the data types of `total` and `word`.",
+     "marks": 2,
+     "commandTerm": "Identify",
+     "points": [
+      "`total`: integer",
+      "`word`: string"
+     ],
+     "modelAnswer": "`total` is an integer and `word` is a string."
+    },
+    {
+     "q": "Construct a function that takes a word and returns `True` if it reads the same backwards.",
+     "marks": 3,
+     "commandTerm": "Construct",
+     "points": [
+      "A function with a parameter",
+      "The word is compared with its reverse, or letters are compared from both ends",
+      "It returns True or False"
+     ],
+     "modelAnswer": "```\ndef is_palindrome(word):\n    return word == word[::-1]\n```"
+    },
+    {
+     "q": "Explain what exception handling would add if the program asked the user for a number.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Wrong input, such as letters, would raise an error",
+      "With `try` and `except` (or `catch`) the program can show a message and go on instead of crashing"
+     ],
+     "modelAnswer": "If the user types \"abc\", turning it into a number fails. A try and except block catches the error, so the program can ask again and doesn't stop."
+    }
+   ],
+   "context": "```\ntotal = 0\nword = \"level\"\nfor ch in word:\n    if ch == \"e\":\n        total = total + 2\n    else:\n        total = total + 1\n```"
+  },
+  {
+   "topic": "B2.2 Data structures",
+   "title": "Stacks and queues",
+   "parts": [
+    {
+     "q": "Distinguish between a stack and a queue.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Stack: last in, first out",
+      "Queue: first in, first out"
+     ],
+     "modelAnswer": "In a stack the last item added is the first to leave. In a queue the first item added leaves first."
+    },
+    {
+     "q": "The operations push 4, push 9, pop, push 2, push 7, pop are done on an empty stack. Determine what is left, from bottom to top, and the two values that were popped.",
+     "marks": 3,
+     "commandTerm": "Determine",
+     "points": [
+      "First popped: 9",
+      "Second popped: 7",
+      "Left: 4, 2"
+     ],
+     "modelAnswer": "The first pop gives 9 and the second gives 7. The stack holds 4 at the bottom and 2 on top."
+    },
+    {
+     "q": "Identify whether a stack or a queue suits each task: the undo button in a text editor, and jobs for a printer.",
+     "marks": 2,
+     "commandTerm": "Identify",
+     "points": [
+      "Undo: stack",
+      "Printer: queue"
+     ],
+     "modelAnswer": "Undo needs a stack, as the last change is undone first. A printer needs a queue, as the first job should be printed first."
+    },
+    {
+     "q": "Explain one advantage of a dynamic list over a static array.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "It can grow or shrink while the program runs",
+      "So the size needn't be known before, and no memory is reserved for empty places"
+     ],
+     "modelAnswer": "A static array has a fixed size. A dynamic list can grow when more items arrive, so the programmer needn't guess the size."
+    }
+   ]
+  },
+  {
+   "topic": "B2.3 Programming constructs",
+   "title": "Marks in a loop",
+   "parts": [
+    {
+     "q": "Determine the values of `count` and `highest` at the end.",
+     "marks": 2,
+     "commandTerm": "Determine",
+     "points": [
+      "`count` = 3",
+      "`highest` = 18"
+     ],
+     "modelAnswer": "12, 15 and 18 are at least 10, so count is 3. The highest value is 18."
+    },
+    {
+     "q": "Explain why `highest` starts with `marks[0]` and not with 0.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "If all values were negative, 0 would stay the highest",
+      "`marks[0]` is a real value from the list, so it always works"
+     ],
+     "modelAnswer": "With 0 the result would be wrong for a list with only negative numbers. The first item is always a possible maximum."
+    },
+    {
+     "q": "Construct a function `average(marks)` that returns the mean, and returns 0 for an empty list.",
+     "marks": 3,
+     "commandTerm": "Construct",
+     "points": [
+      "It checks for an empty list",
+      "It adds all values",
+      "It divides by the number of values and returns the result"
+     ],
+     "modelAnswer": "```\ndef average(marks):\n    if len(marks) == 0:\n        return 0\n    total = 0\n    for m in marks:\n        total = total + m\n    return total / len(marks)\n```"
+    }
+   ],
+   "context": "```\nmarks = [12, 7, 15, 9, 18, 7]\ncount = 0\nhighest = marks[0]\nfor m in marks:\n    if m >= 10:\n        count = count + 1\n    if m > highest:\n        highest = m\n```"
+  },
+  {
+   "topic": "B2.4 Programming algorithms",
+   "title": "Searching and sorting",
+   "parts": [
+    {
+     "q": "Describe how binary search finds 31 in the sorted list 4, 9, 15, 22, 31, 40, 58.",
+     "marks": 3,
+     "commandTerm": "Describe",
+     "points": [
+      "It looks at the middle, 22",
+      "31 is larger, so it goes on in the right half (31, 40, 58)",
+      "The middle is 40, which is larger, so it looks at 31 and finds it"
+     ],
+     "modelAnswer": "The middle item is 22. 31 is larger, so the left half is left out. The middle of 31, 40, 58 is 40. 31 is smaller, so only 31 is left, and it is found after three comparisons."
+    },
+    {
+     "q": "Compare the time complexity of linear search and binary search, and state what binary search needs.",
+     "marks": 2,
+     "commandTerm": "Compare",
+     "points": [
+      "Linear O(n), binary O(log n)",
+      "Binary search needs sorted data"
+     ],
+     "modelAnswer": "Linear search is O(n) and binary search is O(log n). Binary search works only on sorted data."
+    },
+    {
+     "q": "Determine the list 5, 2, 8, 1 after the first complete pass of a bubble sort in ascending order.",
+     "marks": 2,
+     "commandTerm": "Determine",
+     "points": [
+      "5 and 2 are swapped, 5 and 8 stay",
+      "2, 5, 1, 8"
+     ],
+     "modelAnswer": "5 and 2 swap: 2, 5, 8, 1. 5 and 8 stay. 8 and 1 swap: 2, 5, 1, 8."
+    },
+    {
+     "q": "Explain why the two nested loops of bubble sort make it slow for long lists.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "It is O(n²)",
+      "With ten times as many items it takes about a hundred times as long"
+     ],
+     "modelAnswer": "For each of about n passes it makes about n comparisons, so the time grows with n². Ten times as many items need about a hundred times as many steps."
+    }
+   ]
+  },
+  {
+   "topic": "B2.5 File processing",
+   "title": "Reading a file",
+   "parts": [
+    {
+     "q": "Construct a program that reads the file and prints the sum of all numbers.",
+     "marks": 4,
+     "commandTerm": "Construct",
+     "points": [
+      "It opens the file for reading",
+      "It goes through the file line by line",
+      "It turns each line into an integer and adds it",
+      "It closes the file (or uses `with`) and prints the sum"
+     ],
+     "modelAnswer": "```\ndef total_of(name):\n    total = 0\n    with open(name, \"r\") as f:\n        for line in f:\n            total = total + int(line.strip())\n    return total\n```\nThe program then prints the result with `print(total_of(\"scores.txt\"))`."
+    },
+    {
+     "q": "Distinguish between opening a file in write mode and in append mode.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Write mode starts with an empty file, so old content is lost",
+      "Append mode adds new data at the end"
+     ],
+     "modelAnswer": "Write mode replaces the old content. Append mode keeps it and adds new lines at the end."
+    },
+    {
+     "q": "Explain why the file should be closed after use.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Data that waits in memory is written to the disk",
+      "The file is free for other programs and memory is released"
+     ],
+     "modelAnswer": "Closing makes sure that all data is really saved, and frees the file for other programs."
+    }
+   ],
+   "context": "The file scores.txt has one whole number per line."
+  },
+  {
+   "topic": "B3.1 Fundamentals of OOP for a single class",
+   "title": "A class for a bank account",
+   "parts": [
+    {
+     "q": "Distinguish between a class and an object, using this example.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "`Account` is the class, a plan for all accounts",
+      "An object is one account with its own values, such as `Account(\"Aylin\", 50)`"
+     ],
+     "modelAnswer": "The class Account describes what every account has and can do. An object is one real account, such as Account(\"Aylin\", 50)."
+    },
+    {
+     "q": "Explain why the balance is private (`__balance`).",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Encapsulation: other code can't change it directly",
+      "It can change only through methods that check the values, such as `deposit`"
+     ],
+     "modelAnswer": "Other parts of the program can't set the balance to any number they like. They must use the methods, which can check the amount first."
+    },
+    {
+     "q": "Construct a method `withdraw` that takes money out only if the amount is positive and the balance is large enough, and returns whether it worked.",
+     "marks": 3,
+     "commandTerm": "Construct",
+     "points": [
+      "It checks that the amount is positive and not larger than the balance",
+      "It lowers the balance",
+      "It returns True or False"
+     ],
+     "modelAnswer": "Inside the class:\n```\ndef withdraw(self, amount):\n    if amount > 0 and amount <= self.__balance:\n        self.__balance = self.__balance - amount\n        return True\n    return False\n```"
+    },
+    {
+     "q": "An object is made with `a = Account(\"Aylin\", 50)`. Then `a.deposit(20)`, `a.deposit(-5)` and `a.withdraw(100)` are called. Determine the balance.",
+     "marks": 2,
+     "commandTerm": "Determine",
+     "points": [
+      "The deposit of −5 and the withdrawal of 100 are refused",
+      "70"
+     ],
+     "modelAnswer": "50 + 20 = 70. The other two calls change nothing."
+    }
+   ],
+   "context": "```\nclass Account:\n    def __init__(self, owner, balance):\n        self.owner = owner\n        self.__balance = balance\n\n    def deposit(self, amount):\n        if amount > 0:\n            self.__balance = self.__balance + amount\n\n    def get_balance(self):\n        return self.__balance\n```"
+  },
+  {
+   "topic": "B3.2 Fundamentals of OOP for multiple classes (HL)",
+   "title": "Shapes that share a parent",
+   "parts": [
+    {
+     "q": "Identify an example of inheritance and an example of overriding in this code.",
+     "marks": 2,
+     "commandTerm": "Identify",
+     "points": [
+      "`Rectangle` inherits from `Shape`",
+      "`area` in `Rectangle` replaces `area` in `Shape`"
+     ],
+     "modelAnswer": "Rectangle inherits from Shape, so it has a name. It overrides the method area."
+    },
+    {
+     "q": "Construct a class `Square` that inherits from `Rectangle` and needs only one side.",
+     "marks": 3,
+     "commandTerm": "Construct",
+     "points": [
+      "`class Square(Rectangle)`",
+      "A constructor with one parameter",
+      "It calls the constructor of the parent with the side twice"
+     ],
+     "modelAnswer": "```\nclass Square(Rectangle):\n    def __init__(self, side):\n        super().__init__(side, side)\n```"
+    },
+    {
+     "q": "Explain what polymorphism means, using a list of different shapes.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The same call, `s.area()`, works for every shape in the list",
+      "Each object runs its own version of the method",
+      "New shapes can be added without changing the loop"
+     ],
+     "modelAnswer": "A loop can call s.area() for each shape s. Python uses the method that belongs to the object's class, so a rectangle and a circle each calculate their own area. A new class works without any change to the loop."
+    },
+    {
+     "q": "Distinguish between composition and aggregation.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Composition: the part can't exist without the whole, such as rooms of a house",
+      "Aggregation: the part can exist on its own, such as players in a team"
+     ],
+     "modelAnswer": "In composition the parts belong to the whole and disappear with it, like the rooms of a house. In aggregation the parts live on their own, like the players of a team."
+    }
+   ],
+   "context": "```\nclass Shape:\n    def __init__(self, name):\n        self.name = name\n\n    def area(self):\n        return 0\n\nclass Rectangle(Shape):\n    def __init__(self, width, height):\n        super().__init__(\"rectangle\")\n        self.width = width\n        self.height = height\n\n    def area(self):\n        return self.width * self.height\n```"
+  },
+  {
+   "topic": "B4.1 Fundamentals of ADTs (HL)",
+   "title": "Trees, sets and hash tables",
+   "parts": [
+    {
+     "q": "The values 50, 30, 70, 20, 40, 60 are added in this order to an empty binary search tree. State the children of 50, of 30 and of 70.",
+     "marks": 3,
+     "commandTerm": "Construct",
+     "points": [
+      "50: 30 on the left, 70 on the right",
+      "30: 20 on the left, 40 on the right",
+      "70: 60 on the left, nothing on the right"
+     ],
+     "modelAnswer": "50 has 30 and 70. 30 has 20 and 40. 70 has only a left child, 60."
+    },
+    {
+     "q": "State the order in which an in-order traversal visits these values, and what is special about it.",
+     "marks": 2,
+     "commandTerm": "State",
+     "points": [
+      "20, 30, 40, 50, 60, 70",
+      "The values come out sorted"
+     ],
+     "modelAnswer": "20, 30, 40, 50, 60, 70. In-order traversal of a binary search tree gives the values in ascending order."
+    },
+    {
+     "q": "Explain how a linked list can add an item at the front faster than an array.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "In a linked list a new node only needs a pointer to the old first node",
+      "So it takes the same time for any length, O(1)",
+      "In an array all items must move one place, O(n)"
+     ],
+     "modelAnswer": "The new node points to the old head and becomes the head, which takes constant time. In an array every item has to move one place to the right, so the time grows with the length."
+    },
+    {
+     "q": "Outline how a hash table finds a value from its key.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "A hash function turns the key into an index",
+      "The value is stored at this index, with a way to deal with collisions"
+     ],
+     "modelAnswer": "A hash function calculates an index from the key, and the value is stored there, so it is usually found in one step. If two keys give the same index (a collision), both can be kept in a small list at that place."
+    }
+   ]
+  }
+ ]
+}

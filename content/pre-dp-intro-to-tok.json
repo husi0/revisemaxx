@@ -1,0 +1,986 @@
+{
+  "slug": "pre-dp-intro-to-tok",
+  "name": "Intro to TOK",
+  "description": "A first look at Theory of Knowledge, the DP core course that asks how we know what we claim to know: knowledge questions, perspectives, evidence, truth and bias, with the course structure and assessments explained along the way.",
+  "level": "Pre-DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/theory-of-knowledge/",
+  "topics": [
+    {
+      "name": "Knowledge questions",
+      "summary": "How to turn a real-life situation into an open, general question about knowledge itself, the basic skill behind every part of TOK.",
+      "syllabus": "Extra foundation topic. It isn't one of the school units, but DP courses build on it.",
+      "notes": [
+        "A knowledge question is a question about knowledge itself (how it is produced, shared, justified or used), not a question about a particular fact in a subject.",
+        "Good knowledge questions are open and contestable, so reasonable people could answer them differently, and they are written in general terms using TOK concepts such as evidence, certainty, truth, interpretation, justification or perspective.",
+        "TOK moves between three levels: a real-life situation (a news story, an experiment, an artwork), a knowledge question it raises, and claims and counterclaims that answer that question.",
+        "The current course (first assessed in 2022) has a core theme, 'knowledge and the knower', two optional themes chosen from five (knowledge and technology, language, politics, religion, and indigenous societies), and five areas of knowledge: history, the human sciences, the natural sciences, mathematics and the arts.",
+        "Each theme and area of knowledge is explored through the same four elements of the knowledge framework: scope, perspectives, methods and tools, and ethics.",
+        "TOK is assessed by an exhibition (one third of the grade, marked by your teacher) and an essay on one of six prescribed titles (two thirds, marked externally), and the TOK grade combines with the extended essay grade to give up to 3 bonus diploma points."
+      ],
+      "definitions": [
+        [
+          "Knowledge question",
+          "An open, contestable question about knowledge itself, phrased in general terms and using TOK concepts, for example 'How can we decide which of two conflicting sources is more reliable?'"
+        ],
+        [
+          "Area of knowledge (AOK)",
+          "A broad field of organised knowledge with its own methods; TOK studies five: history, the human sciences, the natural sciences, mathematics and the arts."
+        ],
+        [
+          "Knowledge framework",
+          "The four elements used to compare themes and areas of knowledge in TOK: scope, perspectives, methods and tools, and ethics."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which of these is the best example of a knowledge question?",
+          "options": [
+            "When did the French Revolution begin?",
+            "Is the Earth's average temperature rising?",
+            "To what extent can a historian's interpretation of the past be objective?",
+            "Who painted the Mona Lisa?"
+          ],
+          "answer": 2,
+          "explanation": "It is about knowledge itself (objectivity and interpretation), it is open to debate and it is general. The others are first-order factual questions answered inside a subject."
+        },
+        {
+          "q": "Which of these is the core theme of the TOK course?",
+          "options": [
+            "Knowledge and the knower",
+            "Knowledge and technology",
+            "Knowledge and politics",
+            "Knowledge and language"
+          ],
+          "answer": 0,
+          "explanation": "'Knowledge and the knower' is the compulsory core theme. The other three are among the five optional themes, of which students study two."
+        },
+        {
+          "q": "How many areas of knowledge are studied in the current TOK course?",
+          "options": [
+            "Three",
+            "Eight",
+            "Six",
+            "Five"
+          ],
+          "answer": 3,
+          "explanation": "The five AOKs are history, the human sciences, the natural sciences, mathematics and the arts."
+        },
+        {
+          "q": "Which feature makes 'How do we know what we know?' too vague to work well as a knowledge question in an essay?",
+          "options": [
+            "It mentions knowledge",
+            "It is too broad to connect clearly to specific methods or areas of knowledge",
+            "It is a closed question",
+            "It uses a TOK concept"
+          ],
+          "answer": 1,
+          "explanation": "It is a fine starting point for the course but so broad that it gives no focus. A useful knowledge question names a concept and a context, such as the role of evidence in the natural sciences."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name the five optional themes in TOK.",
+          "Knowledge and technology, knowledge and language, knowledge and politics, knowledge and religion, knowledge and indigenous societies (students study two)."
+        ],
+        [
+          "What are the four elements of the knowledge framework?",
+          "Scope, perspectives, methods and tools, and ethics."
+        ],
+        [
+          "What makes a knowledge question 'open'?",
+          "It has more than one plausible answer, so it can be argued with claims and counterclaims."
+        ],
+        [
+          "How is the TOK grade made up?",
+          "Exhibition: one third (internal). Essay on a prescribed title: two thirds (external). The grade combines with the EE grade for up to 3 bonus points."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A news report says a new study shows that teenagers who use social media for over three hours a day sleep less. Identify a knowledge question raised by this situation and explain why it is a knowledge question.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States a relevant question about knowledge (for example about how far correlation can justify a claim, or how reliable studies in the human sciences are)",
+              "keywords": [
+                "to what extent",
+                "how can we",
+                "how do we know",
+                "how far",
+                "what counts as",
+                "how reliable"
+              ]
+            },
+            {
+              "point": "The question uses a TOK concept such as evidence, certainty, justification, reliability or causation",
+              "keywords": [
+                "evidence",
+                "certain",
+                "justif",
+                "reliab",
+                "causat",
+                "cause"
+              ]
+            },
+            {
+              "point": "Explains that it is about knowledge itself rather than the specific facts of the study",
+              "keywords": [
+                "about knowledge",
+                "knowledge itself",
+                "rather than",
+                "not about the",
+                "second-order",
+                "second order"
+              ]
+            },
+            {
+              "point": "Explains that it is open or contestable and general, not tied to this one case",
+              "keywords": [
+                "open",
+                "contest",
+                "debat",
+                "more than one",
+                "general",
+                "different answers"
+              ]
+            }
+          ],
+          "modelAnswer": "One knowledge question is: 'To what extent can a correlation found in the human sciences justify a claim about cause and effect?' This is a knowledge question because it asks about how we justify knowledge, using the concepts of evidence and causation, rather than asking whether this particular study is right. It is open and contestable, since people could argue that strong patterns across many studies count as good evidence, or that without controlled experiments we can never be sure of the cause. It is also general, so it applies to many studies beyond this one."
+        },
+        {
+          "q": "Outline the two components of TOK assessment.",
+          "marks": 4,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Exhibition: three objects linked to one of the IA prompts",
+              "keywords": [
+                "three objects",
+                "3 objects",
+                "objects",
+                "prompt"
+              ]
+            },
+            {
+              "point": "Exhibition is internally assessed, worth one third, or limited to 950 words",
+              "keywords": [
+                "internal",
+                "one third",
+                "1/3",
+                "33",
+                "950"
+              ]
+            },
+            {
+              "point": "Essay on one of six prescribed titles",
+              "keywords": [
+                "prescribed title",
+                "six titles",
+                "6 titles",
+                "prescribed"
+              ]
+            },
+            {
+              "point": "Essay is externally assessed, worth two thirds, or limited to 1,600 words",
+              "keywords": [
+                "external",
+                "two thirds",
+                "2/3",
+                "67",
+                "1,600",
+                "1600"
+              ]
+            }
+          ],
+          "modelAnswer": "The first component is the TOK exhibition: students choose one of the IB's IA prompts and present three objects that show how TOK appears in the world, with a commentary of up to 950 words in total. It is marked by the teacher, moderated by the IB and is worth one third of the grade. The second is the TOK essay, written on one of six prescribed titles released by the IB, up to 1,600 words long, marked externally and worth two thirds of the grade."
+        }
+      ]
+    },
+    {
+      "name": "Perspectives",
+      "summary": "How a knower's background, culture, values and position shape what they notice, believe and accept as knowledge.",
+      "syllabus": "Extra foundation topic. It isn't one of the school units, but DP courses build on it.",
+      "notes": [
+        "A perspective is a point of view shaped by factors such as culture, language, upbringing, values, interests and experience, and everyone knows from some perspective.",
+        "Perspectives is one of the four elements of the TOK knowledge framework, so you can ask of any area of knowledge how different perspectives shape what is studied and how it is interpreted.",
+        "The same evidence can be interpreted differently from different perspectives, for example historians from two countries may describe the same war in very different terms.",
+        "Considering several perspectives can make knowledge more complete, which is why science uses peer review and history compares sources from different sides.",
+        "Accepting that perspectives differ does not mean every view is equally well supported: some can be backed by stronger evidence or reasoning than others, which is the problem with extreme relativism.",
+        "The core theme, knowledge and the knower, asks you to reflect on your own perspective: what communities you belong to and how they shape what you take for granted."
+      ],
+      "definitions": [
+        [
+          "Perspective",
+          "A particular way of seeing and interpreting the world, shaped by a knower's culture, values, experiences and position."
+        ],
+        [
+          "Relativism",
+          "The view that knowledge or truth depends on one's perspective or culture, so there is no single standard for judging between views."
+        ],
+        [
+          "Knowledge community",
+          "A group of knowers who share methods, assumptions and language, such as a community of scientists, historians or a religious group."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Two newspapers report the same protest. One calls the crowd 'activists', the other calls it 'a mob'. What does this best show?",
+          "options": [
+            "One newspaper must be lying about the facts",
+            "Language choices can reflect and shape a perspective",
+            "Perspectives have no effect on reporting",
+            "Protests cannot be reported objectively at all"
+          ],
+          "answer": 1,
+          "explanation": "Both papers may report the same events, but word choice reveals and shapes their perspective. This does not prove either is lying or that objectivity is impossible."
+        },
+        {
+          "q": "Which statement is the strongest objection to extreme relativism?",
+          "options": [
+            "People from different cultures often disagree",
+            "Perspectives are shaped by experience",
+            "Some claims, such as the Earth orbits the Sun, are supported by far stronger evidence than their alternatives",
+            "Language influences how we think"
+          ],
+          "answer": 2,
+          "explanation": "Extreme relativism says all views are equally valid. Showing that evidence can make some claims much better supported than others is a direct challenge to that view."
+        },
+        {
+          "q": "Which of these is one of the four elements of the TOK knowledge framework?",
+          "options": [
+            "Perspectives",
+            "Emotion",
+            "Memory",
+            "Faith"
+          ],
+          "answer": 0,
+          "explanation": "The four elements are scope, perspectives, methods and tools, and ethics. Emotion, memory and faith were ways of knowing in the older course structure."
+        },
+        {
+          "q": "Why do scientific journals use peer review?",
+          "options": [
+            "To make sure only one perspective is published",
+            "To speed up publication",
+            "To guarantee that research is completely certain",
+            "To have other experts check methods and conclusions from outside the author's own perspective"
+          ],
+          "answer": 3,
+          "explanation": "Peer review brings in other experts who may spot errors or assumptions the authors missed. It improves reliability but does not guarantee certainty."
+        }
+      ],
+      "flashcards": [
+        [
+          "Give three factors that shape a knower's perspective.",
+          "Any three of: culture, language, values, upbringing, religion, gender, age, education, experiences, interests."
+        ],
+        [
+          "Why can multiple perspectives strengthen knowledge?",
+          "They can reveal blind spots, assumptions and errors that a single perspective would miss."
+        ],
+        [
+          "What is the problem with saying 'it's all just perspective'?",
+          "It ignores that some views are backed by much stronger evidence or reasoning than others."
+        ],
+        [
+          "Which TOK theme focuses on your own perspective as a knower?",
+          "The core theme: knowledge and the knower."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Discuss the claim that differences in perspective make it impossible to reach shared knowledge.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Supports the claim: perspectives shape how evidence is interpreted, with an example",
+              "keywords": [
+                "interpret",
+                "culture",
+                "value",
+                "background",
+                "differ"
+              ]
+            },
+            {
+              "point": "Gives a counterclaim: shared methods, evidence or peer review allow agreement across perspectives",
+              "keywords": [
+                "method",
+                "evidence",
+                "peer review",
+                "peer-review",
+                "agree",
+                "consensus",
+                "replicat"
+              ]
+            },
+            {
+              "point": "Uses a relevant example from an area of knowledge (for example history, science or the arts)",
+              "keywords": [
+                "histor",
+                "scien",
+                "art",
+                "mathemat",
+                "human science",
+                "experiment"
+              ]
+            },
+            {
+              "point": "Reaches a balanced conclusion (for example that perspectives make agreement harder but not impossible)",
+              "keywords": [
+                "harder",
+                "not impossible",
+                "to some extent",
+                "however",
+                "balance",
+                "in conclusion",
+                "overall"
+              ]
+            }
+          ],
+          "modelAnswer": "Perspectives clearly affect knowledge: historians in two countries can interpret the same treaty as a betrayal or as a fair settlement, because of national values and the sources they trust. However, shared methods allow people with different perspectives to agree. In the natural sciences, an experiment can be repeated by scientists anywhere, and peer review exposes individual assumptions, so a broad consensus emerges, for example on the structure of DNA. Overall, perspectives make shared knowledge harder to reach, especially in history and the arts, but agreed methods and evidence mean it is not impossible."
+        },
+        {
+          "q": "Explain why it is useful for a historian to consult sources written from more than one perspective.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Each source reflects its author's perspective, values or purpose",
+              "keywords": [
+                "author",
+                "bias",
+                "purpose",
+                "value",
+                "point of view",
+                "perspective"
+              ]
+            },
+            {
+              "point": "Comparing sources reveals gaps, contradictions or one-sided accounts",
+              "keywords": [
+                "compar",
+                "gap",
+                "contradict",
+                "one-sided",
+                "one sided",
+                "missing",
+                "cross-check",
+                "corroborat"
+              ]
+            },
+            {
+              "point": "This leads to a more complete, balanced or reliable interpretation",
+              "keywords": [
+                "complete",
+                "balanced",
+                "reliable",
+                "fuller",
+                "accurate",
+                "justified"
+              ]
+            }
+          ],
+          "modelAnswer": "Every source is written by someone with a particular perspective and purpose, such as a government defending its policy. By comparing accounts from different sides, the historian can spot where they agree, where they contradict each other and what one side leaves out. This allows a more complete and better justified interpretation of what happened than any single source could give."
+        }
+      ]
+    },
+    {
+      "name": "Evidence",
+      "summary": "What counts as evidence in different areas of knowledge, and how we judge whether evidence is strong enough to justify a claim.",
+      "syllabus": "Extra foundation topic. It isn't one of the school units, but DP courses build on it.",
+      "notes": [
+        "Evidence is anything offered to support or challenge a claim, and TOK asks what counts as good evidence and how much is enough to justify a belief.",
+        "Different areas of knowledge use different kinds of evidence: the natural sciences rely on observation and repeatable experiments, history on sources and documents, mathematics on proof rather than observation, and the arts often on interpretation and response.",
+        "Strong evidence is usually relevant, reliable, sufficient in amount, and confirmed by independent sources or repeated tests.",
+        "A correlation (two things happening together) is evidence of a link but not, on its own, proof that one causes the other, because a third factor may explain both.",
+        "Karl Popper argued that a scientific claim should be falsifiable: it must be possible to imagine evidence that would show it to be false.",
+        "In the TOK exhibition, each object acts as evidence that a TOK prompt shows up in the real world, so you must justify clearly how each object links to the prompt."
+      ],
+      "definitions": [
+        [
+          "Evidence",
+          "Information, such as observations, data, sources or testimony, that is used to support or challenge a knowledge claim."
+        ],
+        [
+          "Falsifiability",
+          "Popper's criterion that a scientific claim must be testable in a way that could, in principle, show it to be false."
+        ],
+        [
+          "Testimony",
+          "Knowledge passed on by other people, such as teachers, experts, witnesses or books, that we accept without checking ourselves."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which kind of justification is most central to knowledge in mathematics?",
+          "options": [
+            "Repeated measurement",
+            "Eyewitness testimony",
+            "Deductive proof from axioms",
+            "Public opinion surveys"
+          ],
+          "answer": 2,
+          "explanation": "Mathematical knowledge is established by proof: logical deduction from axioms and earlier results, not by observation."
+        },
+        {
+          "q": "A study finds that towns with more ice cream sales also have more drownings. What is the best conclusion?",
+          "options": [
+            "There is a correlation, possibly explained by a third factor such as hot weather",
+            "Ice cream causes drowning",
+            "Drowning causes people to buy ice cream",
+            "The data must be false"
+          ],
+          "answer": 0,
+          "explanation": "Both rise in hot weather, when more people swim and buy ice cream. Correlation alone does not show causation."
+        },
+        {
+          "q": "Which claim is NOT falsifiable in Popper's sense?",
+          "options": [
+            "Water boils at 100 °C at standard atmospheric pressure",
+            "All swans are white",
+            "Metals expand when heated",
+            "Invisible beings that leave no trace influence everything we do"
+          ],
+          "answer": 3,
+          "explanation": "No observation could ever count against a claim about beings that leave no trace, so it cannot be tested. The other claims could be shown false by evidence."
+        },
+        {
+          "q": "Most of what you know about distant countries you have never visited depends mainly on what?",
+          "options": [
+            "Mathematical proof",
+            "Testimony from others",
+            "Personal experiment",
+            "Intuition alone"
+          ],
+          "answer": 1,
+          "explanation": "You rely on books, teachers, media and other people, which is testimony. This raises the TOK question of when it is reasonable to trust it."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name four qualities of strong evidence.",
+          "Relevant, reliable, sufficient, and independently confirmed or repeatable."
+        ],
+        [
+          "Why is correlation not the same as causation?",
+          "Two things can happen together because of chance or a third factor, so a link does not prove one causes the other."
+        ],
+        [
+          "What kind of evidence does a historian mainly use?",
+          "Sources: documents, artefacts, records and testimony from the past, which must be interpreted."
+        ],
+        [
+          "How does the TOK exhibition use 'evidence'?",
+          "Each of the three objects is used to show and justify how a chosen IA prompt appears in the real world."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Compare the role of evidence in the natural sciences and in history.",
+          "marks": 4,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Natural sciences use observation, measurement or experiments that can be repeated",
+              "keywords": [
+                "experiment",
+                "observ",
+                "measur",
+                "repeat",
+                "replicat",
+                "test"
+              ]
+            },
+            {
+              "point": "History relies on sources from the past that cannot be repeated or re-tested",
+              "keywords": [
+                "source",
+                "document",
+                "artefact",
+                "artifact",
+                "record",
+                "cannot be repeated",
+                "past"
+              ]
+            },
+            {
+              "point": "Similarity: both use evidence to justify claims and both involve interpretation",
+              "keywords": [
+                "both",
+                "similar",
+                "interpret",
+                "justify",
+                "support"
+              ]
+            },
+            {
+              "point": "Difference in certainty or interpretation (for example science can test predictions, while history involves more selection or interpretation of incomplete evidence)",
+              "keywords": [
+                "predict",
+                "incomplete",
+                "select",
+                "certain",
+                "whereas",
+                "while",
+                "however"
+              ]
+            }
+          ],
+          "modelAnswer": "In the natural sciences evidence comes from observation and experiments that other scientists can repeat, for example measuring how a reaction rate changes with temperature. In history the evidence is sources such as letters and official records, and past events cannot be repeated. Both use evidence to justify claims, and in both the evidence must be interpreted. However, scientists can test new predictions, while historians must work with incomplete evidence that survived by chance and select which sources matter, so interpretation plays a larger role."
+        },
+        {
+          "q": "Explain why scientists value falsifiable claims.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "A falsifiable claim could be shown false by some possible observation or test",
+              "keywords": [
+                "shown false",
+                "proven wrong",
+                "proved wrong",
+                "disprove",
+                "tested",
+                "testable",
+                "could be false"
+              ]
+            },
+            {
+              "point": "This allows the claim to be tested against evidence",
+              "keywords": [
+                "evidence",
+                "test",
+                "experiment",
+                "observ"
+              ]
+            },
+            {
+              "point": "Claims that survive tests gain support, while unfalsifiable claims cannot be checked, so they give no real scientific knowledge",
+              "keywords": [
+                "survive",
+                "gain support",
+                "confidence",
+                "cannot be checked",
+                "untestable",
+                "not scientific",
+                "unscientific"
+              ]
+            }
+          ],
+          "modelAnswer": "A falsifiable claim is one that some possible observation could show to be false, such as 'all metals expand when heated'. This means it can be tested against evidence through experiments. If it survives many tests, scientists gain confidence in it; a claim that no evidence could ever challenge cannot be checked, so it does not add to scientific knowledge."
+        }
+      ]
+    },
+    {
+      "name": "Truth",
+      "summary": "What it means for a claim to be true, the main theories of truth, and how truth differs from belief and certainty.",
+      "syllabus": "Extra foundation topic. It isn't one of the school units, but DP courses build on it.",
+      "notes": [
+        "A belief is something a person holds to be true, but believing something does not make it true, and a long tradition in philosophy describes knowledge as justified true belief.",
+        "The correspondence theory says a claim is true if it matches the facts of the world, as in 'snow is white' being true when snow really is white.",
+        "The coherence theory says a claim is true if it fits consistently with a wider system of accepted beliefs, which suits mathematics, where results must not contradict the axioms.",
+        "The pragmatic theory says a claim is true if believing it works or is useful in practice, which raises the problem that false beliefs can sometimes be useful.",
+        "Truth is not the same as certainty: scientific theories are accepted as our best current account, yet they remain open to revision if new evidence appears.",
+        "Some areas, such as the arts or ethics, raise the question of whether there can be truth at all, or whether claims there are better described as interpretations or values."
+      ],
+      "definitions": [
+        [
+          "Correspondence theory of truth",
+          "The view that a statement is true if it matches, or corresponds to, the way the world actually is."
+        ],
+        [
+          "Coherence theory of truth",
+          "The view that a statement is true if it is consistent with a larger set of beliefs or propositions already accepted."
+        ],
+        [
+          "Justified true belief",
+          "The classical account of knowledge: to know something you must believe it, it must be true, and you must have good reasons for believing it."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "'The statement \"Paris is the capital of France\" is true because Paris really is France's capital.' Which theory of truth does this reflect?",
+          "options": [
+            "Pragmatic theory",
+            "Coherence theory",
+            "Consensus theory",
+            "Correspondence theory"
+          ],
+          "answer": 3,
+          "explanation": "The statement is called true because it matches the facts of the world, which is the correspondence theory."
+        },
+        {
+          "q": "In mathematics, a new theorem is accepted when it follows from and does not contradict the axioms. Which theory of truth fits this best?",
+          "options": [
+            "Coherence theory",
+            "Correspondence theory",
+            "Pragmatic theory",
+            "Relativist theory"
+          ],
+          "answer": 0,
+          "explanation": "The theorem's truth depends on its consistency with the accepted system of axioms and results, which matches the coherence theory."
+        },
+        {
+          "q": "Which is the main criticism of the pragmatic theory of truth?",
+          "options": [
+            "It ignores whether a belief is useful",
+            "A belief can be useful without being true",
+            "It only applies to mathematics",
+            "It requires perfect certainty"
+          ],
+          "answer": 1,
+          "explanation": "A comforting or convenient belief can 'work' for someone and still be false, so usefulness seems to be a poor test of truth."
+        },
+        {
+          "q": "Before 1915, Newton's theory of gravity was widely accepted, but Einstein's general relativity later gave more accurate predictions. What does this best illustrate?",
+          "options": [
+            "Newton's theory was never useful",
+            "Scientific knowledge is certain once accepted",
+            "Accepted knowledge can be revised in light of new evidence",
+            "Truth depends on who is the most famous scientist"
+          ],
+          "answer": 2,
+          "explanation": "Newton's theory still works well in most situations, but it was refined when better evidence and theory appeared. Scientific knowledge is provisional."
+        }
+      ],
+      "flashcards": [
+        [
+          "State the three conditions of 'justified true belief'.",
+          "You believe the claim, the claim is true, and you have good justification for believing it."
+        ],
+        [
+          "What does the pragmatic theory of truth say?",
+          "A claim is true if believing it works or proves useful in practice."
+        ],
+        [
+          "What is the difference between truth and certainty?",
+          "Truth is about whether a claim matches reality; certainty is about how sure we are, and we can be certain and still wrong."
+        ],
+        [
+          "Why might the coherence theory be a problem on its own?",
+          "A set of beliefs can be fully consistent but still all false, like a well-constructed fictional world."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Compare the correspondence and coherence theories of truth, using an example for each.",
+          "marks": 4,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Correspondence: true if it matches facts or reality",
+              "keywords": [
+                "match",
+                "fact",
+                "reality",
+                "the world",
+                "correspond"
+              ]
+            },
+            {
+              "point": "Example of correspondence (for example a scientific observation or everyday fact)",
+              "keywords": [
+                "snow",
+                "observ",
+                "measur",
+                "capital",
+                "water",
+                "sky"
+              ]
+            },
+            {
+              "point": "Coherence: true if consistent with a wider set of accepted beliefs",
+              "keywords": [
+                "consistent",
+                "fits",
+                "coheren",
+                "system",
+                "other beliefs",
+                "contradict"
+              ]
+            },
+            {
+              "point": "Example of coherence (for example mathematics, a legal system, or a detective fitting clues together)",
+              "keywords": [
+                "mathemat",
+                "axiom",
+                "theorem",
+                "proof",
+                "law",
+                "detective",
+                "clue"
+              ]
+            }
+          ],
+          "modelAnswer": "The correspondence theory says a claim is true if it matches reality: 'the kettle is boiling' is true if, when you look, it really is. The coherence theory says a claim is true if it fits consistently with a wider set of accepted beliefs: in mathematics, a theorem counts as true because it follows from the axioms without contradiction, not because we observe it. Correspondence suits everyday and scientific claims about the physical world, while coherence suits systems like mathematics, though a fully consistent story could still be false."
+        },
+        {
+          "q": "To what extent is it possible to know that a scientific theory is true?",
+          "marks": 4,
+          "commandTerm": "To what extent",
+          "markScheme": [
+            {
+              "point": "Theories are supported by repeated evidence and successful predictions",
+              "keywords": [
+                "evidence",
+                "predict",
+                "experiment",
+                "repeated",
+                "support"
+              ]
+            },
+            {
+              "point": "But theories are provisional or open to revision, so they are not absolutely certain",
+              "keywords": [
+                "provisional",
+                "revis",
+                "replaced",
+                "not certain",
+                "uncertain",
+                "tentative"
+              ]
+            },
+            {
+              "point": "Uses an example of a revised or well-supported theory",
+              "keywords": [
+                "newton",
+                "einstein",
+                "atom",
+                "evolution",
+                "plate tectonics",
+                "geocentric",
+                "heliocentric",
+                "germ theory"
+              ]
+            },
+            {
+              "point": "Reaches a judgement (for example we can have strong justified confidence but not absolute certainty)",
+              "keywords": [
+                "to some extent",
+                "strong",
+                "confiden",
+                "best available",
+                "best current",
+                "overall",
+                "in conclusion"
+              ]
+            }
+          ],
+          "modelAnswer": "Scientific theories are supported by large amounts of repeatable evidence and by predictions that come true, which gives strong reasons to accept them. However, they remain provisional: Newton's theory of gravity was accepted for over two centuries before Einstein's general relativity explained observations it could not, such as details of Mercury's orbit. So we can be justified in accepting a well-tested theory as our best current account of the truth, but we can never be absolutely certain it will not be revised."
+        }
+      ]
+    },
+    {
+      "name": "Bias",
+      "summary": "The systematic tendencies that can distort how knowledge is gathered, interpreted and shared, and the methods used to reduce them.",
+      "syllabus": "Extra foundation topic. It isn't one of the school units, but DP courses build on it.",
+      "notes": [
+        "Bias is a systematic leaning that pushes judgements in one direction, and it can affect individuals (cognitive bias), methods (sampling bias) and whole communities (cultural bias).",
+        "Confirmation bias is the tendency to notice, search for and remember evidence that supports what we already believe, while ignoring evidence against it.",
+        "Selection or sampling bias happens when the evidence collected is not representative, for example surveying only your friends about a school-wide issue.",
+        "Cultural bias, sometimes called ethnocentrism, is judging other cultures by the standards of your own, which can distort fields such as history and the human sciences.",
+        "Areas of knowledge build in tools to reduce bias: random sampling and double-blind trials in science and the human sciences, peer review, and comparing sources from different sides in history.",
+        "Bias can rarely be removed completely, so a key TOK skill is recognising your own biases and being open about them rather than claiming to be perfectly neutral."
+      ],
+      "definitions": [
+        [
+          "Confirmation bias",
+          "The tendency to seek, interpret and remember information in ways that confirm what you already believe."
+        ],
+        [
+          "Sampling bias",
+          "Distortion that arises when a sample is not representative of the whole population it is meant to describe."
+        ],
+        [
+          "Double-blind trial",
+          "An experiment in which neither the participants nor the researchers who interact with them know who is in the treatment group, to stop expectations affecting the results."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A student who believes a diet works only reads success stories online and skips articles that criticise it. Which bias is this?",
+          "options": [
+            "Sampling bias",
+            "Confirmation bias",
+            "Publication bias",
+            "Anchoring bias"
+          ],
+          "answer": 1,
+          "explanation": "Seeking only information that supports an existing belief is confirmation bias."
+        },
+        {
+          "q": "A school asks about lunch quality by surveying only students who stay after school for clubs. What is the main problem?",
+          "options": [
+            "The sample may not represent all students",
+            "The survey is too long",
+            "The questions are about food",
+            "There is no problem"
+          ],
+          "answer": 0,
+          "explanation": "Club members are a particular group, so their views may differ from the whole school. This is sampling or selection bias."
+        },
+        {
+          "q": "What is the main purpose of a double-blind design in a medical trial?",
+          "options": [
+            "To reduce the cost of the trial",
+            "To make the trial shorter",
+            "To make sure every participant gets the new drug",
+            "To stop the expectations of patients and researchers from affecting the results"
+          ],
+          "answer": 3,
+          "explanation": "If no one knows who is receiving the real treatment, their expectations cannot influence how they behave, report symptoms or record outcomes."
+        },
+        {
+          "q": "An early European explorer described a society as 'primitive' because it had no written laws like those in Europe. Which bias is most evident?",
+          "options": [
+            "Confirmation bias only",
+            "Sampling bias",
+            "Cultural bias (ethnocentrism)",
+            "Recency bias"
+          ],
+          "answer": 2,
+          "explanation": "Judging another society by the standards of your own culture is cultural bias, also called ethnocentrism."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name three types of bias relevant to TOK.",
+          "Any three of: confirmation bias, sampling or selection bias, cultural bias, publication bias, anchoring bias, implicit bias."
+        ],
+        [
+          "How does random sampling reduce bias?",
+          "Every member of the population has an equal chance of being chosen, so the sample is more likely to be representative."
+        ],
+        [
+          "What is publication bias?",
+          "The tendency for studies with positive or exciting results to be published more often than studies that find no effect."
+        ],
+        [
+          "Can bias be completely removed from knowledge?",
+          "Rarely; methods can reduce it, and knowers can acknowledge it, but every knower has some perspective."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how two different methods used in the natural or human sciences help to reduce bias.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Names a valid method (for example random sampling, control group, double-blind trial, peer review, replication)",
+              "keywords": [
+                "random",
+                "control group",
+                "double-blind",
+                "double blind",
+                "blind",
+                "peer review",
+                "peer-review",
+                "replicat",
+                "repeat"
+              ]
+            },
+            {
+              "point": "Explains how the first method reduces bias",
+              "keywords": [
+                "representative",
+                "expectation",
+                "equal chance",
+                "compare",
+                "fair"
+              ]
+            },
+            {
+              "point": "Names a second valid method",
+              "keywords": [
+                "random",
+                "control group",
+                "double-blind",
+                "double blind",
+                "blind",
+                "peer review",
+                "peer-review",
+                "replicat",
+                "repeat"
+              ]
+            },
+            {
+              "point": "Explains how the second method reduces bias",
+              "keywords": [
+                "other experts",
+                "independent",
+                "check",
+                "same result",
+                "spot error",
+                "scrutin",
+                "not know"
+              ]
+            }
+          ],
+          "modelAnswer": "Random sampling gives every member of a population an equal chance of being selected, so the sample is more likely to be representative and the results are not skewed towards one group. Double-blind trials hide from both participants and researchers who is getting the real treatment, so their expectations cannot influence what they report or record. In addition, peer review means independent experts check the methods and conclusions before publication, which helps catch errors and assumptions the original researchers missed."
+        },
+        {
+          "q": "Discuss whether it is ever possible for a knower to be completely free of bias.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Argues that every knower has a perspective shaped by culture, experience or values",
+              "keywords": [
+                "perspective",
+                "culture",
+                "experience",
+                "value",
+                "background",
+                "upbringing"
+              ]
+            },
+            {
+              "point": "Gives an example of a bias that affects knowers without them noticing (for example confirmation or implicit bias)",
+              "keywords": [
+                "confirmation",
+                "implicit",
+                "unconscious",
+                "without realis",
+                "without realiz",
+                "without noticing"
+              ]
+            },
+            {
+              "point": "Counterclaim: methods or communities can reduce bias, for example peer review, blind trials or comparing sources",
+              "keywords": [
+                "peer review",
+                "peer-review",
+                "blind",
+                "method",
+                "compar",
+                "reduce",
+                "minimi"
+              ]
+            },
+            {
+              "point": "Reaches a balanced judgement, for example complete freedom is unlikely but bias can be reduced and acknowledged",
+              "keywords": [
+                "unlikely",
+                "not completely",
+                "reduce",
+                "acknowledg",
+                "aware",
+                "overall",
+                "in conclusion"
+              ]
+            }
+          ],
+          "modelAnswer": "Every knower sees the world from a perspective shaped by culture, language and experience, and biases such as confirmation bias often work without us noticing, so a person may honestly believe they are neutral when they are not. On the other hand, areas of knowledge have developed methods that reduce individual bias: double-blind trials, random sampling, peer review and comparing sources from different sides. Overall, an individual knower is unlikely ever to be completely free of bias, but bias can be reduced through shared methods and by knowers being aware of and open about their own perspective."
+        }
+      ]
+    }
+  ]
+}

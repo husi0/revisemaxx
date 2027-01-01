@@ -1,0 +1,702 @@
+{
+ "also": [],
+ "questions": [
+  {
+   "topic": "A.1.1 Inter-system communication",
+   "title": "Systems working together",
+   "parts": [
+    {
+     "q": "Explain how the cardiovascular and the respiratory systems work together when a person starts to run.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Ventilation rises, which brings more oxygen to the alveoli",
+      "Heart rate and stroke volume rise, so more blood carries oxygen to the muscles",
+      "More carbon dioxide is carried back and breathed out"
+     ],
+     "modelAnswer": "Breathing gets deeper and faster, so more oxygen enters the blood. The heart pumps more blood each minute to the muscles. The blood brings back carbon dioxide, which is breathed out."
+    },
+    {
+     "q": "Compare and contrast communication by the nervous and the endocrine system.",
+     "marks": 3,
+     "commandTerm": "Compare and contrast",
+     "points": [
+      "Both carry signals that control the body",
+      "Nervous signals are electrical, fast and short",
+      "Hormones travel in the blood, are slower and last longer"
+     ],
+     "modelAnswer": "Both send messages that help to control the body. Nerve impulses reach one place in milliseconds. Hormones, such as adrenaline (epinephrine), travel in the blood and act more slowly and for longer."
+    }
+   ]
+  },
+  {
+   "topic": "A.1.2 Maintaining homeostasis",
+   "title": "Keeping cool in a marathon",
+   "parts": [
+    {
+     "q": "Explain how the body loses heat during a long run.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Sweat evaporates from the skin and takes heat with it",
+      "Blood vessels in the skin widen (vasodilation)",
+      "So more heat leaves by radiation and convection"
+     ],
+     "modelAnswer": "Sweat glands release sweat, and its evaporation cools the skin. Vessels in the skin widen, so more warm blood flows near the surface and gives off heat."
+    },
+    {
+     "q": "Explain why a humid day is more dangerous than a dry one at the same temperature.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The air already holds much water vapour, so sweat evaporates more slowly",
+      "Less heat is lost, so the core temperature rises"
+     ],
+     "modelAnswer": "In humid air sweat drips off without evaporating, so it doesn't cool the body. The core temperature can rise to a dangerous level."
+    },
+    {
+     "q": "Outline how negative feedback works in the control of body temperature.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "The hypothalamus detects a change from the normal value",
+      "It starts responses that reverse the change, and they stop when the temperature is normal"
+     ],
+     "modelAnswer": "Receptors and the hypothalamus detect a rise. Sweating and vasodilation begin and lower the temperature. When it is back to normal the responses stop."
+    }
+   ]
+  },
+  {
+   "topic": "A.1.3 Transport",
+   "title": "The heart at rest and at work",
+   "parts": [
+    {
+     "q": "Calculate the cardiac output at rest and during exercise, in litres per minute.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "5.0 l min⁻¹",
+      "28.5 l min⁻¹"
+     ],
+     "modelAnswer": "50 × 0.100 = 5.0 l min⁻¹ and 190 × 0.150 = 28.5 l min⁻¹."
+    },
+    {
+     "q": "Explain why the resting heart rate of the athlete is lower than that of an untrained person.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Training makes the left ventricle larger and stronger, so the stroke volume is higher",
+      "The same cardiac output needs fewer beats"
+     ],
+     "modelAnswer": "Endurance training raises the stroke volume. At rest the body needs about the same amount of blood, so fewer beats are enough."
+    },
+    {
+     "q": "Describe how blood flow is redistributed during exercise.",
+     "marks": 3,
+     "commandTerm": "Describe",
+     "points": [
+      "More goes to the working muscles, by vasodilation",
+      "Less goes to the gut and kidneys, by vasoconstriction",
+      "Flow to the brain stays about the same, and flow to the skin rises for cooling"
+     ],
+     "modelAnswer": "Vessels in the muscles widen, and those in the gut and kidneys narrow. The muscles get most of the blood. Flow to the brain hardly changes."
+    }
+   ],
+   "context": "At rest an athlete has a heart rate of 50 beats per minute and a stroke volume of 100 ml. During hard exercise these are 190 beats per minute and 150 ml."
+  },
+  {
+   "topic": "A.2.1 Water and electrolyte balance",
+   "title": "Drinking in a race",
+   "parts": [
+    {
+     "q": "Calculate how much sweat the runner lost per hour. Assume that 1 litre has a mass of 1 kg and that no urine was passed.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Loss 1.6 + 0.8 = 2.4 litres",
+      "1.2 litres per hour"
+     ],
+     "modelAnswer": "65.0 − 63.4 = 1.6 kg, plus 0.8 litres drunk, makes 2.4 litres. 2.4 ÷ 2 = 1.2 litres per hour."
+    },
+    {
+     "q": "Calculate the loss of body mass as a percentage and say whether it could affect performance.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "2.5%",
+      "Yes, as losses above about 2% often lower endurance performance"
+     ],
+     "modelAnswer": "1.6 ÷ 65.0 × 100 = 2.5%. This is above about 2%, where endurance performance often starts to suffer."
+    },
+    {
+     "q": "Explain why drinking too much plain water during a long race can be dangerous.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Sodium is lost in sweat",
+      "Much plain water dilutes the sodium in the blood (hyponatremia)",
+      "Water moves into cells, and swelling of the brain can be life-threatening"
+     ],
+     "modelAnswer": "Sweat contains sodium. If a runner drinks much more plain water than is lost, the blood becomes diluted. Water moves into cells by osmosis, and swelling in the brain can cause confusion, seizures or death."
+    }
+   ],
+   "context": "A runner weighs 65.0 kg before and 63.4 kg after a two-hour race, and drinks 0.8 litres during it."
+  },
+  {
+   "topic": "A.2.2 Fuelling for health and performance",
+   "title": "Eating for performance",
+   "parts": [
+    {
+     "q": "Outline the main role of carbohydrates, lipids and proteins for an athlete.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Carbohydrates: main fuel for high-intensity exercise, stored as glycogen",
+      "Lipids: main fuel at rest and at low intensity",
+      "Proteins: growth and repair of muscle"
+     ],
+     "modelAnswer": "Carbohydrates fuel hard exercise. Lipids are a large store of energy for long, easy exercise. Proteins repair and build muscle."
+    },
+    {
+     "q": "A person takes in 11 500 kJ and uses 10 900 kJ per day. Calculate the energy balance and predict what happens to body mass over months.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "+600 kJ per day",
+      "Body mass rises"
+     ],
+     "modelAnswer": "11 500 − 10 900 = +600 kJ per day. The extra energy is stored, mostly as fat, so body mass goes up over time."
+    },
+    {
+     "q": "Explain why a cyclist may eat more carbohydrate in the days before a long race.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "It raises the glycogen stores in muscle and liver",
+      "Glycogen is the fuel for high intensity, and it can run out",
+      "So the cyclist can keep up the pace for longer before getting tired"
+     ],
+     "modelAnswer": "Extra carbohydrate with less training fills the glycogen stores. In races longer than about 90 minutes glycogen can run out, so larger stores delay fatigue."
+    }
+   ]
+  },
+  {
+   "topic": "A.2.3 Energy systems",
+   "title": "Three ways to make ATP",
+   "parts": [
+    {
+     "q": "Compare and contrast the ATP-CP system and the aerobic system.",
+     "marks": 3,
+     "commandTerm": "Compare and contrast",
+     "points": [
+      "Both make ATP again from ADP",
+      "ATP-CP is very fast and needs no oxygen, but lasts only about 10 seconds",
+      "The aerobic system is slower and needs oxygen, but lasts for hours"
+     ],
+     "modelAnswer": "Both remake ATP. The ATP-CP system uses creatine phosphate, needs no oxygen and gives power for about 10 seconds. The aerobic system uses oxygen with carbohydrate and fat and can work for hours, but more slowly."
+    },
+    {
+     "q": "Explain which energy system is most important in a 100 m, a 400 m and a 10 000 m race.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "100 m: ATP-CP",
+      "400 m: anaerobic glycolysis (lactic acid system)",
+      "10 000 m: aerobic"
+     ],
+     "modelAnswer": "100 m takes about 10 seconds, so ATP-CP gives most of the energy. 400 m takes under a minute at very high intensity, so glycolysis matters most. 10 000 m takes about half an hour, so nearly all of the energy is aerobic. All three systems work at the same time, but their share changes."
+    },
+    {
+     "q": "Outline what excess post-exercise oxygen consumption (EPOC) is used for.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "To remake ATP and creatine phosphate, and refill oxygen in muscle (myoglobin)",
+      "To remove lactate, or because temperature and breathing are still raised"
+     ],
+     "modelAnswer": "After exercise extra oxygen is used to restore creatine phosphate and oxygen in the muscles, to turn lactate back into glucose and to support the raised temperature and heart rate."
+    }
+   ]
+  },
+  {
+   "topic": "A.3.1 Qualities of training",
+   "title": "A training plan",
+   "parts": [
+    {
+     "q": "Outline the principles of specificity, progressive overload and reversibility.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Specificity: training must match the demands of the sport",
+      "Progressive overload: the load is raised step by step",
+      "Reversibility: fitness is lost when training stops"
+     ],
+     "modelAnswer": "Training should use the movements and energy systems of the sport. The load must rise gradually, so that the body keeps adapting. When training stops, the gains are lost."
+    },
+    {
+     "q": "Design four weeks of training for a student who can run for 10 minutes and wants to run 5 km. Use the ideas of frequency, intensity, time and type.",
+     "marks": 4,
+     "commandTerm": "Design",
+     "points": [
+      "Frequency: about three runs a week, with rest days",
+      "Intensity: easy enough to talk, with walking breaks",
+      "Time: a little longer each week, for example 15, 20, 25 and 30 minutes",
+      "Type: mainly continuous running, or a mix of running and walking"
+     ],
+     "modelAnswer": "Run three times a week, with a rest day after each run. Keep a pace at which the student can talk. Go from 15 minutes in week 1 to 20, 25 and 30 minutes. Start with 4 minutes of running and 1 of walking, and shorten the breaks."
+    }
+   ]
+  },
+  {
+   "topic": "A.3.2 Benefits to health of being active",
+   "title": "Why being active is good for you",
+   "parts": [
+    {
+     "q": "Outline three ways in which regular activity lowers the risk of disease.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "It lowers blood pressure or improves blood lipids, so there is less heart disease",
+      "It makes cells more sensitive to insulin, so there is less type 2 diabetes",
+      "It helps to keep a healthy body mass",
+      "Weight-bearing activity strengthens bones"
+     ],
+     "modelAnswer": "Activity lowers blood pressure and improves cholesterol, so heart disease is less likely. Cells react better to insulin, which lowers the risk of type 2 diabetes. It also helps people to keep a healthy mass."
+    },
+    {
+     "q": "A study finds that active people have less depression. Discuss whether this shows that exercise prevents depression.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "It is a correlation, which doesn't prove a cause",
+      "Depression may make people less active (reverse causation)",
+      "Other factors, such as income or illness, may explain both, so controlled trials are needed"
+     ],
+     "modelAnswer": "Not by itself. Exercise may improve mood, but people with depression may also find it harder to exercise, and illness could affect both. Randomized controlled trials would give better evidence."
+    }
+   ]
+  },
+  {
+   "topic": "B.1.1 Anatomical position, planes and movement",
+   "title": "Describing a movement",
+   "parts": [
+    {
+     "q": "Identify the plane in which each movement takes place: a forward roll, a star jump and a pirouette (spin).",
+     "marks": 3,
+     "commandTerm": "Identify",
+     "points": [
+      "Forward roll: sagittal",
+      "Star jump: frontal",
+      "Pirouette: transverse"
+     ],
+     "modelAnswer": "The forward roll is in the sagittal plane, the star jump in the frontal plane and the pirouette in the transverse plane."
+    },
+    {
+     "q": "Describe the movements at the knee, the hip and the ankle when a person jumps up from a squat.",
+     "marks": 3,
+     "commandTerm": "Describe",
+     "points": [
+      "Extension at the knee",
+      "Extension at the hip",
+      "Plantar flexion at the ankle"
+     ],
+     "modelAnswer": "The knees and hips extend and the ankles plantar flex."
+    },
+    {
+     "q": "Describe the position of the elbow compared with the wrist and the shoulder, using anatomical terms.",
+     "marks": 2,
+     "commandTerm": "Describe",
+     "points": [
+      "Proximal to the wrist",
+      "Distal to the shoulder"
+     ],
+     "modelAnswer": "The elbow is proximal to the wrist and distal to the shoulder."
+    }
+   ]
+  },
+  {
+   "topic": "B.1.2 Connective tissues and joints",
+   "title": "Inside a joint",
+   "parts": [
+    {
+     "q": "Outline the functions of a ligament, a tendon and cartilage.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Ligament: joins bone to bone and keeps the joint stable",
+      "Tendon: joins muscle to bone and passes on force",
+      "Cartilage: covers the ends of bones, lowers friction and absorbs shock"
+     ],
+     "modelAnswer": "Ligaments join bones and stop unwanted movements. Tendons join muscle to bone. Articular cartilage lets bones glide and absorbs shocks."
+    },
+    {
+     "q": "Compare the shoulder and the hip joint in terms of structure, movement and stability.",
+     "marks": 3,
+     "commandTerm": "Compare",
+     "points": [
+      "Both are ball and socket joints that move in all planes",
+      "The socket of the shoulder is shallow, so it moves more freely",
+      "The socket of the hip is deep and has strong ligaments, so it is more stable"
+     ],
+     "modelAnswer": "Both are ball and socket joints. The shallow socket of the shoulder allows a very large range of movement but dislocates more easily. The deep socket and strong ligaments make the hip more stable but less mobile."
+    },
+    {
+     "q": "State two functions of synovial fluid.",
+     "marks": 2,
+     "commandTerm": "State",
+     "points": [
+      "It lowers friction",
+      "It feeds the cartilage, or absorbs shock"
+     ],
+     "modelAnswer": "It lubricates the joint and brings nutrients to the cartilage."
+    }
+   ]
+  },
+  {
+   "topic": "B.1.3 Muscular function",
+   "title": "How a muscle contracts",
+   "parts": [
+    {
+     "q": "Explain the sliding filament theory.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "A nerve impulse makes the sarcoplasmic reticulum release calcium ions",
+      "Calcium binds to troponin, and tropomyosin moves off the binding sites on actin",
+      "Myosin heads attach to actin and pull it towards the centre of the sarcomere",
+      "ATP makes the heads let go, and the cycle repeats"
+     ],
+     "modelAnswer": "An impulse releases Ca²⁺ in the muscle fibre. It binds to troponin, so that tropomyosin uncovers the binding sites. Myosin heads form cross-bridges and pull the actin inwards. ATP detaches the heads and they are ready for the next pull, so the sarcomere shortens."
+    },
+    {
+     "q": "Compare and contrast slow-twitch and fast-twitch (type IIx) muscle fibres.",
+     "marks": 3,
+     "commandTerm": "Compare and contrast",
+     "points": [
+      "Both contract by the sliding of actin and myosin",
+      "Slow-twitch: many mitochondria and capillaries, resists fatigue, low force",
+      "Fast-twitch: high force and speed, tires quickly, relies on anaerobic energy"
+     ],
+     "modelAnswer": "Both contract in the same way. Slow-twitch fibres have many mitochondria and capillaries and can work for a long time. Type IIx fibres contract fast and with great force but tire quickly."
+    },
+    {
+     "q": "Distinguish between a concentric and an eccentric contraction, using a biceps curl.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Concentric: the biceps shortens as the weight is lifted",
+      "Eccentric: the biceps lengthens under tension as the weight is lowered"
+     ],
+     "modelAnswer": "Lifting the weight is concentric, as the biceps gets shorter. Lowering it slowly is eccentric, as the biceps gets longer while it still pulls."
+    }
+   ]
+  },
+  {
+   "topic": "B.1.4 Levers in movement and sport",
+   "title": "Levers in the body",
+   "parts": [
+    {
+     "q": "State the class of lever.",
+     "marks": 1,
+     "commandTerm": "State",
+     "points": [
+      "Third class"
+     ],
+     "modelAnswer": "It is a third-class lever, as the effort lies between the fulcrum (elbow) and the load."
+    },
+    {
+     "q": "Calculate the force in the biceps.",
+     "marks": 3,
+     "commandTerm": "Calculate",
+     "points": [
+      "Weight 5.0 × 9.8 = 49 N",
+      "Moments: F × 0.050 = 49 × 0.35",
+      "340 N (343 N)"
+     ],
+     "modelAnswer": "F = 49 × 0.35 ÷ 0.050 = 343 N."
+    },
+    {
+     "q": "Explain one advantage of this kind of lever for sport.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The hand moves further and faster than the muscle shortens",
+      "So a ball or racket reaches a high speed"
+     ],
+     "modelAnswer": "The muscle needs a large force, but a small shortening moves the hand a long way in the same time. This gives a high speed, for example in a throw."
+    }
+   ],
+   "context": "A person holds a 5.0 kg weight in the hand with the elbow at a right angle. The hand is 0.35 m from the elbow, and the biceps is attached 0.050 m from it. Use g = 9.8 N kg⁻¹ and ignore the weight of the arm."
+  },
+  {
+   "topic": "B.2.1 Newton's laws of motion",
+   "title": "Jumping off the ground",
+   "parts": [
+    {
+     "q": "Calculate the speed at which the player leaves the ground, starting from rest.",
+     "marks": 3,
+     "commandTerm": "Calculate",
+     "points": [
+      "Resultant force 1500 − 686 = 814 N",
+      "Impulse 814 × 0.25 = 203.5 N s",
+      "2.9 m s⁻¹"
+     ],
+     "modelAnswer": "The resultant force is 1500 − 70 × 9.8 = 814 N. Its impulse is 203.5 N s, so v = 203.5 ÷ 70 = 2.9 m s⁻¹."
+    },
+    {
+     "q": "Use Newton's third law to explain what makes the player move up.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The player pushes down on the floor",
+      "The floor pushes up on the player with an equal and opposite force, which is larger than the weight"
+     ],
+     "modelAnswer": "The player pushes the floor down, and the floor pushes the player up with an equal force. This is larger than the weight, so the player accelerates upwards."
+    },
+    {
+     "q": "Explain why the player bends the knees when landing.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The time to stop is longer",
+      "So the force is smaller for the same change in momentum"
+     ],
+     "modelAnswer": "Bending the knees makes the stop take longer. The change in momentum is the same, so the force on the joints is smaller."
+    }
+   ],
+   "context": "A volleyball player with a mass of 70 kg pushes on the floor with an average total force of 1500 N for 0.25 s. Use g = 9.8 N kg⁻¹."
+  },
+  {
+   "topic": "B.2.2 Fluid mechanics",
+   "title": "Moving through water and air",
+   "parts": [
+    {
+     "q": "Outline two ways in which a swimmer can reduce drag.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "A streamlined, flat body position",
+      "A smooth suit or shaved skin"
+     ],
+     "modelAnswer": "The swimmer keeps the body flat and stretched, and wears a smooth, tight suit."
+    },
+    {
+     "q": "Explain why a football with spin curves in the air (the Magnus effect).",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The spinning ball drags air round with it",
+      "Air moves faster on one side, where the pressure is lower",
+      "The difference in pressure pushes the ball to that side"
+     ],
+     "modelAnswer": "The ball carries a thin layer of air with it. On the side where this moves with the air stream, air is faster and the pressure lower. The ball is pushed towards that side."
+    },
+    {
+     "q": "Explain why cyclists in a race ride close behind each other.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The rider in front breaks the air, so there is less pressure drag behind",
+      "The riders behind use less energy at the same speed"
+     ],
+     "modelAnswer": "The leader pushes the air aside, so the rider behind meets less air resistance. This saves energy for the end of the race."
+    }
+   ]
+  },
+  {
+   "topic": "B.3.1 Causes of injury",
+   "title": "Injuries in a running club",
+   "parts": [
+    {
+     "q": "Distinguish between an acute and a chronic (overuse) injury, with an example of each.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Acute: happens suddenly, such as an ankle sprain",
+      "Chronic: builds up over time from repeated load, such as a stress fracture or tendinopathy"
+     ],
+     "modelAnswer": "An acute injury happens in one moment, such as a sprained ankle. A chronic injury builds up over weeks, such as a stress fracture."
+    },
+    {
+     "q": "Explain two internal and two external risk factors for injury in runners.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Internal: an earlier injury, as the tissue is weaker",
+      "Internal: weak muscles, age or poor technique",
+      "External: too fast a rise in training load, as tissue has no time to adapt",
+      "External: worn shoes or a hard or uneven surface"
+     ],
+     "modelAnswer": "Internal: an old injury leaves weak tissue, and weak hip muscles let the knee turn inwards. External: raising the distance too quickly gives the tissue no time to adapt, and an uneven path makes a fall or a sprain more likely."
+    }
+   ]
+  },
+  {
+   "topic": "C.2.1 Motor learning processes",
+   "title": "Learning a tennis serve",
+   "parts": [
+    {
+     "q": "Outline the three stages of learning of Fitts and Posner.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Cognitive: many mistakes, and much thought about what to do",
+      "Associative: fewer mistakes, and the player links movements together",
+      "Autonomous: the skill is automatic, with attention free for tactics"
+     ],
+     "modelAnswer": "In the cognitive stage the learner thinks about every step and makes many errors. In the associative stage movements get smoother. In the autonomous stage the serve needs little thought."
+    },
+    {
+     "q": "Explain how a coach should give feedback to a beginner and to an expert.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Beginner: simple, positive, frequent feedback from outside (extrinsic)",
+      "Expert: less frequent and more detailed",
+      "Experts can use their own senses (intrinsic feedback)"
+     ],
+     "modelAnswer": "A beginner needs short, clear and frequent feedback from the coach. An expert can feel many errors, so the coach gives less feedback, with more detail."
+    },
+    {
+     "q": "Distinguish between performance and learning.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Performance is a temporary result on one occasion",
+      "Learning is a relatively permanent change, shown by consistent performance over time"
+     ],
+     "modelAnswer": "One good serve is a performance. Learning has happened when the player serves well again and again, also weeks later."
+    }
+   ]
+  },
+  {
+   "topic": "C.2.2 Attentional control",
+   "title": "Paying attention under pressure",
+   "parts": [
+    {
+     "q": "Outline what is meant by selective attention, with an example from sport.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Focusing on important information and ignoring the rest",
+      "Example: a goalkeeper watches the hips of the kicker and not the crowd"
+     ],
+     "modelAnswer": "It means picking out what matters. A goalkeeper watches the ball and the hips of the kicker and ignores the noise of the crowd."
+    },
+    {
+     "q": "Explain why an expert returns a fast serve better than a beginner, although both have similar reaction times.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Experts know which cues to look at, such as the racket and the toss",
+      "They predict (anticipate) where the ball will go",
+      "So they start to move earlier"
+     ],
+     "modelAnswer": "Simple reaction times are about the same. The expert reads cues such as the ball toss and the angle of the racket, predicts the direction and starts moving before the ball is hit."
+    }
+   ]
+  },
+  {
+   "topic": "C.3.2 Self-determination",
+   "title": "Why people keep playing",
+   "parts": [
+    {
+     "q": "Distinguish between intrinsic and extrinsic motivation.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Intrinsic: from inside, for enjoyment or interest",
+      "Extrinsic: from outside, for rewards, praise or to avoid punishment"
+     ],
+     "modelAnswer": "A player with intrinsic motivation plays because it is fun. A player with extrinsic motivation plays for prizes or praise."
+    },
+    {
+     "q": "Outline the three basic needs in self-determination theory.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Autonomy: a feeling of choice",
+      "Competence: a feeling of being able to do it",
+      "Relatedness: a feeling of belonging"
+     ],
+     "modelAnswer": "People need autonomy (their own choices), competence (feeling able) and relatedness (feeling connected to others)."
+    },
+    {
+     "q": "Suggest how a coach could support each of these needs.",
+     "marks": 3,
+     "commandTerm": "Suggest",
+     "points": [
+      "Autonomy: let players choose some exercises",
+      "Competence: set tasks they can manage and give useful feedback",
+      "Relatedness: use team activities and make everyone welcome"
+     ],
+     "modelAnswer": "The coach can let players pick a warm-up, set tasks that are hard but possible, and plan pair work so that everyone gets to know each other."
+    }
+   ]
+  },
+  {
+   "topic": "C.4.1 Arousal and anxiety",
+   "title": "Nerves before a final",
+   "parts": [
+    {
+     "q": "Compare and contrast the drive theory and the inverted-U theory of arousal.",
+     "marks": 3,
+     "commandTerm": "Compare and contrast",
+     "points": [
+      "Both link arousal to performance",
+      "Drive theory: performance keeps rising with arousal, if the right response is well learned",
+      "Inverted-U: performance is best at a medium level and falls when arousal is too high"
+     ],
+     "modelAnswer": "Both say that arousal affects performance. In drive theory more arousal always strengthens the dominant response, which helps experts. In the inverted-U theory there is a best level, and too much arousal makes performance worse."
+    },
+    {
+     "q": "Distinguish between state and trait anxiety.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "State: a feeling at a certain moment, such as before a final",
+      "Trait: a part of the personality, a tendency to see situations as threatening"
+     ],
+     "modelAnswer": "State anxiety is temporary, such as nerves before a penalty. Trait anxiety is a lasting tendency to feel anxious in many situations."
+    },
+    {
+     "q": "Suggest why a golfer and a weightlifter may need different levels of arousal.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Golf needs fine control, so low arousal is better",
+      "Weightlifting needs maximum force with large muscles, so high arousal helps"
+     ],
+     "modelAnswer": "A putt needs fine control, and high arousal makes the hands shake. A lift needs maximal force from large muscles, so high arousal helps."
+    }
+   ]
+  },
+  {
+   "topic": "C.5.1 Goal setting",
+   "title": "Goals that work",
+   "parts": [
+    {
+     "q": "Distinguish between an outcome goal and a process goal, with an example of each.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Outcome: the result compared with others, such as winning",
+      "Process: what the athlete does, such as keeping the elbow high"
+     ],
+     "modelAnswer": "\"Win the race\" is an outcome goal and depends on others. \"Keep my arms relaxed on the last lap\" is a process goal that the runner controls."
+    },
+    {
+     "q": "Turn \"I want to get fitter\" into a SMART goal and explain why it is better.",
+     "marks": 3,
+     "commandTerm": "Suggest",
+     "points": [
+      "Specific and measurable, such as running 5 km in under 30 minutes",
+      "With a date, such as by 1 June",
+      "The athlete can see progress, and it is realistic"
+     ],
+     "modelAnswer": "\"I will run 5 km in under 30 minutes by 1 June, training three times a week.\" It says exactly what to do, can be measured and has a date, so the athlete can follow the progress and stay motivated."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,458 @@
+{
+ "also": [],
+ "questions": [
+  {
+   "topic": "2.5 Elasticity of demand",
+   "title": "A city raises its bus fare",
+   "context": "A city raises the fare for a bus journey. Other things stay the same.",
+   "table": {
+    "head": [
+     "Fare (dollars)",
+     "Journeys each day (thousands)"
+    ],
+    "rows": [
+     [
+      "2.00",
+      "500"
+     ],
+     [
+      "2.50",
+      "400"
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "q": "Calculate the price elasticity of demand (PED) for bus journeys when the fare goes from 2.00 to 2.50 dollars.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Percentage change in quantity is −20% and in price is +25%",
+      "PED = −0.8 (accept 0.8)"
+     ],
+     "modelAnswer": "Quantity: (400 − 500) ÷ 500 = −20%. Price: 0.50 ÷ 2.00 = +25%. PED = −20 ÷ 25 = −0.8."
+    },
+    {
+     "q": "Explain what this value tells the city about the demand for bus journeys.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Demand is price inelastic (between 0 and 1)",
+      "Quantity demanded falls by a smaller percentage than the price rises"
+     ],
+     "modelAnswer": "The size of PED is less than 1, so demand is price inelastic. Quantity demanded falls by a smaller percentage than the rise in price."
+    },
+    {
+     "q": "Explain two reasons why the PED for bus journeys may be higher in the long run than in the short run.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "People need time to find or switch to substitutes",
+      "Example: buying a bicycle or a car, or sharing lifts",
+      "Habits and commitments, such as where people live and work, can change over time",
+      "So quantity demanded responds more to the same change in price"
+     ],
+     "modelAnswer": "In the short run many people have no good substitute for the bus. Over time they can buy a bicycle or a car or arrange to share lifts, so more of them stop using the bus. They can also change where they live or work so that they need the bus less. Quantity demanded then falls by a larger percentage for the same rise in the fare, so PED is higher."
+    },
+    {
+     "q": "Discuss whether a government should use an indirect tax on petrol to cut its use.",
+     "marks": 7,
+     "commandTerm": "Discuss",
+     "points": [
+      "Explains that the tax raises firms' costs, so supply shifts left (up) and the price rises",
+      "Links the fall in quantity to PED: demand for petrol is inelastic in the short run, so the fall may be small",
+      "Refers to a correct diagram or describes it: new equilibrium, tax revenue",
+      "Benefit: reduces a negative externality, or the tax raises revenue",
+      "Cost: takes a larger share of income from people with low incomes (regressive)",
+      "Compares with another policy, such as better public transport or rules on engines",
+      "Reaches a judgement supported by the argument"
+     ],
+     "modelAnswer": "An indirect tax raises producers' costs, so the supply curve shifts up by the amount of the tax, the price rises and quantity falls. Because petrol has few close substitutes in the short run, demand is inelastic and the fall in use may be small, though it grows as people switch to other transport. The tax does make drivers pay for some of the pollution they cause, and because demand is inelastic it raises a lot of revenue. On the other hand, it takes a larger share of income from poorer households, especially where there are no buses. Rules on engines or better public transport may work more fairly but cost more or take longer. Overall the tax is likely to work best if the revenue pays for public transport, because that gives people a substitute and raises the elasticity of demand over time."
+    }
+   ]
+  },
+  {
+   "topic": "2.6 Elasticity of supply",
+   "title": "Coffee and T-shirts",
+   "parts": [
+    {
+     "q": "The price of coffee beans rises by 100% and the quantity supplied this year rises by 10%. The price of T-shirts rises by 20% and the quantity supplied rises by 30%. Calculate the price elasticity of supply (PES) of each product.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Coffee: 0.1",
+      "T-shirts: 1.5"
+     ],
+     "modelAnswer": "Coffee: 10 ÷ 100 = 0.1. T-shirts: 30 ÷ 20 = 1.5."
+    },
+    {
+     "q": "Explain two reasons for the difference between these two values.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Time: coffee plants need years to grow, so farmers can't respond quickly",
+      "T-shirts can be made quickly by using more labour and materials",
+      "Spare capacity: a factory with unused machines can raise output fast",
+      "Mobility of factors, or storage: linked clearly to one of the products"
+     ],
+     "modelAnswer": "Coffee plants take several years before they give a crop, so farmers can't produce much more this year whatever the price. T-shirts are made in days, and a factory can add shifts. Factories also often have spare capacity, so they can raise output without a big rise in costs."
+    },
+    {
+     "q": "Using a demand and supply diagram, explain why the prices of commodities such as coffee change more than the prices of manufactured goods.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Draws or describes steep (inelastic) demand and supply curves for the commodity",
+      "A shift in supply or demand, for example after bad weather",
+      "The change in price is large compared with the change in quantity",
+      "Compared with manufactured goods, where demand and supply are more elastic and the change in price is smaller"
+     ],
+     "modelAnswer": "Demand for coffee is inelastic because it has few close substitutes and takes a small share of income. Supply is inelastic because output can't change quickly. Both curves are steep. If bad weather shifts supply to the left, the price rises a lot while quantity falls only a little. For manufactured goods both curves are flatter, so the same shift changes the price much less."
+    }
+   ]
+  },
+  {
+   "topic": "2.7 Role of government in microeconomics",
+   "title": "A maximum price for rent",
+   "context": "The table shows the market for small flats in a city. The equilibrium rent is 800 dollars a month. The government sets a maximum rent of 600 dollars.",
+   "table": {
+    "head": [
+     "Rent (dollars a month)",
+     "Demanded (thousands)",
+     "Supplied (thousands)"
+    ],
+    "rows": [
+     [
+      "600",
+      "90",
+      "60"
+     ],
+     [
+      "800",
+      "75",
+      "75"
+     ],
+     [
+      "1 000",
+      "60",
+      "90"
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "q": "Calculate the shortage of flats when the maximum rent is 600 dollars a month.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Quantity demanded is 90 thousand and quantity supplied is 60 thousand",
+      "30 thousand flats"
+     ],
+     "modelAnswer": "At 600 dollars, 90 thousand flats are demanded and 60 thousand are supplied, so there is a shortage of 30 thousand flats."
+    },
+    {
+     "q": "Explain two consequences of the maximum rent for people who are looking for a flat.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Some people pay a lower rent than before",
+      "There is a shortage, so some people who want a flat can't find one",
+      "Flats have to be shared out in other ways, such as waiting lists or favouring certain people",
+      "Landlords may spend less on repairs, or illegal payments may appear"
+     ],
+     "modelAnswer": "People who find a flat pay 600 dollars instead of 800, so they have more left for other things. But fewer flats are offered and more are wanted, so some people can't find one at all. Landlords can choose between many people, so there may be waiting lists, favouritism or illegal extra payments."
+    },
+    {
+     "q": "Evaluate the use of a maximum rent to make housing affordable.",
+     "marks": 8,
+     "commandTerm": "Evaluate",
+     "points": [
+      "Explains, with a correct diagram or description, that the maximum price is below equilibrium",
+      "Benefit for tenants who already have or find a flat",
+      "Shortage, linked to elasticity: it's likely to grow in the long run, as supply becomes more elastic",
+      "Effect on landlords: lower revenue and less reason to repair or build",
+      "Effect on welfare: some consumer surplus is gained and some is lost, with a loss of total welfare",
+      "Alternative, such as subsidies to builders, social housing or help for tenants with low incomes",
+      "A weakness or a cost of the alternative",
+      "A judgement that follows from the argument, such as who gains and over what time"
+     ],
+     "modelAnswer": "A maximum rent below the equilibrium helps tenants who have a flat, because they pay less, and in the short run supply is inelastic, so the shortage may be small. Over time landlords sell flats, build fewer and repair less, so supply falls further and the shortage grows. The people who miss out are often those the policy was meant to help. Total welfare falls because some flats that people value at more than they cost aren't rented. Subsidies for builders or social housing raise supply instead of cutting it, but they cost the government money and take years. A maximum rent can protect tenants from a sudden rise for a short time, but it's unlikely to make housing affordable in the long run unless the supply of homes also grows."
+    }
+   ]
+  },
+  {
+   "topic": "2.8 Market failure: externalities and common pool resources",
+   "title": "A factory by a river",
+   "context": "A chemical factory puts waste into a river. Farmers and people who fish use the same river further down.",
+   "parts": [
+    {
+     "q": "Define the term negative externality of production.",
+     "marks": 2,
+     "commandTerm": "Define",
+     "points": [
+      "A cost to third parties",
+      "Caused by producing a good, and not included in its price (marginal social cost is above marginal private cost)"
+     ],
+     "modelAnswer": "A cost that the production of a good causes to third parties, who don't make or buy it, and that the producer doesn't pay for."
+    },
+    {
+     "q": "Using a diagram, explain why the free market makes too much of the product.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "MSC is drawn or described above MPC (supply)",
+      "The market produces where MPC equals MPB (or MSB)",
+      "The socially optimum output, where MSC equals MSB, is lower",
+      "The extra units cost society more than they are worth, which gives a welfare loss"
+     ],
+     "modelAnswer": "The marginal social cost is higher than the marginal private cost because the pollution harms people who use the river. The factory looks only at its own costs, so the market produces where MPC equals marginal benefit. The best output for society is lower, where MSC equals MSB. On the units in between, the cost to society is greater than the benefit, and this is the welfare loss."
+    },
+    {
+     "q": "Compare and contrast a pollution tax and tradable permits as ways to deal with this problem.",
+     "marks": 5,
+     "commandTerm": "Compare and contrast",
+     "points": [
+      "Both put a price on pollution, so firms have a reason to pollute less",
+      "Both let firms with low costs of cleaning up do most of it",
+      "A tax fixes the price of pollution but not its amount",
+      "Permits fix the total amount but not the price",
+      "A difficulty: measuring the harm to set the right tax, or choosing the right number of permits and checking firms"
+     ],
+     "modelAnswer": "Both policies make firms pay for polluting, so each firm cuts pollution as long as that is cheaper than paying. They differ in what is certain. A tax sets the price of each unit of pollution, but the government can't be sure how much firms will cut. Permits set the total amount, but their price can go up and down. Both depend on good information and on checking what firms release."
+    }
+   ]
+  },
+  {
+   "topic": "3.5 Demand management: monetary policy",
+   "title": "A central bank raises its interest rate",
+   "table": {
+    "head": [
+     "Indicator",
+     "Last year",
+     "This year"
+    ],
+    "rows": [
+     [
+      "Inflation (target 2%)",
+      "3%",
+      "7%"
+     ],
+     [
+      "Unemployment",
+      "5%",
+      "4%"
+     ],
+     [
+      "Central bank interest rate",
+      "1.5%",
+      "4.0%"
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "q": "State the central bank's main reason for raising the interest rate, using the table.",
+     "marks": 1,
+     "commandTerm": "State",
+     "points": [
+      "Inflation is above the 2% target"
+     ],
+     "modelAnswer": "Inflation is 7%, well above the target of 2%."
+    },
+    {
+     "q": "Using an AD/AS diagram, explain how a higher interest rate could bring inflation down.",
+     "marks": 5,
+     "commandTerm": "Explain",
+     "points": [
+      "Borrowing costs more and saving pays more",
+      "Consumption falls",
+      "Investment falls",
+      "AD shifts to the left",
+      "The average price level falls or rises more slowly, with lower real output in the short run"
+     ],
+     "modelAnswer": "A higher interest rate makes loans dearer and saving more attractive. Households spend less, especially on things bought with loans, and firms invest less. AD shifts to the left along the short-run AS curve, so real output falls and there is less upward pressure on the price level, which means lower inflation."
+    },
+    {
+     "q": "Evaluate the view that raising interest rates is the best way to reduce inflation.",
+     "marks": 9,
+     "commandTerm": "Evaluate",
+     "points": [
+      "Defines or explains contractionary monetary policy",
+      "Uses AD/AS analysis correctly",
+      "Strength: can be changed quickly and without political debate, by an independent central bank",
+      "Strength: can lower people's expectations of inflation",
+      "Limit: works less well for cost-push inflation, where it lowers output without removing the cause",
+      "Limit: time lags before it has its full effect",
+      "Cost: unemployment may rise, or borrowers are hurt more than savers",
+      "Compares with fiscal or supply-side policy",
+      "A judgement based on the cause of the inflation"
+     ],
+     "modelAnswer": "Contractionary monetary policy raises the interest rate so that consumption and investment fall and AD shifts left. It can be changed quickly by an independent central bank, and a clear response can stop people from expecting high inflation. If the inflation comes from high demand, it deals with the cause. But the full effect can take a year or more, and output and jobs may fall in the meantime. People with loans are hit hardest. If inflation comes from dearer energy, higher rates lower demand without making energy cheaper, so the economy pays with lower output. Lower government spending also reduces AD but is slower to agree, and supply-side policies deal with costs but take years. So higher interest rates are likely to be the best first tool for demand-pull inflation, and a much weaker one for cost-push inflation, where they work best together with policies that lower costs."
+    }
+   ]
+  },
+  {
+   "topic": "3.6 Demand management: fiscal policy",
+   "title": "Government spending in a recession",
+   "parts": [
+    {
+     "q": "The marginal propensity to consume is 0.75. Calculate the Keynesian multiplier.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "1 ÷ (1 − 0.75)",
+      "4"
+     ],
+     "modelAnswer": "Multiplier = 1 ÷ (1 − 0.75) = 4."
+    },
+    {
+     "q": "The government raises its spending by 20 million dollars. Calculate the greatest total change in GDP.",
+     "marks": 1,
+     "commandTerm": "Calculate",
+     "points": [
+      "80 million dollars"
+     ],
+     "modelAnswer": "20 × 4 = 80 million dollars."
+    },
+    {
+     "q": "Explain why the real change in GDP may be smaller than this.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Some of the extra income is taxed, saved or spent on imports (leakages)",
+      "Crowding out: government borrowing can raise interest rates, so private investment falls",
+      "If the economy is close to full employment, prices rise instead of output",
+      "Time lags: the effect may take years"
+     ],
+     "modelAnswer": "Part of each round of extra income leaks out as taxes, savings and imports. If the government borrows the money, interest rates may rise, so private firms invest less (crowding out). If there is little spare capacity, extra demand mostly raises prices and not output."
+    },
+    {
+     "q": "Discuss whether a government should raise spending or cut taxes to end a recession.",
+     "marks": 6,
+     "commandTerm": "Discuss",
+     "points": [
+      "Both shift AD to the right (with a correct diagram or description)",
+      "Spending goes into AD directly, so its first effect is certain",
+      "Part of a tax cut is saved, more so in a recession when people are worried",
+      "Spending on roads or schools can also raise long-run output",
+      "Tax cuts can work faster, or let people choose, or strengthen reasons to work",
+      "A judgement that weighs speed, size or debt"
+     ],
+     "modelAnswer": "Both policies shift AD to the right. Extra spending is part of AD, so all of it counts in the first round, and spending on transport or schools can raise long-run output as well. But large projects take a long time to start. Tax cuts can reach people within weeks, but in a recession worried households may save much of the money. Both add to government debt. A tax cut aimed at people with low incomes, who spend most of what they get, together with projects that are ready to start, is likely to do more than either policy alone."
+    }
+   ]
+  },
+  {
+   "topic": "4.2 Types of trade protection",
+   "title": "A tariff on imported shoes",
+   "context": "A country imports shoes at the world price of 10 dollars. It then puts a tariff on them, and the price at home rises to 12 dollars.",
+   "table": {
+    "head": [
+     "Price (dollars)",
+     "Bought at home (million pairs)",
+     "Made at home (million pairs)"
+    ],
+    "rows": [
+     [
+      "10",
+      "50",
+      "10"
+     ],
+     [
+      "12",
+      "40",
+      "15"
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "q": "Calculate the volume of imports before and after the tariff.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Before: 50 − 10 = 40 million pairs",
+      "After: 40 − 15 = 25 million pairs"
+     ],
+     "modelAnswer": "Before: 50 − 10 = 40 million pairs. After: 40 − 15 = 25 million pairs."
+    },
+    {
+     "q": "Calculate the government's revenue from the tariff.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "2 dollars on 25 million pairs",
+      "50 million dollars"
+     ],
+     "modelAnswer": "The tariff is 12 − 10 = 2 dollars on each pair. 2 × 25 million = 50 million dollars."
+    },
+    {
+     "q": "Explain how the tariff affects two of these groups: consumers, domestic producers, foreign producers.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Consumers pay more (12 dollars instead of 10)",
+      "Consumers buy less (40 million instead of 50), so consumer surplus falls",
+      "Domestic producers sell more (15 million instead of 10) at a higher price, so their revenue rises",
+      "Foreign producers sell less (25 million instead of 40), so their revenue falls"
+     ],
+     "modelAnswer": "Consumers lose: the price goes from 10 to 12 dollars and they buy 40 million pairs instead of 50 million. Domestic producers gain: they sell 15 million pairs instead of 10 million, and get a higher price for each pair."
+    },
+    {
+     "q": "Using a diagram, explain why a tariff causes a loss of welfare.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "The world price line, and the higher line for the world price plus the tariff",
+      "Some shoes are now made at home at a higher cost than abroad",
+      "Some consumers who valued the shoes above the world price no longer buy them",
+      "The fall in consumer surplus is bigger than the gains of producers and the government together"
+     ],
+     "modelAnswer": "The tariff lifts the price above the world price. Domestic producers make extra shoes that cost more to make than to import, which wastes resources. Some consumers who were ready to pay more than the world price stop buying. The loss of consumer surplus is larger than the gain for producers plus the tariff revenue, and the difference is the two triangles of welfare loss."
+    }
+   ]
+  },
+  {
+   "topic": "4.5 Exchange rates",
+   "title": "The euro gets stronger",
+   "parts": [
+    {
+     "q": "A bed in a hostel in Spain costs 20 euros a night. Calculate its price in dollars at each exchange rate: 1 euro = 1.60 dollars and 1 euro = 1.80 dollars.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "32 dollars",
+      "36 dollars"
+     ],
+     "modelAnswer": "20 × 1.60 = 32 dollars, and 20 × 1.80 = 36 dollars."
+    },
+    {
+     "q": "Using a demand and supply diagram for the euro, explain two reasons why it could appreciate against the dollar.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Correct axes or description: price of the euro in dollars, quantity of euros",
+      "Demand for euros shifts right, or supply of euros shifts left, so the exchange rate rises",
+      "First reason, such as more US demand for European exports",
+      "Second reason, such as higher interest rates in the euro area that attract savings from abroad"
+     ],
+     "modelAnswer": "If Americans buy more European goods, they need more euros, so the demand for euros shifts right and its price in dollars rises. If interest rates in the euro area go up, investors move savings there and also buy euros, which shifts demand to the right again."
+    },
+    {
+     "q": "Discuss the likely effects of a stronger euro on the economy of the euro area.",
+     "marks": 6,
+     "commandTerm": "Discuss",
+     "points": [
+      "Exports become dearer for foreigners, so demand for them falls",
+      "Imports become cheaper, so consumers gain",
+      "Cheaper imported raw materials lower firms' costs and inflation",
+      "Net exports and AD may fall, with less growth and fewer jobs",
+      "The effect depends on the PED for exports and imports, or on time",
+      "A judgement, for example which groups gain and which lose"
+     ],
+     "modelAnswer": "A stronger euro makes exports dearer for foreign buyers, so exporters and tourism may lose sales and jobs, and lower net exports reduce AD. Imports become cheaper, which helps consumers, cuts costs for firms that import energy and materials, and lowers inflation. How large each effect is depends on elasticity: if foreign demand is inelastic, as for special machines, export sales fall little. On balance a stronger euro is likely to help if inflation is the main problem, and to hurt if the area is close to recession."
+    }
+   ]
+  }
+ ]
+}

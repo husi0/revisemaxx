@@ -1,0 +1,5630 @@
+{
+  "slug": "dp-digital-society",
+  "name": "Digital Society",
+  "description": "How digital systems change people, communities and societies, studied through concepts, content and real-world contexts. Pitched at the DP guide first assessed in 2024, which replaced ITGS, at SL and HL.",
+  "level": "DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/individuals-and-societies/digital-society/",
+  "topics": [
+    {
+      "name": "Concepts",
+      "summary": "The seven concepts that frame every Digital Society inquiry: change, expression, identity, power, space, systems, and values and ethics.",
+      "notes": [
+        "The course has three linked parts: concepts (ways of thinking), content (digital systems) and contexts (where the systems are used); good answers connect all three.",
+        "Change covers how digital systems alter people's lives over time, including whether a change is gradual or sudden, intended or unintended, and who it benefits.",
+        "Expression and identity ask how people represent themselves and their communities online, for example through profiles, memes, avatars and creative work.",
+        "Power asks who controls digital systems and data, such as platforms, governments or users, and how that control can be resisted or shared.",
+        "Space covers both physical and virtual places, such as smart cities, online communities and the digital divide between regions; systems covers how parts like hardware, people and data interact as a whole.",
+        "Values and ethics asks what is right or fair in the design and use of digital systems, for example privacy, consent, bias and accountability."
+      ],
+      "definitions": [
+        [
+          "Digital divide",
+          "Unequal access to digital systems, skills or connectivity between groups or regions."
+        ],
+        [
+          "System",
+          "A set of interacting parts (people, hardware, software, data and processes) that work together for a purpose."
+        ],
+        [
+          "Accountability",
+          "The idea that a person or organization can be held responsible for the effects of a digital system they build or run."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which of these is one of the seven Digital Society concepts?",
+          "options": [
+            "Sustainability",
+            "Space",
+            "Innovation",
+            "Efficiency"
+          ],
+          "answer": 1,
+          "explanation": "The seven concepts are change, expression, identity, power, space, systems, and values and ethics."
+        },
+        {
+          "q": "A government requires social media companies to hand over user data on request. Which concept is most directly involved?",
+          "options": [
+            "Expression",
+            "Space",
+            "Systems",
+            "Power"
+          ],
+          "answer": 3,
+          "explanation": "The question is about who controls data and can compel others, which is the concept of power."
+        },
+        {
+          "q": "A student asks whether facial recognition in schools respects pupils' privacy and consent. Which concept is the main focus?",
+          "options": [
+            "Values and ethics",
+            "Change",
+            "Identity",
+            "Systems"
+          ],
+          "answer": 0,
+          "explanation": "Privacy and consent are ethical questions about what is right or fair, so values and ethics is the best fit."
+        },
+        {
+          "q": "In Digital Society, how should concepts be used in an exam answer?",
+          "options": [
+            "Listed at the start and not mentioned again",
+            "Avoided because examiners prefer facts",
+            "Used to frame the analysis of a real example and its impacts",
+            "Only used in HL answers"
+          ],
+          "answer": 2,
+          "explanation": "Concepts are lenses: they shape how you analyse a digital system in a context, at both SL and HL."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name the seven Digital Society concepts.",
+          "Change, expression, identity, power, space, systems, values and ethics."
+        ],
+        [
+          "What three parts make up the course framework?",
+          "Concepts, content and contexts, linked through inquiry."
+        ],
+        [
+          "Which concept covers smart cities and online communities?",
+          "Space, which includes physical and virtual places."
+        ],
+        [
+          "Give one example question for the concept of identity.",
+          "How do social media profiles shape how teenagers see themselves?"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how the concept of power can be used to analyse the use of recommendation algorithms on a video platform.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Identifies who holds power, such as the platform company controlling the algorithm.",
+              "keywords": [
+                "platform",
+                "company",
+                "owner",
+                "control"
+              ]
+            },
+            {
+              "point": "Explains how the algorithm shapes what users see or how creators earn.",
+              "keywords": [
+                "recommend",
+                "visib",
+                "what users see",
+                "feed",
+                "earn"
+              ]
+            },
+            {
+              "point": "Notes that users have limited say or understanding of how it works.",
+              "keywords": [
+                "transparen",
+                "opaque",
+                "black box",
+                "little say",
+                "limited"
+              ]
+            },
+            {
+              "point": "Links to a wider impact, such as influence over opinions or culture.",
+              "keywords": [
+                "opinion",
+                "culture",
+                "influence",
+                "polari",
+                "attention"
+              ]
+            }
+          ],
+          "modelAnswer": "The platform company holds power because it controls the recommendation algorithm. The algorithm decides which videos gain visibility, so it shapes what users watch and which creators can earn money. Users and creators have limited say, since the system is opaque and they cannot see how ranking works. This gives the platform influence over opinions and culture far beyond what any single user has."
+        }
+      ]
+    },
+    {
+      "name": "Content",
+      "summary": "The seven areas of digital content studied in the course: data, algorithms, computers, media, networks and the internet, artificial intelligence, and robots and autonomous technologies.",
+      "notes": [
+        "Data covers how data is collected, stored, used and owned, including personal data, metadata, big data and data protection.",
+        "Algorithms are step-by-step instructions that process data; the course looks at their design, transparency and the bias they can carry.",
+        "Computers, and networks and the internet, cover hardware, software, connectivity and how information travels, including cloud computing and the Internet of Things.",
+        "Media covers digital media types and how they are produced, shared and manipulated, such as deepfakes and edited images.",
+        "Artificial intelligence and robots and autonomous technologies cover machine learning, generative AI, autonomous vehicles and drones, and the questions they raise about responsibility.",
+        "Exam answers need accurate technical understanding pitched for a general reader, not programming detail: explain what the system does and why that matters for people."
+      ],
+      "definitions": [
+        [
+          "Algorithm",
+          "A finite set of step-by-step instructions that turns an input into an output."
+        ],
+        [
+          "Machine learning",
+          "A type of AI in which a system improves its performance by finding patterns in training data rather than following hand-written rules."
+        ],
+        [
+          "Metadata",
+          "Data about data, such as the time, location or device linked to a photo or message."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which content area would cover a deepfake video of a politician?",
+          "options": [
+            "Computers",
+            "Robots and autonomous technologies",
+            "Media",
+            "Networks and the internet"
+          ],
+          "answer": 2,
+          "explanation": "Deepfakes are manipulated digital media, so they belong to the media content area (with links to AI)."
+        },
+        {
+          "q": "A hiring algorithm trained on past staff data keeps rejecting women. What is the most likely cause?",
+          "options": [
+            "The training data reflected past bias",
+            "The computer hardware was too slow",
+            "The network connection was unreliable",
+            "The algorithm had no input"
+          ],
+          "answer": 0,
+          "explanation": "Machine learning copies patterns in its training data, so historical bias in the data leads to biased outputs."
+        },
+        {
+          "q": "Which is the best example of metadata?",
+          "options": [
+            "The text of an email",
+            "The image in a photo",
+            "The words of a song",
+            "The GPS location stored with a photo"
+          ],
+          "answer": 3,
+          "explanation": "Metadata describes other data; the location stored with a photo is data about the photo."
+        },
+        {
+          "q": "Which content area best fits a delivery drone that plans its own route?",
+          "options": [
+            "Data",
+            "Robots and autonomous technologies",
+            "Media",
+            "Computers"
+          ],
+          "answer": 1,
+          "explanation": "A drone that acts without direct human control is an autonomous technology."
+        }
+      ],
+      "flashcards": [
+        [
+          "List the seven content areas.",
+          "Data, algorithms, computers, media, networks and the internet, artificial intelligence, robots and autonomous technologies."
+        ],
+        [
+          "What is algorithmic bias?",
+          "Systematic unfair outcomes from an algorithm, often because of biased training data or design choices."
+        ],
+        [
+          "What is the Internet of Things?",
+          "Everyday devices with sensors and network connections that send and receive data."
+        ],
+        [
+          "Why does transparency matter for algorithms?",
+          "People affected by a decision need to understand and challenge how it was made."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe how a facial recognition system works and identify one way it could produce unfair outcomes.",
+          "marks": 4,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Captures an image of a face with a camera.",
+              "keywords": [
+                "camera",
+                "image",
+                "capture",
+                "photo"
+              ]
+            },
+            {
+              "point": "Extracts features and converts them into a numerical template or pattern.",
+              "keywords": [
+                "feature",
+                "template",
+                "pattern",
+                "measure"
+              ]
+            },
+            {
+              "point": "Compares the template with a database to find a match.",
+              "keywords": [
+                "database",
+                "compare",
+                "match"
+              ]
+            },
+            {
+              "point": "Identifies unfairness such as higher error rates for some groups due to unrepresentative training data.",
+              "keywords": [
+                "bias",
+                "error rate",
+                "misidentif",
+                "training data",
+                "unrepresentative"
+              ]
+            }
+          ],
+          "modelAnswer": "A camera captures an image of a person's face. The software measures features such as the distance between the eyes and turns them into a numerical template. This template is compared with templates in a database to find a match. If the system was trained mostly on lighter-skinned faces, it may have higher error rates for darker-skinned people and misidentify them more often."
+        }
+      ]
+    },
+    {
+      "name": "Contexts",
+      "summary": "The seven real-world contexts in which digital systems are studied (cultural, economic, environmental, health, human knowledge, political and social) and how Paper 2 tests source analysis.",
+      "notes": [
+        "The contexts are cultural, economic, environmental, health, human knowledge, political and social; each gives a setting for real examples, such as telemedicine (health) or gig work apps (economic).",
+        "Strong answers use specific, recent, real-world examples with named places, organizations or dates rather than general statements.",
+        "Paper 2 (SL and HL, 1 hour 15 minutes, 24 marks) gives a set of sources on a topic and asks four compulsory questions that build up to a 12-mark evaluation.",
+        "In source questions, consider each source's origin, purpose, value and limitation, and compare the claims and perspectives the sources offer.",
+        "Paper 1 (SL 1 hour 30 minutes, HL 2 hours 15 minutes) has structured questions in Section A that move from knowledge to analysis to evaluation, using examples from any context.",
+        "One example can cross several contexts: a contact tracing app touches health, political and social contexts at once."
+      ],
+      "definitions": [
+        [
+          "Context",
+          "The real-world setting (such as health or politics) in which a digital system is used and has effects."
+        ],
+        [
+          "Perspective",
+          "The point of view of a particular stakeholder, which shapes how they see a digital system and its impacts."
+        ],
+        [
+          "Stakeholder",
+          "Any person or group affected by, or able to affect, a digital system."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "An app that lets farmers check crop prices on their phones is mainly an example from which context?",
+          "options": [
+            "Cultural",
+            "Health",
+            "Economic",
+            "Human knowledge"
+          ],
+          "answer": 2,
+          "explanation": "It concerns markets, prices and income, so the economic context fits best."
+        },
+        {
+          "q": "Which is the strongest example to use in an exam answer?",
+          "options": [
+            "A named country's rollout of a digital ID system in a given year",
+            "Technology is everywhere nowadays",
+            "Many people use apps",
+            "Computers are getting faster"
+          ],
+          "answer": 0,
+          "explanation": "Specific, named and dated examples show real understanding; the others are vague generalizations."
+        },
+        {
+          "q": "In Paper 2, what is usually the purpose of the final, highest-mark question?",
+          "options": [
+            "To define a key term",
+            "To list features of one source",
+            "To copy a quote from a source",
+            "To evaluate a claim using the sources and own knowledge"
+          ],
+          "answer": 3,
+          "explanation": "The last question is an extended evaluation that draws on the sources together with the student's own knowledge."
+        },
+        {
+          "q": "Online encyclopedias and AI tools changing how students research fits best in which context?",
+          "options": [
+            "Environmental",
+            "Human knowledge",
+            "Political",
+            "Health"
+          ],
+          "answer": 1,
+          "explanation": "How knowledge is produced, shared and trusted belongs to the human knowledge context."
+        }
+      ],
+      "flashcards": [
+        [
+          "List the seven contexts.",
+          "Cultural, economic, environmental, health, human knowledge, political, social."
+        ],
+        [
+          "What is Paper 2?",
+          "A source-based paper for SL and HL: 1 hour 15 minutes, 24 marks, four compulsory questions."
+        ],
+        [
+          "What does OPVL stand for in source analysis?",
+          "Origin, purpose, value, limitation."
+        ],
+        [
+          "Give an environmental context example.",
+          "E-waste from discarded phones, or the energy use of data centres."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Evaluate the impact of telemedicine apps on access to health care in rural areas.",
+          "marks": 6,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "States a benefit: patients can consult doctors without long travel.",
+              "keywords": [
+                "travel",
+                "distance",
+                "remote",
+                "without visiting"
+              ]
+            },
+            {
+              "point": "States a further benefit such as lower cost or faster diagnosis.",
+              "keywords": [
+                "cost",
+                "faster",
+                "quicker",
+                "time"
+              ]
+            },
+            {
+              "point": "Identifies a limitation: poor connectivity or lack of devices.",
+              "keywords": [
+                "connectivity",
+                "internet",
+                "device",
+                "digital divide",
+                "signal"
+              ]
+            },
+            {
+              "point": "Identifies a limitation in care quality, such as no physical examination.",
+              "keywords": [
+                "physical exam",
+                "misdiagnos",
+                "examination",
+                "quality"
+              ]
+            },
+            {
+              "point": "Considers a stakeholder perspective such as older patients or doctors.",
+              "keywords": [
+                "older",
+                "elderly",
+                "doctor",
+                "stakeholder",
+                "patient"
+              ]
+            },
+            {
+              "point": "Reaches a supported conclusion.",
+              "keywords": [
+                "overall",
+                "conclusion",
+                "on balance",
+                "therefore"
+              ]
+            }
+          ],
+          "modelAnswer": "Telemedicine lets rural patients consult doctors without travelling long distances, which saves time and cost and can lead to faster diagnosis. However, it depends on reliable internet and a suitable device, so the digital divide means the poorest areas may gain least. A video call also cannot replace a physical examination, which raises the risk of misdiagnosis. Older patients may lack the skills to use the apps, while doctors can see more patients. Overall, telemedicine improves access where connectivity is good but should support, not replace, local clinics."
+        }
+      ]
+    },
+    {
+      "name": "Inquiry project",
+      "summary": "The inquiry project, the internal assessment in which students investigate the impacts and implications of a digital system for people and communities.",
+      "notes": [
+        "The inquiry project is worth 30% at SL and 20% at HL, is marked out of 24 and is the same task at both levels.",
+        "It has two products: an inquiry process document (no more than 1,500 words) and a recorded multimedia presentation (no more than 10 minutes).",
+        "The process document covers the inquiry focus and three sources, explaining the claims and perspectives each source offers.",
+        "The presentation analyses and evaluates the impacts and implications of the digital system, reaches a conclusion, and is judged on clear communication.",
+        "A good inquiry focus is narrow and real: one digital system, one community or group, and one clear question, such as the effect of a food delivery app on local restaurants in one city.",
+        "Primary sources, such as an interview with a local user, can add value alongside secondary sources, as long as their limitations are discussed."
+      ],
+      "definitions": [
+        [
+          "Inquiry focus",
+          "The specific digital system, community and question that a student's inquiry project investigates."
+        ],
+        [
+          "Impact",
+          "A direct effect of a digital system on people, such as faster service or lost jobs."
+        ],
+        [
+          "Implication",
+          "A wider or longer-term consequence that follows from an impact, such as changing working conditions across an industry."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the maximum length of the inquiry project presentation?",
+          "options": [
+            "5 minutes",
+            "15 minutes",
+            "20 minutes",
+            "10 minutes"
+          ],
+          "answer": 3,
+          "explanation": "The recorded multimedia presentation is limited to 10 minutes."
+        },
+        {
+          "q": "Which is the best inquiry focus?",
+          "options": [
+            "The internet and society",
+            "The effect of a ride-hailing app on taxi drivers' income in one city since 2020",
+            "Why technology is good",
+            "All social media in the world"
+          ],
+          "answer": 1,
+          "explanation": "A focused inquiry names one system, one group and a clear impact, which allows depth."
+        },
+        {
+          "q": "How many sources are discussed in the inquiry process document?",
+          "options": [
+            "Three",
+            "One",
+            "Five",
+            "Ten"
+          ],
+          "answer": 0,
+          "explanation": "Students discuss three sources and the claims and perspectives they offer."
+        },
+        {
+          "q": "What is the weighting of the inquiry project at HL?",
+          "options": [
+            "30%",
+            "25%",
+            "20%",
+            "40%"
+          ],
+          "answer": 2,
+          "explanation": "It is 20% at HL and 30% at SL."
+        }
+      ],
+      "flashcards": [
+        [
+          "What are the two parts of the inquiry project?",
+          "An inquiry process document (max 1,500 words) and a recorded presentation (max 10 minutes)."
+        ],
+        [
+          "Weighting of the inquiry project?",
+          "30% at SL, 20% at HL, marked out of 24."
+        ],
+        [
+          "Difference between impact and implication?",
+          "An impact is a direct effect; an implication is a wider or later consequence."
+        ],
+        [
+          "Name the five assessment areas of the inquiry project.",
+          "Inquiry focus, claims and perspectives, analysis and evaluation, conclusion, communication."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain why a narrow inquiry focus helps a student do well in the inquiry project.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "A narrow focus allows depth of analysis within the word and time limits.",
+              "keywords": [
+                "depth",
+                "detail",
+                "word limit",
+                "time limit",
+                "10 minutes"
+              ]
+            },
+            {
+              "point": "It makes it easier to find relevant sources and evidence.",
+              "keywords": [
+                "source",
+                "evidence",
+                "relevant"
+              ]
+            },
+            {
+              "point": "It leads to a clear, supported conclusion about specific impacts on a specific group.",
+              "keywords": [
+                "conclusion",
+                "specific",
+                "group",
+                "community"
+              ]
+            }
+          ],
+          "modelAnswer": "A narrow focus lets the student analyse one digital system in depth rather than skimming many, which matters given the 1,500-word and 10-minute limits. It also makes it easier to find sources and evidence that are directly relevant. Finally, it allows a clear conclusion about specific impacts on a particular community."
+        }
+      ]
+    },
+    {
+      "name": "HL challenges and interventions",
+      "summary": "Reflecting on what digital systems mean for people, and at HL evaluating interventions for challenges in global well-being, governance and human rights, and sustainable development.",
+      "notes": [
+        "Reflection asks how digital systems affect individuals and communities, whose voices are missing, and what responsibilities designers, users and governments have.",
+        "The HL extension, called challenges and interventions, focuses on three areas: global well-being, governance and human rights, and sustainable development.",
+        "HL students evaluate interventions: actions such as laws, design changes, education programmes or new technologies that try to address a digital challenge.",
+        "HL Paper 3 (1 hour 15 minutes, 30 marks, 25%) is based on a challenge announced in a pre-released statement; students analyse an unseen intervention and make recommendations.",
+        "HL Paper 1 Section B adds an extended response on the HL extension, so HL students need examples of interventions as well as impacts.",
+        "A strong evaluation weighs effectiveness, cost, feasibility, fairness and unintended consequences for different stakeholders before recommending a course of action."
+      ],
+      "definitions": [
+        [
+          "Intervention",
+          "A deliberate action, such as a law, policy, design change or new system, intended to address a digital challenge."
+        ],
+        [
+          "Pre-released statement",
+          "A short description of the HL Paper 3 challenge that the IB publishes months before the exam."
+        ],
+        [
+          "Unintended consequence",
+          "An outcome of a digital system or intervention that its designers did not plan or expect."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is one of the three HL extension areas?",
+          "options": [
+            "Entertainment and leisure",
+            "Governance and human rights",
+            "Hardware and software",
+            "Media and expression"
+          ],
+          "answer": 1,
+          "explanation": "The HL extension areas are global well-being, governance and human rights, and sustainable development."
+        },
+        {
+          "q": "A country passes a law requiring platforms to remove illegal content within 24 hours. In HL terms this is an example of:",
+          "options": [
+            "A content area",
+            "A context",
+            "A concept",
+            "An intervention"
+          ],
+          "answer": 3,
+          "explanation": "A law aimed at a digital challenge is an intervention."
+        },
+        {
+          "q": "What is HL Paper 3 based on?",
+          "options": [
+            "A challenge set out in a pre-released statement",
+            "The student's inquiry project",
+            "Two compulsory essays chosen from a list",
+            "Short-answer definitions only"
+          ],
+          "answer": 0,
+          "explanation": "Paper 3 uses a challenge published in advance and unseen material about an intervention."
+        },
+        {
+          "q": "Which criterion is least useful when evaluating an intervention?",
+          "options": [
+            "Effectiveness",
+            "Fairness to different groups",
+            "How many letters are in the app's name",
+            "Unintended consequences"
+          ],
+          "answer": 2,
+          "explanation": "Evaluation weighs effectiveness, feasibility, fairness and consequences; the app's name length is irrelevant."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name the three HL extension areas.",
+          "Global well-being; governance and human rights; sustainable development."
+        ],
+        [
+          "What is an intervention?",
+          "A deliberate action that tries to address a digital challenge."
+        ],
+        [
+          "HL Paper 3 details?",
+          "1 hour 15 minutes, 30 marks, 25%, based on a pre-released challenge."
+        ],
+        [
+          "Four criteria for evaluating an intervention?",
+          "Effectiveness, feasibility or cost, fairness to stakeholders, unintended consequences."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Recommend an intervention to reduce the spread of health misinformation on social media, justifying your choice.",
+          "marks": 5,
+          "commandTerm": "Recommend",
+          "markScheme": [
+            {
+              "point": "Names a clear intervention, such as labelling, fact-checking partnerships or media literacy education.",
+              "keywords": [
+                "label",
+                "fact-check",
+                "literacy",
+                "educat",
+                "downrank"
+              ]
+            },
+            {
+              "point": "Explains how it would reduce spread or harm.",
+              "keywords": [
+                "reduce",
+                "spread",
+                "fewer",
+                "slow",
+                "reach"
+              ]
+            },
+            {
+              "point": "Considers a stakeholder, such as users, platforms or health authorities.",
+              "keywords": [
+                "user",
+                "platform",
+                "health authorit",
+                "stakeholder",
+                "government"
+              ]
+            },
+            {
+              "point": "Identifies a limitation or unintended consequence, such as free expression concerns.",
+              "keywords": [
+                "free speech",
+                "expression",
+                "censor",
+                "limitation",
+                "unintended"
+              ]
+            },
+            {
+              "point": "Justifies why it is the best option overall.",
+              "keywords": [
+                "because",
+                "best",
+                "overall",
+                "most effective",
+                "justif"
+              ]
+            }
+          ],
+          "modelAnswer": "I recommend that platforms work with independent fact-checkers to label false health posts and reduce their reach in feeds. Labels warn users and downranking slows spread without deleting posts outright. Health authorities can supply accurate links beside the label. A limitation is that users may see labels as censorship and lose trust. Overall it is the best option because it limits harm while protecting freedom of expression more than outright removal would."
+        }
+      ]
+    },
+    {
+      "name": "2.1 Change",
+      "summary": "How digital systems change people, and people change them.",
+      "notes": [
+        "Change can be fast or slow, planned or not, and it affects some people more than others.",
+        "Digital systems can cause change, speed it up, slow it down or be changed by society.",
+        "Technological determinism says that technology drives social change. Critics reply that people choose how to build and use it.",
+        "Disruption means that a new product or model upsets an old industry, as streaming did to video shops.",
+        "Ask what changed, for whom, how fast, why and with what results.",
+        "Some things continue: people used letters, phones and now apps to stay close to friends."
+      ],
+      "definitions": [
+        [
+          "Technological determinism",
+          "The view that technology is the main cause of social change."
+        ],
+        [
+          "Disruption",
+          "Change that upsets an existing industry or way of life."
+        ],
+        [
+          "Innovation",
+          "A new idea, product or method that is put to use."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Phones changed society, and nobody could have stopped it. Which view is this?",
+          "options": [
+            "Social choice",
+            "Digital minimalism",
+            "Technological determinism",
+            "Open access"
+          ],
+          "answer": 2,
+          "explanation": "It leaves out human decisions."
+        },
+        {
+          "q": "Which is an example of continuity?",
+          "options": [
+            "Video shops closed",
+            "People still use new tools to stay close to friends",
+            "Paper maps disappeared from cars",
+            "New jobs appeared"
+          ],
+          "answer": 1,
+          "explanation": "The need stays the same while the tool changes."
+        },
+        {
+          "q": "What is disruption in business?",
+          "options": [
+            "A new model upsets an old industry",
+            "A broken cable",
+            "A public holiday",
+            "A loud office"
+          ],
+          "answer": 0,
+          "explanation": "Streaming and taxi apps are examples."
+        },
+        {
+          "q": "Which question is best for studying change?",
+          "options": [
+            "What colour is the app?",
+            "Is change good?",
+            "How old is the bank?",
+            "Who gained and who lost from online banking?"
+          ],
+          "answer": 3,
+          "explanation": "It looks at different groups."
+        },
+        {
+          "q": "Why is change uneven?",
+          "options": [
+            "Everyone starts equal",
+            "Technology is free",
+            "Groups differ in access, skills and power",
+            "Change happens once"
+          ],
+          "answer": 2,
+          "explanation": "Older or rural people may be left behind."
+        },
+        {
+          "q": "How can society change technology?",
+          "options": [
+            "It cannot",
+            "Through laws, protest and buying choices",
+            "Only through weather",
+            "Only by accident"
+          ],
+          "answer": 1,
+          "explanation": "Privacy laws changed many apps."
+        }
+      ],
+      "flashcards": [
+        [
+          "Opposite of technological determinism",
+          "The view that people and society shape technology."
+        ],
+        [
+          "Two speeds of change",
+          "Slow (gradual) and fast (rapid)."
+        ],
+        [
+          "Unintended result",
+          "An effect that nobody planned."
+        ],
+        [
+          "Early adopter",
+          "A person who uses a new technology before most others."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain one way in which a digital system has changed daily life.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Before",
+              "keywords": [
+                "before"
+              ]
+            },
+            {
+              "point": "After",
+              "keywords": [
+                "now"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "so",
+                "because"
+              ]
+            }
+          ],
+          "modelAnswer": "Before online maps, people asked for directions or used paper maps. Now a phone shows the route with live traffic. Because of this, people travel to new places with less fear, but some no longer learn the way."
+        },
+        {
+          "q": "Evaluate the view that technology drives social change.",
+          "marks": 3,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "internet",
+                "phone"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "people",
+                "law"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "overall"
+              ]
+            }
+          ],
+          "modelAnswer": "The internet changed work and friendship in ways that few planned. But people design, buy and limit technology, and laws shape it, so the same tool has different effects in different countries. Overall technology and society change each other."
+        },
+        {
+          "q": "Suggest two ways in which people can influence how a digital system develops.",
+          "marks": 2,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Law or protest",
+              "keywords": [
+                "law",
+                "protest"
+              ]
+            },
+            {
+              "point": "Use",
+              "keywords": [
+                "buy",
+                "leave",
+                "feedback"
+              ]
+            }
+          ],
+          "modelAnswer": "They can ask for a law, for example on children's data. They can also leave a service or give feedback, which pushes the company to change."
+        }
+      ],
+      "syllabus": "Concept 2.1."
+    },
+    {
+      "name": "2.2 Expression",
+      "summary": "How people and groups show ideas in digital forms.",
+      "notes": [
+        "People express themselves through posts, video, games, code, music, memes and emoji.",
+        "Digital tools let more people create and share, and let work be copied and mixed.",
+        "Forms have rules: length limits, filters and formats shape what is said.",
+        "Freedom of expression has limits, such as threats and hate speech. Platforms and states draw the line in different places.",
+        "Copyright protects makers. Creative Commons licences let them allow some uses.",
+        "Anonymity can protect a critic, and can also hide abuse."
+      ],
+      "definitions": [
+        [
+          "Meme",
+          "An idea or image that spreads and changes as people share it."
+        ],
+        [
+          "Remix",
+          "A new work made by changing or joining existing works."
+        ],
+        [
+          "Moderation",
+          "Checking and removing content according to rules."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What does a Creative Commons licence do?",
+          "options": [
+            "Bans all copying",
+            "Removes the maker's name in all cases",
+            "Lets a maker allow some uses of their work",
+            "Makes a work secret"
+          ],
+          "answer": 2,
+          "explanation": "The maker chooses the terms."
+        },
+        {
+          "q": "How can a platform's form shape expression?",
+          "options": [
+            "It has no effect",
+            "A short limit favours quick, sharp messages",
+            "It writes every post",
+            "It stops all humour"
+          ],
+          "answer": 1,
+          "explanation": "Design guides what people make."
+        },
+        {
+          "q": "Why might an activist need anonymity?",
+          "options": [
+            "To avoid punishment",
+            "To gain a prize",
+            "To sell more",
+            "To load pages faster"
+          ],
+          "answer": 0,
+          "explanation": "The same shield can hide abusers."
+        },
+        {
+          "q": "Which is a remix?",
+          "options": [
+            "A shop receipt",
+            "A password",
+            "A phone charger",
+            "A fan video made from film clips and new music"
+          ],
+          "answer": 3,
+          "explanation": "It joins existing works."
+        },
+        {
+          "q": "Who decides what stays on a social platform?",
+          "options": [
+            "Only the users",
+            "Only the United Nations",
+            "The platform's rules, within the law",
+            "Nobody"
+          ],
+          "answer": 2,
+          "explanation": "This gives companies great power over speech."
+        },
+        {
+          "q": "Which speech may many states limit?",
+          "options": [
+            "Film reviews",
+            "Direct threats of violence",
+            "Political opinions",
+            "Recipes"
+          ],
+          "answer": 1,
+          "explanation": "Limits should be clear and necessary."
+        }
+      ],
+      "flashcards": [
+        [
+          "Digital forms of expression",
+          "Posts, video, games, memes, music and code."
+        ],
+        [
+          "Copyright",
+          "The legal right of a maker over their work."
+        ],
+        [
+          "Hate speech",
+          "Speech that attacks people because of who they are."
+        ],
+        [
+          "Benefit of digital expression",
+          "More people can create and reach an audience."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how anonymity can both help and harm expression online.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Help",
+              "keywords": [
+                "safe",
+                "protect"
+              ]
+            },
+            {
+              "point": "Harm",
+              "keywords": [
+                "abuse",
+                "threat"
+              ]
+            }
+          ],
+          "modelAnswer": "Anonymity can protect people who criticize those in power, so they feel safe to speak. It can also make abuse easier, because the sender does not expect to face any result."
+        },
+        {
+          "q": "Discuss whether platforms should remove false posts.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "harm"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "truth",
+                "power"
+              ]
+            },
+            {
+              "point": "Alternative",
+              "keywords": [
+                "label"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "False posts on health can cause harm. But companies may be wrong about the truth, and removal gives them power over debate. A label with a link to evidence keeps speech open. I conclude that removal should be kept for clear risks of harm."
+        },
+        {
+          "q": "Outline two ways in which digital tools have changed creative work.",
+          "marks": 2,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Access",
+              "keywords": [
+                "cheap",
+                "free"
+              ]
+            },
+            {
+              "point": "Sharing",
+              "keywords": [
+                "share",
+                "audience"
+              ]
+            }
+          ],
+          "modelAnswer": "Cheap apps let beginners make music or film at home. Makers can share work at once and reach an audience without a company."
+        }
+      ],
+      "syllabus": "Concept 2.2."
+    },
+    {
+      "name": "2.3 Identity",
+      "summary": "Who we are online, and who decides.",
+      "notes": [
+        "Identity is how people see themselves and how others see them. It has many sides and changes over time.",
+        "Online, people choose names, pictures and posts, and may act differently on each platform.",
+        "Systems also build a profile from data: age, taste, place and likely behaviour.",
+        "Groups form around shared interests or experience. This can support people who feel alone, or push them to extremes.",
+        "A digital footprint lasts. It may be active (what you post) or passive (what is collected).",
+        "Official digital identity, such as an ID app, opens services, and can shut out those without it."
+      ],
+      "definitions": [
+        [
+          "Digital footprint",
+          "The trail of data that a person leaves."
+        ],
+        [
+          "Profiling",
+          "Building a picture of a person from data."
+        ],
+        [
+          "Avatar",
+          "A figure that stands for a user in a digital space."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is a passive footprint?",
+          "options": [
+            "A comment",
+            "Location data collected by an app",
+            "A profile photo",
+            "A blog post"
+          ],
+          "answer": 1,
+          "explanation": "The user did not choose to post it."
+        },
+        {
+          "q": "Why might a person act differently on two platforms?",
+          "options": [
+            "Their name is illegal",
+            "Phones force it",
+            "Data is lost",
+            "The audience and rules differ"
+          ],
+          "answer": 3,
+          "explanation": "Identity depends on context."
+        },
+        {
+          "q": "What is a risk of profiling?",
+          "options": [
+            "Too few adverts",
+            "Slow typing",
+            "Decisions based on wrong or unfair guesses",
+            "Short battery life"
+          ],
+          "answer": 2,
+          "explanation": "A person may be refused a loan."
+        },
+        {
+          "q": "How may a national ID app exclude people?",
+          "options": [
+            "It is too colourful",
+            "It works offline",
+            "Some have no phone or papers",
+            "It has a logo"
+          ],
+          "answer": 2,
+          "explanation": "Services then become harder to reach."
+        },
+        {
+          "q": "Which is a benefit of online groups?",
+          "options": [
+            "A teenager with a rare illness finds others like them",
+            "All members agree always",
+            "Nobody can leave",
+            "No rules are needed"
+          ],
+          "answer": 0,
+          "explanation": "Shared experience gives support."
+        },
+        {
+          "q": "Who shapes a person's digital identity?",
+          "options": [
+            "Only the person",
+            "Only the state",
+            "The person, other users and data systems",
+            "Only friends"
+          ],
+          "answer": 2,
+          "explanation": "Identity is partly made by others."
+        }
+      ],
+      "flashcards": [
+        [
+          "Active footprint",
+          "Data that a person shares on purpose."
+        ],
+        [
+          "Passive footprint",
+          "Data collected without the person posting it."
+        ],
+        [
+          "Identity theft",
+          "Using another person's details to pretend to be them."
+        ],
+        [
+          "Echo chamber",
+          "A space where people mostly hear views like their own."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Distinguish between an active and a passive digital footprint.",
+          "marks": 2,
+          "commandTerm": "Distinguish",
+          "markScheme": [
+            {
+              "point": "Active",
+              "keywords": [
+                "post",
+                "share"
+              ]
+            },
+            {
+              "point": "Passive",
+              "keywords": [
+                "collect"
+              ]
+            }
+          ],
+          "modelAnswer": "An active footprint is what a person chooses to post. A passive footprint is data that systems collect in the background, such as location."
+        },
+        {
+          "q": "Explain how a data profile can affect a person's opportunities.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Data",
+              "keywords": [
+                "data"
+              ]
+            },
+            {
+              "point": "Decision",
+              "keywords": [
+                "loan",
+                "job"
+              ]
+            },
+            {
+              "point": "Problem",
+              "keywords": [
+                "wrong",
+                "unfair"
+              ]
+            }
+          ],
+          "modelAnswer": "Companies join data on shopping, address and friends into a profile. A bank may use it to decide on a loan. If the data is wrong or stands in for race or class, the result is unfair, and the person may never know why."
+        },
+        {
+          "q": "Discuss whether people should have to use real names online.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "responsib"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "danger",
+                "safety"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Real names may make people feel responsible for what they write. But victims of violence and critics of a government may be in danger. Abuse also happens under real names. I conclude that platforms should check misuse and not force everyone to show a real name."
+        }
+      ],
+      "syllabus": "Concept 2.3."
+    },
+    {
+      "name": "2.4 Power",
+      "summary": "Who controls, who gains and who can resist.",
+      "notes": [
+        "Power is the ability to influence people, choices and resources.",
+        "Digital power comes from owning data, platforms, cables, chips and rules.",
+        "Network effects make a service more useful as more people join, so a few companies can become very large.",
+        "States use digital tools to serve and to watch citizens.",
+        "Users have some power too: organizing, leaving, reporting and making alternatives.",
+        "Design can push people. Dark patterns make it hard to cancel or to refuse tracking."
+      ],
+      "definitions": [
+        [
+          "Network effect",
+          "The increase in value of a service as more people use it."
+        ],
+        [
+          "Dark pattern",
+          "A design that tricks people into a choice."
+        ],
+        [
+          "Monopoly",
+          "Control of a market by one company."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Why is it hard to leave a popular chat app?",
+          "options": [
+            "The law forbids it",
+            "Your friends are all there",
+            "Phones cannot remove apps",
+            "It costs a fee by law"
+          ],
+          "answer": 1,
+          "explanation": "This is the network effect."
+        },
+        {
+          "q": "A cancel button is hidden behind five screens. What is this?",
+          "options": [
+            "A dark pattern",
+            "A firewall",
+            "Open source",
+            "A backup"
+          ],
+          "answer": 0,
+          "explanation": "Design is used against the user's wish."
+        },
+        {
+          "q": "Which gives a company power over other firms?",
+          "options": [
+            "A bright logo",
+            "A small office",
+            "An old website",
+            "Owning the app store that they must use"
+          ],
+          "answer": 3,
+          "explanation": "It can set prices and rules."
+        },
+        {
+          "q": "How can users gain power?",
+          "options": [
+            "By sharing passwords",
+            "By reading fewer books",
+            "By organizing and moving to other services",
+            "By turning off lights"
+          ],
+          "answer": 2,
+          "explanation": "Group action has more effect."
+        },
+        {
+          "q": "Why does owning data give power?",
+          "options": [
+            "Data is heavy",
+            "It helps to predict and influence behaviour",
+            "Data is always true",
+            "It stops all crime"
+          ],
+          "answer": 1,
+          "explanation": "Advertising is built on this."
+        },
+        {
+          "q": "Which is state use of digital power?",
+          "options": [
+            "Blocking a website during protests",
+            "Selling a phone",
+            "Writing a blog",
+            "Playing a game"
+          ],
+          "answer": 0,
+          "explanation": "It limits speech and assembly."
+        }
+      ],
+      "flashcards": [
+        [
+          "Sources of digital power",
+          "Data, platforms, networks, chips and rules."
+        ],
+        [
+          "Lock-in",
+          "When leaving a service costs so much that users stay."
+        ],
+        [
+          "Digital activism",
+          "Using digital tools to push for change."
+        ],
+        [
+          "Gatekeeper",
+          "A person or company that controls access."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how network effects can lead to monopoly.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Users",
+              "keywords": [
+                "more people"
+              ]
+            },
+            {
+              "point": "Value",
+              "keywords": [
+                "useful"
+              ]
+            },
+            {
+              "point": "Result",
+              "keywords": [
+                "competitor",
+                "new service"
+              ]
+            }
+          ],
+          "modelAnswer": "As more people join a service it becomes more useful, so even more join. A new service with few users looks empty and cannot grow. In time one company may hold most of the market."
+        },
+        {
+          "q": "Discuss whether large technology companies should be broken up.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "compet"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "cost",
+                "useful"
+              ]
+            },
+            {
+              "point": "Alternative",
+              "keywords": [
+                "rules"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Smaller companies could increase competition and limit political influence. But large networks are useful because everyone is on them, and a split could raise cost. Rules that let users move their data are another way. I conclude that strong rules should come first, and a split if they fail."
+        },
+        {
+          "q": "Suggest two ways to reduce the harm of dark patterns.",
+          "marks": 2,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Law",
+              "keywords": [
+                "law"
+              ]
+            },
+            {
+              "point": "Awareness",
+              "keywords": [
+                "teach",
+                "report"
+              ]
+            }
+          ],
+          "modelAnswer": "A law can demand that refusing is as easy as accepting. Schools can teach people to spot tricks, and users can report them."
+        }
+      ],
+      "syllabus": "Concept 2.4."
+    },
+    {
+      "name": "2.5 Space",
+      "summary": "Places, borders and digital worlds.",
+      "notes": [
+        "Space can be physical, digital or mixed. Digital systems organize, map and connect it.",
+        "Maps are choices: what is shown, named or left out reflects power.",
+        "Location services, sensors and smart cities add a digital layer to streets.",
+        "Virtual reality (VR) builds a new space, and augmented reality (AR) adds to the real one.",
+        "Borders matter online too: laws, blocks and languages divide the internet.",
+        "Remote work changes homes, offices and towns.",
+        "Data centres and cables show that the cloud has a place on the ground."
+      ],
+      "definitions": [
+        [
+          "Geolocation",
+          "Finding the position of a device or person."
+        ],
+        [
+          "Augmented reality",
+          "Digital content laid over the real world."
+        ],
+        [
+          "Smart city",
+          "A city that uses sensors and data to run services."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is augmented reality?",
+          "options": [
+            "A film in a cinema",
+            "An app shows a sofa in your real room",
+            "A fully virtual game world",
+            "A paper map"
+          ],
+          "answer": 1,
+          "explanation": "The real room stays visible."
+        },
+        {
+          "q": "Why is a map not neutral?",
+          "options": [
+            "Its makers choose what to show and name",
+            "It uses colours",
+            "It is flat",
+            "It is on a phone"
+          ],
+          "answer": 0,
+          "explanation": "Disputed borders are one example."
+        },
+        {
+          "q": "What shows that the cloud is physical?",
+          "options": [
+            "Rain",
+            "Icons",
+            "Passwords",
+            "Data centres that use land, power and water"
+          ],
+          "answer": 3,
+          "explanation": "Data is stored on real machines."
+        },
+        {
+          "q": "How may remote work change a city?",
+          "options": [
+            "Roads vanish",
+            "Phones stop",
+            "Offices empty and some people move away",
+            "Schools close by law"
+          ],
+          "answer": 2,
+          "explanation": "Shops near offices may lose trade."
+        },
+        {
+          "q": "Which is a digital border?",
+          "options": [
+            "A slow phone",
+            "A video that is blocked in some countries",
+            "A long password",
+            "A new font"
+          ],
+          "answer": 1,
+          "explanation": "Law and licences divide online space."
+        },
+        {
+          "q": "What is a privacy risk of location data?",
+          "options": [
+            "It can reveal home, health visits and beliefs",
+            "It uses few numbers",
+            "It is always wrong",
+            "It costs money to turn off"
+          ],
+          "answer": 0,
+          "explanation": "Patterns of movement say a lot."
+        }
+      ],
+      "flashcards": [
+        [
+          "VR and AR",
+          "A fully digital space, and a digital layer on the real one."
+        ],
+        [
+          "GIS",
+          "Geographic information system: software that stores and maps data on places."
+        ],
+        [
+          "Geofencing",
+          "Setting a digital border that starts an action when crossed."
+        ],
+        [
+          "Third place",
+          "A social place that is not home or work, which can also be online."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how digital maps can influence what people do.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Choice",
+              "keywords": [
+                "shop",
+                "route"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "traffic",
+                "customers"
+              ]
+            }
+          ],
+          "modelAnswer": "A map app chooses which shops and routes to show first. This sends customers to some places and not to others, and can bring heavy traffic to small streets."
+        },
+        {
+          "q": "Discuss one benefit and one risk of smart city sensors.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Benefit",
+              "keywords": [
+                "traffic",
+                "energy"
+              ]
+            },
+            {
+              "point": "Risk",
+              "keywords": [
+                "privacy",
+                "track"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Sensors can cut traffic jams and energy use by reacting to real demand. They can also track people who never agreed to it, which harms privacy. I conclude that cities should collect the least data they need and tell people clearly."
+        },
+        {
+          "q": "Outline how a digital space can feel like a real place to its users.",
+          "marks": 2,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Shared",
+              "keywords": [
+                "meet",
+                "friends"
+              ]
+            },
+            {
+              "point": "Rules",
+              "keywords": [
+                "rules",
+                "customs"
+              ]
+            }
+          ],
+          "modelAnswer": "People meet friends there at regular times and have shared memories. The space has its own rules, customs and jokes."
+        }
+      ],
+      "syllabus": "Concept 2.5."
+    },
+    {
+      "name": "2.6 Systems",
+      "summary": "Parts, links and feedback.",
+      "notes": [
+        "A system is a set of parts that work together. It has inputs, processes, outputs and a border.",
+        "Digital systems are linked with social systems, such as schools, laws and markets.",
+        "Feedback changes the system: likes lead to more of the same content.",
+        "Small changes can have large and unexpected effects.",
+        "Models are simplified versions of systems. They help to predict, but leave things out.",
+        "Systems thinking looks at the whole, not only one part. It helps to find where to act."
+      ],
+      "definitions": [
+        [
+          "System",
+          "A set of linked parts that form a whole."
+        ],
+        [
+          "Feedback loop",
+          "A process in which output returns as input."
+        ],
+        [
+          "Model",
+          "A simplified version of something real."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A user likes cat videos and gets more of them, so likes more. What is this?",
+          "options": [
+            "A border",
+            "A backup",
+            "A feedback loop",
+            "A single input"
+          ],
+          "answer": 2,
+          "explanation": "Output shapes the next input."
+        },
+        {
+          "q": "Why are models never complete?",
+          "options": [
+            "They leave out some details",
+            "They are illegal",
+            "They are always digital",
+            "They have no use"
+          ],
+          "answer": 0,
+          "explanation": "This makes them usable and also limited."
+        },
+        {
+          "q": "Which question shows systems thinking?",
+          "options": [
+            "What is the logo?",
+            "Who made the keyboard?",
+            "Is it blue?",
+            "How will a delivery app affect traffic, shops and riders?"
+          ],
+          "answer": 3,
+          "explanation": "It looks at links between parts."
+        },
+        {
+          "q": "What is an output of a navigation app?",
+          "options": [
+            "The satellite signal",
+            "The address typed",
+            "The suggested route",
+            "The live traffic data"
+          ],
+          "answer": 2,
+          "explanation": "The others are inputs."
+        },
+        {
+          "q": "What may happen when one part of a system changes?",
+          "options": [
+            "Nothing else can change",
+            "Other parts may change in unexpected ways",
+            "The system must end",
+            "Only the border changes"
+          ],
+          "answer": 1,
+          "explanation": "Parts depend on each other."
+        },
+        {
+          "q": "Which is a social system linked to a digital one?",
+          "options": [
+            "A single battery",
+            "A cable on a shelf",
+            "A stone",
+            "A school that uses a learning platform"
+          ],
+          "answer": 3,
+          "explanation": "People, rules and software work together."
+        }
+      ],
+      "flashcards": [
+        [
+          "Parts of a system",
+          "Input, process, output, feedback and border."
+        ],
+        [
+          "Complex system",
+          "A system with many links whose behaviour is hard to predict."
+        ],
+        [
+          "Leverage point",
+          "A place where a small action can change the whole system."
+        ],
+        [
+          "Interdependence",
+          "When parts rely on each other."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain a feedback loop in social media.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Input",
+              "keywords": [
+                "like",
+                "watch"
+              ]
+            },
+            {
+              "point": "Process",
+              "keywords": [
+                "algorithm"
+              ]
+            },
+            {
+              "point": "Loop",
+              "keywords": [
+                "more"
+              ]
+            }
+          ],
+          "modelAnswer": "A user watches a kind of video to the end. The algorithm reads this as interest and shows more of the same. The user then watches even more, so the loop grows stronger."
+        },
+        {
+          "q": "Outline why a model of the spread of a disease may be wrong.",
+          "marks": 2,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Simplified",
+              "keywords": [
+                "simpl"
+              ]
+            },
+            {
+              "point": "Data or behaviour",
+              "keywords": [
+                "data",
+                "behaviour"
+              ]
+            }
+          ],
+          "modelAnswer": "A model is simplified and cannot include everything. The data may be incomplete, and people may change their behaviour when they hear the forecast."
+        },
+        {
+          "q": "Discuss why fixing one part of a digital system may not solve a problem.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Example",
+              "keywords": [
+                "filter",
+                "ban"
+              ]
+            },
+            {
+              "point": "Links",
+              "keywords": [
+                "linked",
+                "other"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "whole"
+              ]
+            }
+          ],
+          "modelAnswer": "A platform may ban a harmful word, but users invent new ones and move to other apps. The problem is linked with rewards for attention and with life offline. A good response looks at the whole system: design, law, education and support."
+        }
+      ],
+      "syllabus": "Concept 2.6."
+    },
+    {
+      "name": "2.7 Values and ethics",
+      "summary": "What is right in a digital world?",
+      "notes": [
+        "Values are what people think is important, such as privacy, safety, freedom and fairness. Ethics is thinking about right and wrong.",
+        "Technology carries the values of its makers through its aims, defaults and data.",
+        "Ways to reason: results (who gains or is harmed), duties and rights, and character or care.",
+        "Values often conflict, for example privacy and security.",
+        "Common principles for technology: consent, transparency, accountability, fairness and avoiding harm.",
+        "Ask who was in the room when decisions were made, and who was not."
+      ],
+      "definitions": [
+        [
+          "Ethics",
+          "Thinking about what is right and wrong."
+        ],
+        [
+          "Transparency",
+          "Openness about how a system works and is used."
+        ],
+        [
+          "Accountability",
+          "Having to explain and answer for what you do."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A phone tracks patients to stop a disease. Which values are in conflict?",
+          "options": [
+            "Speed and colour",
+            "Privacy and public health",
+            "Profit and art",
+            "Humour and truth"
+          ],
+          "answer": 1,
+          "explanation": "Both are important."
+        },
+        {
+          "q": "Sharing is switched on by default. What does this show?",
+          "options": [
+            "Design carries values",
+            "Phones have feelings",
+            "Users are always asked",
+            "Nothing"
+          ],
+          "answer": 0,
+          "explanation": "Most people never change defaults."
+        },
+        {
+          "q": "Which question uses a rights approach?",
+          "options": [
+            "How many people gain?",
+            "How much money is made?",
+            "Is it fast?",
+            "Did people give consent?"
+          ],
+          "answer": 3,
+          "explanation": "Rights matter even if the results are good."
+        },
+        {
+          "q": "What does accountability require?",
+          "options": [
+            "Everyone stays silent",
+            "The machine is blamed",
+            "Someone must explain and answer for harm",
+            "The code is deleted"
+          ],
+          "answer": 2,
+          "explanation": "A clear person or body is responsible."
+        },
+        {
+          "q": "Why should affected groups take part in design?",
+          "options": [
+            "They work for free",
+            "They see harms that others miss",
+            "It slows all work for ever",
+            "It removes the need for tests"
+          ],
+          "answer": 1,
+          "explanation": "Diverse teams notice more."
+        },
+        {
+          "q": "Which act shows transparency?",
+          "options": [
+            "Explaining in plain words how data is used",
+            "Hiding the terms",
+            "Changing rules in secret",
+            "Using only small print"
+          ],
+          "answer": 0,
+          "explanation": "Openness lets people choose."
+        }
+      ],
+      "flashcards": [
+        [
+          "Three ways to reason about ethics",
+          "Results, duties and rights, and character or care."
+        ],
+        [
+          "Informed consent",
+          "A free yes from someone who understands."
+        ],
+        [
+          "Bias",
+          "An unfair lean for or against something."
+        ],
+        [
+          "Ethics by design",
+          "Thinking about values from the start of a project."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how a default setting can carry values.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Default",
+              "keywords": [
+                "default"
+              ]
+            },
+            {
+              "point": "Users",
+              "keywords": [
+                "most people",
+                "few"
+              ]
+            },
+            {
+              "point": "Value",
+              "keywords": [
+                "profit",
+                "privacy"
+              ]
+            }
+          ],
+          "modelAnswer": "Most people never change a default. If an app shares location unless you turn it off, it puts profit from data above privacy. A default of not sharing would show the opposite value."
+        },
+        {
+          "q": "Discuss whether it is ethical for schools to record online exams at home.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "cheat",
+                "fair"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "privacy",
+                "stress"
+              ]
+            },
+            {
+              "point": "Alternative",
+              "keywords": [
+                "other"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Recording can stop cheating and keep exams fair. It also enters a private home, causes stress and may flag disabled students by mistake. Other kinds of tasks could reduce the need. I conclude that it should be a last option with clear consent and limits."
+        },
+        {
+          "q": "Outline two questions a designer should ask before a launch.",
+          "marks": 2,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Harm",
+              "keywords": [
+                "harm"
+              ]
+            },
+            {
+              "point": "Consent",
+              "keywords": [
+                "agree",
+                "consent"
+              ]
+            }
+          ],
+          "modelAnswer": "Who could be harmed by this, even if we do not intend it? Do users know what happens with their data, and did they agree?"
+        }
+      ],
+      "syllabus": "Concept 2.7."
+    },
+    {
+      "name": "3.1 Data",
+      "summary": "From raw facts to decisions.",
+      "notes": [
+        "Data are raw facts. Information is data with meaning. Knowledge is information that people understand and use.",
+        "Data can be numbers or words, structured or not. Metadata is data about data, such as the time of a call.",
+        "Life cycle: create, store, clean, use, share, keep or delete.",
+        "Big data is often described by volume, variety, velocity and veracity.",
+        "Security: encryption, access rules and backups. Privacy: who may see data on people.",
+        "The European GDPR gives rights such as access, correction and deletion.",
+        "Data may be biased or have gaps, so results may be unfair."
+      ],
+      "definitions": [
+        [
+          "Metadata",
+          "Data that describes other data."
+        ],
+        [
+          "Encryption",
+          "Changing data so that only someone with a key can read it."
+        ],
+        [
+          "Personal data",
+          "Information linked to a person who can be identified."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is metadata of a photo?",
+          "options": [
+            "The face in it",
+            "The time and place it was taken",
+            "The colour of the sky",
+            "The joke in the caption"
+          ],
+          "answer": 1,
+          "explanation": "It describes the file."
+        },
+        {
+          "q": "What does veracity mean in big data?",
+          "options": [
+            "How fast it comes",
+            "How much there is",
+            "How many types there are",
+            "How true and reliable the data is"
+          ],
+          "answer": 3,
+          "explanation": "Speed is velocity."
+        },
+        {
+          "q": "What does encryption protect against?",
+          "options": [
+            "Loss of power",
+            "Wrong spelling",
+            "Slow internet",
+            "Someone reading data without a key"
+          ],
+          "answer": 3,
+          "explanation": "It does not stop deletion."
+        },
+        {
+          "q": "Which right does the GDPR give?",
+          "options": [
+            "To ask for your data to be deleted in many cases",
+            "To read other people's data",
+            "To free internet",
+            "To sell any database"
+          ],
+          "answer": 0,
+          "explanation": "It is also called the right to be forgotten."
+        },
+        {
+          "q": "Data on heart disease comes mostly from men. What is the risk?",
+          "options": [
+            "The file is too large",
+            "The data is too new",
+            "Women may get wrong results",
+            "Men get no care"
+          ],
+          "answer": 2,
+          "explanation": "The sample does not fit all users."
+        },
+        {
+          "q": "Which is information and not raw data?",
+          "options": [
+            "37",
+            "Sales rose by 10 per cent in May",
+            "Red, blue, red",
+            "00110101"
+          ],
+          "answer": 1,
+          "explanation": "It has meaning and context."
+        }
+      ],
+      "flashcards": [
+        [
+          "Four Vs of big data",
+          "Volume, variety, velocity and veracity."
+        ],
+        [
+          "Data, information, knowledge",
+          "Raw facts, facts with meaning, and understanding."
+        ],
+        [
+          "Data breach",
+          "When data is seen or taken by people who should not have it."
+        ],
+        [
+          "Data minimization",
+          "Collecting only the data that is needed."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Distinguish between data and information, with an example.",
+          "marks": 3,
+          "commandTerm": "Distinguish",
+          "markScheme": [
+            {
+              "point": "Data",
+              "keywords": [
+                "raw"
+              ]
+            },
+            {
+              "point": "Information",
+              "keywords": [
+                "meaning"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "39"
+              ]
+            }
+          ],
+          "modelAnswer": "Data is raw facts, such as the number 39. Information is data with meaning: the patient's temperature is 39 degrees, which is a fever."
+        },
+        {
+          "q": "Explain two ways to protect personal data in a school.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Encryption or access",
+              "keywords": [
+                "encrypt",
+                "password"
+              ]
+            },
+            {
+              "point": "Minimization",
+              "keywords": [
+                "only"
+              ]
+            }
+          ],
+          "modelAnswer": "Files should be encrypted and open only to staff who need them, so that a stolen laptop does not reveal them. The school should collect only the data it needs and delete it on time, because data that is not kept cannot leak."
+        },
+        {
+          "q": "Discuss whether people should be paid for their data.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "value",
+                "profit"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "poor",
+                "right"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Companies make profit from data, so sharing the value seems fair. But one person's data is worth little, and poor people might sell privacy that should be a right for all. I conclude that strong rights matter more than small payments."
+        }
+      ],
+      "syllabus": "Content 3.1."
+    },
+    {
+      "name": "3.2 Algorithms",
+      "summary": "Step-by-step rules that sort, rank and decide.",
+      "notes": [
+        "An algorithm is a clear set of steps to solve a problem. It can be shown in a flow chart or pseudocode.",
+        "Tasks include sorting, searching, ranking, matching, filtering and predicting.",
+        "Feeds, credit scores, job filters and routes depend on algorithms.",
+        "Bias can come from data, from aims or from use. A clean formula can still repeat an unfair past.",
+        "A black box is a system whose reasons cannot be seen.",
+        "People may trust a computer too much (automation bias).",
+        "Responses: tests, audits, human review, clear explanations and the right to appeal."
+      ],
+      "definitions": [
+        [
+          "Algorithm",
+          "A clear set of steps to solve a problem or do a task."
+        ],
+        [
+          "Algorithmic bias",
+          "Unfair results that a system produces again and again."
+        ],
+        [
+          "Black box",
+          "A system whose inner reasons cannot be seen."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is an algorithm in daily life?",
+          "options": [
+            "A smile",
+            "A cloud",
+            "A recipe with clear steps",
+            "A feeling"
+          ],
+          "answer": 2,
+          "explanation": "It gives steps in order."
+        },
+        {
+          "q": "A hiring tool is trained on past staff, who were mostly men. What may happen?",
+          "options": [
+            "It will be fair at once",
+            "It will stop working",
+            "It may rank women lower",
+            "It will hire at random"
+          ],
+          "answer": 2,
+          "explanation": "It learns from the past pattern."
+        },
+        {
+          "q": "What is automation bias?",
+          "options": [
+            "Trusting a computer's answer too much",
+            "Fear of machines",
+            "A slow program",
+            "A type of battery"
+          ],
+          "answer": 0,
+          "explanation": "People stop checking."
+        },
+        {
+          "q": "What does an algorithm audit do?",
+          "options": [
+            "Makes it faster",
+            "Hides its code",
+            "Raises its price",
+            "Tests a system for errors and unfair results"
+          ],
+          "answer": 3,
+          "explanation": "It should be done by independent people."
+        },
+        {
+          "q": "Why is a black box a problem in court?",
+          "options": [
+            "A person cannot see or question the reasons",
+            "It is too heavy",
+            "It uses paper",
+            "It is always wrong"
+          ],
+          "answer": 0,
+          "explanation": "Fair process needs reasons."
+        },
+        {
+          "q": "Which task does a news feed perform?",
+          "options": [
+            "Printing",
+            "Ranking",
+            "Encryption",
+            "Cooling"
+          ],
+          "answer": 1,
+          "explanation": "It decides what comes first."
+        }
+      ],
+      "flashcards": [
+        [
+          "Three sources of algorithmic bias",
+          "Data, aims and use."
+        ],
+        [
+          "Filter bubble",
+          "Seeing mostly content that fits past choices."
+        ],
+        [
+          "Human in the loop",
+          "A person checks and can change a system's decision."
+        ],
+        [
+          "Pseudocode",
+          "Steps of a program written in plain, structured words."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how an algorithm can be unfair even if nobody intended it.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Data",
+              "keywords": [
+                "past",
+                "data"
+              ]
+            },
+            {
+              "point": "Proxy",
+              "keywords": [
+                "postcode",
+                "address"
+              ]
+            },
+            {
+              "point": "Result",
+              "keywords": [
+                "unfair"
+              ]
+            }
+          ],
+          "modelAnswer": "It learns from past data, which may include old discrimination. Even if race is left out, a postcode can stand in for it. The result is unfair to a group, although the maker did not plan it."
+        },
+        {
+          "q": "Evaluate the use of algorithms to decide who gets a bank loan.",
+          "marks": 3,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Strength",
+              "keywords": [
+                "fast",
+                "same rules"
+              ]
+            },
+            {
+              "point": "Weakness",
+              "keywords": [
+                "bias",
+                "explain"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "should"
+              ]
+            }
+          ],
+          "modelAnswer": "Algorithms are fast and use the same rules for all, which can reduce personal prejudice. They may also carry bias from old data, and the bank may not be able to explain a refusal. They should be used only with tests, clear reasons and a right to human review."
+        },
+        {
+          "q": "Write the steps of a simple algorithm that picks the largest of three numbers.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Start",
+              "keywords": [
+                "first"
+              ]
+            },
+            {
+              "point": "Compare",
+              "keywords": [
+                "larger"
+              ]
+            },
+            {
+              "point": "Output",
+              "keywords": [
+                "show",
+                "output"
+              ]
+            }
+          ],
+          "modelAnswer": "Take the first number as the largest. If the second is larger, make it the largest. If the third is larger, make it the largest. Then show the largest."
+        }
+      ],
+      "syllabus": "Content 3.2."
+    },
+    {
+      "name": "3.3 Computers",
+      "summary": "Machines, parts and interfaces.",
+      "notes": [
+        "A computer takes input, processes it, stores data and gives output.",
+        "Hardware is the physical part. Software is the instructions: operating system and applications.",
+        "Key parts: processor, memory (RAM), storage and network card.",
+        "Forms range from tiny chips in watches (embedded) to phones, servers and supercomputers.",
+        "Interfaces such as touch, voice and gesture decide who can use a machine easily.",
+        "Moore's law described the doubling of transistors on a chip about every two years.",
+        "Social effects: e-waste, mining for metals, repair rights, and unequal access."
+      ],
+      "definitions": [
+        [
+          "Hardware",
+          "The physical parts of a computer."
+        ],
+        [
+          "Software",
+          "The programs that tell a computer what to do."
+        ],
+        [
+          "Interface",
+          "The place where a person and a machine meet."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which part holds data only while the power is on?",
+          "options": [
+            "A hard drive",
+            "RAM",
+            "A USB stick",
+            "A memory card"
+          ],
+          "answer": 1,
+          "explanation": "Storage keeps data without power."
+        },
+        {
+          "q": "Which is an embedded computer?",
+          "options": [
+            "The chip in a washing machine",
+            "A laptop",
+            "A cloud service",
+            "A website"
+          ],
+          "answer": 0,
+          "explanation": "It is built into another device."
+        },
+        {
+          "q": "What does the operating system do?",
+          "options": [
+            "Prints money",
+            "Cools the room",
+            "Writes emails by itself",
+            "Manages hardware and runs programs"
+          ],
+          "answer": 3,
+          "explanation": "Windows, Android and iOS are examples."
+        },
+        {
+          "q": "Why does a right to repair matter?",
+          "options": [
+            "It makes chips faster",
+            "It bans new phones",
+            "Devices last longer and make less waste",
+            "It ends all costs"
+          ],
+          "answer": 2,
+          "explanation": "It also lowers cost for users."
+        },
+        {
+          "q": "Which interface could help a person who is blind?",
+          "options": [
+            "A brighter colour",
+            "Voice control and a screen reader",
+            "A smaller font",
+            "A mouse with lights"
+          ],
+          "answer": 1,
+          "explanation": "Design decides who can take part."
+        },
+        {
+          "q": "What did Moore's law describe?",
+          "options": [
+            "The number of transistors on a chip doubling about every two years",
+            "The price of oil",
+            "The speed of light",
+            "The size of screens"
+          ],
+          "answer": 0,
+          "explanation": "Growth has become harder."
+        }
+      ],
+      "flashcards": [
+        [
+          "Four jobs of a computer",
+          "Input, process, store and output."
+        ],
+        [
+          "CPU",
+          "Central processing unit: carries out instructions."
+        ],
+        [
+          "E-waste",
+          "Thrown-away electrical devices."
+        ],
+        [
+          "Accessibility",
+          "Design that people with different abilities can use."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Distinguish between hardware and software, with examples.",
+          "marks": 2,
+          "commandTerm": "Distinguish",
+          "markScheme": [
+            {
+              "point": "Hardware",
+              "keywords": [
+                "physical"
+              ]
+            },
+            {
+              "point": "Software",
+              "keywords": [
+                "program"
+              ]
+            }
+          ],
+          "modelAnswer": "Hardware is the physical part, such as a screen. Software is the programs that run on it, such as a browser."
+        },
+        {
+          "q": "Explain how interface design can include or exclude people.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Exclude",
+              "keywords": [
+                "small",
+                "touch"
+              ]
+            },
+            {
+              "point": "Include",
+              "keywords": [
+                "voice",
+                "larger"
+              ]
+            },
+            {
+              "point": "People",
+              "keywords": [
+                "older",
+                "disab",
+                "blind"
+              ]
+            }
+          ],
+          "modelAnswer": "Small buttons on a touch screen are hard for older people with shaking hands. Voice control and larger text let more people use the same device, including people who are blind."
+        },
+        {
+          "q": "Discuss whether companies should have to make devices easy to repair.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "waste"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "thin",
+                "cost",
+                "safety"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Repair cuts waste and saves users money. Makers say that it can raise cost, reduce safety or stop them from making thin devices. I conclude that parts such as batteries should be easy to change, because the gain for people and nature is large."
+        }
+      ],
+      "syllabus": "Content 3.3."
+    },
+    {
+      "name": "3.4 Networks and the internet",
+      "summary": "How the world is connected.",
+      "notes": [
+        "A network links devices so that they can share data. The internet is a network of networks.",
+        "The World Wide Web is a service on the internet: pages joined by links.",
+        "Data travels in packets under shared rules called protocols, such as TCP/IP and HTTPS.",
+        "Most traffic between continents goes through undersea cables.",
+        "Threats: malware, phishing, denial-of-service attacks and weak passwords.",
+        "Net neutrality means that providers treat all traffic in the same way.",
+        "The digital divide covers access, cost, skills and quality of use."
+      ],
+      "definitions": [
+        [
+          "Protocol",
+          "A set of rules for exchanging data."
+        ],
+        [
+          "Phishing",
+          "A trick message that tries to steal data."
+        ],
+        [
+          "Net neutrality",
+          "Equal treatment of all internet traffic."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the difference between the internet and the web?",
+          "options": [
+            "They are the same",
+            "The web is a service that runs on the internet",
+            "The internet runs on the web",
+            "The web is older"
+          ],
+          "answer": 1,
+          "explanation": "Email also uses the internet."
+        },
+        {
+          "q": "How does most data cross oceans?",
+          "options": [
+            "Through undersea cables",
+            "By satellite only",
+            "By ship",
+            "Through the air as sound"
+          ],
+          "answer": 0,
+          "explanation": "Cuts can slow whole countries."
+        },
+        {
+          "q": "An email says your account will close unless you click now. What is it likely to be?",
+          "options": [
+            "Encryption",
+            "A cookie",
+            "A backup",
+            "Phishing"
+          ],
+          "answer": 3,
+          "explanation": "Pressure is a common sign."
+        },
+        {
+          "q": "Which would break net neutrality?",
+          "options": [
+            "A user turns off the router",
+            "A site changes its design",
+            "A cable is repaired",
+            "A provider slows one video service"
+          ],
+          "answer": 3,
+          "explanation": "Traffic is not treated equally."
+        },
+        {
+          "q": "Which part of the digital divide is about skills?",
+          "options": [
+            "There is no cable in a village",
+            "Data costs too much",
+            "A person has internet but cannot fill in an online form",
+            "The signal is weak"
+          ],
+          "answer": 2,
+          "explanation": "Access alone is not enough."
+        },
+        {
+          "q": "What does HTTPS add to HTTP?",
+          "options": [
+            "Encryption between browser and site",
+            "Faster typing",
+            "Free content",
+            "More pictures"
+          ],
+          "answer": 0,
+          "explanation": "It does not prove that a site is honest."
+        }
+      ],
+      "flashcards": [
+        [
+          "Packet",
+          "A small piece of data sent over a network."
+        ],
+        [
+          "Four sides of the digital divide",
+          "Access, cost, skills and quality of use."
+        ],
+        [
+          "DDoS attack",
+          "Flooding a service with traffic so that it stops."
+        ],
+        [
+          "Router",
+          "A device that passes data between networks."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain why the digital divide is about more than access.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Access",
+              "keywords": [
+                "access"
+              ]
+            },
+            {
+              "point": "Skills",
+              "keywords": [
+                "skill"
+              ]
+            },
+            {
+              "point": "Quality",
+              "keywords": [
+                "slow",
+                "language"
+              ]
+            }
+          ],
+          "modelAnswer": "Some people have access but lack the skills to use services safely. Others have a slow phone connection or find little content in their language. They gain much less from the internet than people with fast lines and good training."
+        },
+        {
+          "q": "Discuss whether internet access should be a human right.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "school",
+                "work"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "water",
+                "tool"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "School, work and public services now depend on being online, so people without it lose other rights. Some say that it is only a tool, and that water and food come first. I conclude that states should treat access as a basic service, because many rights now depend on it."
+        },
+        {
+          "q": "Suggest two steps a school can take against phishing.",
+          "marks": 2,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Training",
+              "keywords": [
+                "teach",
+                "train"
+              ]
+            },
+            {
+              "point": "Technical",
+              "keywords": [
+                "two-step",
+                "filter"
+              ]
+            }
+          ],
+          "modelAnswer": "Teach staff and students to check senders and never hurry. Turn on two-step login and an email filter, so that a stolen password alone is not enough."
+        }
+      ],
+      "syllabus": "Content 3.4."
+    },
+    {
+      "name": "3.5 Media",
+      "summary": "Digital media, news and influence.",
+      "notes": [
+        "Digital media include text, image, sound, video, games and mixed forms. They can be copied, changed and shared at almost no cost.",
+        "In social media, users are makers, audience and product at once.",
+        "Misinformation is false but not meant to deceive. Disinformation is spread on purpose.",
+        "Deepfakes are fake images, sound or video made with artificial intelligence.",
+        "Business models based on attention reward strong emotion.",
+        "Local news has lost advertising money, which weakens control of those in power.",
+        "Check a source: who made it, why, what evidence, and what do others say?"
+      ],
+      "definitions": [
+        [
+          "Disinformation",
+          "False information spread on purpose."
+        ],
+        [
+          "Deepfake",
+          "Fake media made with artificial intelligence that looks real."
+        ],
+        [
+          "Attention economy",
+          "A system in which companies compete for people's time."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Your aunt shares a false health tip and believes it. What is it?",
+          "options": [
+            "Disinformation",
+            "Misinformation",
+            "A deepfake",
+            "Metadata"
+          ],
+          "answer": 1,
+          "explanation": "She does not mean to deceive."
+        },
+        {
+          "q": "Why do angry posts often spread fast?",
+          "options": [
+            "Strong emotion gets reactions, and feeds reward these",
+            "They are always true",
+            "They are shorter by law",
+            "They use less data"
+          ],
+          "answer": 0,
+          "explanation": "This follows from the business model."
+        },
+        {
+          "q": "What is lateral reading?",
+          "options": [
+            "Reading backwards",
+            "Reading only headlines",
+            "Reading aloud",
+            "Leaving a page to see what other sources say about it"
+          ],
+          "answer": 3,
+          "explanation": "Fact-checkers use it."
+        },
+        {
+          "q": "Which is a danger of deepfakes even when they are exposed?",
+          "options": [
+            "Phones get heavier",
+            "Films become shorter",
+            "People may stop trusting real videos",
+            "News becomes free"
+          ],
+          "answer": 2,
+          "explanation": "Liars can call true evidence fake."
+        },
+        {
+          "q": "Why does the loss of local news matter?",
+          "options": [
+            "Paper is cheaper",
+            "Fewer people check local power",
+            "There is less rain",
+            "Adverts disappear"
+          ],
+          "answer": 1,
+          "explanation": "Corruption is harder to notice."
+        },
+        {
+          "q": "In what sense are users the product?",
+          "options": [
+            "Their attention is sold to advertisers",
+            "They are made in factories",
+            "They pay for each post",
+            "They own the platform"
+          ],
+          "answer": 0,
+          "explanation": "The service seems free."
+        }
+      ],
+      "flashcards": [
+        [
+          "Misinformation and disinformation",
+          "False by mistake, and false on purpose."
+        ],
+        [
+          "Four checks of a source",
+          "Who, why, what evidence and what others say."
+        ],
+        [
+          "Virality",
+          "Fast spread from person to person."
+        ],
+        [
+          "Influencer",
+          "A person who can affect the choices of many followers."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Distinguish between misinformation and disinformation.",
+          "marks": 2,
+          "commandTerm": "Distinguish",
+          "markScheme": [
+            {
+              "point": "Misinformation",
+              "keywords": [
+                "without",
+                "believe"
+              ]
+            },
+            {
+              "point": "Disinformation",
+              "keywords": [
+                "on purpose"
+              ]
+            }
+          ],
+          "modelAnswer": "Misinformation is false information shared by people who believe it. Disinformation is false information that is made and spread on purpose to deceive."
+        },
+        {
+          "q": "Explain how the attention economy can affect news.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Money",
+              "keywords": [
+                "advert"
+              ]
+            },
+            {
+              "point": "Content",
+              "keywords": [
+                "shock",
+                "emotion"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "quality",
+                "trust"
+              ]
+            }
+          ],
+          "modelAnswer": "Sites earn from advertising, so they need clicks. Titles that shock or stir emotion get more clicks than careful reports. This can lower quality and, in time, trust."
+        },
+        {
+          "q": "To what extent are platforms responsible for false content posted by users?",
+          "marks": 3,
+          "commandTerm": "To what extent",
+          "markScheme": [
+            {
+              "point": "Responsible",
+              "keywords": [
+                "algorithm",
+                "profit"
+              ]
+            },
+            {
+              "point": "Limits",
+              "keywords": [
+                "users",
+                "billions"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "extent"
+              ]
+            }
+          ],
+          "modelAnswer": "Platforms make profit from posts, and their algorithms decide what spreads, so they are more than neutral carriers. Yet users write the posts, and billions cannot be checked by hand. They are responsible to a large extent for what they promote, and less for each single post."
+        }
+      ],
+      "syllabus": "Content 3.5."
+    },
+    {
+      "name": "3.6 Artificial intelligence",
+      "summary": "Machines that learn, predict and generate.",
+      "notes": [
+        "Artificial intelligence (AI) covers systems that do tasks which seem to need intelligence.",
+        "Machine learning finds patterns in data. Types: supervised, unsupervised and reinforcement learning.",
+        "Neural networks have layers of simple units. Deep learning uses many layers.",
+        "Generative AI makes text, images or sound. It can state false things with confidence.",
+        "Uses: medical images, translation, fraud checks, driving help and tutoring.",
+        "Issues: bias, copyright, jobs, energy and water use, safety and responsibility.",
+        "The EU's AI Act (2024) sets rules by level of risk. Some of its rules start later than others."
+      ],
+      "definitions": [
+        [
+          "Machine learning",
+          "Computer methods that improve by finding patterns in data."
+        ],
+        [
+          "Generative AI",
+          "Systems that produce new text, images, sound or video."
+        ],
+        [
+          "Training data",
+          "The examples from which a system learns."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A system learns from X-rays that doctors have labelled. Which type is this?",
+          "options": [
+            "Unsupervised learning",
+            "Reinforcement learning",
+            "Supervised learning",
+            "No learning"
+          ],
+          "answer": 2,
+          "explanation": "It has examples with answers."
+        },
+        {
+          "q": "Why can a chatbot state false things?",
+          "options": [
+            "It wants to lie",
+            "It has no data",
+            "It is too small in every case",
+            "It predicts likely words and does not check truth"
+          ],
+          "answer": 3,
+          "explanation": "Users must verify important facts."
+        },
+        {
+          "q": "How does the EU's AI Act sort systems?",
+          "options": [
+            "By price",
+            "By colour",
+            "By language",
+            "By level of risk"
+          ],
+          "answer": 3,
+          "explanation": "Some uses are banned."
+        },
+        {
+          "q": "Which learning uses rewards?",
+          "options": [
+            "Reinforcement learning",
+            "Supervised learning",
+            "Unsupervised learning",
+            "Rote learning"
+          ],
+          "answer": 0,
+          "explanation": "Game-playing programs often use it."
+        },
+        {
+          "q": "What is a common environmental cost of large AI models?",
+          "options": [
+            "Noise in space",
+            "Loss of paper",
+            "Electricity and water for data centres",
+            "Heavier phones"
+          ],
+          "answer": 2,
+          "explanation": "Training and daily use both count."
+        },
+        {
+          "q": "A face system fails more often for darker skin. What is a likely cause?",
+          "options": [
+            "Bad luck",
+            "Training data with too few such faces",
+            "Too much light in all photos",
+            "Faster chips"
+          ],
+          "answer": 1,
+          "explanation": "Data must fit the people it is used on."
+        }
+      ],
+      "flashcards": [
+        [
+          "Three types of machine learning",
+          "Supervised, unsupervised and reinforcement."
+        ],
+        [
+          "Narrow AI",
+          "AI built for one task or a small range of tasks."
+        ],
+        [
+          "Hallucination",
+          "A false statement that an AI system gives as if it were true."
+        ],
+        [
+          "Turing test",
+          "Can a machine's answers be told apart from a person's?"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how a machine learning system learns to recognize spam.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Examples",
+              "keywords": [
+                "examples",
+                "labelled"
+              ]
+            },
+            {
+              "point": "Pattern",
+              "keywords": [
+                "pattern"
+              ]
+            },
+            {
+              "point": "Predict",
+              "keywords": [
+                "new"
+              ]
+            }
+          ],
+          "modelAnswer": "It is given many emails labelled as spam or not. It finds patterns, such as certain words or senders. It then uses them to judge new emails, and improves when users correct it."
+        },
+        {
+          "q": "Evaluate the use of AI to read medical scans.",
+          "marks": 4,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Strength",
+              "keywords": [
+                "fast",
+                "early"
+              ]
+            },
+            {
+              "point": "Weakness",
+              "keywords": [
+                "error",
+                "data"
+              ]
+            },
+            {
+              "point": "Responsibility",
+              "keywords": [
+                "doctor"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "best"
+              ]
+            }
+          ],
+          "modelAnswer": "AI can check scans fast and find early signs that tired eyes miss. It can make errors on patients who differ from its training data, and it cannot explain itself well. The doctor must remain responsible. It works best as a second reader and not as a replacement."
+        },
+        {
+          "q": "Discuss whether AI will take away more jobs than it creates.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Loss",
+              "keywords": [
+                "routine",
+                "replace"
+              ]
+            },
+            {
+              "point": "New",
+              "keywords": [
+                "new jobs"
+              ]
+            },
+            {
+              "point": "Uneven",
+              "keywords": [
+                "training",
+                "some people"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "AI can replace routine tasks in offices and media. Earlier technology also brought new jobs that nobody expected. Those who lose work may not get the new posts without training. I conclude that the total is uncertain, but the change will be uneven, so support matters more than the forecast."
+        }
+      ],
+      "syllabus": "Content 3.6."
+    },
+    {
+      "name": "3.7 Robots and autonomous technologies",
+      "summary": "Machines that sense, decide and act.",
+      "notes": [
+        "A robot can sense, compute and act in the physical world.",
+        "Autonomy has levels, from remote control to acting without a person.",
+        "Types: industrial, service, social and military robots, drones and self-driving vehicles.",
+        "The internet of things links sensors and devices in homes, farms and cities.",
+        "Benefits: safety, exact work, help for older or disabled people.",
+        "Issues: jobs, blame for accidents, privacy, and attachment to machines.",
+        "Autonomous weapons raise the question whether a machine may decide to kill."
+      ],
+      "definitions": [
+        [
+          "Autonomous",
+          "Able to act without direct human control."
+        ],
+        [
+          "Internet of things",
+          "Everyday objects with sensors that send and receive data."
+        ],
+        [
+          "Uncanny valley",
+          "The strange feeling caused by a robot that looks almost human."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What are the three basic abilities of a robot?",
+          "options": [
+            "Sense, compute and act",
+            "Talk, walk and smile",
+            "Buy, sell and pay",
+            "Copy, print and scan"
+          ],
+          "answer": 0,
+          "explanation": "Not all robots look like people."
+        },
+        {
+          "q": "Which is part of the internet of things?",
+          "options": [
+            "A paper diary",
+            "A heating system that reacts to your phone",
+            "A wooden chair",
+            "A normal lamp"
+          ],
+          "answer": 1,
+          "explanation": "It has a sensor and a connection."
+        },
+        {
+          "q": "Who may be blamed when a self-driving car crashes?",
+          "options": [
+            "Always the car",
+            "Always the victim",
+            "It may be unclear: maker, owner or programmer",
+            "Nobody can ever be"
+          ],
+          "answer": 2,
+          "explanation": "Laws are still developing."
+        },
+        {
+          "q": "Why do some people fear care robots for older people?",
+          "options": [
+            "They may replace human contact",
+            "They are too cheap",
+            "They never move",
+            "They cannot be cleaned"
+          ],
+          "answer": 0,
+          "explanation": "They can also give freedom and safety."
+        },
+        {
+          "q": "Which task fits an industrial robot best?",
+          "options": [
+            "Comforting a child",
+            "Judging a crime",
+            "Writing a law",
+            "Welding the same part all day"
+          ],
+          "answer": 3,
+          "explanation": "It is exact and repeated."
+        },
+        {
+          "q": "What is the main ethical worry about autonomous weapons?",
+          "options": [
+            "They are noisy",
+            "A machine may decide to kill without human judgement",
+            "They need batteries",
+            "They are painted green"
+          ],
+          "answer": 1,
+          "explanation": "Many groups call for a ban."
+        }
+      ],
+      "flashcards": [
+        [
+          "Types of robot",
+          "Industrial, service, social, military and vehicles."
+        ],
+        [
+          "Sensor",
+          "A part that measures something, such as light or distance."
+        ],
+        [
+          "Drone",
+          "An aircraft without a pilot on board."
+        ],
+        [
+          "Levels of autonomy",
+          "From full human control to none."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline two benefits of robots in dangerous work.",
+          "marks": 2,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Safety",
+              "keywords": [
+                "safe",
+                "injur"
+              ]
+            },
+            {
+              "point": "Exact",
+              "keywords": [
+                "exact",
+                "tired"
+              ]
+            }
+          ],
+          "modelAnswer": "People stay safe, because a robot enters a mine or a fire in their place. A robot does not get tired, so its work stays exact."
+        },
+        {
+          "q": "Explain why it is hard to decide who is responsible for harm by an autonomous car.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Many actors",
+              "keywords": [
+                "maker",
+                "owner"
+              ]
+            },
+            {
+              "point": "Decision",
+              "keywords": [
+                "driver"
+              ]
+            },
+            {
+              "point": "Unclear",
+              "keywords": [
+                "predict"
+              ]
+            }
+          ],
+          "modelAnswer": "The maker, the programmer, the owner and the city all play a part. No driver made the final decision. The system learns from data, so even its makers cannot fully predict each action."
+        },
+        {
+          "q": "Discuss whether robots should care for older people.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "shortage",
+                "independen"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "contact",
+                "privacy"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Many countries have a shortage of carers, and robots can lift people and remind them of medicine, which gives independence. They cannot offer real human contact, and cameras affect privacy. I conclude that robots should support carers and not replace them, and that the older person should choose."
+        }
+      ],
+      "syllabus": "Content 3.7."
+    },
+    {
+      "name": "4.1 Cultural contexts",
+      "summary": "Heritage, art, religion, home and fan life.",
+      "notes": [
+        "Digital systems affect heritage, languages, art, religion, home life and subcultures.",
+        "Museums use 3D scans to save and share objects. Open questions are who owns the scan and who may show sacred things.",
+        "Apps can help small languages, but most content is in a few large ones.",
+        "Religious groups stream services and use apps for prayer.",
+        "Subcultures such as gamers and fans form worldwide groups.",
+        "Globalization can spread culture, mix it or push out local forms.",
+        "Cultural appropriation is taking from a culture without respect or permission."
+      ],
+      "definitions": [
+        [
+          "Cultural heritage",
+          "Objects, places and practices passed down from the past."
+        ],
+        [
+          "Cultural appropriation",
+          "Taking elements of a culture without respect or permission."
+        ],
+        [
+          "Subculture",
+          "A group with its own style and values inside a larger culture."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is a benefit of a 3D scan of a temple?",
+          "options": [
+            "It keeps a record if the temple is damaged",
+            "It replaces all visits",
+            "It makes stone stronger",
+            "It is always free of rights"
+          ],
+          "answer": 0,
+          "explanation": "Scans were made of sites in danger from war."
+        },
+        {
+          "q": "Why may a community object to an online picture of a sacred object?",
+          "options": [
+            "It is too small",
+            "It loads slowly",
+            "It is not old",
+            "It should be seen only by some people"
+          ],
+          "answer": 3,
+          "explanation": "Digital access can break customs."
+        },
+        {
+          "q": "Why are many languages hardly present online?",
+          "options": [
+            "Platforms focus on large markets",
+            "They have no words",
+            "Computers cannot store them",
+            "They are banned"
+          ],
+          "answer": 0,
+          "explanation": "Voice tools often lack them."
+        },
+        {
+          "q": "Which is a digital subculture?",
+          "options": [
+            "Fans who write and share stories about a game",
+            "All phone owners",
+            "A tax office",
+            "A city"
+          ],
+          "answer": 0,
+          "explanation": "They have shared style and rules."
+        },
+        {
+          "q": "What can globalization do to local music?",
+          "options": [
+            "Only destroy it",
+            "Nothing",
+            "Spread it, mix it or push it aside",
+            "Make it silent"
+          ],
+          "answer": 2,
+          "explanation": "Effects differ by case."
+        },
+        {
+          "q": "Which act best respects heritage?",
+          "options": [
+            "Copying first and asking later",
+            "Working with the community on what is shared",
+            "Selling patterns without credit",
+            "Hiding the source"
+          ],
+          "answer": 1,
+          "explanation": "Consent and credit matter."
+        }
+      ],
+      "flashcards": [
+        [
+          "Areas of cultural context",
+          "Heritage, language, art, religion, home and subcultures."
+        ],
+        [
+          "Digital preservation",
+          "Keeping digital or scanned material usable over time."
+        ],
+        [
+          "Repatriation",
+          "Returning objects to the people they came from."
+        ],
+        [
+          "Cultural exchange",
+          "Sharing between cultures with respect on both sides."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain one way in which digital tools can protect a small language.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Tool",
+              "keywords": [
+                "app",
+                "record"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "young",
+                "learn"
+              ]
+            }
+          ],
+          "modelAnswer": "Speakers can record words and stories in an app. Young people who live far away can then learn and hear correct speech, even when few speakers are left."
+        },
+        {
+          "q": "Discuss the effects of putting museum collections online.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Benefit",
+              "keywords": [
+                "access"
+              ]
+            },
+            {
+              "point": "Problem",
+              "keywords": [
+                "owner",
+                "sacred",
+                "real"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "People everywhere gain access, and fragile objects are handled less. But the owner of a scan may be the museum and not the community, and a screen cannot replace the real object. I conclude that sharing is good if source communities have a say."
+        },
+        {
+          "q": "Outline how digital media can change religious practice.",
+          "marks": 2,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Example",
+              "keywords": [
+                "stream",
+                "app"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "home",
+                "authority"
+              ]
+            }
+          ],
+          "modelAnswer": "Services on a stream let sick people take part from home. Online teachers also reach many followers and may weaken the authority of local leaders."
+        }
+      ],
+      "syllabus": "Context 4.1."
+    },
+    {
+      "name": "4.2 Economic contexts",
+      "summary": "Work, money and markets.",
+      "notes": [
+        "Digital systems change business, work, finance and trade.",
+        "Platforms join sellers and buyers and take a share. Network effects make them strong.",
+        "Gig work offers freedom of hours, but often lacks sick pay and security.",
+        "Automation replaces tasks more often than whole jobs. Skills matter.",
+        "Digital money includes cards, mobile money such as M-Pesa, cryptocurrency and central bank digital currency.",
+        "Mobile money helped people without bank accounts in Kenya.",
+        "Surveillance capitalism (Zuboff) is profit from data about behaviour."
+      ],
+      "definitions": [
+        [
+          "Gig economy",
+          "Work in short tasks, often through an app."
+        ],
+        [
+          "Automation",
+          "Use of machines to do tasks without people."
+        ],
+        [
+          "Cryptocurrency",
+          "Digital money secured by encryption, usually without a central bank."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What did M-Pesa allow in Kenya?",
+          "options": [
+            "Free flights",
+            "Sending money by phone without a bank account",
+            "Buying land by law",
+            "Printing coins"
+          ],
+          "answer": 1,
+          "explanation": "It started in 2007."
+        },
+        {
+          "q": "What do gig workers often lack?",
+          "options": [
+            "Sick pay and secure hours",
+            "A phone",
+            "Any choice of time",
+            "Customers"
+          ],
+          "answer": 0,
+          "explanation": "They are often treated as self-employed."
+        },
+        {
+          "q": "Who used the term surveillance capitalism?",
+          "options": [
+            "Alan Turing",
+            "Tim Berners-Lee",
+            "Ada Lovelace",
+            "Shoshana Zuboff"
+          ],
+          "answer": 3,
+          "explanation": "It means profit from data on behaviour."
+        },
+        {
+          "q": "Why do cryptocurrencies have changing prices?",
+          "options": [
+            "They are fixed by law",
+            "They are made of gold",
+            "They depend on demand and trust",
+            "They have no users"
+          ],
+          "answer": 2,
+          "explanation": "This makes them risky as money."
+        },
+        {
+          "q": "What does automation usually replace first?",
+          "options": [
+            "All jobs in a firm",
+            "Routine tasks",
+            "Creative leadership",
+            "Care for children"
+          ],
+          "answer": 1,
+          "explanation": "Jobs are made of many tasks."
+        },
+        {
+          "q": "How does a delivery platform earn money?",
+          "options": [
+            "It takes a share of each order",
+            "It grows food",
+            "It owns all restaurants",
+            "It is paid by riders' families"
+          ],
+          "answer": 0,
+          "explanation": "It stands between the two sides."
+        }
+      ],
+      "flashcards": [
+        [
+          "Platform business",
+          "A business that links groups, such as drivers and riders."
+        ],
+        [
+          "Financial inclusion",
+          "Access to useful financial services for all."
+        ],
+        [
+          "Central bank digital currency",
+          "Digital money issued by a state's central bank."
+        ],
+        [
+          "Surge pricing",
+          "Prices that rise when demand is high."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain one benefit and one problem of gig work.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Benefit",
+              "keywords": [
+                "hours",
+                "flexib"
+              ]
+            },
+            {
+              "point": "Problem",
+              "keywords": [
+                "sick",
+                "income"
+              ]
+            }
+          ],
+          "modelAnswer": "Workers can choose their hours, which helps students and parents. But income changes from week to week, and there is often no sick pay."
+        },
+        {
+          "q": "Evaluate mobile money as a tool for development.",
+          "marks": 3,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Strength",
+              "keywords": [
+                "bank",
+                "safe"
+              ]
+            },
+            {
+              "point": "Weakness",
+              "keywords": [
+                "fee",
+                "fraud",
+                "one company"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "overall"
+              ]
+            }
+          ],
+          "modelAnswer": "It lets people without a bank save and send money in a safe way. Fees, fraud and dependence on one company are problems. Overall it has helped many people, above all where banks were absent."
+        },
+        {
+          "q": "Discuss whether shops should be allowed to refuse cash.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "fast",
+                "theft"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "older",
+                "privacy"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Card payment is fast and lowers the risk of theft. But older or poor people may have no card, and cash protects privacy. I conclude that shops selling basic goods should still take cash."
+        }
+      ],
+      "syllabus": "Context 4.2."
+    },
+    {
+      "name": "4.3 Environmental contexts",
+      "summary": "The footprint of digital life, and its help.",
+      "notes": [
+        "Devices have a life cycle: mining, making, transport, use and waste. For a phone, most emissions come from making it.",
+        "Data centres use about 1.5 per cent of the world's electricity (2024), and the share is growing with AI.",
+        "The world made about 62 million tonnes of e-waste in 2022. Less than a quarter was recorded as properly recycled.",
+        "Planned obsolescence makes products last less long.",
+        "Digital tools help too: satellites watch forests, sensors save water, smart grids match supply and demand.",
+        "Greenwashing is a false or weak claim to be green.",
+        "The rebound effect: gains in efficiency can lead to more use."
+      ],
+      "definitions": [
+        [
+          "E-waste",
+          "Electrical and electronic devices that are thrown away."
+        ],
+        [
+          "Planned obsolescence",
+          "Designing a product so that it soon needs to be replaced."
+        ],
+        [
+          "Greenwashing",
+          "Making something look more environmentally friendly than it is."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which stage causes most of a phone's emissions?",
+          "options": [
+            "Sending messages",
+            "Making it",
+            "Turning it off",
+            "Taking photos"
+          ],
+          "answer": 1,
+          "explanation": "So keeping a phone longer helps."
+        },
+        {
+          "q": "Roughly how much e-waste did the world make in 2022?",
+          "options": [
+            "62 thousand tonnes",
+            "62 million tonnes",
+            "6 billion tonnes",
+            "620 tonnes"
+          ],
+          "answer": 1,
+          "explanation": "The figure is from a UN report."
+        },
+        {
+          "q": "What is the rebound effect?",
+          "options": [
+            "Phones bounce",
+            "Waste comes back clean",
+            "Energy use falls to zero",
+            "Better efficiency leads to more use"
+          ],
+          "answer": 3,
+          "explanation": "Cheaper data can mean more streaming."
+        },
+        {
+          "q": "How do satellites help forests?",
+          "options": [
+            "They water trees",
+            "They block the sun",
+            "They show illegal clearing quickly",
+            "They plant seeds"
+          ],
+          "answer": 2,
+          "explanation": "Officers can then act."
+        },
+        {
+          "q": "A firm calls its phone green because of a paper box. What is this?",
+          "options": [
+            "Greenwashing",
+            "Recycling",
+            "Net neutrality",
+            "Open data"
+          ],
+          "answer": 0,
+          "explanation": "The claim hides the main effects."
+        },
+        {
+          "q": "Which choice cuts a user's digital footprint most?",
+          "options": [
+            "Using a dark wallpaper only",
+            "Deleting one photo",
+            "Buying a new model each year",
+            "Keeping a device for longer"
+          ],
+          "answer": 3,
+          "explanation": "Making devices has the largest effect."
+        }
+      ],
+      "flashcards": [
+        [
+          "Life cycle of a device",
+          "Mining, making, transport, use and waste."
+        ],
+        [
+          "Smart grid",
+          "A power network that uses data to match supply and demand."
+        ],
+        [
+          "Circular economy",
+          "Keeping materials in use through repair, reuse and recycling."
+        ],
+        [
+          "Precision farming",
+          "Using sensors and maps to give crops only what they need."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain why keeping a phone for longer helps the environment.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Making",
+              "keywords": [
+                "making",
+                "mining"
+              ]
+            },
+            {
+              "point": "Fewer",
+              "keywords": [
+                "fewer"
+              ]
+            },
+            {
+              "point": "Waste",
+              "keywords": [
+                "waste"
+              ]
+            }
+          ],
+          "modelAnswer": "Most of a phone's emissions come from mining and making it. If people keep phones longer, fewer are made, and there is less e-waste."
+        },
+        {
+          "q": "Discuss whether digital technology is good for the environment.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Benefit",
+              "keywords": [
+                "sensor",
+                "satellite"
+              ]
+            },
+            {
+              "point": "Cost",
+              "keywords": [
+                "energy",
+                "waste"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "depends"
+              ]
+            }
+          ],
+          "modelAnswer": "Sensors save water and satellites protect forests. But data centres need much energy, and devices create waste. The effect depends on clean power, long use of devices and whether savings are cancelled by more use."
+        },
+        {
+          "q": "Suggest two actions a government could take on e-waste.",
+          "marks": 2,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Producers",
+              "keywords": [
+                "compan",
+                "producer"
+              ]
+            },
+            {
+              "point": "Repair",
+              "keywords": [
+                "repair"
+              ]
+            }
+          ],
+          "modelAnswer": "It could make companies pay for collecting and recycling old devices. It could also give a right to repair, with parts for sale for many years."
+        }
+      ],
+      "syllabus": "Context 4.3."
+    },
+    {
+      "name": "4.4 Health contexts",
+      "summary": "Care, bodies and well-being.",
+      "notes": [
+        "Digital health covers records, video visits, apps, wearables, robots in surgery and data on disease.",
+        "Telemedicine helps people who live far from a clinic, if they have access and skills.",
+        "Wearables give people data on their bodies, and may cause worry or share data with firms.",
+        "Genetic data affects relatives too and cannot be changed if it leaks.",
+        "Social media and mental health: links are mixed and depend on the person, the content and the time.",
+        "False health claims spread fast online.",
+        "Assistive technology supports people with disabilities."
+      ],
+      "definitions": [
+        [
+          "Telemedicine",
+          "Medical care at a distance through digital tools."
+        ],
+        [
+          "Wearable",
+          "A device worn on the body that collects data."
+        ],
+        [
+          "Assistive technology",
+          "Tools that help people with disabilities."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Who gains most from telemedicine?",
+          "options": [
+            "A patient who lives far from a hospital",
+            "A patient who needs an operation now",
+            "A person with no phone or signal",
+            "A doctor with no internet"
+          ],
+          "answer": 0,
+          "explanation": "It also has limits."
+        },
+        {
+          "q": "Why is genetic data special?",
+          "options": [
+            "It is very short",
+            "It is public",
+            "It says something about relatives and cannot be changed",
+            "It expires"
+          ],
+          "answer": 2,
+          "explanation": "A leak has long effects."
+        },
+        {
+          "q": "What does research say about social media and mental health?",
+          "options": [
+            "It harms all users in the same way",
+            "Effects are mixed and depend on person and use",
+            "It has no effect on anyone",
+            "It cures sadness"
+          ],
+          "answer": 1,
+          "explanation": "Be careful with simple claims."
+        },
+        {
+          "q": "Which is assistive technology?",
+          "options": [
+            "A game score",
+            "A price tag",
+            "A screen reader",
+            "A car park"
+          ],
+          "answer": 2,
+          "explanation": "It helps blind users."
+        },
+        {
+          "q": "What is a risk of health apps?",
+          "options": [
+            "They need shoes",
+            "Data may be shared with companies",
+            "They stop the heart",
+            "They are all illegal"
+          ],
+          "answer": 1,
+          "explanation": "Many are not covered by medical privacy rules."
+        },
+        {
+          "q": "What is one benefit of electronic health records?",
+          "options": [
+            "They cannot be stolen",
+            "They never have errors",
+            "They need no staff",
+            "Doctors see allergies and past care quickly"
+          ],
+          "answer": 3,
+          "explanation": "They need strong security."
+        }
+      ],
+      "flashcards": [
+        [
+          "Quantified self",
+          "Tracking one's own body and habits with data."
+        ],
+        [
+          "Benefit of telemedicine",
+          "Care for people far from a clinic."
+        ],
+        [
+          "Two risks of health data",
+          "Leaks and unfair use by insurers or employers."
+        ],
+        [
+          "Infodemic",
+          "Too much information, some of it false, during a health crisis."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline one benefit and one limit of telemedicine.",
+          "marks": 2,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Benefit",
+              "keywords": [
+                "distance",
+                "travel"
+              ]
+            },
+            {
+              "point": "Limit",
+              "keywords": [
+                "examine",
+                "internet"
+              ]
+            }
+          ],
+          "modelAnswer": "Patients do not have to travel a long distance. But the doctor cannot examine the body by hand, and some people lack good internet."
+        },
+        {
+          "q": "Explain why health insurers should not freely use data from fitness trackers.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Unfair",
+              "keywords": [
+                "unfair"
+              ]
+            },
+            {
+              "point": "Wrong",
+              "keywords": [
+                "wrong",
+                "error"
+              ]
+            },
+            {
+              "point": "Pressure",
+              "keywords": [
+                "pressure",
+                "privacy"
+              ]
+            }
+          ],
+          "modelAnswer": "It could be unfair to ill or poor people, who may pay more. The data is often wrong, for example for some wheelchair users. People may feel pressure to give up privacy to get a normal price."
+        },
+        {
+          "q": "Discuss whether phones harm the mental health of teenagers.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "sleep",
+                "compar"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "support",
+                "mixed"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Phones can cut sleep and lead to constant comparison. They also give support and friendship, and studies show mixed results. I conclude that how, when and by whom they are used matters more than the phone itself."
+        }
+      ],
+      "syllabus": "Context 4.4."
+    },
+    {
+      "name": "4.5 Human knowledge contexts",
+      "summary": "Learning, science and how we know.",
+      "notes": [
+        "Digital tools change how people learn, search, research and store knowledge.",
+        "Search engines and AI answers decide which sources people see first.",
+        "Open access lets everyone read research. Paywalls limit it.",
+        "Wikipedia is written by volunteers. It is useful, but has gaps in topics and in who writes.",
+        "Citizen science uses many volunteers, for example to count birds.",
+        "Online courses reach many people, but many learners do not finish.",
+        "Risks: loss of skills, copying without thought, and lost files when formats change."
+      ],
+      "definitions": [
+        [
+          "Open access",
+          "Research that anyone can read for free."
+        ],
+        [
+          "Citizen science",
+          "Research in which members of the public take part."
+        ],
+        [
+          "Digital literacy",
+          "The skill to find, judge and create digital information."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Why do most users trust the first search result?",
+          "options": [
+            "People tend to see rank as quality",
+            "It is checked by the state",
+            "It is always true",
+            "It is the longest"
+          ],
+          "answer": 0,
+          "explanation": "Rank may reflect advertising or popularity."
+        },
+        {
+          "q": "Which is citizen science?",
+          "options": [
+            "Thousands of people count garden birds and send in results",
+            "A lab with one expert",
+            "A school exam",
+            "A film on birds"
+          ],
+          "answer": 0,
+          "explanation": "The public helps to collect data."
+        },
+        {
+          "q": "What is a known gap in Wikipedia?",
+          "options": [
+            "No article has sources",
+            "It has no maths",
+            "It is not in English",
+            "Fewer articles on women and on some regions"
+          ],
+          "answer": 3,
+          "explanation": "Who writes affects what is written."
+        },
+        {
+          "q": "What is a common problem with large online courses?",
+          "options": [
+            "Many learners do not finish",
+            "Nobody may join",
+            "They cannot be watched twice",
+            "They need a visa"
+          ],
+          "answer": 0,
+          "explanation": "Support and motivation matter."
+        },
+        {
+          "q": "Why may digital files be lost?",
+          "options": [
+            "They turn yellow",
+            "Mice eat them",
+            "Formats and devices become outdated",
+            "They are heavy"
+          ],
+          "answer": 2,
+          "explanation": "Archives must move files to new formats."
+        },
+        {
+          "q": "What does open access change most?",
+          "options": [
+            "How long papers are",
+            "Who can read research",
+            "Which language is spoken",
+            "The laws of physics"
+          ],
+          "answer": 1,
+          "explanation": "Readers without rich libraries gain."
+        }
+      ],
+      "flashcards": [
+        [
+          "Paywall",
+          "A barrier that asks for payment to read."
+        ],
+        [
+          "Crowdsourcing",
+          "Getting work or ideas from many people online."
+        ],
+        [
+          "Digital archive",
+          "An organized collection of digital records."
+        ],
+        [
+          "Algorithmic ranking",
+          "Automatic ordering of results."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how search engines can shape what people know.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Ranking",
+              "keywords": [
+                "first",
+                "rank"
+              ]
+            },
+            {
+              "point": "Users",
+              "keywords": [
+                "few"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "hidden",
+                "miss"
+              ]
+            }
+          ],
+          "modelAnswer": "Search engines rank results, and most people open only the first. Few look at later pages, so good sources there stay hidden. The company's rules therefore shape what people come to know."
+        },
+        {
+          "q": "Discuss whether students should use AI tools for homework.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "explain",
+                "practice"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "think",
+                "false"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "AI can explain a topic in new ways and give practice. But if it writes the answer, students do not learn to think, and it can state false things. I conclude that it can help as a tutor if students say how they used it and check facts."
+        },
+        {
+          "q": "Outline two reasons why open access is important.",
+          "marks": 2,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Access",
+              "keywords": [
+                "read"
+              ]
+            },
+            {
+              "point": "Progress",
+              "keywords": [
+                "faster",
+                "public"
+              ]
+            }
+          ],
+          "modelAnswer": "Doctors and students in poorer countries can read new research. Science also moves faster, and the public can see what its taxes paid for."
+        }
+      ],
+      "syllabus": "Context 4.5."
+    },
+    {
+      "name": "4.6 Political contexts",
+      "summary": "States, citizens and conflict.",
+      "notes": [
+        "Digital systems affect elections, protest, public services, borders and war.",
+        "E-government can save time and cut corruption. Estonia offers almost all public services online.",
+        "Political adverts can target small groups. In the Cambridge Analytica case (2018), data of up to 87 million Facebook users was misused.",
+        "Movements use social media to organize. States can use the same tools to find people.",
+        "Censorship and internet shutdowns limit speech.",
+        "Cyberattacks can hit power, hospitals and elections. It is hard to prove who did it.",
+        "Electronic voting offers speed, but raises questions of security and trust."
+      ],
+      "definitions": [
+        [
+          "Microtargeting",
+          "Sending messages to small groups chosen by their data."
+        ],
+        [
+          "Censorship",
+          "Control of what people may say, see or read."
+        ],
+        [
+          "Cyberwarfare",
+          "Attacks by states through digital systems."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What was the Cambridge Analytica case about?",
+          "options": [
+            "A broken cable",
+            "A chess program",
+            "Misuse of Facebook users' data for politics",
+            "A new phone"
+          ],
+          "answer": 2,
+          "explanation": "It became public in 2018."
+        },
+        {
+          "q": "Which country is known for wide online public services?",
+          "options": [
+            "Bhutan",
+            "Estonia",
+            "Malta",
+            "Fiji"
+          ],
+          "answer": 1,
+          "explanation": "Residents use a digital identity."
+        },
+        {
+          "q": "Why is it hard to answer a cyberattack?",
+          "options": [
+            "It is difficult to prove who did it",
+            "It is always harmless",
+            "It needs a declaration first",
+            "It happens only at night"
+          ],
+          "answer": 0,
+          "explanation": "This is called attribution."
+        },
+        {
+          "q": "What is a danger of microtargeted political adverts?",
+          "options": [
+            "They cost nothing",
+            "They are too long",
+            "They are printed",
+            "Different groups get different promises that nobody else sees"
+          ],
+          "answer": 3,
+          "explanation": "Public debate becomes harder."
+        },
+        {
+          "q": "How can social media help a protest?",
+          "options": [
+            "It guarantees success",
+            "It hides everyone from the state",
+            "It helps people to organize fast",
+            "It replaces all leaders"
+          ],
+          "answer": 2,
+          "explanation": "It also leaves traces."
+        },
+        {
+          "q": "Why do some experts prefer paper votes?",
+          "options": [
+            "They are faster",
+            "They can be recounted and checked",
+            "They need no staff",
+            "They are secret codes"
+          ],
+          "answer": 1,
+          "explanation": "Trust in the result is vital."
+        }
+      ],
+      "flashcards": [
+        [
+          "Slacktivism",
+          "Easy online support with little real effort."
+        ],
+        [
+          "Internet shutdown",
+          "A state cuts or blocks internet access."
+        ],
+        [
+          "Attribution",
+          "Proving who is behind a cyberattack."
+        ],
+        [
+          "Digital public service",
+          "For example, tax or health services online."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how digital tools can both help and harm protest movements.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Help",
+              "keywords": [
+                "organize",
+                "spread"
+              ]
+            },
+            {
+              "point": "Harm",
+              "keywords": [
+                "identify",
+                "surveill"
+              ]
+            }
+          ],
+          "modelAnswer": "Protesters can organize quickly and spread videos of abuse. The state can use the same posts and face recognition to identify and arrest them."
+        },
+        {
+          "q": "Discuss whether countries should allow voting by internet.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "abroad",
+                "easy"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "hack",
+                "pressure"
+              ]
+            },
+            {
+              "point": "Trust",
+              "keywords": [
+                "trust"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Internet voting is easy and helps people abroad or with disabilities. But a hack could change votes, and family members could put pressure on a voter at home. Even a false rumour can damage trust. I conclude that it should be used only with checks that people can understand."
+        },
+        {
+          "q": "Suggest two rules that could make political advertising online fairer.",
+          "marks": 2,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Openness",
+              "keywords": [
+                "who paid",
+                "public"
+              ]
+            },
+            {
+              "point": "Limits",
+              "keywords": [
+                "target"
+              ]
+            }
+          ],
+          "modelAnswer": "Each advert should show who paid for it and be kept in a public library. Parties should not be allowed to target people by health or religion."
+        }
+      ],
+      "syllabus": "Context 4.6."
+    },
+    {
+      "name": "4.7 Social contexts",
+      "summary": "Relations, groups, justice and daily life.",
+      "notes": [
+        "Digital systems affect family, friendship, youth, age, gender, race, class, migration and human rights.",
+        "Online ties can be strong or weak. Both have value.",
+        "Cyberbullying can reach a person at any time and place.",
+        "Old inequalities move online: biased systems, abuse of women and lack of access.",
+        "Migrants use phones for routes, language, money and family, and are also tracked.",
+        "Movements such as #MeToo show how shared stories can bring change.",
+        "Groups are not all alike. Do not say that all old people or all teenagers act the same."
+      ],
+      "definitions": [
+        [
+          "Cyberbullying",
+          "Repeated harm to a person through digital tools."
+        ],
+        [
+          "Social capital",
+          "The value of a person's ties with others."
+        ],
+        [
+          "Hashtag activism",
+          "Using a shared tag to join a public cause."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What makes cyberbullying different from bullying in class?",
+          "options": [
+            "It is never serious",
+            "It can follow a person home at any time",
+            "It leaves no trace",
+            "It involves no people"
+          ],
+          "answer": 1,
+          "explanation": "It may also reach a large audience."
+        },
+        {
+          "q": "Which shows an old inequality online?",
+          "options": [
+            "Phones have cameras",
+            "Messages arrive fast",
+            "Games have levels",
+            "Women journalists get more abuse"
+          ],
+          "answer": 3,
+          "explanation": "Digital life reflects society."
+        },
+        {
+          "q": "How do migrants use phones?",
+          "options": [
+            "For routes, language, money and family",
+            "Only for games",
+            "They never use them",
+            "Only for photos"
+          ],
+          "answer": 0,
+          "explanation": "The same data can be used to track them."
+        },
+        {
+          "q": "What did #MeToo show?",
+          "options": [
+            "Tags have no power",
+            "Many shared stories can push for change",
+            "Only one country was affected",
+            "It was about music"
+          ],
+          "answer": 1,
+          "explanation": "It spread widely in 2017."
+        },
+        {
+          "q": "Which sentence avoids a stereotype?",
+          "options": [
+            "Old people hate phones",
+            "Teenagers cannot focus",
+            "Some older people are confident users",
+            "Girls dislike games"
+          ],
+          "answer": 2,
+          "explanation": "Groups are diverse."
+        },
+        {
+          "q": "What are weak ties useful for?",
+          "options": [
+            "New information, such as a job tip",
+            "Secrets",
+            "Daily care",
+            "Nothing"
+          ],
+          "answer": 0,
+          "explanation": "People outside your circle know different things."
+        }
+      ],
+      "flashcards": [
+        [
+          "Strong and weak ties",
+          "Close relations, and loose contacts."
+        ],
+        [
+          "Bystander",
+          "A person who sees harm and can choose to act."
+        ],
+        [
+          "Digital native",
+          "A debated term for people who grew up with technology."
+        ],
+        [
+          "Inclusion",
+          "Making sure that everyone can take part."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how digital tools can support families separated by migration.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Contact",
+              "keywords": [
+                "video",
+                "call"
+              ]
+            },
+            {
+              "point": "Money",
+              "keywords": [
+                "money"
+              ]
+            },
+            {
+              "point": "Limit",
+              "keywords": [
+                "cannot"
+              ]
+            }
+          ],
+          "modelAnswer": "Video calls let parents take part in daily life, such as homework. Apps send money home at low cost. They cannot replace touch and presence, but they keep the relation alive."
+        },
+        {
+          "q": "Evaluate hashtag activism.",
+          "marks": 3,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Strength",
+              "keywords": [
+                "awareness",
+                "voice"
+              ]
+            },
+            {
+              "point": "Weakness",
+              "keywords": [
+                "short",
+                "little"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "with"
+              ]
+            }
+          ],
+          "modelAnswer": "It raises awareness fast and gives a voice to people who were ignored. It can be short-lived and ask little of supporters. It works best together with laws, groups and action offline."
+        },
+        {
+          "q": "Suggest two ways a school can respond to cyberbullying.",
+          "marks": 2,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Support",
+              "keywords": [
+                "support",
+                "listen"
+              ]
+            },
+            {
+              "point": "Rules",
+              "keywords": [
+                "rules",
+                "report"
+              ]
+            }
+          ],
+          "modelAnswer": "Give support to the person who was hurt and listen first. Have clear rules and a safe way to report, and work with the bullies to change what they do."
+        }
+      ],
+      "syllabus": "Context 4.7."
+    },
+    {
+      "name": "5.1 Global well-being (HL)",
+      "summary": "Inequality, food, health and migration.",
+      "notes": [
+        "HL students study challenges and evaluate interventions: planned actions that use or respond to digital systems.",
+        "Well-being challenges include inequality, hunger, disease, population change and migration.",
+        "Examples of interventions: mobile money, crop advice by phone, digital health records and online schools.",
+        "Useful tests for an intervention: equity, acceptability, cost, feasibility, innovation and ethics.",
+        "Ask who designed it, who pays, who is left out and what happens when the project ends.",
+        "A pilot may work in one village and fail when it is scaled up."
+      ],
+      "definitions": [
+        [
+          "Intervention",
+          "A planned action to deal with a challenge."
+        ],
+        [
+          "Equity",
+          "Fairness that takes account of different needs."
+        ],
+        [
+          "Scalability",
+          "The ability of a solution to work at a much larger size."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the difference between equality and equity?",
+          "options": [
+            "They are the same",
+            "Equality is about money only",
+            "Equity gives according to need",
+            "Equity is a law"
+          ],
+          "answer": 2,
+          "explanation": "Equal shares may not be fair."
+        },
+        {
+          "q": "An app gives crop advice, but only men in the village own phones. Which test does it fail?",
+          "options": [
+            "Innovation",
+            "Equity",
+            "Speed",
+            "Colour"
+          ],
+          "answer": 1,
+          "explanation": "Women farmers are left out."
+        },
+        {
+          "q": "Why do many pilots fail later?",
+          "options": [
+            "Money, staff and support do not grow with them",
+            "They are too popular",
+            "They are illegal",
+            "They have no users at first"
+          ],
+          "answer": 0,
+          "explanation": "Scaling needs planning."
+        },
+        {
+          "q": "Who should help to design an intervention?",
+          "options": [
+            "Only donors",
+            "Only programmers",
+            "Only journalists",
+            "The people it is meant to help"
+          ],
+          "answer": 3,
+          "explanation": "They know the real problem."
+        },
+        {
+          "q": "Which question tests acceptability?",
+          "options": [
+            "How fast is the chip?",
+            "What is its name?",
+            "Do people trust and want it?",
+            "How many pages is the report?"
+          ],
+          "answer": 2,
+          "explanation": "A good tool may still be refused."
+        },
+        {
+          "q": "Which is an intervention for well-being?",
+          "options": [
+            "A phone game with no aim",
+            "Text messages that remind patients to take medicine",
+            "A new logo",
+            "A film advert"
+          ],
+          "answer": 1,
+          "explanation": "It uses a digital system to meet a health need."
+        }
+      ],
+      "flashcards": [
+        [
+          "Tests for an intervention",
+          "Equity, acceptability, cost, feasibility, innovation and ethics."
+        ],
+        [
+          "Pilot",
+          "A small first test of a project."
+        ],
+        [
+          "Techno-solutionism",
+          "The belief that technology can solve every problem."
+        ],
+        [
+          "Stakeholder",
+          "A person or group with an interest in a matter."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain why a digital intervention can increase inequality.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Access",
+              "keywords": [
+                "access",
+                "phone"
+              ]
+            },
+            {
+              "point": "Skills",
+              "keywords": [
+                "skill",
+                "language"
+              ]
+            },
+            {
+              "point": "Result",
+              "keywords": [
+                "left behind"
+              ]
+            }
+          ],
+          "modelAnswer": "People need a phone, power and skill to gain from it. Those who already have access improve their lives first. The poorest are left behind, so the gap grows."
+        },
+        {
+          "q": "Evaluate mobile phone advice for small farmers.",
+          "marks": 3,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Strength",
+              "keywords": [
+                "cheap",
+                "weather"
+              ]
+            },
+            {
+              "point": "Weakness",
+              "keywords": [
+                "read",
+                "women",
+                "signal"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "overall"
+              ]
+            }
+          ],
+          "modelAnswer": "It is a cheap way to send weather and price news to many people. Some farmers cannot read, have no signal or, as is common for women, do not own the phone. Overall it is useful when joined with voice messages and local advisers."
+        },
+        {
+          "q": "Discuss the claim that technology can solve hunger.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "yield",
+                "waste"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "poverty",
+                "war"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Sensors and data can raise yields and cut waste. But hunger today comes mostly from poverty and war and not from a lack of food in the world. I conclude that technology can help, but only together with peace and fairer incomes."
+        }
+      ],
+      "syllabus": "HL extension 5.1."
+    },
+    {
+      "name": "5.2 Governance and human rights (HL)",
+      "summary": "Rules, rights and who enforces them.",
+      "notes": [
+        "Governance means how decisions are made and carried out, by states, companies and international bodies.",
+        "Rights at stake: privacy, free expression, fair trial, non-discrimination and safety.",
+        "Interventions: data protection laws (GDPR), the EU's Digital Services Act, content rules and technology standards.",
+        "Law is often slower than technology, and stops at borders.",
+        "Company rules act like private law for billions of users.",
+        "Surveillance can prevent crime, but needs law, need, limits and control.",
+        "Digital tools can also document abuse of rights, for example with satellite images."
+      ],
+      "definitions": [
+        [
+          "Governance",
+          "The way in which decisions are made and carried out."
+        ],
+        [
+          "Regulation",
+          "Rules set and enforced by an authority."
+        ],
+        [
+          "Proportionate",
+          "Not going further than is needed for the aim."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which law gives people in the EU rights over their data?",
+          "options": [
+            "GDPR",
+            "DNA",
+            "GPS",
+            "HTML"
+          ],
+          "answer": 0,
+          "explanation": "It has applied since 2018."
+        },
+        {
+          "q": "Why is it hard for one state to control a global platform?",
+          "options": [
+            "Platforms have no rules",
+            "Users, servers and offices are in many countries",
+            "States have no laws",
+            "Cables are private"
+          ],
+          "answer": 1,
+          "explanation": "Laws stop at borders."
+        },
+        {
+          "q": "When is surveillance most acceptable?",
+          "options": [
+            "When nobody knows",
+            "When it covers everybody",
+            "When it is cheap",
+            "When it is legal, needed, limited and checked"
+          ],
+          "answer": 3,
+          "explanation": "These tests come from human rights law."
+        },
+        {
+          "q": "How can satellite images support human rights?",
+          "options": [
+            "They stop all wars",
+            "They hear speech",
+            "They arrest people",
+            "They show destroyed villages that a state denies"
+          ],
+          "answer": 3,
+          "explanation": "They are used as evidence."
+        },
+        {
+          "q": "What does the EU's Digital Services Act deal with?",
+          "options": [
+            "Train tickets",
+            "Food labels",
+            "Duties of online platforms, for example on illegal content",
+            "School exams"
+          ],
+          "answer": 2,
+          "explanation": "Very large platforms have extra duties."
+        },
+        {
+          "q": "Why are company rules like private law?",
+          "options": [
+            "They are printed in books",
+            "They are made in courts",
+            "They decide what billions may say, without a vote",
+            "They apply only to staff"
+          ],
+          "answer": 2,
+          "explanation": "Users have few ways to appeal."
+        }
+      ],
+      "flashcards": [
+        [
+          "Self-regulation",
+          "When an industry sets its own rules."
+        ],
+        [
+          "Four tests for surveillance",
+          "Legal, necessary, limited and checked."
+        ],
+        [
+          "Digital sovereignty",
+          "A state's control over its own digital systems and data."
+        ],
+        [
+          "Due process",
+          "Fair treatment through proper legal steps."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain why technology is hard to regulate.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Speed",
+              "keywords": [
+                "fast",
+                "slow"
+              ]
+            },
+            {
+              "point": "Borders",
+              "keywords": [
+                "border",
+                "countries"
+              ]
+            },
+            {
+              "point": "Knowledge",
+              "keywords": [
+                "expert",
+                "understand"
+              ]
+            }
+          ],
+          "modelAnswer": "Technology changes fast while law is slow. Services cross borders, but laws do not. Lawmakers may not understand systems that companies keep secret."
+        },
+        {
+          "q": "Evaluate a ban on face recognition in public places.",
+          "marks": 3,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "privacy",
+                "error"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "crime",
+                "missing"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "overall"
+              ]
+            }
+          ],
+          "modelAnswer": "A ban protects privacy and prevents errors that hit some groups harder. It also removes a tool to find missing children or stop serious crime. Overall a ban with narrow exceptions decided by a judge seems a fair balance."
+        },
+        {
+          "q": "Discuss whether companies or states should set the rules for online speech.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Companies",
+              "keywords": [
+                "profit",
+                "fast"
+              ]
+            },
+            {
+              "point": "States",
+              "keywords": [
+                "elected",
+                "censor"
+              ]
+            },
+            {
+              "point": "Alternative",
+              "keywords": [
+                "independent"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Companies can act fast, but think of profit and answer to nobody. States may be elected, but some would censor critics. An independent body with public rules and appeals could reduce both risks. I conclude that states should set clear basic limits, and that independent bodies should check how companies apply them."
+        }
+      ],
+      "syllabus": "HL extension 5.2."
+    },
+    {
+      "name": "5.3 Sustainable development (HL)",
+      "summary": "Growth, climate and fair change.",
+      "notes": [
+        "Sustainable development meets the needs of today without harming those of the future. The UN has 17 goals for 2030.",
+        "Challenges: climate change, pollution, waste, cities, and use of resources.",
+        "Interventions: smart grids, sensors for air quality, sharing apps, open climate data and carbon tracking.",
+        "Each has costs: energy, metals, data and new inequality.",
+        "Consider the three sides: environment, society and economy.",
+        "Leapfrogging means skipping an older technology, such as going straight to mobile phones or solar power.",
+        "Long-term success needs local skills, repair and money."
+      ],
+      "definitions": [
+        [
+          "Sustainable development",
+          "Meeting today's needs without harming the ability of future people to meet theirs."
+        ],
+        [
+          "Leapfrogging",
+          "Skipping an older stage of technology."
+        ],
+        [
+          "Carbon footprint",
+          "The greenhouse gases caused by a person, product or activity."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "How many Sustainable Development Goals are there?",
+          "options": [
+            "17",
+            "7",
+            "10",
+            "30"
+          ],
+          "answer": 0,
+          "explanation": "They are set for 2030."
+        },
+        {
+          "q": "A village without a power grid installs solar panels. What is this?",
+          "options": [
+            "Greenwashing",
+            "Net neutrality",
+            "Phishing",
+            "Leapfrogging"
+          ],
+          "answer": 3,
+          "explanation": "It skips the older stage."
+        },
+        {
+          "q": "Which hidden cost may a green digital tool have?",
+          "options": [
+            "Too much fresh air",
+            "Free repairs",
+            "Mining of rare metals",
+            "Shorter names"
+          ],
+          "answer": 2,
+          "explanation": "Look at the whole life cycle."
+        },
+        {
+          "q": "What are the three sides of sustainability?",
+          "options": [
+            "Past, present and future",
+            "Environment, society and economy",
+            "Air, water and fire",
+            "Buy, use and sell"
+          ],
+          "answer": 1,
+          "explanation": "A good project balances all three."
+        },
+        {
+          "q": "How can open air-quality data help citizens?",
+          "options": [
+            "They can demand action from their city",
+            "It cleans the air at once",
+            "It replaces doctors",
+            "It ends traffic by law"
+          ],
+          "answer": 0,
+          "explanation": "Data gives evidence."
+        },
+        {
+          "q": "Why do many solar projects stop working after a few years?",
+          "options": [
+            "The sun gets weaker",
+            "Panels are illegal",
+            "Villages move",
+            "No local skills or money for repair"
+          ],
+          "answer": 3,
+          "explanation": "Plans must include upkeep."
+        }
+      ],
+      "flashcards": [
+        [
+          "SDGs",
+          "Sustainable Development Goals: 17 UN goals for 2030."
+        ],
+        [
+          "Smart meter",
+          "A device that shows and sends energy use."
+        ],
+        [
+          "Sharing economy",
+          "Sharing goods or services, often through apps."
+        ],
+        [
+          "Brundtland Report",
+          "The 1987 report that made the usual definition of sustainable development known."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain what leapfrogging means, with an example.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Skip",
+              "keywords": [
+                "skip"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "mobile",
+                "solar"
+              ]
+            },
+            {
+              "point": "Benefit",
+              "keywords": [
+                "cheap",
+                "fast"
+              ]
+            }
+          ],
+          "modelAnswer": "Leapfrogging means that a country skips an older technology. Many African countries went to mobile phones without wide landlines. This was cheaper and faster than building cables to every home."
+        },
+        {
+          "q": "Evaluate car-sharing apps as a step towards sustainable cities.",
+          "marks": 3,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Strength",
+              "keywords": [
+                "fewer cars"
+              ]
+            },
+            {
+              "point": "Weakness",
+              "keywords": [
+                "bus",
+                "poor",
+                "more trips"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "overall"
+              ]
+            }
+          ],
+          "modelAnswer": "One shared car can replace several, so fewer cars are made and parked. But some users leave the bus for a car, and poor areas may get no service. Overall the apps help only if public transport stays strong."
+        },
+        {
+          "q": "Recommend how to choose between two digital projects for a town that has floods.",
+          "marks": 3,
+          "commandTerm": "Recommend",
+          "markScheme": [
+            {
+              "point": "Criteria",
+              "keywords": [
+                "cost",
+                "people"
+              ]
+            },
+            {
+              "point": "Compare",
+              "keywords": [
+                "sensor",
+                "app"
+              ]
+            },
+            {
+              "point": "Reason",
+              "keywords": [
+                "because"
+              ]
+            }
+          ],
+          "modelAnswer": "Compare them by cost, number of people helped, upkeep and fairness. River sensors with a siren warn everyone, while an app reaches only phone owners. I would recommend the sensors first, because they protect all and are simple to maintain, and add the app later."
+        }
+      ],
+      "syllabus": "HL extension 5.3."
+    },
+    {
+      "name": "X1 Papers and inquiry project",
+      "summary": "How the course is examined.",
+      "notes": [
+        "Paper 1: SL 1 h 30 min (40 per cent), HL 2 h 15 min (35 per cent). Questions join concepts, content and contexts.",
+        "Paper 2: 1 h 15 min, 24 marks, based on sources. It counts for 30 per cent at SL and 20 at HL.",
+        "Paper 3 (HL): 1 h 15 min, 30 marks, 25 per cent, on a pre-released brief about a challenge and an intervention.",
+        "Inquiry project: 30 per cent at SL and 20 at HL, on the effects of a digital system on people and communities.",
+        "Always name a real system, place and group of people.",
+        "In source questions, judge origin, purpose, value and limits, and compare sources.",
+        "In long answers, give more than one view and a clear judgement."
+      ],
+      "definitions": [
+        [
+          "Inquiry",
+          "A process of asking, exploring, analysing and reflecting."
+        ],
+        [
+          "Pre-released",
+          "Given to students before the exam."
+        ],
+        [
+          "Impact",
+          "An effect on people or communities."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which inquiry focus is best?",
+          "options": [
+            "Technology in the world",
+            "Effects of a taxi app on drivers in Baku",
+            "Is AI bad?",
+            "All apps"
+          ],
+          "answer": 1,
+          "explanation": "It names a system, a place and people."
+        },
+        {
+          "q": "Which paper is only for HL?",
+          "options": [
+            "Paper 3",
+            "Paper 1",
+            "Paper 2",
+            "The project"
+          ],
+          "answer": 0,
+          "explanation": "It looks at a challenge and an intervention."
+        },
+        {
+          "q": "What should a source comparison include?",
+          "options": [
+            "Two summaries",
+            "Only your opinion",
+            "The longest quote",
+            "Similarities and differences with evidence from both"
+          ],
+          "answer": 3,
+          "explanation": "Link the points."
+        },
+        {
+          "q": "Which is an impact and not a feature?",
+          "options": [
+            "The app has a map",
+            "The app is blue",
+            "Drivers work longer hours",
+            "The app uses GPS"
+          ],
+          "answer": 2,
+          "explanation": "It is an effect on people."
+        },
+        {
+          "q": "How much does the inquiry project count at SL?",
+          "options": [
+            "10 per cent",
+            "30 per cent",
+            "50 per cent",
+            "75 per cent"
+          ],
+          "answer": 1,
+          "explanation": "At HL it is 20 per cent."
+        },
+        {
+          "q": "What makes a judgement strong?",
+          "options": [
+            "It follows from the evidence and says under which conditions",
+            "It is very short",
+            "It repeats the question",
+            "It avoids all views"
+          ],
+          "answer": 0,
+          "explanation": "Reasons matter most."
+        }
+      ],
+      "flashcards": [
+        [
+          "Three parts of the course that a question may join",
+          "Concepts, content and contexts."
+        ],
+        [
+          "Things to judge in a source",
+          "Origin, purpose, value and limits."
+        ],
+        [
+          "Stages of inquiry",
+          "Focus, explore, analyse, evaluate, reflect and communicate."
+        ],
+        [
+          "Weight of Paper 1",
+          "40 per cent at SL and 35 per cent at HL."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a good inquiry question about face recognition.",
+          "marks": 3,
+          "commandTerm": "State",
+          "markScheme": [
+            {
+              "point": "System",
+              "keywords": [
+                "face recognition"
+              ]
+            },
+            {
+              "point": "People or place",
+              "keywords": [
+                "school",
+                "airport",
+                "city"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "affect",
+                "effect"
+              ]
+            }
+          ],
+          "modelAnswer": "How does face recognition at the entrance of one school affect the trust and privacy of its students?"
+        },
+        {
+          "q": "Explain how to use a concept in an answer on social media.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Concept",
+              "keywords": [
+                "power",
+                "identity"
+              ]
+            },
+            {
+              "point": "Link",
+              "keywords": [
+                "algorithm",
+                "platform"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "example"
+              ]
+            }
+          ],
+          "modelAnswer": "Choose one concept, such as power, and use it to explain the case. For example, the platform has power because its algorithm decides which posts are seen. This gives analysis and not only description."
+        },
+        {
+          "q": "Outline a plan for a 12-mark discuss question.",
+          "marks": 4,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Define",
+              "keywords": [
+                "define"
+              ]
+            },
+            {
+              "point": "Views",
+              "keywords": [
+                "view"
+              ]
+            },
+            {
+              "point": "Evidence",
+              "keywords": [
+                "example"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "judgement"
+              ]
+            }
+          ],
+          "modelAnswer": "Define the key terms. Present one view with a real example, then a second view with another example. Weigh them for different groups of people. End with a clear judgement and its conditions."
+        }
+      ],
+      "syllabus": "Assessment, from the guide first assessed in 2024."
+    }
+  ]
+}

@@ -1,0 +1,1144 @@
+{
+ "also": [],
+ "questions": [
+  {
+   "topic": "1.1 Perspectives",
+   "title": "Different views of a new dam",
+   "parts": [
+    {
+     "q": "Distinguish between ecocentric, anthropocentric and technocentric environmental value systems.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Ecocentric: nature comes first, and people should live within its limits",
+      "Anthropocentric: people manage the environment for human benefit, with rules, taxes and debate",
+      "Technocentric: technology can solve environmental problems"
+     ],
+     "modelAnswer": "Ecocentrists put nature first and want less consumption. Anthropocentrists believe that people should manage the environment sensibly for human needs. Technocentrists trust science and technology to solve problems."
+    },
+    {
+     "q": "A government plans a dam that will flood a valley to give electricity to a city. Discuss how a local fishing community and an energy company may see the plan differently.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "The community may value the river for food, culture or a link to its ancestors",
+      "It may fear the loss of its homes and fish",
+      "The company may see income, jobs and low-carbon electricity",
+      "Views depend on experience, culture and economic interest, and there can be different views inside each group"
+     ],
+     "modelAnswer": "The fishing community may see the river as its food, home and history, and the dam as a loss that money can't replace. The company may see clean electricity, jobs and profit. Their perspectives come from different experiences and interests, and some people in the community may welcome the jobs."
+    }
+   ]
+  },
+  {
+   "topic": "1.2 Systems",
+   "title": "Feedback in a lake",
+   "parts": [
+    {
+     "q": "Distinguish between an open and a closed system, with an example of each.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Open: exchanges both energy and matter, such as a forest",
+      "Closed: exchanges energy but not matter, such as the Earth (almost)"
+     ],
+     "modelAnswer": "An open system exchanges energy and matter with its surroundings, such as a pond. A closed system exchanges only energy, such as the Earth, if meteorites and lost gases are ignored."
+    },
+    {
+     "q": "Distinguish between a transfer and a transformation, using water.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Transfer: a change of place, such as water flowing in a river",
+      "Transformation: a change of state or form, such as evaporation"
+     ],
+     "modelAnswer": "Water that flows from a river to the sea is transferred. Water that evaporates is transformed from liquid to gas."
+    },
+    {
+     "q": "Explain how negative and positive feedback affect the stability of a system, with an example of each.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Negative feedback works against a change and brings the system back to equilibrium",
+      "Example: more prey leads to more predators, which reduce the prey",
+      "Positive feedback makes a change larger and moves the system away from equilibrium",
+      "Example: melting ice exposes dark sea, which absorbs more heat and melts more ice"
+     ],
+     "modelAnswer": "Negative feedback reduces a change: when hares increase, lynx increase and the number of hares falls again. Positive feedback increases it: melting ice lowers the albedo, so more heat is absorbed and more ice melts, which can push the system past a tipping point."
+    }
+   ]
+  },
+  {
+   "topic": "1.3 Sustainability",
+   "title": "Living within limits",
+   "parts": [
+    {
+     "q": "Outline what is meant by sustainable use of a forest.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Trees are cut no faster than they grow back",
+      "So future generations can still use it, and its ecosystem still works"
+     ],
+     "modelAnswer": "Wood is taken no faster than it can grow again, so the forest can go on giving wood and other services to future generations."
+    },
+    {
+     "q": "Outline the idea of the doughnut economics model.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "The outer ring is the ecological ceiling, the planetary boundaries",
+      "The inner ring is the social foundation, the needs of all people",
+      "The safe and just space for people lies between them"
+     ],
+     "modelAnswer": "The inner ring is the minimum that everyone needs, such as food, health and education. The outer ring is the ecological ceiling that should not be crossed. An economy should stay in the space between them."
+    },
+    {
+     "q": "Evaluate the ecological footprint as an indicator of sustainability.",
+     "marks": 2,
+     "commandTerm": "Evaluate",
+     "points": [
+      "It puts many effects into one number that is easy to compare with biocapacity",
+      "It leaves out some effects, such as pollution by toxins, or it rests on estimates"
+     ],
+     "modelAnswer": "It is easy to understand and to compare between countries. But it is based on estimates and leaves out problems such as toxic pollution or loss of species."
+    }
+   ]
+  },
+  {
+   "topic": "2.1 Individuals, populations, communities and ecosystems",
+   "title": "Sampling a grassland",
+   "parts": [
+    {
+     "q": "Calculate an estimate of the number of daisies in the field.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Density 35 ÷ 2.5 = 14 per m²",
+      "28 000"
+     ],
+     "modelAnswer": "10 × 0.25 = 2.5 m². 35 ÷ 2.5 = 14 daisies per m². 14 × 2000 = 28 000."
+    },
+    {
+     "q": "Explain why the quadrats were placed at random.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "To avoid bias in choosing places",
+      "So that the sample represents the whole field"
+     ],
+     "modelAnswer": "If students choose the places, they may pick areas with many daisies. Random places give a fair sample of the field."
+    },
+    {
+     "q": "Distinguish between a population and a community.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Population: all the organisms of one species in an area",
+      "Community: all the populations of different species in an area"
+     ],
+     "modelAnswer": "A population is one species living in an area. A community is all the species living and interacting there."
+    },
+    {
+     "q": "Explain why the size of the daisy population doesn't keep growing for ever.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Limiting factors, such as light, water or space",
+      "The population levels off at the carrying capacity"
+     ],
+     "modelAnswer": "Space, water and light run short and grazing animals eat the plants, so the population stays near the carrying capacity."
+    }
+   ],
+   "context": "Students count daisies in ten quadrats, each 0.25 m², placed at random in a field of 2000 m². They count 35 daisies in total."
+  },
+  {
+   "topic": "2.2 Energy and biomass in ecosystems",
+   "title": "Energy in a lake",
+   "parts": [
+    {
+     "q": "Calculate the net primary productivity.",
+     "marks": 1,
+     "commandTerm": "Calculate",
+     "points": [
+      "16 000 kJ m⁻² y⁻¹"
+     ],
+     "modelAnswer": "NPP = GPP − R = 40 000 − 24 000 = 16 000 kJ m⁻² y⁻¹."
+    },
+    {
+     "q": "Calculate the percentage of the energy in producers that is passed on to the primary consumers.",
+     "marks": 1,
+     "commandTerm": "Calculate",
+     "points": [
+      "10%"
+     ],
+     "modelAnswer": "1600 ÷ 16 000 × 100 = 10%."
+    },
+    {
+     "q": "Explain why so little energy is passed on.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Some is used in respiration and lost as heat",
+      "Not all of the producers are eaten",
+      "Some is not digested and leaves as faeces"
+     ],
+     "modelAnswer": "Organisms use most of their energy in respiration, and it is lost as heat (second law of thermodynamics). Parts of the food aren't eaten, and some isn't digested."
+    },
+    {
+     "q": "Explain how a toxin that doesn't break down can harm top predators most.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "It builds up in the body of each organism (bioaccumulation)",
+      "Its concentration rises at each trophic level, as each animal eats many from the level below (biomagnification)"
+     ],
+     "modelAnswer": "The toxin is stored in body tissue and not broken down. Each predator eats many prey animals and takes in all their toxin, so the concentration is highest at the top of the food chain."
+    }
+   ],
+   "context": "In a lake the producers have a gross primary productivity of 40 000 kJ m⁻² y⁻¹ and use 24 000 kJ m⁻² y⁻¹ in respiration. The primary consumers have a productivity of 1600 kJ m⁻² y⁻¹."
+  },
+  {
+   "topic": "2.3 Biogeochemical cycles",
+   "title": "Carbon and nitrogen on the move",
+   "parts": [
+    {
+     "q": "Identify two stores and two flows in the carbon cycle, and say which human activity changes them most.",
+     "marks": 3,
+     "commandTerm": "Identify",
+     "points": [
+      "Stores: atmosphere, oceans, soil, organisms or fossil fuels",
+      "Flows: photosynthesis, respiration, combustion or decomposition",
+      "Burning fossil fuels moves carbon from a long-term store to the atmosphere"
+     ],
+     "modelAnswer": "The oceans and fossil fuels are stores. Photosynthesis and respiration are flows. Burning fossil fuels has the largest effect, as it moves carbon that was stored for millions of years into the air."
+    },
+    {
+     "q": "Outline the roles of three groups of bacteria in the nitrogen cycle.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Nitrogen-fixing bacteria turn nitrogen gas into ammonia (ammonium)",
+      "Nitrifying bacteria turn ammonium into nitrites and nitrates",
+      "Denitrifying bacteria turn nitrates back into nitrogen gas"
+     ],
+     "modelAnswer": "Nitrogen-fixing bacteria, for example in the roots of beans, make ammonia from nitrogen gas. Nitrifying bacteria turn ammonium into nitrate, which plants absorb. Denitrifying bacteria turn nitrate back into nitrogen gas in waterlogged soil."
+    },
+    {
+     "q": "Explain why a farmer may grow clover in a field one year in four.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Its roots hold nitrogen-fixing bacteria",
+      "So the soil gains nitrogen compounds and needs less fertilizer"
+     ],
+     "modelAnswer": "Clover has nitrogen-fixing bacteria in its roots. When it is ploughed in, the soil gains nitrogen compounds, so the next crop needs less artificial fertilizer."
+    }
+   ]
+  },
+  {
+   "topic": "2.4 Climate and biomes",
+   "title": "Why deserts are where they are",
+   "parts": [
+    {
+     "q": "Explain how the tricellular model accounts for wet forests at the equator and deserts at about 30° north and south.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Strong sunlight at the equator heats the air, which rises",
+      "It cools, and water vapour condenses, so there is heavy rain",
+      "The air moves towards the poles and sinks at about 30°",
+      "Sinking air warms and is dry, so few clouds form"
+     ],
+     "modelAnswer": "Near the equator strong sunlight makes warm, moist air rise. As it cools it gives heavy rain, so rainforests grow. The dry air moves away and sinks at about 30°, where it warms up and stops clouds from forming. This gives deserts."
+    },
+    {
+     "q": "Describe how the climate of a tundra limits its productivity.",
+     "marks": 2,
+     "commandTerm": "Describe",
+     "points": [
+      "Low temperatures slow photosynthesis and decomposition",
+      "A short growing season, or water that is frozen for most of the year"
+     ],
+     "modelAnswer": "It is very cold and the growing season is short. Water is frozen for much of the year, and decomposition is slow, so there are few nutrients."
+    },
+    {
+     "q": "Predict how biomes may shift as the climate warms.",
+     "marks": 2,
+     "commandTerm": "Predict",
+     "points": [
+      "They move towards the poles",
+      "They move to higher altitudes, and some mountain species run out of space"
+     ],
+     "modelAnswer": "Biomes will move towards the poles and up mountains. Species that can't move fast enough, or that already live on mountain tops, may die out."
+    }
+   ]
+  },
+  {
+   "topic": "2.5 Zonation, succession and change in ecosystems",
+   "title": "From bare rock to forest",
+   "parts": [
+    {
+     "q": "Distinguish between zonation and succession.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Zonation: a change in space along an environmental gradient, such as a shore",
+      "Succession: a change in a community over time"
+     ],
+     "modelAnswer": "Zonation is a change from place to place, for example with height on a mountain. Succession is a change in one place over time."
+    },
+    {
+     "q": "Explain how a community changes during primary succession on bare rock.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Pioneers such as lichens settle first and can live with few nutrients",
+      "They break up rock and add organic matter when they die, so soil forms",
+      "Larger plants can grow and shade out the earlier ones",
+      "Diversity and biomass increase until a climax community is reached"
+     ],
+     "modelAnswer": "Lichens and mosses colonize the rock. They help to break it up, and their remains form a thin soil. Grasses and shrubs then grow, make the soil deeper and shade out the pioneers. At last a climax community, such as a forest, forms."
+    },
+    {
+     "q": "Explain how grazing by sheep can stop succession.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Sheep eat young trees and shrubs",
+      "So the area stays as grassland (a plagioclimax)"
+     ],
+     "modelAnswer": "Sheep eat the seedlings of trees, so only grasses, which grow from the base, survive. The land stays as grassland."
+    }
+   ]
+  },
+  {
+   "topic": "3.1 Biodiversity and evolution",
+   "title": "Measuring diversity",
+   "parts": [
+    {
+     "q": "Explain which wood has the higher diversity.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Both have the same number of species (richness)",
+      "A, because its species are more evenly spread"
+     ],
+     "modelAnswer": "A. Both have four species, but in A they are equally common, so its evenness is higher."
+    },
+    {
+     "q": "Calculate Simpson's reciprocal index, D = N(N − 1) ÷ Σn(n − 1), for wood A.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "9900 ÷ (4 × 25 × 24)",
+      "4.13"
+     ],
+     "modelAnswer": "D = (100 × 99) ÷ (4 × 600) = 9900 ÷ 2400 = 4.13."
+    },
+    {
+     "q": "Explain how natural selection can lead to a new species.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "There is variation in the population",
+      "Individuals that are better adapted survive, reproduce and pass on their genes",
+      "When populations are isolated, they change in different ways until they can't interbreed"
+     ],
+     "modelAnswer": "Individuals vary. Those that suit the environment best have more offspring. If two populations are separated, for example by a mountain range, they adapt to different conditions and at last can't interbreed."
+    }
+   ],
+   "context": "Two woods each have 100 trees of four species. In wood A there are 25 of each. In wood B there are 85, 5, 5 and 5."
+  },
+  {
+   "topic": "3.2 Human impact on biodiversity",
+   "title": "Species at risk",
+   "parts": [
+    {
+     "q": "Explain three features that make a species more likely to die out.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "A small population or a small range",
+      "Slow reproduction, or few young",
+      "A specialized diet or habitat",
+      "High value to hunters or collectors"
+     ],
+     "modelAnswer": "A species with a small range can lose all of its habitat at once. A species that has few young recovers slowly. A specialist, such as the giant panda, can't change to other food."
+    },
+    {
+     "q": "Outline how an invasive species can harm native species.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "It has few natural enemies in its new home",
+      "It outcompetes, eats or infects native species"
+     ],
+     "modelAnswer": "An invasive species often has no predators in its new home, so it spreads fast. It can eat native species or take their food and space."
+    },
+    {
+     "q": "Outline how the IUCN Red List is used.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "It puts species into categories by their risk of extinction, using population size, range and trends",
+      "Governments and organizations use it to decide what to protect first"
+     ],
+     "modelAnswer": "Experts give each species a category, such as vulnerable or endangered, from data on its numbers and range. This helps to decide where to spend money on conservation."
+    }
+   ]
+  },
+  {
+   "topic": "3.3 Conservation and regeneration",
+   "title": "Designing a nature reserve",
+   "parts": [
+    {
+     "q": "Explain how size, shape, edges and corridors affect how well a reserve works.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "A large reserve holds larger populations and more species",
+      "A round shape has less edge for its area",
+      "Edges are windier, drier and easier for invasive species or poachers to enter",
+      "Corridors let animals move between reserves, so genes are exchanged"
+     ],
+     "modelAnswer": "A large reserve supports larger populations and more habitats. A round shape has less edge, where conditions are different and hunters get in. Corridors join reserves, so that animals can move and breed, although they can also spread disease."
+    },
+    {
+     "q": "Evaluate the use of a flagship species, such as the tiger, in conservation.",
+     "marks": 3,
+     "commandTerm": "Evaluate",
+     "points": [
+      "It attracts attention and money",
+      "Protecting its habitat also protects many other species",
+      "Less popular species that need more help may be forgotten"
+     ],
+     "modelAnswer": "People give money to save tigers, and a tiger reserve also protects the other species that live there. But plants and insects that are more endangered may get little attention."
+    }
+   ]
+  },
+  {
+   "topic": "4.1 Water systems",
+   "title": "Rain on a city",
+   "parts": [
+    {
+     "q": "Outline two flows and two stores in the water cycle.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Flows: evaporation, precipitation, surface run-off or infiltration",
+      "Stores: oceans, ice, groundwater, lakes or the atmosphere"
+     ],
+     "modelAnswer": "Flows include evaporation and precipitation. Stores include oceans and groundwater."
+    },
+    {
+     "q": "Explain how replacing a forest with a city changes the water cycle.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Less interception and transpiration",
+      "Concrete stops infiltration, so there is more surface run-off",
+      "Floods are more likely, and less groundwater is stored"
+     ],
+     "modelAnswer": "With fewer trees there is less interception and transpiration. Rain can't soak into concrete, so it runs quickly into rivers. Floods become more likely and groundwater isn't refilled."
+    },
+    {
+     "q": "Suggest two ways in which a city can reduce this effect.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Green roofs, parks or trees",
+      "Permeable paving, or ponds that hold rainwater"
+     ],
+     "modelAnswer": "Plant trees and green roofs, and use paving that lets water through."
+    }
+   ]
+  },
+  {
+   "topic": "4.2 Water access, use and security",
+   "title": "Enough water for everyone",
+   "parts": [
+    {
+     "q": "Distinguish between physical and economic water scarcity.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Physical: there isn't enough water to meet demand",
+      "Economic: there is water, but people lack the money or systems to get it"
+     ],
+     "modelAnswer": "In physical scarcity there isn't enough water in the region, as in much of the Middle East. In economic scarcity there is water, but no wells, pipes or treatment for people to use it."
+    },
+    {
+     "q": "Evaluate desalination as a way to increase the supply of fresh water.",
+     "marks": 4,
+     "commandTerm": "Evaluate",
+     "points": [
+      "It gives a reliable supply that doesn't depend on rain",
+      "It suits dry countries on the coast",
+      "It uses much energy, is expensive and can release carbon dioxide",
+      "The salty waste (brine) can harm sea life"
+     ],
+     "modelAnswer": "Desalination gives a steady supply in dry coastal countries, even in a drought. However, it needs much energy, which costs money and often releases carbon dioxide, and the brine can harm life near the outlet. It is best combined with saving water."
+    },
+    {
+     "q": "Suggest two ways in which farmers can use less water.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Drip irrigation",
+      "Crops that need less water, or watering at night"
+     ],
+     "modelAnswer": "They can use drip irrigation, which brings water straight to the roots, and grow crops that need less water."
+    }
+   ]
+  },
+  {
+   "topic": "4.3 Aquatic food production systems",
+   "title": "Fish for the future",
+   "parts": [
+    {
+     "q": "Explain what is meant by the maximum sustainable yield of a fish population.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The largest catch that can be taken every year",
+      "Without the population getting smaller, as it equals the yearly growth"
+     ],
+     "modelAnswer": "It is the largest number of fish that can be caught each year without reducing the stock, because growth and reproduction replace them."
+    },
+    {
+     "q": "Outline three ways to manage a fishery sustainably.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Quotas on the catch",
+      "Larger mesh sizes, so that young fish escape",
+      "Closed seasons or protected areas for breeding"
+     ],
+     "modelAnswer": "Quotas limit the catch. Nets with a large mesh let young fish escape. Closed areas and seasons let fish breed."
+    },
+    {
+     "q": "Discuss whether fish farming (aquaculture) takes pressure off wild fish.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "It gives food without catching more wild fish",
+      "Some farmed fish are fed with wild fish",
+      "Waste, disease and escaped fish can harm wild populations"
+     ],
+     "modelAnswer": "Farmed fish now supply a large part of the fish that people eat, which could reduce fishing at sea. But farmed salmon are often fed on wild fish, and waste, parasites and escaped fish can harm wild populations. Farming plant-eating fish has a smaller effect."
+    }
+   ]
+  },
+  {
+   "topic": "4.4 Water pollution",
+   "title": "A polluted river",
+   "parts": [
+    {
+     "q": "Outline what biochemical oxygen demand (BOD) shows.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "The amount of oxygen that microorganisms use to break down organic matter",
+      "A high BOD shows much organic pollution"
+     ],
+     "modelAnswer": "BOD is the amount of dissolved oxygen that microorganisms use in a certain time and at a certain temperature to break down organic matter. A high value means the water is polluted."
+    },
+    {
+     "q": "Describe how dissolved oxygen changes downstream of the sewage, and why.",
+     "marks": 3,
+     "commandTerm": "Describe",
+     "points": [
+      "It falls sharply just after the sewage enters",
+      "Bacteria use oxygen to break down the sewage",
+      "Further on it rises again, as the sewage is used up and oxygen dissolves from the air"
+     ],
+     "modelAnswer": "Just below the outlet, bacteria break down the sewage and use a lot of oxygen, so the level drops. Further downstream there is less sewage left and oxygen dissolves from the air, so the level recovers."
+    },
+    {
+     "q": "Explain how living things can be used as indicators of water quality.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Some species, such as stonefly nymphs, need clean water, while others, such as sludge worms, can live with little oxygen",
+      "The species that are found show the quality over a long time (biotic index)"
+     ],
+     "modelAnswer": "Stonefly nymphs live only in clean, oxygen-rich water, while sludge worms survive in polluted water. The species present show how clean the water has been over weeks."
+    }
+   ],
+   "context": "Sewage enters a river at one point."
+  },
+  {
+   "topic": "5.1 Soil",
+   "title": "Soil under a field",
+   "parts": [
+    {
+     "q": "Outline the difference between a sandy and a clay soil for a farmer.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Sand drains fast and holds few nutrients",
+      "Clay holds water and nutrients, but can become waterlogged and hard to work"
+     ],
+     "modelAnswer": "Sandy soil drains quickly and is easy to dig, but nutrients are washed out. Clay soil holds water and nutrients, but it drains badly and has little air."
+    },
+    {
+     "q": "Outline three human activities that degrade soil.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Overgrazing removes the plants that hold the soil",
+      "Deforestation leaves it open to wind and rain",
+      "Irrigation can leave salt in the soil (salinization)",
+      "Heavy machines compact it"
+     ],
+     "modelAnswer": "Too many animals eat the plant cover, so wind and rain carry the soil away. Cutting down trees has the same effect. Irrigation in hot places leaves salt behind when the water evaporates."
+    },
+    {
+     "q": "Outline two ways to conserve soil on a hillside.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Terraces or contour ploughing slow the water",
+      "Cover crops or windbreaks protect the surface"
+     ],
+     "modelAnswer": "Terraces and ploughing along the contours slow the water down. Cover crops protect the soil between harvests."
+    }
+   ]
+  },
+  {
+   "topic": "5.2 Agriculture and food",
+   "title": "Two farms",
+   "parts": [
+    {
+     "q": "Compare and contrast intensive commercial farming and subsistence farming.",
+     "marks": 3,
+     "commandTerm": "Compare and contrast",
+     "points": [
+      "Both turn natural systems into systems that produce food",
+      "Commercial farms have high inputs (fertilizer, fuel, machines) and high output for sale",
+      "Subsistence farms have low inputs, more human work, and feed the family"
+     ],
+     "modelAnswer": "Both use land to produce food. Commercial farms use much fertilizer, fuel and machinery and sell their large harvests. Subsistence farmers use little technology and mostly eat what they grow."
+    },
+    {
+     "q": "Explain why eating less meat could help to feed more people from the same land.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Energy is lost at each trophic level",
+      "Only about 10% of the energy in feed ends up in the animal",
+      "So land that grows food for people directly feeds more of them"
+     ],
+     "modelAnswer": "When crops are fed to animals, most of the energy is lost in respiration and waste. If people eat the crops themselves, the same land can feed many more."
+    },
+    {
+     "q": "Suggest two ways to cut food waste, one for a richer and one for a poorer country.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Richer: better labels, smaller portions or selling imperfect food",
+      "Poorer: better storage, cooling and roads"
+     ],
+     "modelAnswer": "In richer countries much food is thrown away at home, so clearer dates on labels would help. In poorer countries more is lost after harvest, so better storage and roads would help."
+    }
+   ]
+  },
+  {
+   "topic": "6.1 Introduction to the atmosphere",
+   "title": "Layers of the atmosphere",
+   "parts": [
+    {
+     "q": "Outline why most weather happens in the troposphere.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "It holds most of the water vapour and most of the mass of the atmosphere",
+      "Its temperature falls with height, so warm air rises and mixes"
+     ],
+     "modelAnswer": "The troposphere contains nearly all the water vapour. It is warmed from below, so air rises, cools and forms clouds."
+    },
+    {
+     "q": "Explain how the natural greenhouse effect keeps the Earth warm enough for life.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Short-wave radiation passes through and warms the surface",
+      "The surface emits long-wave radiation",
+      "Greenhouse gases such as water vapour and carbon dioxide absorb it and send part of it back"
+     ],
+     "modelAnswer": "Sunlight warms the surface, which gives out infrared radiation. Water vapour, carbon dioxide and methane absorb it and radiate part of it back down. Without this the average temperature would be about −18 °C."
+    },
+    {
+     "q": "Outline how living things have changed the composition of the atmosphere.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Photosynthesis by early bacteria added oxygen",
+      "It also removed carbon dioxide, some of which was stored in rocks and fossil fuels"
+     ],
+     "modelAnswer": "Cyanobacteria released oxygen through photosynthesis and took in carbon dioxide. Over billions of years oxygen rose to about 21%."
+    }
+   ]
+  },
+  {
+   "topic": "6.2 Climate change: causes and impacts",
+   "title": "Evidence for a changing climate",
+   "parts": [
+    {
+     "q": "Outline three kinds of evidence that the climate is changing.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Rising average temperatures measured on land and at sea",
+      "Shrinking glaciers and sea ice",
+      "Rising sea level",
+      "Air bubbles in ice cores show how carbon dioxide changed"
+     ],
+     "modelAnswer": "Thermometer records show rising temperatures. Glaciers and Arctic sea ice are shrinking. Sea level is rising, because water expands and land ice melts."
+    },
+    {
+     "q": "Explain why countries that have released little carbon dioxide are often hurt most by climate change.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Many are in hot regions or on low coasts",
+      "More people depend directly on farming",
+      "They have less money for protection and repair"
+     ],
+     "modelAnswer": "Many poorer countries lie in hot or low-lying regions and depend on farming, so droughts and floods hit them hard. They also have less money for sea walls, insurance or new crops."
+    },
+    {
+     "q": "Explain one uncertainty in predicting the future climate.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "We don't know how much greenhouse gas people will emit",
+      "Feedbacks, such as clouds or methane from permafrost, are hard to model"
+     ],
+     "modelAnswer": "Future emissions depend on choices that people haven't made yet. Feedbacks such as thawing permafrost are also hard to predict."
+    }
+   ]
+  },
+  {
+   "topic": "6.3 Climate change: mitigation and adaptation",
+   "title": "Slowing it down or living with it",
+   "parts": [
+    {
+     "q": "Distinguish between mitigation and adaptation, with an example of each.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Mitigation reduces the causes, such as replacing coal with wind power",
+      "Adaptation reduces the effects, such as building sea walls"
+     ],
+     "modelAnswer": "Mitigation cuts greenhouse gases, for example with wind power. Adaptation limits the damage, for example with flood defences."
+    },
+    {
+     "q": "Discuss a carbon tax as a way to reduce emissions.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "It makes polluting more expensive, so firms and people look for cleaner ways",
+      "The income can pay for clean energy or be given back to people",
+      "It can hit poorer households harder",
+      "Firms may move to countries without a tax, so international cooperation helps"
+     ],
+     "modelAnswer": "A carbon tax gives everyone a reason to emit less, and the money can support clean energy. However, poorer families spend more of their income on energy, unless they get money back. Firms may also move abroad, so it works best when many countries agree."
+    },
+    {
+     "q": "Outline how planting trees removes carbon dioxide, and one limit of this method.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Trees take in carbon dioxide by photosynthesis and store carbon in wood",
+      "They need much land and time, and the carbon returns if they burn"
+     ],
+     "modelAnswer": "Growing trees store carbon in their wood. It takes decades and much land, and a forest fire can release the carbon again."
+    }
+   ]
+  },
+  {
+   "topic": "6.4 Stratospheric ozone",
+   "title": "The ozone layer recovers",
+   "parts": [
+    {
+     "q": "Outline why the ozone layer matters for living things.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "It absorbs ultraviolet radiation from the sun",
+      "UV damages DNA and can cause skin cancer and cataracts, or harm phytoplankton"
+     ],
+     "modelAnswer": "Stratospheric ozone absorbs most of the harmful ultraviolet radiation, which can cause skin cancer, damage eyes and reduce the growth of phytoplankton."
+    },
+    {
+     "q": "Explain how CFCs damage the ozone layer.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "UV light releases chlorine atoms from CFCs in the stratosphere",
+      "One chlorine atom can break down many thousands of ozone molecules, as it isn't used up"
+     ],
+     "modelAnswer": "In the stratosphere UV light splits chlorine atoms from CFCs. The chlorine acts as a catalyst, so each atom destroys a very large number of ozone molecules."
+    },
+    {
+     "q": "Explain why the Montreal Protocol is often called the most successful environmental agreement.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "All countries have signed it",
+      "Substitutes for CFCs existed, and industry supported them",
+      "Poorer countries were given money and more time",
+      "Emissions have dropped and the ozone layer is recovering"
+     ],
+     "modelAnswer": "Every country in the UN has joined, and the use of CFCs has fallen by almost all of its former amount. It worked because the science was clear, substitutes were ready and poorer countries got help. The ozone layer is now slowly recovering."
+    }
+   ]
+  },
+  {
+   "topic": "7.1 Natural resources, uses and management",
+   "title": "Using a natural resource",
+   "parts": [
+    {
+     "q": "Distinguish between renewable and non-renewable natural capital, with an example of each.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Renewable capital can grow back or be replaced as fast as it is used, such as forests or fish",
+      "Non-renewable capital can't be replaced in a human lifetime, such as oil"
+     ],
+     "modelAnswer": "A forest is renewable if it isn't cut faster than it grows. Oil is non-renewable, as it takes millions of years to form."
+    },
+    {
+     "q": "Explain, with an example, why the value of a resource can change over time.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Technology, culture or demand changes",
+      "Example: lithium became valuable with rechargeable batteries, or cork loses value to plastic stoppers"
+     ],
+     "modelAnswer": "Lithium was once of little use. Now it is needed for the batteries of phones and electric cars, so its value has risen a lot."
+    },
+    {
+     "q": "Outline three types of services that a wetland gives, with an example of each.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Provisioning: fish or reeds",
+      "Regulating: it stores flood water or cleans it",
+      "Cultural: birdwatching or recreation"
+     ],
+     "modelAnswer": "Provisioning: people catch fish. Regulating: the wetland stores flood water and filters pollution. Cultural: people enjoy birdwatching."
+    }
+   ]
+  },
+  {
+   "topic": "7.2 Energy sources, uses and management",
+   "title": "Choosing energy for an island",
+   "parts": [
+    {
+     "q": "Outline two disadvantages of diesel for this island.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "It releases carbon dioxide and air pollution",
+      "It has to be imported, so its price and supply aren't secure"
+     ],
+     "modelAnswer": "Burning diesel releases carbon dioxide. The island depends on imports, so a rise in price or a storm that stops ships is a serious problem."
+    },
+    {
+     "q": "Discuss whether the island could rely only on wind and solar power.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "Both are renewable and release no carbon dioxide while running",
+      "They suit the local climate and end the need for imports",
+      "Output changes with the weather and the time of day",
+      "So storage, such as batteries, or a back-up is needed, which raises the cost"
+     ],
+     "modelAnswer": "Wind and sun are free and clean and make the island more independent. But there are calm nights with no output, so it needs batteries or pumped storage. Diesel could be kept as a back-up until there is enough storage."
+    },
+    {
+     "q": "Explain how saving energy can improve energy security.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Lower demand means less fuel to import",
+      "Examples: insulation, LED lamps or better public transport"
+     ],
+     "modelAnswer": "If homes are insulated and use LED lamps, demand falls. The island then needs less fuel or fewer turbines, and shortages are less likely."
+    }
+   ],
+   "context": "An island with 20 000 people now burns imported diesel for its electricity. It is windy and sunny."
+  },
+  {
+   "topic": "7.3 Solid waste",
+   "title": "A city's rubbish",
+   "parts": [
+    {
+     "q": "Compare and contrast landfill and incineration as ways to get rid of waste.",
+     "marks": 3,
+     "commandTerm": "Compare and contrast",
+     "points": [
+      "Both deal with mixed waste, and both can pollute",
+      "Landfill takes land and releases methane",
+      "Incineration cuts the volume and can give energy, but releases carbon dioxide and can release toxic gases"
+     ],
+     "modelAnswer": "Both take mixed waste without much sorting. Landfill is cheap but needs land, and rotting waste gives methane. Incineration makes the waste much smaller and can generate electricity, but it releases carbon dioxide and its gases must be filtered."
+    },
+    {
+     "q": "Outline what is meant by a circular economy.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Products are reused, repaired and recycled, so materials stay in use",
+      "It replaces the linear model of take, make and throw away"
+     ],
+     "modelAnswer": "Products are designed to be repaired, reused and recycled, so little becomes waste. This replaces \"take, make, dispose\"."
+    },
+    {
+     "q": "Explain why reducing waste is better than recycling it.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Recycling still uses energy, water and transport",
+      "Waste that is never made needs no materials or treatment"
+     ],
+     "modelAnswer": "Recycling needs energy to collect, clean and melt materials, and quality is often lost. If an item isn't made at all, none of this is needed."
+    }
+   ]
+  },
+  {
+   "topic": "8.1 Human populations",
+   "title": "Reading a population",
+   "parts": [
+    {
+     "q": "Calculate the crude birth rate and the crude death rate, per 1000 people.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "25 per 1000",
+      "10 per 1000"
+     ],
+     "modelAnswer": "500 000 ÷ 20 000 000 × 1000 = 25. 200 000 ÷ 20 000 000 × 1000 = 10."
+    },
+    {
+     "q": "Calculate the natural increase in per cent, and estimate the doubling time with the rule 70 ÷ growth rate.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "1.5%",
+      "About 47 years"
+     ],
+     "modelAnswer": "(25 − 10) ÷ 10 = 1.5%. 70 ÷ 1.5 = 47 years."
+    },
+    {
+     "q": "Suggest three reasons why birth rates fall as a country develops.",
+     "marks": 3,
+     "commandTerm": "Suggest",
+     "points": [
+      "Girls stay longer in school, and women marry later or have careers",
+      "Contraception is easier to get",
+      "Fewer children die, so parents have fewer",
+      "Children cost more and are no longer needed to work on farms"
+     ],
+     "modelAnswer": "Women spend longer in education and work. Contraception is easier to get. When more children survive, families choose to have fewer."
+    }
+   ],
+   "context": "In one year a country with 20 million people has 500 000 births and 200 000 deaths. Migration is zero."
+  },
+  {
+   "topic": "8.2 Urban systems and urban planning",
+   "title": "A greener city",
+   "parts": [
+    {
+     "q": "Outline two reasons why people move from the countryside to a city.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Push: few jobs, drought or poor services in the countryside",
+      "Pull: jobs, schools or hospitals in the city"
+     ],
+     "modelAnswer": "Farming may give little income (push), while the city offers jobs, schools and hospitals (pull)."
+    },
+    {
+     "q": "Explain how four features of planning can make a city more sustainable.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Good public transport and cycle paths cut car use",
+      "Parks and green roofs cool the city, hold rainwater and give habitats",
+      "Homes near shops and work (mixed use) shorten journeys",
+      "Efficient buildings, solar panels or recycling of water save resources"
+     ],
+     "modelAnswer": "Trains, buses and cycle paths replace cars. Parks and green roofs cool the city and absorb rain. If homes, shops and offices are mixed, journeys are short. Insulated buildings with solar panels use less energy from outside."
+    },
+    {
+     "q": "Explain why the spread of a city into the countryside (urban sprawl) is a problem.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "It takes farmland and habitats",
+      "People depend more on cars, so there is more pollution"
+     ],
+     "modelAnswer": "Fields and habitats are built over. Homes are far from work, so people drive more."
+    }
+   ]
+  },
+  {
+   "topic": "8.3 Urban air pollution",
+   "title": "Brown air over a city",
+   "parts": [
+    {
+     "q": "Explain how photochemical smog forms.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Cars release nitrogen oxides and volatile organic compounds",
+      "Sunlight makes them react",
+      "Ground-level ozone and other harmful substances form"
+     ],
+     "modelAnswer": "Car engines release nitrogen oxides and unburnt hydrocarbons. In strong sunlight they react to form ozone and other irritants, which make a brown haze."
+    },
+    {
+     "q": "Explain how a temperature inversion makes smog worse.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "A layer of warm air lies on top of cooler air",
+      "The cool air can't rise, so pollutants are trapped near the ground"
+     ],
+     "modelAnswer": "Usually warm air rises and carries pollution away. In an inversion warm air lies above cool air, so the cool, dirty air stays near the ground."
+    },
+    {
+     "q": "Evaluate a ban on older cars in the city centre.",
+     "marks": 3,
+     "commandTerm": "Evaluate",
+     "points": [
+      "Older cars emit more nitrogen oxides and particles, so the air gets cleaner",
+      "It is hard for people who can't afford a new car",
+      "Traffic may move to other areas, so good public transport is needed as well"
+     ],
+     "modelAnswer": "Air quality in the centre improves quickly, as old engines pollute most. Poorer drivers are hit hardest, and traffic may move elsewhere. The ban works best together with cheap public transport."
+    }
+   ]
+  },
+  {
+   "topic": "HL1 Environmental law (HL)",
+   "title": "Rules for the environment (HL)",
+   "parts": [
+    {
+     "q": "Outline the difference between hard law and soft law in international environmental agreements, with an example.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Hard law is legally binding",
+      "Soft law is not binding, but guides countries",
+      "Example: the Montreal Protocol is binding, while Agenda 21 is not"
+     ],
+     "modelAnswer": "Hard law binds the countries that ratify it, such as the Montreal Protocol. Soft law, such as Agenda 21, sets goals but can't be enforced."
+    },
+    {
+     "q": "Discuss why international environmental laws are hard to enforce.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "Countries are sovereign, and can refuse to sign or can leave",
+      "There is no world police, and courts need the consent of countries",
+      "Monitoring is costly, and data can be hidden",
+      "Pressure from other countries, trade measures or public opinion can still work"
+     ],
+     "modelAnswer": "Countries are sovereign, so nobody can force them to join or stay. There is no international police, and it is hard to check what happens inside a country. But reports, public pressure and trade rules can push countries to keep their promises."
+    },
+    {
+     "q": "Outline what is meant by giving legal personhood to a river.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "The river has rights of its own in law",
+      "Guardians can go to court for it, as for the Whanganui River in New Zealand"
+     ],
+     "modelAnswer": "The river is treated as a person in law, and people are named to speak for it. The Whanganui River in New Zealand got this status in 2017."
+    }
+   ]
+  },
+  {
+   "topic": "HL2 Environmental economics (HL)",
+   "title": "The price of nature (HL)",
+   "parts": [
+    {
+     "q": "Outline what is meant by a negative externality, with an environmental example.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "A cost to others that isn't in the price",
+      "Example: a factory pollutes a river, and people downstream pay for the damage"
+     ],
+     "modelAnswer": "It is a cost that falls on people who don't buy or sell the product. A factory may pollute a river without paying for the harm to fishers."
+    },
+    {
+     "q": "Discuss whether giving nature a value in money helps to protect it.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "It makes services such as pollination visible in decisions",
+      "It lets costs and benefits be compared",
+      "Some values, such as beauty or spiritual meaning, can't be measured in money",
+      "It can make nature look like something that may be sold if the price is right"
+     ],
+     "modelAnswer": "Putting a price on clean water or pollination helps governments to see what they lose. But some values can't be put in money, and people may think that it's fine to destroy a forest if someone pays enough."
+    },
+    {
+     "q": "Compare green growth and degrowth.",
+     "marks": 3,
+     "commandTerm": "Compare",
+     "points": [
+      "Green growth: the economy grows while technology cuts the damage (decoupling)",
+      "Degrowth: richer countries produce and consume less",
+      "Both want to stay within planetary limits"
+     ],
+     "modelAnswer": "Both want to protect the planet. Green growth says that better technology lets the economy grow with less harm. Degrowth says that rich countries must consume less, because technology alone won't be enough."
+    }
+   ]
+  },
+  {
+   "topic": "HL3 Environmental ethics (HL)",
+   "title": "Does a forest have rights? (HL)",
+   "parts": [
+    {
+     "q": "Distinguish between instrumental and intrinsic value.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Instrumental: useful to someone, such as wood",
+      "Intrinsic: valuable in itself, whether or not it is useful"
+     ],
+     "modelAnswer": "A forest has instrumental value because it gives wood and clean air. It has intrinsic value if it matters for its own sake."
+    },
+    {
+     "q": "Explain how a consequentialist and a rights-based thinker might judge the hunting of an animal that damages crops.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "The consequentialist compares the good and the harm that follow",
+      "So hunting may be right if it saves many people's food with little suffering",
+      "The rights-based thinker asks whether the animal has a right to live",
+      "So killing it may be wrong even when the results are good"
+     ],
+     "modelAnswer": "The consequentialist adds up the results: if hunting a few animals saves the harvest of many families, it may be right. The rights-based thinker says that the animal has a right to life, so good results don't justify killing it, and other ways, such as fences, should be used."
+    },
+    {
+     "q": "Outline what environmental justice means.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Everyone has a right to a clean environment",
+      "Pollution and its costs shouldn't fall mostly on poor or minority groups"
+     ],
+     "modelAnswer": "It means that everyone, whatever their income or background, has the same right to live in a healthy place, and that harm such as waste dumps isn't put mainly on poorer communities."
+    }
+   ]
+  }
+ ]
+}

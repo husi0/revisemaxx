@@ -1,0 +1,3893 @@
+{
+  "slug": "myp-language-acquisition",
+  "name": "MYP Language Acquisition",
+  "description": "Learning an additional language through the MYP phases, with typical unit themes and grammar for each year and how the four criteria (Listening, Reading, Speaking, Writing) are marked.",
+  "level": "MYP",
+  "officialUrl": "https://www.ibo.org/programmes/middle-years-programme/curriculum/language-acquisition/",
+  "topics": [
+    {
+      "name": "MYP 1: Unit overview",
+      "summary": "A typical example of an MYP 1 unit (schools set their own): introducing yourself, your family and your school in the target language, using the key concept of communication, related concepts of word choice and conventions, and the global context identities and relationships.",
+      "notes": [
+        "MYP language acquisition is organized in phases 1 to 6 based on how well you know the language, not your age, so an MYP 1 student new to the language usually starts in phase 1.",
+        "A typical first unit covers greetings, name, age, birthday, nationality, family members, pets, school subjects and likes and dislikes.",
+        "Core grammar includes the present tense of high-frequency verbs (to be, to have, to like), gender and number of nouns, basic adjective agreement and question words.",
+        "The key concept is usually communication, with related concepts such as word choice, conventions and accent, in the global context identities and relationships.",
+        "Typical tasks are a short spoken self-introduction, a written profile or email to a pen pal, and simple listening and reading tasks about other teenagers.",
+        "Learn vocabulary in chunks you can reuse, such as 'I am called', 'I live in' and 'I like ... because ...'."
+      ],
+      "definitions": [
+        [
+          "Phase",
+          "One of six levels of language proficiency in MYP language acquisition; phases 1 and 2 are emergent, 3 and 4 capable, 5 and 6 proficient."
+        ],
+        [
+          "Grammatical gender",
+          "The system in many languages where nouns are classed as masculine, feminine or neuter, which affects articles and adjectives."
+        ],
+        [
+          "Cognate",
+          "A word that looks and means much the same in two languages, such as 'animal' in English and Spanish."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What decides which phase a student is placed in for MYP language acquisition?",
+          "options": [
+            "Their age only",
+            "Their proficiency in the target language",
+            "Their mark in mathematics",
+            "The number of years they have been at the school"
+          ],
+          "answer": 1,
+          "explanation": "Phases are based on language proficiency, so students in the same year can be in different phases."
+        },
+        {
+          "q": "Which phrase would best add detail to the sentence 'I like music'?",
+          "options": [
+            "I like music because it helps me relax.",
+            "I like.",
+            "Music.",
+            "Like I music."
+          ],
+          "answer": 0,
+          "explanation": "Adding a reason with 'because' gives an opinion with justification, which earns more credit."
+        },
+        {
+          "q": "In Spanish, why is it 'la casa blanca' and not 'la casa blanco'?",
+          "options": [
+            "Because adjectives never change",
+            "Because the sentence is in the past tense",
+            "Because the adjective agrees with the feminine noun 'casa'",
+            "Because 'blanco' is a verb"
+          ],
+          "answer": 2,
+          "explanation": "Spanish adjectives agree in gender and number with the noun they describe."
+        },
+        {
+          "q": "Which global context best fits a unit on describing yourself and your family?",
+          "options": [
+            "Fairness and development",
+            "Scientific and technical innovation",
+            "Globalization and sustainability",
+            "Identities and relationships"
+          ],
+          "answer": 3,
+          "explanation": "Describing who you are and your relationships is the core of identities and relationships."
+        }
+      ],
+      "flashcards": [
+        [
+          "Proficiency levels",
+          "Emergent (phases 1 and 2), capable (phases 3 and 4), proficient (phases 5 and 6)."
+        ],
+        [
+          "Language acquisition key concepts",
+          "Communication, connections, creativity and culture."
+        ],
+        [
+          "Chunk",
+          "A ready-made phrase you learn as a whole, such as 'in my free time I ...'."
+        ],
+        [
+          "High-frequency verbs",
+          "The most common verbs, such as be, have, go, do and like, which you should master first."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe four pieces of information you could include in a short spoken self-introduction in the target language.",
+          "marks": 4,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Name and age",
+              "keywords": [
+                "name",
+                "age",
+                "old",
+                "called"
+              ]
+            },
+            {
+              "point": "Where you live or nationality",
+              "keywords": [
+                "live",
+                "from",
+                "nationality",
+                "country",
+                "city"
+              ]
+            },
+            {
+              "point": "Family or pets",
+              "keywords": [
+                "family",
+                "brother",
+                "sister",
+                "parent",
+                "pet",
+                "dog",
+                "cat"
+              ]
+            },
+            {
+              "point": "Likes, dislikes or hobbies with a reason",
+              "keywords": [
+                "like",
+                "hobb",
+                "enjoy",
+                "favourite",
+                "favorite",
+                "because"
+              ]
+            }
+          ],
+          "modelAnswer": "I would say my name and age, then where I live and my nationality. Next I would describe my family, for example how many brothers or sisters I have and whether I have a pet. Finally I would give my hobbies and favourite subject, with a reason using 'because'."
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: Greetings and introducing yourself",
+      "summary": "Meeting someone new: greetings, name, age, nationality and where you live. The examples are in English, and the same skills apply to whichever language you are learning.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Match the greeting to the person. 'Hi' suits a friend. 'Good morning' suits a teacher or someone you do not know.",
+        "A simple introduction has four parts: name, age, where you are from and one thing you like.",
+        "Many languages have a formal and an informal word for 'you'. Learn when to use each one.",
+        "In English, nationalities and languages start with a capital letter: Azerbaijani, Spanish, Japanese.",
+        "Learn whole phrases, such as 'I am from...' and 'I live in...', so that you can use them at once."
+      ],
+      "definitions": [
+        [
+          "Greeting",
+          "A word or phrase you say when you meet someone."
+        ],
+        [
+          "Register",
+          "How formal or informal your language is."
+        ],
+        [
+          "Nationality",
+          "The country that a person belongs to, such as Turkish or Brazilian."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which greeting is best for a head teacher you have not met?",
+          "options": [
+            "Good morning",
+            "Hey",
+            "What's up?",
+            "Hiya"
+          ],
+          "answer": 0,
+          "explanation": "It is formal and polite."
+        },
+        {
+          "q": "Which sentence is correct?",
+          "options": [
+            "I have twelve years",
+            "I am twelve years",
+            "I am twelve years old",
+            "I has twelve years old"
+          ],
+          "answer": 2,
+          "explanation": "English uses 'to be' for age. Some other languages use 'to have'."
+        },
+        {
+          "q": "Which reply fits 'Where are you from?'",
+          "options": [
+            "I'm fine, thanks",
+            "I'm from Baku",
+            "I'm twelve",
+            "I like chess"
+          ],
+          "answer": 1,
+          "explanation": "The question asks for a place."
+        },
+        {
+          "q": "Which list has only words that need a capital letter in English?",
+          "options": [
+            "school, Monday, Turkey",
+            "Spanish, breakfast, Turkey",
+            "Spanish, Monday, Turkey",
+            "Spanish, Monday, teacher"
+          ],
+          "answer": 2,
+          "explanation": "Languages, days and countries start with a capital. Ordinary nouns do not."
+        }
+      ],
+      "flashcards": [
+        [
+          "How do you ask someone's name politely?",
+          "What is your name, please?"
+        ],
+        [
+          "What do you say when you meet someone for the first time?",
+          "Nice to meet you."
+        ],
+        [
+          "What is a cognate?",
+          "A word that looks and means the same in two languages, such as 'hotel'."
+        ],
+        [
+          "How do you ask someone to repeat?",
+          "Could you repeat that, please?"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a short introduction for a new pen pal, with your name, age, where you live and one hobby.",
+          "marks": 4,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Name",
+              "keywords": [
+                "my name is",
+                "I am called"
+              ]
+            },
+            {
+              "point": "Age",
+              "keywords": [
+                "years old"
+              ]
+            },
+            {
+              "point": "Place",
+              "keywords": [
+                "I live in"
+              ]
+            },
+            {
+              "point": "Hobby",
+              "keywords": [
+                "I like",
+                "I enjoy"
+              ]
+            }
+          ],
+          "modelAnswer": "Hello! My name is Leyla and I am twelve years old. I live in Baku with my parents and my brother. I like drawing and playing volleyball. What about you?"
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: Family, school and likes",
+      "summary": "Describing people and school life, and saying what you like and why.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Useful family words include parents, siblings, cousin, aunt, uncle and grandparents.",
+        "To describe people, use 'to be' for qualities (she is tall) and 'to have' for features (she has short hair).",
+        "In English, adjectives go before the noun and never change: a blue bag, two blue bags. In many languages they must match the noun.",
+        "Say how much you like something: I love, I really like, I don't mind, I can't stand.",
+        "Always add a reason with 'because'. It turns a short answer into a good one."
+      ],
+      "definitions": [
+        [
+          "Adjective",
+          "A word that describes a noun, such as 'tall' or 'friendly'."
+        ],
+        [
+          "Possessive adjective",
+          "A word that shows who something belongs to, such as 'my', 'her' or 'their'."
+        ],
+        [
+          "Connective",
+          "A word that joins ideas, such as 'and', 'but' or 'because'."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which sentence is correct?",
+          "options": [
+            "She have two older brothers",
+            "She has two older brothers",
+            "She has two olders brothers",
+            "She is two older brothers"
+          ],
+          "answer": 1,
+          "explanation": "'She' takes 'has', and adjectives do not take a plural in English."
+        },
+        {
+          "q": "Which word means your mother's sister?",
+          "options": [
+            "aunt",
+            "niece",
+            "cousin",
+            "grandmother"
+          ],
+          "answer": 0,
+          "explanation": "Her children are your cousins."
+        },
+        {
+          "q": "Which answer gives the most detail?",
+          "options": [
+            "I like art because it is relaxing",
+            "Art",
+            "I like art",
+            "Yes"
+          ],
+          "answer": 0,
+          "explanation": "It gives an opinion and a reason."
+        },
+        {
+          "q": "Tom and Ana have a dog. Complete: '___ dog is called Rex.'",
+          "options": [
+            "Her",
+            "His",
+            "Their",
+            "Our"
+          ],
+          "answer": 2,
+          "explanation": "'Their' goes with two or more people."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is the plural of 'child'?",
+          "children"
+        ],
+        [
+          "What is the opposite of 'I love'?",
+          "I hate, or I can't stand"
+        ],
+        [
+          "How do you ask about someone's favourite subject?",
+          "What is your favourite subject?"
+        ],
+        [
+          "Which word gives a reason?",
+          "because"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe a member of your family in three sentences. Include looks, personality and something they like.",
+          "marks": 3,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Looks",
+              "keywords": [
+                "hair",
+                "tall",
+                "eyes"
+              ]
+            },
+            {
+              "point": "Personality",
+              "keywords": [
+                "funny",
+                "kind",
+                "quiet"
+              ]
+            },
+            {
+              "point": "A like",
+              "keywords": [
+                "likes",
+                "loves"
+              ]
+            }
+          ],
+          "modelAnswer": "My cousin Rauf is tall and has curly black hair. He is very funny, but he is quiet with people he does not know. He loves football because he can play it with his friends."
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: Nouns, articles and the present tense",
+      "summary": "The building blocks of simple sentences.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Use 'a' or 'an' for one thing that is new or not specific. Use 'the' when the listener knows which one. Use 'an' before a vowel sound: an apple, an hour.",
+        "Most plurals add -s. Some change: child, children; city, cities; knife, knives.",
+        "In the present simple, add -s after he, she and it: I play, she plays.",
+        "Use the present simple for habits and facts. Use the present continuous for now: I am reading.",
+        "In many languages nouns have a gender. Learn the article and the noun together, for example 'la casa' and not just 'casa'."
+      ],
+      "definitions": [
+        [
+          "Noun",
+          "A word for a person, place, thing or idea."
+        ],
+        [
+          "Article",
+          "A small word before a noun: 'a', 'an' or 'the' in English."
+        ],
+        [
+          "Verb",
+          "A word for an action or state, such as 'run' or 'be'."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Complete: 'He ___ to school every day.'",
+          "options": [
+            "walk",
+            "walking",
+            "are walk",
+            "walks"
+          ],
+          "answer": 3,
+          "explanation": "He, she and it take -s in the present simple."
+        },
+        {
+          "q": "Which is correct?",
+          "options": [
+            "an honest person",
+            "a honest person",
+            "an university",
+            "a apple"
+          ],
+          "answer": 0,
+          "explanation": "'Honest' starts with a vowel sound, because the h is silent."
+        },
+        {
+          "q": "What is the plural of 'city'?",
+          "options": [
+            "citys",
+            "cityes",
+            "citis",
+            "cities"
+          ],
+          "answer": 3,
+          "explanation": "A consonant and y becomes -ies."
+        },
+        {
+          "q": "Which sentence is about something happening now?",
+          "options": [
+            "They eat lunch at noon",
+            "They are eating lunch",
+            "They ate lunch",
+            "They always eat lunch"
+          ],
+          "answer": 1,
+          "explanation": "The present continuous uses 'am', 'is' or 'are' with -ing."
+        }
+      ],
+      "flashcards": [
+        [
+          "When do you use 'the'?",
+          "When both people know which one you mean."
+        ],
+        [
+          "Give the present simple of 'go' for she.",
+          "she goes"
+        ],
+        [
+          "What is the plural of 'person'?",
+          "people"
+        ],
+        [
+          "How do you make a present simple verb negative?",
+          "Use don't or doesn't: she doesn't play."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Correct the four mistakes: 'She have a elephant and two childs. She go to work.'",
+          "marks": 4,
+          "commandTerm": "Correct",
+          "markScheme": [
+            {
+              "point": "has",
+              "keywords": [
+                "has"
+              ]
+            },
+            {
+              "point": "an elephant",
+              "keywords": [
+                "an elephant"
+              ]
+            },
+            {
+              "point": "children",
+              "keywords": [
+                "children"
+              ]
+            },
+            {
+              "point": "goes",
+              "keywords": [
+                "goes"
+              ]
+            }
+          ],
+          "modelAnswer": "She has an elephant and two children. She goes to work."
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: Asking questions",
+      "summary": "Question words, word order and keeping a conversation going.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "The main question words are who, what, where, when, why, which and how.",
+        "With 'be', swap the verb and the subject: You are ready. Are you ready?",
+        "With most other verbs, add 'do' or 'does': Do you like tea? Where does she live?",
+        "After 'does', the verb goes back to its basic form: Does he play? not Does he plays?",
+        "Keep a conversation going with a follow-up question, such as 'Really? Why?' or 'How about you?'"
+      ],
+      "definitions": [
+        [
+          "Question word",
+          "A word that starts an open question, such as 'where' or 'why'."
+        ],
+        [
+          "Auxiliary verb",
+          "A helping verb, such as 'do' or 'does', used to make questions and negatives."
+        ],
+        [
+          "Open question",
+          "A question that needs more than yes or no."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which question is correct?",
+          "options": [
+            "Where she lives?",
+            "Where does she live?",
+            "Where does she lives?",
+            "Where do she live?"
+          ],
+          "answer": 1,
+          "explanation": "'Does' goes with 'she', and the main verb has no -s."
+        },
+        {
+          "q": "Which word asks about a reason?",
+          "options": [
+            "who",
+            "why",
+            "when",
+            "which"
+          ],
+          "answer": 1,
+          "explanation": "The answer usually starts with 'because'."
+        },
+        {
+          "q": "Make a question from 'They are tired.'",
+          "options": [
+            "Do they are tired?",
+            "They are tired do?",
+            "Does they tired?",
+            "Are they tired?"
+          ],
+          "answer": 3,
+          "explanation": "With 'be', swap the verb and the subject."
+        },
+        {
+          "q": "Which is an open question?",
+          "options": [
+            "Do you like weekends?",
+            "Are you busy?",
+            "What do you do at weekends?",
+            "Is it Saturday?"
+          ],
+          "answer": 2,
+          "explanation": "It cannot be answered with yes or no."
+        }
+      ],
+      "flashcards": [
+        [
+          "How do you ask the price?",
+          "How much is it?"
+        ],
+        [
+          "Which question word asks about people?",
+          "who"
+        ],
+        [
+          "How do you ask about number?",
+          "How many...? for things you can count."
+        ],
+        [
+          "What is a good follow-up question?",
+          "Why? or How about you?"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write four questions to ask a new student, using a different question word each time.",
+          "marks": 4,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Where",
+              "keywords": [
+                "where"
+              ]
+            },
+            {
+              "point": "What",
+              "keywords": [
+                "what"
+              ]
+            },
+            {
+              "point": "When, why or who",
+              "keywords": [
+                "when",
+                "why",
+                "who"
+              ]
+            },
+            {
+              "point": "How",
+              "keywords": [
+                "how"
+              ]
+            }
+          ],
+          "modelAnswer": "Where do you live? What do you like doing after school? When did you move here? How do you get to school?"
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Unit overview",
+      "summary": "A typical example of an MYP 2 unit (schools set their own): daily routine, food and my town in the target language, using the key concept of connections, related concepts of context and message, and the global context orientation in space and time.",
+      "notes": [
+        "MYP 2 students often move from phase 1 into phase 2, describing everyday life in more detail.",
+        "Typical themes are daily routine, telling the time, food and meals, shopping and describing your town or neighbourhood.",
+        "Grammar usually adds reflexive verbs (I wake up, I get dressed), time expressions, the near future (I am going to ...) and a first past tense.",
+        "A typical unit uses the key concept connections, related concepts such as context, message and form, and the global context orientation in space and time, for example comparing towns and routines in different countries.",
+        "Tasks include giving directions, ordering food in a role play, reading a town brochure and writing a blog about a typical day.",
+        "Time phrases such as first, then, after that and finally make writing more organized and are easy to reuse."
+      ],
+      "definitions": [
+        [
+          "Reflexive verb",
+          "A verb where the subject does the action to itself, such as 'se lever' (to get up) in French."
+        ],
+        [
+          "Near future",
+          "A future tense formed with 'to go' plus an infinitive, such as 'voy a comer' (I am going to eat) in Spanish."
+        ],
+        [
+          "Sequencing words",
+          "Words that show the order of events, such as first, then, afterwards and finally."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which sentence uses the near future?",
+          "options": [
+            "I ate pizza.",
+            "I eat pizza every day.",
+            "I am going to eat pizza tonight.",
+            "I used to eat pizza."
+          ],
+          "answer": 2,
+          "explanation": "'Going to' plus an infinitive is the near future."
+        },
+        {
+          "q": "Which set of words would best organize a blog about a daily routine?",
+          "options": [
+            "First, then, after that, finally",
+            "Red, blue, green, yellow",
+            "Big, small, tall, short",
+            "Cat, dog, bird, fish"
+          ],
+          "answer": 0,
+          "explanation": "Sequencing words show the order of events and help cohesion."
+        },
+        {
+          "q": "In a role play at a café, which is the most appropriate polite request?",
+          "options": [
+            "Give me water.",
+            "Water now.",
+            "I want water, quick.",
+            "Could I have a glass of water, please?"
+          ],
+          "answer": 3,
+          "explanation": "A polite conditional request with 'please' fits the context of ordering in a café."
+        },
+        {
+          "q": "Which related concept is most about understanding the situation in which a text is produced and received?",
+          "options": [
+            "Accent",
+            "Context",
+            "Word choice",
+            "Patterns"
+          ],
+          "answer": 1,
+          "explanation": "Context covers the situation, audience and setting that shape a text's meaning."
+        }
+      ],
+      "flashcards": [
+        [
+          "Telling the time pattern",
+          "Learn 'it is ... o'clock', 'quarter past', 'half past' and 'quarter to' in the target language."
+        ],
+        [
+          "Role play tip",
+          "Use polite forms, answer every prompt and ask at least one question back."
+        ],
+        [
+          "Opinion phrases",
+          "I think that, in my opinion, I find it ... because ..."
+        ],
+        [
+          "Connectives",
+          "And, but, also, however, because: they turn short sentences into longer ones."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how you could improve this answer about a daily routine: 'I get up. I eat. I go to school.'",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Add time expressions or sequencing words",
+              "keywords": [
+                "time",
+                "o'clock",
+                "first",
+                "then",
+                "after",
+                "sequenc",
+                "finally"
+              ]
+            },
+            {
+              "point": "Add detail such as what you eat or how you travel",
+              "keywords": [
+                "detail",
+                "bus",
+                "breakfast",
+                "cereal",
+                "walk",
+                "toast",
+                "what i eat"
+              ]
+            },
+            {
+              "point": "Add connectives, opinions or a different tense",
+              "keywords": [
+                "connective",
+                "because",
+                "opinion",
+                "but",
+                "and",
+                "tense",
+                "yesterday",
+                "tomorrow"
+              ]
+            }
+          ],
+          "modelAnswer": "I would add time expressions and sequencing words, for example 'First I get up at seven o'clock, then I have breakfast'. I would add detail about what I eat and how I travel, such as cereal and the bus. Finally I would join ideas with connectives and give an opinion, such as 'I like the bus because I see my friends'."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Daily routine and telling the time",
+      "summary": "Describing a typical day in order, with times and how often things happen.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Give the time as 'seven thirty' or 'half past seven'. 'Quarter to eight' is 7:45.",
+        "Many languages use reflexive verbs for routines, like 'se lever' in French. English usually says 'get': get up, get dressed.",
+        "Adverbs of frequency go before the main verb but after 'be': I usually walk. I am often late.",
+        "Put events in order with first, then, after that, later and finally.",
+        "Use 'at' for clock times, 'on' for days, and 'in' for months and parts of the day."
+      ],
+      "definitions": [
+        [
+          "Adverb of frequency",
+          "A word that says how often something happens, such as 'always' or 'never'."
+        ],
+        [
+          "Reflexive verb",
+          "A verb whose action comes back to the person doing it, such as 'to wash yourself'."
+        ],
+        [
+          "Sequencing word",
+          "A word that puts events in order, such as 'first' or 'finally'."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What time is 'quarter to nine'?",
+          "options": [
+            "8:45",
+            "9:15",
+            "9:45",
+            "8:15"
+          ],
+          "answer": 0,
+          "explanation": "It is 15 minutes before nine."
+        },
+        {
+          "q": "Which sentence has the correct word order?",
+          "options": [
+            "I brush always my teeth",
+            "Always I brush my teeth",
+            "I always brush my teeth",
+            "I brush my always teeth"
+          ],
+          "answer": 2,
+          "explanation": "The adverb goes before the main verb."
+        },
+        {
+          "q": "Complete: 'We have PE ___ Tuesdays.'",
+          "options": [
+            "in",
+            "at",
+            "by",
+            "on"
+          ],
+          "answer": 3,
+          "explanation": "Use 'on' with days."
+        },
+        {
+          "q": "Which list goes from most often to least often?",
+          "options": [
+            "never, sometimes, usually, always",
+            "always, usually, sometimes, never",
+            "usually, always, never, sometimes",
+            "sometimes, always, usually, never"
+          ],
+          "answer": 1,
+          "explanation": "Always is 100% and never is 0%."
+        }
+      ],
+      "flashcards": [
+        [
+          "How do you say 6:30 in another way?",
+          "Half past six"
+        ],
+        [
+          "Which preposition goes with 'the morning'?",
+          "in the morning"
+        ],
+        [
+          "What do you use before clock times?",
+          "Use 'at': at seven o'clock."
+        ],
+        [
+          "Give three sequencing words.",
+          "First, then, finally"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe your school morning in four sentences, with two times and two sequencing words.",
+          "marks": 4,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "First time",
+              "keywords": [
+                "seven"
+              ]
+            },
+            {
+              "point": "Second time",
+              "keywords": [
+                "eight"
+              ]
+            },
+            {
+              "point": "Sequencing word",
+              "keywords": [
+                "first"
+              ]
+            },
+            {
+              "point": "Second sequencing word",
+              "keywords": [
+                "then",
+                "after that",
+                "finally"
+              ]
+            }
+          ],
+          "modelAnswer": "I usually get up at seven o'clock. First I have a shower, and then I eat breakfast with my sister. After that I pack my bag. I leave the house at quarter to eight and walk to school."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Food, meals and shopping",
+      "summary": "Ordering, asking prices, and talking about how much and how many.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "You can count countable nouns (two apples). You cannot count uncountable nouns (some rice).",
+        "Use 'many' with countable nouns and 'much' with uncountable ones: How many eggs? How much milk?",
+        "Use 'some' in positive sentences and 'any' in most questions and negatives. Use 'some' when you offer: Would you like some tea?",
+        "'I would like...' is more polite than 'I want...'.",
+        "For part of something, use a quantity phrase: a slice of bread, a bottle of water, a kilo of potatoes."
+      ],
+      "definitions": [
+        [
+          "Countable noun",
+          "A noun that can be counted and has a plural, such as 'egg'."
+        ],
+        [
+          "Uncountable noun",
+          "A noun that is not counted one by one, such as 'water'."
+        ],
+        [
+          "Quantity phrase",
+          "Words that say how much, such as 'a slice of'."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Complete: 'How ___ sugar do you need?'",
+          "options": [
+            "many",
+            "much",
+            "few",
+            "any"
+          ],
+          "answer": 1,
+          "explanation": "Sugar is uncountable."
+        },
+        {
+          "q": "Which request is the most polite in a restaurant?",
+          "options": [
+            "Give me soup",
+            "I want soup",
+            "Soup!",
+            "Could I have the soup, please?"
+          ],
+          "answer": 3,
+          "explanation": "'Could I have' and 'please' are polite."
+        },
+        {
+          "q": "Which noun is uncountable in English?",
+          "options": [
+            "sandwich",
+            "carrot",
+            "bread",
+            "biscuit"
+          ],
+          "answer": 2,
+          "explanation": "We say 'some bread' or 'a slice of bread'."
+        },
+        {
+          "q": "Complete: 'There isn't ___ cheese left.'",
+          "options": [
+            "any",
+            "some",
+            "many",
+            "a"
+          ],
+          "answer": 0,
+          "explanation": "Use 'any' in negative sentences."
+        }
+      ],
+      "flashcards": [
+        [
+          "How do you ask for the bill?",
+          "Could we have the bill, please?"
+        ],
+        [
+          "How many or how much: tomatoes?",
+          "How many"
+        ],
+        [
+          "Give a quantity phrase for juice.",
+          "a glass of juice"
+        ],
+        [
+          "What does 'I'm allergic to nuts' tell a waiter?",
+          "That you must not eat nuts."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a short conversation in a café, in which a customer orders a drink and food and asks the price.",
+          "marks": 3,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Polite request",
+              "keywords": [
+                "could I have",
+                "I would like"
+              ]
+            },
+            {
+              "point": "Food and drink with quantity",
+              "keywords": [
+                "a glass of",
+                "a slice of",
+                "a cup of"
+              ]
+            },
+            {
+              "point": "Asks the price",
+              "keywords": [
+                "how much"
+              ]
+            }
+          ],
+          "modelAnswer": "Good morning. What would you like? I would like a cup of tea and a slice of apple cake, please. Of course. Anything else? No, thank you. How much is that? That is four dollars fifty. Here you are."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Around town and giving directions",
+      "summary": "Places, prepositions and clear instructions.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Useful prepositions of place are next to, opposite, between, behind, in front of and on the corner of.",
+        "Directions use the imperative, which is the basic verb: Turn left. Go straight on. Cross the road.",
+        "Start politely: 'Excuse me, how do I get to the station?'",
+        "Use 'there is' for one thing and 'there are' for more than one.",
+        "Check that you have understood by repeating the key points: 'So it's the second street on the right?'"
+      ],
+      "definitions": [
+        [
+          "Preposition of place",
+          "A word that says where something is, such as 'between' or 'behind'."
+        ],
+        [
+          "Imperative",
+          "The form of the verb used for instructions, such as 'Turn left'."
+        ],
+        [
+          "Landmark",
+          "A building or object that is easy to see and helps people find their way."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which sentence is an instruction?",
+          "options": [
+            "She takes the bus",
+            "Take the second street on the left",
+            "The street is long",
+            "Did you turn left?"
+          ],
+          "answer": 1,
+          "explanation": "It uses the imperative."
+        },
+        {
+          "q": "The bank has the café on one side and the school on the other. Where is it?",
+          "options": [
+            "Opposite the café",
+            "Behind the school",
+            "Between the café and the school",
+            "Under the café"
+          ],
+          "answer": 2,
+          "explanation": "'Between' means in the middle of two things."
+        },
+        {
+          "q": "Complete: '___ two parks in my town.'",
+          "options": [
+            "There is",
+            "They are",
+            "It has",
+            "There are"
+          ],
+          "answer": 3,
+          "explanation": "Use 'there are' with a plural."
+        },
+        {
+          "q": "Which opening is best when you stop a stranger?",
+          "options": [
+            "Excuse me, could you help me?",
+            "Hey you!",
+            "Tell me the way",
+            "Where?"
+          ],
+          "answer": 0,
+          "explanation": "It is polite and gets attention."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does 'opposite' mean?",
+          "On the other side, facing it."
+        ],
+        [
+          "How do you say 'don't turn right' to a group?",
+          "Don't turn right."
+        ],
+        [
+          "What do you call the place where two roads cross?",
+          "A crossroads."
+        ],
+        [
+          "How can you check directions?",
+          "Repeat them back to the person."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Give directions from a station to a museum. Use at least three instructions and one landmark.",
+          "marks": 4,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Instruction 1",
+              "keywords": [
+                "go straight",
+                "go out"
+              ]
+            },
+            {
+              "point": "Instruction 2",
+              "keywords": [
+                "turn left",
+                "turn right"
+              ]
+            },
+            {
+              "point": "Another step",
+              "keywords": [
+                "cross",
+                "take the"
+              ]
+            },
+            {
+              "point": "Landmark",
+              "keywords": [
+                "bank",
+                "fountain",
+                "park"
+              ]
+            }
+          ],
+          "modelAnswer": "Go out of the station and go straight on for about 200 metres. Turn left at the bank. Cross the road and walk past the fountain. The museum is on your right, opposite the park."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Talking about past and future plans",
+      "summary": "A first past tense and the 'going to' future.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Regular verbs add -ed for the past simple: play, played; stop, stopped; study, studied.",
+        "Many common verbs are irregular: go, went; see, saw; have, had; buy, bought. Learn them in small groups.",
+        "Make questions and negatives with 'did', and use the basic verb after it: Did you go? I didn't go.",
+        "Use 'going to' for plans: I am going to visit my aunt.",
+        "Time words show the tense: yesterday, last week and two days ago; tomorrow, next month."
+      ],
+      "definitions": [
+        [
+          "Past simple",
+          "The tense for finished actions at a definite time in the past."
+        ],
+        [
+          "Irregular verb",
+          "A verb that does not follow the usual pattern, such as 'go, went'."
+        ],
+        [
+          "Time marker",
+          "A word or phrase that shows when something happens, such as 'yesterday'."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the past simple of 'buy'?",
+          "options": [
+            "buyed",
+            "buys",
+            "brought",
+            "bought"
+          ],
+          "answer": 3,
+          "explanation": "'Brought' is the past of 'bring'."
+        },
+        {
+          "q": "Which sentence is correct?",
+          "options": [
+            "Did you saw the film?",
+            "Do you saw the film?",
+            "You did see the film?",
+            "Did you see the film?"
+          ],
+          "answer": 3,
+          "explanation": "After 'did', use the basic verb."
+        },
+        {
+          "q": "Complete: 'We ___ visit Rome next summer.'",
+          "options": [
+            "did",
+            "went to",
+            "are going to",
+            "visited"
+          ],
+          "answer": 2,
+          "explanation": "'Next summer' shows a future plan."
+        },
+        {
+          "q": "Which time marker goes with the past?",
+          "options": [
+            "two days ago",
+            "tomorrow",
+            "next year",
+            "soon"
+          ],
+          "answer": 0,
+          "explanation": "'Ago' always points to the past."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is the past simple of 'write'?",
+          "wrote"
+        ],
+        [
+          "How do you spell the past of 'stop'?",
+          "stopped"
+        ],
+        [
+          "Make 'I went' negative.",
+          "I didn't go"
+        ],
+        [
+          "What is the past simple of 'be' for they?",
+          "were"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write two sentences about last weekend and two about your plans for the next one.",
+          "marks": 4,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Past verb",
+              "keywords": [
+                "went",
+                "watched",
+                "played"
+              ]
+            },
+            {
+              "point": "Second past verb",
+              "keywords": [
+                "had",
+                "saw",
+                "was"
+              ]
+            },
+            {
+              "point": "Going to",
+              "keywords": [
+                "going to"
+              ]
+            },
+            {
+              "point": "Future time marker",
+              "keywords": [
+                "next weekend"
+              ]
+            }
+          ],
+          "modelAnswer": "Last weekend I went to the mountains with my family. We had a picnic and saw an eagle. Next weekend I am going to stay at home. I am going to help my brother with his project."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Unit overview",
+      "summary": "A typical example of an MYP 3 unit (schools set their own): holidays, travel and festivals in the target language, using the key concept of culture, related concepts of point of view and purpose, and the global context personal and cultural expression.",
+      "notes": [
+        "MYP 3 students are often in phase 2 or 3 and can now talk about past experiences and compare cultures.",
+        "Typical themes are holidays, travel, transport, festivals and celebrations in communities where the language is spoken.",
+        "Grammar focuses on past tenses (for example the passé composé and imparfait in French, or the preterite and imperfect in Spanish) and comparatives.",
+        "A typical unit uses the key concept culture, related concepts such as point of view and purpose, and the global context personal and cultural expression.",
+        "Tasks include reading a festival website, listening to a travel podcast, presenting a past holiday and writing a postcard or travel review.",
+        "Mixing tenses in one piece (what you did, what you usually do and what you will do next year) shows a wider grammatical range."
+      ],
+      "definitions": [
+        [
+          "Perfect or preterite tense",
+          "A past tense for completed actions at a specific time, such as 'I visited Paris last summer'."
+        ],
+        [
+          "Imperfect tense",
+          "A past tense for descriptions, ongoing states or repeated actions, such as 'it was sunny' or 'we used to swim'."
+        ],
+        [
+          "Comparative",
+          "A form that compares two things, such as 'bigger than' or 'more interesting than'."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which sentence should use the imperfect tense rather than the perfect or preterite?",
+          "options": [
+            "Last year I went to Spain.",
+            "On Monday I visited the museum.",
+            "Yesterday I bought a ticket.",
+            "When I was little, we always went to the beach."
+          ],
+          "answer": 3,
+          "explanation": "A repeated action in the past ('always went') uses the imperfect."
+        },
+        {
+          "q": "Which sentence uses three time frames?",
+          "options": [
+            "Last year I went to Italy, usually I stay at home, but next year I will visit Japan.",
+            "I like Italy and Spain.",
+            "I went to Italy and then to Spain.",
+            "I will visit Italy and Japan."
+          ],
+          "answer": 0,
+          "explanation": "It refers to past, present and future, which shows wide grammatical range."
+        },
+        {
+          "q": "Why does a festival unit fit the key concept culture?",
+          "options": [
+            "Because festivals involve numbers",
+            "Because festivals show shared beliefs, values and practices of a community",
+            "Because festivals happen in winter",
+            "Because festivals are always religious"
+          ],
+          "answer": 1,
+          "explanation": "Culture is about the shared practices and values of a group, which festivals express."
+        },
+        {
+          "q": "Which is a comparative?",
+          "options": [
+            "Very big",
+            "The biggest",
+            "Bigger than",
+            "Big"
+          ],
+          "answer": 2,
+          "explanation": "'Bigger than' compares two things; 'the biggest' is a superlative."
+        }
+      ],
+      "flashcards": [
+        [
+          "Perfect versus imperfect",
+          "Completed single actions use the perfect or preterite; descriptions and habits use the imperfect."
+        ],
+        [
+          "Superlative",
+          "The form that says something is the most, such as 'the best' or 'the most beautiful'."
+        ],
+        [
+          "Culture (key concept)",
+          "The patterns of knowledge, behaviour, beliefs and values shared by a group."
+        ],
+        [
+          "Tense mix tip",
+          "Include past, present and future in one answer to show range."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline three features you would include in a written travel review in the target language to score well.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Past tenses to describe what happened",
+              "keywords": [
+                "past",
+                "tense",
+                "preterite",
+                "perfect",
+                "imperfect"
+              ]
+            },
+            {
+              "point": "Opinions with reasons",
+              "keywords": [
+                "opinion",
+                "because",
+                "reason",
+                "think"
+              ]
+            },
+            {
+              "point": "Conventions of a review such as a title, rating or recommendation",
+              "keywords": [
+                "title",
+                "rating",
+                "star",
+                "recommend",
+                "convention",
+                "format"
+              ]
+            }
+          ],
+          "modelAnswer": "I would use past tenses accurately, mixing the perfect and imperfect to say what I did and describe the place. I would give opinions with reasons, such as 'I loved the hotel because the staff were friendly'. I would also follow review conventions with a title, a star rating and a recommendation for other travellers."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Holidays and travel",
+      "summary": "Talking about journeys, places to stay and problems on the way.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Learn travel words in groups: at the airport (boarding pass, gate, delay), at a hotel (reservation, key, single room), on the road (platform, ticket, fare).",
+        "Use 'by' for transport (by train) but 'on foot'.",
+        "For a review, give facts first, then opinions, then advice.",
+        "To report a problem politely: 'I'm afraid the shower is not working.'",
+        "A good holiday description mixes tenses: where you went, what it was like and where you want to go next."
+      ],
+      "definitions": [
+        [
+          "Itinerary",
+          "A plan of a journey with places, dates and times."
+        ],
+        [
+          "Accommodation",
+          "A place to stay, such as a hotel or hostel."
+        ],
+        [
+          "Review",
+          "A text that gives an opinion on a place, product or event with reasons."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which sentence is correct?",
+          "options": [
+            "We travelled with bus",
+            "We travelled in foot",
+            "We travelled by bus",
+            "We travelled by a bus"
+          ],
+          "answer": 2,
+          "explanation": "Use 'by' and no article for types of transport."
+        },
+        {
+          "q": "Your room is too noisy. Which sentence is polite?",
+          "options": [
+            "This hotel is terrible",
+            "I'm afraid my room is rather noisy",
+            "Change my room now",
+            "Noise!"
+          ],
+          "answer": 1,
+          "explanation": "'I'm afraid' softens a complaint."
+        },
+        {
+          "q": "What is a 'return ticket'?",
+          "options": [
+            "A ticket there and back",
+            "A ticket you give back",
+            "A cheap ticket",
+            "A ticket for tomorrow"
+          ],
+          "answer": 0,
+          "explanation": "A single ticket is one way only."
+        },
+        {
+          "q": "What belongs in a hotel review?",
+          "options": [
+            "A list of verbs",
+            "Your passport number",
+            "The history of travel",
+            "Reasons for your opinion"
+          ],
+          "answer": 3,
+          "explanation": "Reasons help readers to decide."
+        }
+      ],
+      "flashcards": [
+        [
+          "What do you show at the gate to get on a plane?",
+          "A boarding pass"
+        ],
+        [
+          "How do you say you have booked?",
+          "I have a reservation in the name of..."
+        ],
+        [
+          "What is a 'delay'?",
+          "When something is later than planned."
+        ],
+        [
+          "Which preposition goes with 'foot'?",
+          "on foot"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a short review of a place you have visited, with one fact, one good point, one problem and advice.",
+          "marks": 4,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Fact",
+              "keywords": [
+                "minutes",
+                "rooms",
+                "km"
+              ]
+            },
+            {
+              "point": "Good point",
+              "keywords": [
+                "best",
+                "friendly",
+                "beautiful"
+              ]
+            },
+            {
+              "point": "Problem",
+              "keywords": [
+                "however",
+                "but"
+              ]
+            },
+            {
+              "point": "Advice",
+              "keywords": [
+                "I recommend",
+                "you should"
+              ]
+            }
+          ],
+          "modelAnswer": "The Sea View Hostel is ten minutes from the beach and has six rooms. The staff were very friendly and the breakfast was fresh. However, the walls were thin and we could hear the street at night. You should ask for a room at the back."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Festivals and celebrations",
+      "summary": "Describing traditions and comparing how cultures celebrate.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Say when a festival is, why people celebrate it, what they do, eat and wear, and how it feels.",
+        "Use the present simple for traditions: Families clean the house before Novruz.",
+        "Explain special words that your reader may not know: 'samani, a dish of green wheat shoots'.",
+        "Compare with 'like', 'unlike', 'both' and 'whereas'.",
+        "Avoid saying that everyone in a country does the same thing. 'Many families' is more accurate than 'all people'."
+      ],
+      "definitions": [
+        [
+          "Tradition",
+          "A custom that has been passed down over many years."
+        ],
+        [
+          "Culture",
+          "The shared customs, beliefs, arts and way of life of a group."
+        ],
+        [
+          "Generalisation",
+          "A statement about a whole group that may not be true for everyone."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which sentence describes a tradition correctly?",
+          "options": [
+            "People jump over fires before Novruz",
+            "People jumped over fires every year now",
+            "People are jump over fires",
+            "People jumping over fires"
+          ],
+          "answer": 0,
+          "explanation": "The present simple is used for things that happen regularly."
+        },
+        {
+          "q": "Which sentence avoids a generalisation?",
+          "options": [
+            "All people love this festival",
+            "Everybody there is the same",
+            "They always do this",
+            "Many families decorate their homes"
+          ],
+          "answer": 3,
+          "explanation": "'Many' leaves room for differences."
+        },
+        {
+          "q": "Complete: 'Diwali uses lamps, ___ Bonfire Night uses fireworks and a fire.'",
+          "options": [
+            "because",
+            "so",
+            "whereas",
+            "like"
+          ],
+          "answer": 2,
+          "explanation": "It shows a contrast between two things."
+        },
+        {
+          "q": "What helps readers who don't know a festival word?",
+          "options": [
+            "A short explanation after it",
+            "Leaving it out",
+            "Writing it in capitals",
+            "Repeating it three times"
+          ],
+          "answer": 0,
+          "explanation": "It keeps the real word and makes it clear."
+        }
+      ],
+      "flashcards": [
+        [
+          "What verb do we use for a festival happening?",
+          "It takes place in..."
+        ],
+        [
+          "Name two words that show similarity.",
+          "Both, similarly"
+        ],
+        [
+          "What does 'gather' mean?",
+          "To come together in a group."
+        ],
+        [
+          "What is a custom?",
+          "Something that people usually do as part of their culture."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe a festival you know, and compare one part of it with another festival.",
+          "marks": 3,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "When or why",
+              "keywords": [
+                "spring",
+                "celebrate"
+              ]
+            },
+            {
+              "point": "What people do",
+              "keywords": [
+                "cook",
+                "light",
+                "visit"
+              ]
+            },
+            {
+              "point": "Comparison",
+              "keywords": [
+                "whereas",
+                "like",
+                "both"
+              ]
+            }
+          ],
+          "modelAnswer": "Novruz takes place in March and celebrates the start of spring. Families cook special sweets such as shekerbura and visit older relatives. Both Novruz and Easter use painted eggs, but Novruz also has bonfires on the Tuesdays before it."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Using past tenses together",
+      "summary": "Past simple, past continuous and present perfect in one piece of writing.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Use the past simple for finished actions that move a story on: I opened the door.",
+        "Use the past continuous for the background or an action in progress: It was raining.",
+        "Use 'when' and 'while' to join them: I was sleeping when the phone rang.",
+        "Use the present perfect for experience or for a past action linked to now: I have been to Spain.",
+        "Many languages make a similar choice between an event and a description, such as passé composé and imparfait in French, or preterite and imperfect in Spanish."
+      ],
+      "definitions": [
+        [
+          "Past continuous",
+          "The form 'was' or 'were' with -ing, for actions in progress in the past."
+        ],
+        [
+          "Present perfect",
+          "The form 'have' or 'has' with a past participle, linking the past to now."
+        ],
+        [
+          "Past participle",
+          "The verb form used after 'have', such as 'eaten' or 'gone'."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Complete: 'I ___ dinner when the lights went out.'",
+          "options": [
+            "cooked",
+            "have cooked",
+            "am cooking",
+            "was cooking"
+          ],
+          "answer": 3,
+          "explanation": "The cooking was in progress when the lights went out."
+        },
+        {
+          "q": "Which sentence is correct?",
+          "options": [
+            "I have saw that film twice",
+            "I have seen that film yesterday",
+            "I have seen that film twice",
+            "I seen that film twice"
+          ],
+          "answer": 2,
+          "explanation": "Use the past participle, and no finished time such as 'yesterday'."
+        },
+        {
+          "q": "What is the past participle of 'write'?",
+          "options": [
+            "wrote",
+            "writed",
+            "written",
+            "writing"
+          ],
+          "answer": 2,
+          "explanation": "Write, wrote, written."
+        },
+        {
+          "q": "Which part usually sets the scene?",
+          "options": [
+            "The sun was setting over the harbour",
+            "He grabbed the rope",
+            "She shouted",
+            "They ran"
+          ],
+          "answer": 0,
+          "explanation": "The past continuous gives the background."
+        }
+      ],
+      "flashcards": [
+        [
+          "Which words often go with the present perfect?",
+          "ever, never, already, yet, just"
+        ],
+        [
+          "Which joins an ongoing action: when or while?",
+          "while"
+        ],
+        [
+          "Past participle of 'go'?",
+          "gone"
+        ],
+        [
+          "Can you say 'I have been there last year'?",
+          "No. Use the past simple: I went there last year."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write four sentences of a story using the past simple, the past continuous and the present perfect.",
+          "marks": 4,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Past continuous",
+              "keywords": [
+                "was walking",
+                "were waiting",
+                "was raining"
+              ]
+            },
+            {
+              "point": "Past simple",
+              "keywords": [
+                "heard",
+                "saw",
+                "ran"
+              ]
+            },
+            {
+              "point": "When or while",
+              "keywords": [
+                "when",
+                "while"
+              ]
+            },
+            {
+              "point": "Present perfect",
+              "keywords": [
+                "have never",
+                "have been"
+              ]
+            }
+          ],
+          "modelAnswer": "It was raining and I was walking home alone. I was crossing the bridge when I heard a cry from the water. I ran down the steps and saw a small dog on a branch. I have never moved so fast in my life."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Making comparisons",
+      "summary": "Comparatives, superlatives and expressions for how much.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Short adjectives add -er and -est: cold, colder, the coldest. If the word ends in a consonant and y, use -ier: happy, happier.",
+        "Longer adjectives use 'more' and 'the most': more expensive, the most expensive.",
+        "Some are irregular: good, better, best; bad, worse, worst; far, further, furthest.",
+        "Use 'as... as' for things that are equal and 'not as... as' for things that are not.",
+        "Say how large the difference is: much cheaper, a bit louder, far more useful."
+      ],
+      "definitions": [
+        [
+          "Comparative",
+          "The form of an adjective used to compare two things, such as 'taller'."
+        ],
+        [
+          "Superlative",
+          "The form that shows the most or least of a group, such as 'the tallest'."
+        ],
+        [
+          "Intensifier",
+          "A word that makes another stronger or weaker, such as 'much' or 'slightly'."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Complete: 'This bag is ___ than that one.'",
+          "options": [
+            "more heavy",
+            "heavyer",
+            "heaviest",
+            "heavier"
+          ],
+          "answer": 3,
+          "explanation": "Heavy ends in y, so it becomes -ier."
+        },
+        {
+          "q": "Which sentence is correct?",
+          "options": [
+            "It is the interestingest museum",
+            "It is most interesting museum",
+            "It is the most interesting museum in the city",
+            "It is the more interesting museum of all"
+          ],
+          "answer": 2,
+          "explanation": "Long adjectives take 'the most'."
+        },
+        {
+          "q": "'The bus is not as fast as the train.' What does it mean?",
+          "options": [
+            "The train is faster",
+            "The bus is faster",
+            "They are equally fast",
+            "Neither moves"
+          ],
+          "answer": 0,
+          "explanation": "'Not as... as' shows that the first is less."
+        },
+        {
+          "q": "What is the comparative of 'bad'?",
+          "options": [
+            "badder",
+            "worst",
+            "more bad",
+            "worse"
+          ],
+          "answer": 3,
+          "explanation": "It is irregular."
+        }
+      ],
+      "flashcards": [
+        [
+          "Superlative of 'good'?",
+          "the best"
+        ],
+        [
+          "Which word follows a comparative?",
+          "than"
+        ],
+        [
+          "How do you say two things are equal?",
+          "as ... as"
+        ],
+        [
+          "Make 'much' work: this is ___ cheaper.",
+          "much cheaper"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Compare living in a city with living in a village. Use two comparatives, one 'as... as' and one superlative.",
+          "marks": 4,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Comparative",
+              "keywords": [
+                "quieter",
+                "cheaper",
+                "busier"
+              ]
+            },
+            {
+              "point": "Second comparative",
+              "keywords": [
+                "more "
+              ]
+            },
+            {
+              "point": "As... as",
+              "keywords": [
+                "as easy as",
+                "as good as",
+                "as many"
+              ]
+            },
+            {
+              "point": "Superlative",
+              "keywords": [
+                "the best",
+                "the most",
+                "the biggest"
+              ]
+            }
+          ],
+          "modelAnswer": "A village is quieter than a city, but a city has more exciting things to do. In a village it is not as easy as in a city to find a job. For me, the best place is a small town with a train station."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Unit overview",
+      "summary": "A typical example of an MYP 4 unit (schools set their own): health, lifestyle and technology in the target language, using the key concept of communication, related concepts of audience and empathy, and the global context scientific and technical innovation.",
+      "notes": [
+        "MYP 4 students are often in phase 3 or 4 and handle longer, more authentic texts such as articles, interviews and adverts.",
+        "Typical themes are healthy living, sport, social media, technology and how young people use their free time.",
+        "Grammar adds the future tense, the conditional (I would ...), and often commands and more complex sentences with relative pronouns such as who and which.",
+        "A typical unit uses the key concept communication, related concepts such as audience, purpose and empathy, and the global context scientific and technical innovation.",
+        "Tasks include analysing a health campaign poster, listening to an interview about screen time, a debate and writing an article giving advice.",
+        "At this stage you are expected to recognize implicit information (what is suggested but not said) as well as explicit facts."
+      ],
+      "definitions": [
+        [
+          "Conditional",
+          "A verb form that says what would happen, such as 'I would play more sport if I had time'."
+        ],
+        [
+          "Implicit information",
+          "Meaning that is suggested or implied in a text rather than stated directly."
+        ],
+        [
+          "Authentic text",
+          "A text written for native speakers rather than for learners, such as a real advert or news article."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which sentence uses the conditional?",
+          "options": [
+            "I play tennis on Saturdays.",
+            "I would go to the gym if it were cheaper.",
+            "I played tennis yesterday.",
+            "I will play tennis tomorrow."
+          ],
+          "answer": 1,
+          "explanation": "'Would go' is the conditional."
+        },
+        {
+          "q": "A poster shows a tired teenager at 2 a.m. staring at a phone, with no caption about sleep. What is the implicit message?",
+          "options": [
+            "Phones are cheap",
+            "Teenagers like posters",
+            "Using phones late at night harms sleep",
+            "Phones have bright colours"
+          ],
+          "answer": 2,
+          "explanation": "The message is suggested by the image, not stated, so it is implicit."
+        },
+        {
+          "q": "Which text type would most likely use commands such as 'Drink more water' and 'Sleep eight hours'?",
+          "options": [
+            "A health advice leaflet",
+            "A diary entry",
+            "A news report on an election",
+            "A poem about the sea"
+          ],
+          "answer": 0,
+          "explanation": "Advice leaflets use the imperative to give direct instructions to readers."
+        },
+        {
+          "q": "Which relative clause is correct?",
+          "options": [
+            "The app what I use is free.",
+            "The app who I use is free.",
+            "The app I use it is free.",
+            "The app that I use is free."
+          ],
+          "answer": 3,
+          "explanation": "'That' (or 'which') introduces a relative clause about a thing."
+        }
+      ],
+      "flashcards": [
+        [
+          "Imperative",
+          "The command form of a verb, used for instructions and advice."
+        ],
+        [
+          "Explicit information",
+          "Information stated directly in a text."
+        ],
+        [
+          "Debate phrases",
+          "I agree, I disagree, on the one hand, on the other hand, it is true that ..."
+        ],
+        [
+          "Si clause pattern (French)",
+          "Si + imperfect, then conditional: 'Si j'avais le temps, je ferais du sport.'"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain the difference between explicit and implicit information in a text, giving an example of each.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Explicit information is stated directly",
+              "keywords": [
+                "stated",
+                "direct",
+                "clearly said",
+                "written"
+              ]
+            },
+            {
+              "point": "Gives an example of explicit information",
+              "keywords": [
+                "for example",
+                "e.g",
+                "such as",
+                "for instance"
+              ]
+            },
+            {
+              "point": "Implicit information is suggested or implied, so the reader must infer it",
+              "keywords": [
+                "implied",
+                "suggest",
+                "infer",
+                "hint",
+                "read between"
+              ]
+            },
+            {
+              "point": "Gives an example of implicit information linked to tone, image or context",
+              "keywords": [
+                "image",
+                "tone",
+                "photo",
+                "context",
+                "picture",
+                "sarcas"
+              ]
+            }
+          ],
+          "modelAnswer": "Explicit information is stated directly in the text, for example an advert that says 'the gym opens at 6 a.m.'. Implicit information is suggested rather than said, so the reader has to infer it. For instance, a photo of a lonely teenager next to a phone suggests that social media can cause isolation, even though no words say so."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Health and lifestyle",
+      "summary": "Giving advice, talking about habits and reading a health campaign.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Use 'should' for advice and 'must' or 'have to' for rules: You should sleep more. You must wear a helmet.",
+        "Use 'if' for likely results: If you skip breakfast, you will feel tired.",
+        "Useful phrases for advice: It's a good idea to..., Try to..., Why don't you...?",
+        "Campaign posters use short sentences, imperatives and strong images. Ask who the text is for and what it wants them to do.",
+        "Support a view with a reason and an example, and be careful with health claims that give no source."
+      ],
+      "definitions": [
+        [
+          "Modal verb",
+          "A verb such as 'should', 'must' or 'could' that adds advice, duty or possibility."
+        ],
+        [
+          "First conditional",
+          "'If' with the present, then 'will', for a likely future result."
+        ],
+        [
+          "Campaign",
+          "A planned set of actions to change what people think or do."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which sentence gives advice?",
+          "options": [
+            "You drank water",
+            "Water is a liquid",
+            "You must not enter",
+            "You should drink more water"
+          ],
+          "answer": 3,
+          "explanation": "'Should' is used for advice."
+        },
+        {
+          "q": "Complete: 'If you ___ late, you will be tired.'",
+          "options": [
+            "will go to bed",
+            "went to bed",
+            "go to bed",
+            "going to bed"
+          ],
+          "answer": 2,
+          "explanation": "Use the present after 'if' in the first conditional."
+        },
+        {
+          "q": "What does 'You don't have to come' mean?",
+          "options": [
+            "You are not allowed to come",
+            "You can choose",
+            "You must come",
+            "You came"
+          ],
+          "answer": 1,
+          "explanation": "It means there is no duty. 'Must not' means it is not allowed."
+        },
+        {
+          "q": "Which health claim should you trust the most?",
+          "options": [
+            "One that names the study it comes from",
+            "One in capital letters",
+            "One from an advert",
+            "One with many likes"
+          ],
+          "answer": 0,
+          "explanation": "You can check a named source."
+        }
+      ],
+      "flashcards": [
+        [
+          "Difference between 'must not' and 'don't have to'?",
+          "'Must not' means not allowed. 'Don't have to' means not necessary."
+        ],
+        [
+          "What is a balanced diet?",
+          "Eating the right amounts of different foods."
+        ],
+        [
+          "Give two ways to start advice.",
+          "Try to..., It's a good idea to..."
+        ],
+        [
+          "What does 'cut down on' mean?",
+          "To have or do less of something."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write four sentences of advice for a friend who sleeps badly. Use 'should' and one 'if' sentence.",
+          "marks": 4,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Should",
+              "keywords": [
+                "should"
+              ]
+            },
+            {
+              "point": "If with will",
+              "keywords": [
+                "if you"
+              ]
+            },
+            {
+              "point": "A practical idea",
+              "keywords": [
+                "phone",
+                "read",
+                "screen"
+              ]
+            },
+            {
+              "point": "Reason",
+              "keywords": [
+                "because"
+              ]
+            }
+          ],
+          "modelAnswer": "You should put your phone in another room, because messages keep your brain busy. Try to go to bed at the same time each night. You should also read something light before you sleep. If you do this for a week, you will feel better."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Social media and technology",
+      "summary": "Discussing benefits and risks, and presenting both sides.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Learn useful words: to post, to share, a follower, a profile, privacy settings, screen time, to go viral.",
+        "To present both sides, use 'On the one hand... On the other hand...' and 'Although...'.",
+        "Give opinions at different strengths: I am convinced that..., It seems to me that..., I am not sure that...",
+        "Say how sure you are with 'may', 'might' and 'could'.",
+        "Look for hidden meaning. An influencer who says 'I just happened to find this cream' may have been paid."
+      ],
+      "definitions": [
+        [
+          "Privacy settings",
+          "Controls that decide who can see what you share online."
+        ],
+        [
+          "Implicit meaning",
+          "Something that is suggested but not said directly."
+        ],
+        [
+          "Influencer",
+          "A person who can affect what followers buy or think, often on social media."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which phrase introduces an opposite point?",
+          "options": [
+            "For example",
+            "In addition",
+            "On the other hand",
+            "As a result"
+          ],
+          "answer": 2,
+          "explanation": "It signals a contrast."
+        },
+        {
+          "q": "Which sentence shows that the speaker is not certain?",
+          "options": [
+            "It will help everyone",
+            "It might help some students",
+            "It always helps",
+            "It helps"
+          ],
+          "answer": 1,
+          "explanation": "'Might' shows possibility."
+        },
+        {
+          "q": "Complete: '___ phones are useful, they can distract us.'",
+          "options": [
+            "Although",
+            "Because",
+            "So",
+            "Despite"
+          ],
+          "answer": 0,
+          "explanation": "'Although' joins two contrasting clauses. 'Despite' needs a noun or -ing."
+        },
+        {
+          "q": "'Lucky you, with time for selfies.' What does the writer imply?",
+          "options": [
+            "The person takes good photos",
+            "The writer loves selfies",
+            "The person is lucky",
+            "The person is wasting time"
+          ],
+          "answer": 3,
+          "explanation": "The words are polite but the meaning is critical."
+        }
+      ],
+      "flashcards": [
+        [
+          "Give a phrase for a strong opinion.",
+          "I am convinced that..."
+        ],
+        [
+          "What does 'go viral' mean?",
+          "To spread very quickly online."
+        ],
+        [
+          "What follows 'despite'?",
+          "A noun or an -ing form."
+        ],
+        [
+          "What should a strong password be?",
+          "Long, and different for each account."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a balanced paragraph on whether students should have phones at school.",
+          "marks": 4,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "One side",
+              "keywords": [
+                "on the one hand"
+              ]
+            },
+            {
+              "point": "Other side",
+              "keywords": [
+                "on the other hand"
+              ]
+            },
+            {
+              "point": "Your view",
+              "keywords": [
+                "in my opinion",
+                "it seems to me"
+              ]
+            },
+            {
+              "point": "Reason",
+              "keywords": [
+                "because"
+              ]
+            }
+          ],
+          "modelAnswer": "On the one hand, phones help students to look things up and to contact their families. On the other hand, messages can distract a whole class. In my opinion, phones should stay in bags during lessons, because students can still use them at lunch."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Future and conditional forms",
+      "summary": "Will, going to, and real and imaginary conditions.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Use 'will' for predictions, promises and quick decisions. Use 'going to' for plans, or when you can see that something is about to happen.",
+        "Use the present continuous for fixed arrangements: I am meeting Anna at six.",
+        "The first conditional is for real possibilities: If it rains, we will stay in.",
+        "The second conditional is for unreal or unlikely situations: If I had more time, I would learn Japanese.",
+        "After 'if' in the second conditional, many people write 'were' for all persons: If I were you, I would wait.",
+        "Do not put 'will' or 'would' straight after 'if' in these patterns."
+      ],
+      "definitions": [
+        [
+          "Second conditional",
+          "'If' with the past simple, then 'would', for unreal or unlikely situations."
+        ],
+        [
+          "Prediction",
+          "A statement about what you think will happen."
+        ],
+        [
+          "Hypothetical",
+          "Imagined, not real."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Complete: 'If I ___ rich, I would travel the world.'",
+          "options": [
+            "am",
+            "will be",
+            "would be",
+            "were"
+          ],
+          "answer": 3,
+          "explanation": "The second conditional uses the past form after 'if'."
+        },
+        {
+          "q": "Look at those black clouds! Which sentence fits best?",
+          "options": [
+            "It rains",
+            "It rained",
+            "It's going to rain",
+            "It would rain"
+          ],
+          "answer": 2,
+          "explanation": "There is evidence now."
+        },
+        {
+          "q": "Which is a fixed arrangement?",
+          "options": [
+            "I might see the dentist",
+            "I'm seeing the dentist at three",
+            "I'll see a dentist one day",
+            "I would see the dentist"
+          ],
+          "answer": 1,
+          "explanation": "The present continuous is used for arrangements."
+        },
+        {
+          "q": "Which sentence is about a real possibility?",
+          "options": [
+            "If you call me, I'll come",
+            "If I were a bird, I'd fly",
+            "If I lived on Mars, I'd miss trees",
+            "If I had wings, I'd leave"
+          ],
+          "answer": 0,
+          "explanation": "The first conditional is used for things that may really happen."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does 'If I were you' introduce?",
+          "Advice"
+        ],
+        [
+          "What form follows 'would'?",
+          "The basic verb: would go."
+        ],
+        [
+          "Quick decision: 'The phone's ringing.' 'I___ get it.'",
+          "I'll get it."
+        ],
+        [
+          "Turn into second conditional: I don't have a car, so I don't drive.",
+          "If I had a car, I would drive."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write two sentences on what you would change if you were head of your school, and one real promise.",
+          "marks": 3,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "If with past form",
+              "keywords": [
+                "if I were"
+              ]
+            },
+            {
+              "point": "Would",
+              "keywords": [
+                "I would"
+              ]
+            },
+            {
+              "point": "Promise with will",
+              "keywords": [
+                "I will"
+              ]
+            }
+          ],
+          "modelAnswer": "If I were head of my school, I would start lessons at nine. I would also build a quiet garden for students who need a break. As class leader, I will ask the real head teacher about both ideas this month."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Choosing text type, audience and tone",
+      "summary": "Emails, articles, blogs and reviews, and how to make the language fit.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Before you write, ask: who is it for, why am I writing, and what text type is it?",
+        "A formal email has a greeting (Dear Mr Aliyev), a clear reason for writing and a formal ending (Yours sincerely).",
+        "A blog is personal and lively, with a title, a friendly tone and questions to the reader.",
+        "An article has a headline, an interesting opening, paragraphs with one idea each, and sometimes subheadings.",
+        "Relative clauses join sentences: 'The teacher who runs the club is new.' Use 'who' for people, 'which' or 'that' for things and 'where' for places.",
+        "Keep the same register all the way through."
+      ],
+      "definitions": [
+        [
+          "Audience",
+          "The people a text is written for."
+        ],
+        [
+          "Text type",
+          "A kind of text with its own layout and style, such as an email or blog."
+        ],
+        [
+          "Relative clause",
+          "A part of a sentence that gives more information about a noun, starting with 'who', 'which', 'that' or 'where'."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which ending suits an email to someone whose name you know, in a formal style?",
+          "options": [
+            "Yours sincerely",
+            "See ya",
+            "Love and hugs",
+            "Cheers mate"
+          ],
+          "answer": 0,
+          "explanation": "It is the usual formal ending when you know the name."
+        },
+        {
+          "q": "Complete: 'That's the café ___ we met.'",
+          "options": [
+            "who",
+            "which",
+            "whose",
+            "where"
+          ],
+          "answer": 3,
+          "explanation": "'Where' is used for places."
+        },
+        {
+          "q": "Which title suits a blog for teenagers?",
+          "options": [
+            "Report on Examination Procedures",
+            "Dear Sir or Madam",
+            "Five things I wish I'd known before exams",
+            "Minutes of the Meeting"
+          ],
+          "answer": 2,
+          "explanation": "It is personal and speaks to the reader."
+        },
+        {
+          "q": "Which sentence breaks a formal register?",
+          "options": [
+            "I would like to ask about the course",
+            "I wanna ask about the course",
+            "I am writing about the course",
+            "Could you send me details?"
+          ],
+          "answer": 1,
+          "explanation": "'Wanna' is very informal."
+        }
+      ],
+      "flashcards": [
+        [
+          "What three things should you decide before writing?",
+          "Audience, purpose and text type."
+        ],
+        [
+          "Which relative word is for people?",
+          "who"
+        ],
+        [
+          "How do you start a formal email if you don't know the name?",
+          "Dear Sir or Madam"
+        ],
+        [
+          "What does an article need at the top?",
+          "A headline."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a formal email of four sentences asking a sports centre about a summer job.",
+          "marks": 4,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Formal greeting",
+              "keywords": [
+                "dear"
+              ]
+            },
+            {
+              "point": "Reason for writing",
+              "keywords": [
+                "I am writing"
+              ]
+            },
+            {
+              "point": "A polite question",
+              "keywords": [
+                "could you"
+              ]
+            },
+            {
+              "point": "Formal ending",
+              "keywords": [
+                "yours"
+              ]
+            }
+          ],
+          "modelAnswer": "Dear Ms Karimova, I am writing to ask about summer jobs at your sports centre. I am sixteen and I have helped to run a school swimming club for two years. Could you tell me how I can apply? I look forward to hearing from you. Yours sincerely, Emin Hasanov"
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Unit overview",
+      "summary": "A typical example of an MYP 5 unit (schools set their own): global issues such as the environment and migration in the target language, using the key concept of culture, related concepts of argument, bias and point of view, and the global context globalization and sustainability.",
+      "notes": [
+        "MYP 5 students are often in phase 4 or 5 and work with complex texts on global issues such as climate change, migration, consumerism and human rights.",
+        "Grammar at this level includes a wide range of tenses, the subjunctive in languages that have it, the passive voice and complex cohesive devices.",
+        "A typical unit uses the key concept culture or communication, related concepts such as argument, bias, point of view and inference, and the global context globalization and sustainability.",
+        "Tasks include writing a formal letter or opinion article, analysing a documentary clip and a speaking assessment based on a visual stimulus.",
+        "In schools taking the optional eAssessment, year 5 students sit an on-screen exam for listening, reading and writing, and a teacher-marked, IB-moderated speaking exam, at emergent, capable or proficient level.",
+        "Strong answers present balanced arguments, acknowledge other perspectives and use formal register where the text type demands it."
+      ],
+      "definitions": [
+        [
+          "Subjunctive",
+          "A verb mood used for wishes, doubts, emotions and necessity, such as 'Il faut que nous recyclions' in French."
+        ],
+        [
+          "Bias",
+          "A one-sided presentation that favours a particular view, often by leaving out other perspectives."
+        ],
+        [
+          "Passive voice",
+          "A structure where the object of an action becomes the subject, such as 'the forest is being destroyed'."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which sentence is in the passive voice?",
+          "options": [
+            "People recycle plastic.",
+            "We should recycle more.",
+            "Plastic is recycled in many countries.",
+            "I recycled the bottles."
+          ],
+          "answer": 2,
+          "explanation": "The object (plastic) has become the subject, with 'is recycled'."
+        },
+        {
+          "q": "An article about tourism quotes only hotel owners and ignores local residents. What does this suggest?",
+          "options": [
+            "The article may be biased",
+            "The article is a poem",
+            "The article uses the subjunctive",
+            "The article is fully balanced"
+          ],
+          "answer": 0,
+          "explanation": "Leaving out other perspectives suggests bias."
+        },
+        {
+          "q": "Which cohesive device best introduces a counter-argument?",
+          "options": [
+            "Firstly",
+            "In addition",
+            "As a result",
+            "Nevertheless"
+          ],
+          "answer": 3,
+          "explanation": "'Nevertheless' signals contrast, which introduces another side."
+        },
+        {
+          "q": "Which three proficiency levels are used for MYP language acquisition eAssessment?",
+          "options": [
+            "Beginner, intermediate, advanced",
+            "Emergent, capable, proficient",
+            "Standard, higher, extended",
+            "Bronze, silver, gold"
+          ],
+          "answer": 1,
+          "explanation": "MYP language acquisition courses are assessed at emergent, capable or proficient level."
+        }
+      ],
+      "flashcards": [
+        [
+          "Formal letter conventions",
+          "Formal greeting, clear purpose, polite register, paragraphs and a formal sign-off."
+        ],
+        [
+          "Inference",
+          "Working out meaning that is not stated, using clues in the text."
+        ],
+        [
+          "Global issue vocabulary tip",
+          "Learn topic words with collocations, such as 'reduce emissions' and 'protect biodiversity'."
+        ],
+        [
+          "Balanced argument",
+          "Present both sides, then give and justify your own conclusion."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline how you would structure a formal opinion article in the target language on whether tourism helps local communities.",
+          "marks": 4,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Title and introduction that states the issue",
+              "keywords": [
+                "title",
+                "introduc",
+                "headline"
+              ]
+            },
+            {
+              "point": "Arguments for, with examples",
+              "keywords": [
+                "for",
+                "advantage",
+                "benefit",
+                "jobs",
+                "income"
+              ]
+            },
+            {
+              "point": "Arguments against or a counter-argument",
+              "keywords": [
+                "against",
+                "disadvantage",
+                "however",
+                "counter",
+                "pollution",
+                "nevertheless"
+              ]
+            },
+            {
+              "point": "Conclusion with a justified opinion in a formal register",
+              "keywords": [
+                "conclu",
+                "opinion",
+                "formal",
+                "recommend"
+              ]
+            }
+          ],
+          "modelAnswer": "I would start with a clear title and an introduction that presents the issue of tourism. Next I would give arguments for, such as jobs and income, with examples. Then I would present arguments against, such as pollution and rising prices, using connectives like 'however'. I would finish with a conclusion giving my own justified opinion, keeping a formal register throughout."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Environment and sustainability",
+      "summary": "Vocabulary and structures for discussing causes, effects and solutions.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Key words: carbon emissions, renewable energy, deforestation, drought, single-use plastic, to run out, to cut down on.",
+        "Show cause and effect with 'because of', 'leads to', 'results in', 'as a result' and 'therefore'.",
+        "Use the passive when the action matters more than who did it: Millions of trees are cut down each year.",
+        "Move from problem to cause, then effect, then solution.",
+        "Support claims with data, but say where the data comes from.",
+        "Avoid extreme words such as 'everyone' or 'never' unless they are true."
+      ],
+      "definitions": [
+        [
+          "Renewable energy",
+          "Energy from sources that do not run out, such as wind and sunlight."
+        ],
+        [
+          "Sustainable",
+          "Able to continue without using up resources or harming the future."
+        ],
+        [
+          "Passive voice",
+          "A form in which the subject receives the action: 'The river was polluted.'"
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which sentence is in the passive?",
+          "options": [
+            "Fire destroyed the forest",
+            "The forest was destroyed by fire",
+            "The fire is hot",
+            "People burn forests"
+          ],
+          "answer": 1,
+          "explanation": "The subject (forest) receives the action."
+        },
+        {
+          "q": "Complete: 'Heavy traffic ___ air pollution.'",
+          "options": [
+            "leads to",
+            "because of",
+            "therefore",
+            "results"
+          ],
+          "answer": 0,
+          "explanation": "'Leads to' joins a cause to an effect. 'Results' would need 'in'."
+        },
+        {
+          "q": "Which word means 'causing no long-term harm'?",
+          "options": [
+            "disposable",
+            "industrial",
+            "temporary",
+            "sustainable"
+          ],
+          "answer": 3,
+          "explanation": "Something sustainable can continue."
+        },
+        {
+          "q": "Which claim is the most careful?",
+          "options": [
+            "Waste never falls",
+            "Everyone hates waste",
+            "The report suggests that waste fell in 2024",
+            "Waste is always bad news"
+          ],
+          "answer": 2,
+          "explanation": "It names a source and does not exaggerate."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does 'to run out of' mean?",
+          "To have none left."
+        ],
+        [
+          "Make passive: 'People recycle paper.'",
+          "Paper is recycled."
+        ],
+        [
+          "Give two linking words for effect.",
+          "Therefore, as a result"
+        ],
+        [
+          "What is 'drought'?",
+          "A long time with little or no rain."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a paragraph on one environmental problem, with a cause, an effect and a solution.",
+          "marks": 4,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Cause",
+              "keywords": [
+                "because of",
+                "caused by"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "as a result",
+                "leads to"
+              ]
+            },
+            {
+              "point": "Solution",
+              "keywords": [
+                "could",
+                "should"
+              ]
+            },
+            {
+              "point": "Passive",
+              "keywords": [
+                "is thrown",
+                "are thrown",
+                "are used",
+                "is used"
+              ]
+            }
+          ],
+          "modelAnswer": "Plastic waste in the sea is mostly caused by poor rubbish collection on land. Many bags and bottles are used once and thrown away. As a result, birds and fish swallow small pieces and die. Cities could charge for bags and place more bins near beaches."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Migration, identity and human rights",
+      "summary": "Discussing sensitive issues with respect, using precise words and reported speech.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Words matter. A migrant moves to live elsewhere. A refugee has been forced to leave because of danger. An asylum seeker is asking for protection.",
+        "Talk about people first: 'people who have lost their homes'.",
+        "Reported speech usually moves one tense back: 'I am tired' becomes She said that she was tired.",
+        "Pronouns, times and places also change: 'tomorrow' becomes 'the next day'.",
+        "Show different perspectives fairly before you give your own: 'Some people argue that..., while others believe...'",
+        "Human rights are set out in the Universal Declaration of Human Rights of 1948."
+      ],
+      "definitions": [
+        [
+          "Refugee",
+          "A person forced to leave their country because of war, danger or persecution."
+        ],
+        [
+          "Reported speech",
+          "Telling what someone said without using their exact words."
+        ],
+        [
+          "Prejudice",
+          "An unfair opinion formed without good reason."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Change to reported speech: 'I live here,' he said.",
+          "options": [
+            "He said that I live here",
+            "He said that he lived there",
+            "He said he lives there yesterday",
+            "He said me he lived here"
+          ],
+          "answer": 1,
+          "explanation": "The tense moves back, and 'I' and 'here' change."
+        },
+        {
+          "q": "Which person has been forced to leave because of war?",
+          "options": [
+            "A tourist",
+            "An exchange student",
+            "A business traveller",
+            "A refugee"
+          ],
+          "answer": 3,
+          "explanation": "The other three choose to travel."
+        },
+        {
+          "q": "Which sentence is the most respectful?",
+          "options": [
+            "The homeless are a problem",
+            "Those people are everywhere",
+            "They should go away",
+            "People without homes need support"
+          ],
+          "answer": 3,
+          "explanation": "It talks about people first."
+        },
+        {
+          "q": "Which phrase presents another view fairly?",
+          "options": [
+            "Only fools think that",
+            "Nobody says that",
+            "Others believe that",
+            "Obviously"
+          ],
+          "answer": 2,
+          "explanation": "It does not judge the people who hold the view."
+        }
+      ],
+      "flashcards": [
+        [
+          "When was the Universal Declaration of Human Rights adopted?",
+          "1948"
+        ],
+        [
+          "Reported speech of 'I will call'?",
+          "She said she would call."
+        ],
+        [
+          "What does 'to settle' mean?",
+          "To make a new home in a place."
+        ],
+        [
+          "What is a stereotype?",
+          "A fixed, too simple idea about a group."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Put this interview into reported speech: 'I left my city last year. I am learning the language. I will study medicine.'",
+          "marks": 3,
+          "commandTerm": "Rewrite",
+          "markScheme": [
+            {
+              "point": "Had left",
+              "keywords": [
+                "had left"
+              ]
+            },
+            {
+              "point": "Was learning",
+              "keywords": [
+                "was learning"
+              ]
+            },
+            {
+              "point": "Would study",
+              "keywords": [
+                "would study"
+              ]
+            }
+          ],
+          "modelAnswer": "She said that she had left her city the year before. She explained that she was learning the language. She added that she would study medicine."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Complex sentences and cohesion",
+      "summary": "Linking ideas so that longer writing reads smoothly.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A complex sentence has a main clause and at least one dependent clause: 'Although it was late, we kept working.'",
+        "Linking words show relationships: addition (moreover), contrast (however, nevertheless), cause (since, as), result (consequently), condition (unless).",
+        "Avoid repeating nouns by using pronouns, synonyms or 'this' with a noun: 'This decision surprised everyone.'",
+        "Vary the way sentences begin: with a time phrase, an -ing clause or a linking word.",
+        "Do not overuse linking words. One good link is better than three in a row.",
+        "'However' needs a full stop or semicolon before it and a comma after it."
+      ],
+      "definitions": [
+        [
+          "Dependent clause",
+          "A clause that cannot stand alone as a sentence, such as 'when it rained'."
+        ],
+        [
+          "Cohesion",
+          "The way that words and sentences are linked so that a text holds together."
+        ],
+        [
+          "Synonym",
+          "A word with the same or nearly the same meaning."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which sentence is punctuated correctly?",
+          "options": [
+            "It was cold. However, we went out.",
+            "It was cold, however we went out.",
+            "It was cold however, we went out.",
+            "It was cold However we went out."
+          ],
+          "answer": 0,
+          "explanation": "'However' starts a new sentence and has a comma after it."
+        },
+        {
+          "q": "Complete: 'You can't enter ___ you have a ticket.'",
+          "options": [
+            "if",
+            "because",
+            "unless",
+            "so"
+          ],
+          "answer": 2,
+          "explanation": "'Unless' means 'if not'."
+        },
+        {
+          "q": "Which link shows a result?",
+          "options": [
+            "nevertheless",
+            "consequently",
+            "moreover",
+            "although"
+          ],
+          "answer": 1,
+          "explanation": "It means 'as a result'."
+        },
+        {
+          "q": "Which sentence is complex?",
+          "options": [
+            "When the bell rang, everyone left.",
+            "The bell rang.",
+            "The bell rang and everyone left.",
+            "The loud bell rang."
+          ],
+          "answer": 0,
+          "explanation": "'When the bell rang' depends on the main clause."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does 'nevertheless' mean?",
+          "In spite of that."
+        ],
+        [
+          "How can you avoid repeating a noun?",
+          "Use a pronoun, a synonym or 'this' with a noun."
+        ],
+        [
+          "Join: It rained. We played. (although)",
+          "Although it rained, we played."
+        ],
+        [
+          "Is 'because it was late' a full sentence?",
+          "No. It is a dependent clause."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Join these into two or three smooth sentences: 'The town was small. It had no cinema. Young people were bored. Some students started a film club. It became popular.'",
+          "marks": 3,
+          "commandTerm": "Rewrite",
+          "markScheme": [
+            {
+              "point": "Uses a cause link",
+              "keywords": [
+                "because",
+                "since",
+                "as "
+              ]
+            },
+            {
+              "point": "Uses a result or time link",
+              "keywords": [
+                "so",
+                "as a result",
+                "soon"
+              ]
+            },
+            {
+              "point": "Uses a pronoun or relative clause",
+              "keywords": [
+                "which"
+              ]
+            }
+          ],
+          "modelAnswer": "Since the town was small and had no cinema, many young people were bored. As a result, some students started a film club, which soon became popular."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Formal letters and opinion articles",
+      "summary": "Writing to persuade a real reader, with a clear structure and the right style.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A formal letter states the reason for writing in the first paragraph, gives details in the middle and says what you want at the end.",
+        "If you start with 'Dear Sir or Madam', end with 'Yours faithfully'. If you use a name, end with 'Yours sincerely'.",
+        "An opinion article needs a strong title, a clear view, two or three reasons with examples, a reply to the other side and a memorable ending.",
+        "Use rhetorical questions, the rule of three and contrast, but not in every sentence.",
+        "To make a point stronger, turn the sentence round: 'What worries me most is...'",
+        "Check verb endings, articles and prepositions last. These are where small mistakes hide."
+      ],
+      "definitions": [
+        [
+          "Opinion article",
+          "A text for a newspaper, magazine or website that argues the writer's view."
+        ],
+        [
+          "Cleft sentence",
+          "A sentence split to stress one part, such as 'What I need is time.'"
+        ],
+        [
+          "Formal register",
+          "Polite, precise language without slang or contractions."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A letter begins 'Dear Sir or Madam'. How should it end?",
+          "options": [
+            "Yours sincerely",
+            "Best love",
+            "Yours faithfully",
+            "Bye for now"
+          ],
+          "answer": 2,
+          "explanation": "Use 'faithfully' when you have not used a name."
+        },
+        {
+          "q": "Which opening suits a formal letter?",
+          "options": [
+            "Hi, guess what?",
+            "I am writing to express my concern about the new timetable",
+            "The timetable is stupid",
+            "So, about the timetable"
+          ],
+          "answer": 1,
+          "explanation": "It states the reason politely."
+        },
+        {
+          "q": "Which sentence adds emphasis?",
+          "options": [
+            "What we need is a safe crossing",
+            "We need a safe crossing",
+            "A crossing is safe",
+            "We crossed safely"
+          ],
+          "answer": 0,
+          "explanation": "Splitting the sentence stresses the need."
+        },
+        {
+          "q": "Where should you state your view in an opinion article?",
+          "options": [
+            "Only in the last line",
+            "Nowhere",
+            "In the title of another article",
+            "Early, in the introduction"
+          ],
+          "answer": 3,
+          "explanation": "Readers should know your position from the start."
+        }
+      ],
+      "flashcards": [
+        [
+          "What goes in the last paragraph of a formal letter?",
+          "What you would like to happen next."
+        ],
+        [
+          "Give a formal word for 'get'.",
+          "receive or obtain"
+        ],
+        [
+          "Give a formal word for 'ask for'.",
+          "request"
+        ],
+        [
+          "How do you reply to the other side?",
+          "Mention their view, then explain why yours is stronger."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write the opening and closing sentences of a formal letter to a mayor asking for a new bus route.",
+          "marks": 4,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Formal greeting",
+              "keywords": [
+                "dear"
+              ]
+            },
+            {
+              "point": "Reason",
+              "keywords": [
+                "I am writing to"
+              ]
+            },
+            {
+              "point": "Request at the end",
+              "keywords": [
+                "I would be grateful",
+                "I look forward"
+              ]
+            },
+            {
+              "point": "Correct ending",
+              "keywords": [
+                "yours"
+              ]
+            }
+          ],
+          "modelAnswer": "Dear Sir or Madam, I am writing to request a bus route between the north district and the central library. I would be grateful if you could raise this at the next council meeting. I look forward to your reply. Yours faithfully, Nigar Mammadova"
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Speaking about a picture",
+      "summary": "Preparing and giving a talk based on an image, and answering follow-up questions.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Start with a general description: 'The photo shows...' Then go into details: 'In the foreground...', 'on the left...'",
+        "Use the present continuous for what people are doing: 'A man is selling fruit.'",
+        "Go beyond description. Guess with reasons: 'They might be a family, because...'",
+        "Link the picture to a wider theme and to your own culture or experience.",
+        "Finish with an opinion, and be ready for follow-up questions.",
+        "If you forget a word, describe it: 'the thing you use to...' Long silences cost more than small mistakes."
+      ],
+      "definitions": [
+        [
+          "Visual stimulus",
+          "A picture used to start a talk or conversation."
+        ],
+        [
+          "Foreground",
+          "The part of a picture that seems nearest to you."
+        ],
+        [
+          "Paraphrase",
+          "To say the same thing in different words."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which sentence describes the action in a photo correctly?",
+          "options": [
+            "Two girls plant a tree yesterday",
+            "Two girls planted trees tomorrow",
+            "Two girls is planting a tree",
+            "Two girls are planting a tree"
+          ],
+          "answer": 3,
+          "explanation": "Use the present continuous for what is happening in the picture."
+        },
+        {
+          "q": "Which sentence makes a reasoned guess?",
+          "options": [
+            "It is winter",
+            "There are coats",
+            "It could be winter, because they are wearing coats",
+            "I don't know"
+          ],
+          "answer": 2,
+          "explanation": "It uses 'could' and gives evidence."
+        },
+        {
+          "q": "You forget the word 'corkscrew'. What is the best thing to say?",
+          "options": [
+            "Nothing, and stop",
+            "It's the tool you use to open a bottle",
+            "Say it in your own language and continue",
+            "Change the subject"
+          ],
+          "answer": 1,
+          "explanation": "Describing it keeps the talk going."
+        },
+        {
+          "q": "What is a good way to end a talk about a picture?",
+          "options": [
+            "Link it to a wider issue and give your view",
+            "Describe the frame",
+            "Say 'that's all'",
+            "Read your notes again"
+          ],
+          "answer": 0,
+          "explanation": "It shows deeper thinking."
+        }
+      ],
+      "flashcards": [
+        [
+          "How do you say something is at the back of a picture?",
+          "In the background"
+        ],
+        [
+          "Give two phrases for guessing.",
+          "It might be..., It looks as if..."
+        ],
+        [
+          "How do you ask for time to think?",
+          "That's an interesting question. Let me think."
+        ],
+        [
+          "What should your notes look like?",
+          "Key words, not full sentences."
+        ]
+      ],
+      "free": [
+        {
+          "q": "You see a photo of an empty classroom with laptops on every desk. Give a short talk of four or five sentences.",
+          "marks": 4,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "General description",
+              "keywords": [
+                "the photo shows"
+              ]
+            },
+            {
+              "point": "Position phrase",
+              "keywords": [
+                "foreground",
+                "background",
+                "on the left"
+              ]
+            },
+            {
+              "point": "Reasoned guess",
+              "keywords": [
+                "might",
+                "could"
+              ]
+            },
+            {
+              "point": "Opinion or wider link",
+              "keywords": [
+                "in my opinion",
+                "I think"
+              ]
+            }
+          ],
+          "modelAnswer": "The photo shows a classroom with no students in it. In the foreground there are laptops, and in the background there is a blank whiteboard. The students might be learning at home, because all the chairs are tidy. This makes me think of the time when schools were closed. In my opinion, technology helps, but it cannot replace a class."
+        }
+      ]
+    },
+    {
+      "name": "Criterion A",
+      "summary": "Criterion A: Listening, which assesses how well you understand spoken and multimodal texts, including explicit and implicit information, conventions and connections.",
+      "notes": [
+        "Criterion A is called Listening (comprehending spoken and visual text) and is marked out of 8 in bands of 1 to 2, 3 to 4, 5 to 6 and 7 to 8.",
+        "Its strands, at capable and proficient phases, cover: identifying explicit and implicit information such as facts, opinions, messages and supporting details; analysing conventions; and analysing connections, which means responding to the text with your own ideas and experience.",
+        "At emergent phases the tasks are short and the strands ask you to identify and recognize; at proficient phases texts are longer and you must analyse and interpret.",
+        "Bands 1 to 2 show minimal understanding of basic information; bands 3 to 4 show some understanding; bands 5 to 6 show considerable understanding with some implicit meaning.",
+        "Bands 7 to 8 show excellent understanding of explicit and implicit meaning, conventions and the speaker's purpose and attitude.",
+        "To score highly, read the questions before listening, note key words, listen for tone and opinion words, and back up every answer with detail from the recording."
+      ],
+      "definitions": [
+        [
+          "Multimodal text",
+          "A text that combines more than one mode, such as speech with images, music or on-screen text."
+        ],
+        [
+          "Conventions",
+          "The typical features of a text type, such as an interviewer's questions or a news reporter's formal tone."
+        ],
+        [
+          "Connections",
+          "Linking what you hear to your own experience, other texts or other cultures."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is Criterion A in MYP language acquisition (2020 guide)?",
+          "options": [
+            "Speaking",
+            "Writing",
+            "Reading",
+            "Listening"
+          ],
+          "answer": 3,
+          "explanation": "A is Listening, B is Reading, C is Speaking and D is Writing."
+        },
+        {
+          "q": "A speaker says 'Oh great, another rainy day' in a flat, bored voice. What is the implicit meaning?",
+          "options": [
+            "The speaker is unhappy about the rain",
+            "The speaker loves rain",
+            "It is sunny",
+            "The speaker is reading a forecast"
+          ],
+          "answer": 0,
+          "explanation": "The tone shows sarcasm, so the real meaning is the opposite of the words."
+        },
+        {
+          "q": "Which is the best strategy before a listening task begins?",
+          "options": [
+            "Close your eyes",
+            "Start writing answers immediately",
+            "Read the questions and predict likely vocabulary",
+            "Ignore the visuals"
+          ],
+          "answer": 2,
+          "explanation": "Reading questions first focuses your listening on the information you need."
+        },
+        {
+          "q": "Which response best shows the 'analysing connections' strand?",
+          "options": [
+            "Copying the first sentence of the recording",
+            "Comparing the speaker's school routine with your own and explaining the difference",
+            "Listing every word you heard",
+            "Saying the recording was too fast"
+          ],
+          "answer": 1,
+          "explanation": "Connections means relating the text to your own experience or culture with explanation."
+        }
+      ],
+      "flashcards": [
+        [
+          "Criterion A title",
+          "Listening."
+        ],
+        [
+          "Three strands of A",
+          "Identify explicit and implicit information; analyse conventions; analyse connections."
+        ],
+        [
+          "Tone clues",
+          "Pitch, speed, stress and pauses can show attitude, such as excitement or sarcasm."
+        ],
+        [
+          "Tip for high marks in A",
+          "Read questions first, note key words, listen for opinions and justify with detail."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline three strategies for scoring highly in a listening task.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Read the questions first or predict content",
+              "keywords": [
+                "read the question",
+                "predict",
+                "before",
+                "first"
+              ]
+            },
+            {
+              "point": "Take brief notes of key words or details while listening",
+              "keywords": [
+                "note",
+                "key word",
+                "detail",
+                "write down"
+              ]
+            },
+            {
+              "point": "Listen for tone, opinion or implicit meaning and justify answers",
+              "keywords": [
+                "tone",
+                "opinion",
+                "implicit",
+                "attitude",
+                "justify",
+                "evidence"
+              ]
+            }
+          ],
+          "modelAnswer": "Before the recording starts, read the questions and predict the vocabulary you might hear. While listening, jot down key words and details such as numbers, names and reasons. Pay attention to tone and opinion words so you can identify implicit meaning, and justify each answer with a detail from the recording."
+        }
+      ]
+    },
+    {
+      "name": "Criterion B",
+      "summary": "Criterion B: Reading, which assesses how well you understand written and visual texts, including explicit and implicit information, conventions and connections.",
+      "notes": [
+        "Criterion B is called Reading (comprehending written and visual text) and is marked out of 8 in four bands.",
+        "Its strands mirror Criterion A: identifying explicit and implicit information; analysing conventions, such as layout, headings and register; and analysing connections between the text and your own or other cultures.",
+        "Visual features count: photos, fonts, colours and layout all help create meaning and may be asked about.",
+        "Bands 1 to 2 show minimal understanding; bands 3 to 4 show some understanding of main ideas; bands 5 to 6 show considerable understanding with some implicit meaning and conventions.",
+        "Bands 7 to 8 show excellent understanding of explicit and implicit information, the purpose of conventions and thoughtful, well-supported connections.",
+        "To score highly, skim for gist, scan for details, quote short pieces of the text as evidence and explain why the writer chose a particular format or image."
+      ],
+      "definitions": [
+        [
+          "Skimming",
+          "Reading quickly to get the general idea or gist of a text."
+        ],
+        [
+          "Scanning",
+          "Searching a text quickly for specific information such as a name, date or number."
+        ],
+        [
+          "Text type",
+          "A category of text with its own conventions, such as a blog, leaflet, letter or article."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the title of Criterion B in MYP language acquisition?",
+          "options": [
+            "Reading",
+            "Listening",
+            "Writing",
+            "Organizing"
+          ],
+          "answer": 0,
+          "explanation": "Criterion B is Reading (comprehending written and visual text)."
+        },
+        {
+          "q": "You need to find the date of a festival in a long article. Which strategy is best?",
+          "options": [
+            "Translate every word",
+            "Skim for gist",
+            "Read it backwards",
+            "Scan for numbers and month names"
+          ],
+          "answer": 3,
+          "explanation": "Scanning finds specific information quickly."
+        },
+        {
+          "q": "A leaflet uses bullet points, bold headings and a bright photo. Which strand do questions about these features target?",
+          "options": [
+            "Pronunciation",
+            "Analysing conventions",
+            "Grammar accuracy",
+            "Spelling"
+          ],
+          "answer": 1,
+          "explanation": "Layout and visual features are conventions of the text type."
+        },
+        {
+          "q": "Which answer best supports an inference about a blogger's attitude?",
+          "options": [
+            "The blogger is sad.",
+            "The blogger writes a lot.",
+            "The blogger seems frustrated, as she writes 'yet again the bus was late' and uses three exclamation marks.",
+            "The blog has a photo."
+          ],
+          "answer": 2,
+          "explanation": "It makes an inference and supports it with specific evidence from the text."
+        }
+      ],
+      "flashcards": [
+        [
+          "Criterion B title",
+          "Reading."
+        ],
+        [
+          "Gist",
+          "The overall main idea of a text."
+        ],
+        [
+          "Evidence in reading answers",
+          "Short quotations or details from the text that support your answer."
+        ],
+        [
+          "Tip for high marks in B",
+          "Skim, scan, infer, explain conventions and support every answer with evidence."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain why a writer might choose a blog format rather than a formal report to share their experience of volunteering abroad.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Blog allows a personal or informal tone",
+              "keywords": [
+                "personal",
+                "informal",
+                "first person",
+                "tone",
+                "chatty"
+              ]
+            },
+            {
+              "point": "Engages or connects with a wide or young audience",
+              "keywords": [
+                "audience",
+                "reader",
+                "engage",
+                "young",
+                "connect"
+              ]
+            },
+            {
+              "point": "Blog conventions such as photos, comments or dated posts support purpose",
+              "keywords": [
+                "photo",
+                "comment",
+                "image",
+                "date",
+                "share",
+                "interactive",
+                "convention"
+              ]
+            }
+          ],
+          "modelAnswer": "A blog allows a personal, informal tone in the first person, which suits sharing an individual experience. It engages a wide audience, especially young readers who might want to volunteer too. Blog conventions such as photos, dated posts and comments let readers see the experience and respond, which a formal report would not allow."
+        }
+      ]
+    },
+    {
+      "name": "Criterion C",
+      "summary": "Criterion C: Speaking, which assesses your vocabulary, grammar, pronunciation and intonation, and how clearly and fully you communicate in spoken interaction.",
+      "notes": [
+        "Criterion C is called Speaking and is marked out of 8 in four bands.",
+        "Its strands cover: using a range of vocabulary; using a range of grammatical structures accurately; using clear pronunciation and intonation; and communicating the required information clearly and effectively, including interacting with the other speaker.",
+        "In year 5 eAssessment schools, the speaking exam is an interactive task marked by the teacher and moderated by the IB, often based on a visual stimulus.",
+        "Bands 1 to 2 show limited vocabulary and many errors with frequent hesitation; bands 3 to 4 show some range with errors that sometimes block meaning.",
+        "Bands 5 to 6 show a good range, generally accurate grammar and mostly clear pronunciation; bands 7 to 8 show a wide range, accurate complex structures, natural intonation and confident, fluent interaction.",
+        "To score highly, extend every answer with reasons and examples, use several tenses, ask questions back, and use fillers from the target language instead of long silences."
+      ],
+      "definitions": [
+        [
+          "Intonation",
+          "The rise and fall of the voice when speaking, which shows questions, emphasis and emotion."
+        ],
+        [
+          "Fluency",
+          "Speaking smoothly with few long pauses, so the listener can follow easily."
+        ],
+        [
+          "Interaction",
+          "Responding to and building on what the other speaker says, including asking questions and clarifying."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is Criterion C in MYP language acquisition?",
+          "options": [
+            "Writing",
+            "Reading",
+            "Speaking",
+            "Listening"
+          ],
+          "answer": 2,
+          "explanation": "Criterion C is Speaking."
+        },
+        {
+          "q": "Which answer to 'Do you like sport?' would score best?",
+          "options": [
+            "Yes.",
+            "Yes, I love football because it keeps me fit, and last week I scored two goals, but I would like to try climbing.",
+            "Sport.",
+            "Yes, I like sport, yes."
+          ],
+          "answer": 1,
+          "explanation": "It gives an opinion, a reason, a past tense example and a conditional, showing range and development."
+        },
+        {
+          "q": "What should you do if you do not understand the teacher's question?",
+          "options": [
+            "Stay silent",
+            "Switch to your first language",
+            "Answer a different question",
+            "Ask for repetition or clarification in the target language"
+          ],
+          "answer": 3,
+          "explanation": "Asking for clarification is part of effective interaction and keeps the conversation in the target language."
+        },
+        {
+          "q": "Which strand covers sounding natural, including stress and rise and fall of the voice?",
+          "options": [
+            "Clear pronunciation and intonation",
+            "Range of vocabulary",
+            "Organizing information in a format",
+            "Analysing conventions"
+          ],
+          "answer": 0,
+          "explanation": "Pronunciation and intonation are assessed in Criterion C."
+        }
+      ],
+      "flashcards": [
+        [
+          "Criterion C title",
+          "Speaking."
+        ],
+        [
+          "Extending answers",
+          "Add opinion, reason, example, another tense and a question back."
+        ],
+        [
+          "Fillers",
+          "Target-language phrases like 'well' or 'let me think' that keep you talking naturally."
+        ],
+        [
+          "Tip for high marks in C",
+          "Use varied tenses and vocabulary, speak clearly and interact actively."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe four ways to develop a spoken answer to raise your Criterion C mark.",
+          "marks": 4,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Give opinions with reasons",
+              "keywords": [
+                "opinion",
+                "reason",
+                "because"
+              ]
+            },
+            {
+              "point": "Use more than one tense",
+              "keywords": [
+                "tense",
+                "past",
+                "future",
+                "conditional"
+              ]
+            },
+            {
+              "point": "Use varied or topic-specific vocabulary",
+              "keywords": [
+                "vocabulary",
+                "varied",
+                "word",
+                "topic"
+              ]
+            },
+            {
+              "point": "Interact, for example by asking questions back or responding to the other speaker",
+              "keywords": [
+                "ask",
+                "question",
+                "interact",
+                "respond",
+                "clarif"
+              ]
+            }
+          ],
+          "modelAnswer": "I would give opinions with reasons using 'because' so answers are developed. I would use more than one tense, such as past examples and future plans. I would use varied, topic-specific vocabulary instead of repeating simple words. Finally I would interact by responding to the teacher's comments and asking a question back."
+        }
+      ]
+    },
+    {
+      "name": "Criterion D",
+      "summary": "Criterion D: Writing, which assesses your vocabulary, grammar, organization with cohesive devices, and how well you communicate information for a specific audience and purpose.",
+      "notes": [
+        "Criterion D is called Writing and is marked out of 8 in four bands.",
+        "Its strands cover: using a range of vocabulary; using a range of grammatical structures accurately; organizing information effectively in an appropriate format with cohesive devices; and communicating all the required information with a clear sense of audience and purpose.",
+        "Format matters: an email, a diary entry, a speech and an article all have different conventions you must show.",
+        "Bands 1 to 2 show limited vocabulary, frequent errors and little organization; bands 3 to 4 show some range, some errors and basic cohesive devices.",
+        "Bands 5 to 6 show a good range, generally accurate grammar and clear organization; bands 7 to 8 show a wide range, accurate complex structures, effective use of simple and complex cohesive devices and a clear sense of audience.",
+        "To score highly, plan to answer every bullet point in the task, use the right format and register, link ideas with connectives and check verb endings and agreements."
+      ],
+      "definitions": [
+        [
+          "Cohesive device",
+          "A word or phrase that links ideas in writing, such as 'however', 'therefore' or 'firstly'."
+        ],
+        [
+          "Format",
+          "The layout and conventions of a text type, such as a greeting and sign-off in a letter."
+        ],
+        [
+          "Audience and purpose",
+          "Who you are writing for and why, which decide your register, content and format."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is Criterion D in MYP language acquisition?",
+          "options": [
+            "Using language",
+            "Writing",
+            "Speaking",
+            "Organizing"
+          ],
+          "answer": 1,
+          "explanation": "Criterion D is Writing. 'Using language' is a Language and Literature criterion."
+        },
+        {
+          "q": "A task asks for an email to a host family covering arrival time, diet and hobbies. A student only writes about hobbies. Which strand loses most marks?",
+          "options": [
+            "Pronunciation",
+            "Analysing conventions",
+            "Communicating all the required information",
+            "Identifying implicit information"
+          ],
+          "answer": 2,
+          "explanation": "Missing required content limits the communication strand."
+        },
+        {
+          "q": "Which is a complex cohesive device?",
+          "options": [
+            "And",
+            "But",
+            "Also",
+            "Despite the fact that"
+          ],
+          "answer": 3,
+          "explanation": "'Despite the fact that' builds a complex sentence; the others are simple connectives."
+        },
+        {
+          "q": "Which choice best suits a formal letter of application?",
+          "options": [
+            "A formal greeting, polite register and a formal sign-off",
+            "Text abbreviations and emojis",
+            "A poem format",
+            "No paragraphs"
+          ],
+          "answer": 0,
+          "explanation": "A formal letter needs formal conventions and register."
+        }
+      ],
+      "flashcards": [
+        [
+          "Criterion D title",
+          "Writing."
+        ],
+        [
+          "Four strands of D",
+          "Vocabulary range; grammar range and accuracy; organization with cohesive devices; communicating information for audience and purpose."
+        ],
+        [
+          "Checklist before submitting",
+          "All bullet points covered, correct format, register, tenses and agreements checked."
+        ],
+        [
+          "Tip for high marks in D",
+          "Plan, cover every point, use complex connectives and the right format."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain three things a student should check before submitting a Criterion D writing task.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Every required point or bullet is covered",
+              "keywords": [
+                "bullet",
+                "required",
+                "all point",
+                "every point",
+                "task"
+              ]
+            },
+            {
+              "point": "Correct format and register for audience and purpose",
+              "keywords": [
+                "format",
+                "register",
+                "audience",
+                "purpose",
+                "formal",
+                "informal"
+              ]
+            },
+            {
+              "point": "Grammar accuracy such as verb endings, agreement or tenses",
+              "keywords": [
+                "grammar",
+                "verb",
+                "agreement",
+                "tense",
+                "spelling",
+                "accura"
+              ]
+            }
+          ],
+          "modelAnswer": "The student should check that every bullet point in the task has been answered, because missing content limits the communication mark. They should check the format and register suit the audience, such as a greeting and sign-off for an email. Finally they should proofread verb endings, tenses and agreements to improve accuracy."
+        }
+      ]
+    }
+  ]
+}

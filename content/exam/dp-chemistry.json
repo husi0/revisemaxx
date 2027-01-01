@@ -1,0 +1,461 @@
+{
+ "also": [],
+ "questions": [
+  {
+   "topic": "R2.1 How much? Amounts in reactions",
+   "title": "Limestone and hydrochloric acid",
+   "context": "2.50 g of calcium carbonate is added to 40.0 cm³ of 1.00 mol dm⁻³ hydrochloric acid in an open flask on a balance.\nCaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g)\nMolar masses: CaCO₃ 100.09 g mol⁻¹, CO₂ 44.01 g mol⁻¹.",
+   "parts": [
+    {
+     "q": "Determine which reactant is limiting.",
+     "marks": 3,
+     "commandTerm": "Determine",
+     "points": [
+      "n(CaCO₃) = 0.0250 mol",
+      "n(HCl) = 0.0400 mol",
+      "0.0250 mol of CaCO₃ would need 0.0500 mol of HCl, so HCl is limiting"
+     ],
+     "modelAnswer": "n(CaCO₃) = 2.50 ÷ 100.09 = 0.0250 mol. n(HCl) = 0.0400 × 1.00 = 0.0400 mol. The equation needs 2 mol of HCl for each mole of CaCO₃, so 0.0250 mol of CaCO₃ would need 0.0500 mol of HCl. There is less than that, so HCl is limiting."
+    },
+    {
+     "q": "Calculate the theoretical yield of carbon dioxide, in grams.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "n(CO₂) = 0.0400 ÷ 2 = 0.0200 mol",
+      "0.880 g"
+     ],
+     "modelAnswer": "2 mol of HCl gives 1 mol of CO₂, so n(CO₂) = 0.0200 mol. The mass is 0.0200 × 44.01 = 0.880 g."
+    },
+    {
+     "q": "The mass of the flask and its contents fell by 0.75 g. Calculate the percentage yield of carbon dioxide.",
+     "marks": 1,
+     "commandTerm": "Calculate",
+     "points": [
+      "85%"
+     ],
+     "modelAnswer": "0.75 ÷ 0.880 × 100 = 85%."
+    },
+    {
+     "q": "Suggest two reasons why the mass that was lost was lower than the theoretical yield.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Some carbon dioxide stayed dissolved in the solution",
+      "The reaction hadn't finished when the mass was read",
+      "Some carbon dioxide, which is denser than air, stayed in the flask"
+     ],
+     "modelAnswer": "Some of the carbon dioxide stays dissolved in the solution, and the mass may have been read before the reaction had finished."
+    }
+   ]
+  },
+  {
+   "topic": "S2.2 The covalent model",
+   "title": "Shapes and polarity",
+   "parts": [
+    {
+     "q": "Deduce the shape and the bond angle of CO₂ and of NH₃, using the VSEPR model.",
+     "marks": 4,
+     "commandTerm": "Deduce",
+     "points": [
+      "CO₂ is linear",
+      "180°",
+      "NH₃ is trigonal pyramidal",
+      "About 107° (accept 106° to 108°)"
+     ],
+     "modelAnswer": "CO₂ has two electron domains around carbon and no lone pairs, so it's linear with an angle of 180°. NH₃ has four electron domains around nitrogen, one of them a lone pair, so it's trigonal pyramidal with an angle of about 107°."
+    },
+    {
+     "q": "Explain why the bond angle in H₂O is smaller than the bond angle in NH₃.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "H₂O has two lone pairs and NH₃ has one",
+      "Lone pairs repel more strongly than bonding pairs, which pushes the bonds closer together"
+     ],
+     "modelAnswer": "Both have four electron domains, but oxygen has two lone pairs and nitrogen has one. Lone pairs repel more than bonding pairs, so the bonds in water are pushed closer together."
+    },
+    {
+     "q": "Explain why CO₂ is non-polar although its bonds are polar.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Oxygen is more electronegative than carbon, so each bond has a dipole",
+      "The molecule is linear (symmetrical), so the dipoles cancel"
+     ],
+     "modelAnswer": "Oxygen is more electronegative than carbon, so each C=O bond is polar. The molecule is linear, so the two dipoles are equal and point in opposite directions, and they cancel."
+    },
+    {
+     "q": "Explain why NH₃ (−33 °C) boils at a much higher temperature than CH₄ (−162 °C).",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "NH₃ has hydrogen bonds between its molecules",
+      "This is because hydrogen is bonded to nitrogen, which is very electronegative and has a lone pair",
+      "CH₄ has only London (dispersion) forces",
+      "Hydrogen bonds are stronger, so more energy is needed to separate the molecules"
+     ],
+     "modelAnswer": "In ammonia, hydrogen is bonded to very electronegative nitrogen with a lone pair, so there are hydrogen bonds between the molecules. Methane is non-polar and has only London forces. The hydrogen bonds are stronger, so more energy is needed to separate the molecules."
+    }
+   ]
+  },
+  {
+   "topic": "R1.1 Measuring enthalpy changes",
+   "title": "Burning ethanol under a can of water",
+   "context": "A student burned 1.15 g of ethanol (molar mass 46.08 g mol⁻¹) under a metal can that held 100 g of water. The temperature of the water rose by 6.5 °C. The specific heat capacity of water is 4.18 J g⁻¹ K⁻¹.",
+   "parts": [
+    {
+     "q": "Calculate the heat gained by the water, in joules.",
+     "marks": 1,
+     "commandTerm": "Calculate",
+     "points": [
+      "2 700 J (accept 2 717 J)"
+     ],
+     "modelAnswer": "Q = mcΔT = 100 × 4.18 × 6.5 = 2 717 J, or 2 700 J to 2 significant figures."
+    },
+    {
+     "q": "Determine the enthalpy change of combustion of ethanol from these results, in kJ mol⁻¹.",
+     "marks": 3,
+     "commandTerm": "Determine",
+     "points": [
+      "n(ethanol) = 1.15 ÷ 46.08 = 0.0250 mol",
+      "2.717 ÷ 0.0250 = 109",
+      "Negative sign: about −110 kJ mol⁻¹"
+     ],
+     "modelAnswer": "n(ethanol) = 1.15 ÷ 46.08 = 0.0250 mol. The heat released for each mole is 2.717 ÷ 0.0250 = 109 kJ. Combustion is exothermic, so ΔH is about −110 kJ mol⁻¹."
+    },
+    {
+     "q": "The accepted value is −1 367 kJ mol⁻¹. Suggest three reasons for the difference.",
+     "marks": 3,
+     "commandTerm": "Suggest",
+     "points": [
+      "Heat was lost to the air",
+      "Combustion was incomplete",
+      "The can absorbed heat that wasn't counted",
+      "Some ethanol evaporated from the burner",
+      "Water evaporated from the can"
+     ],
+     "modelAnswer": "Most of the heat went into the air around the can. Some of the ethanol burned incompletely and left soot. The metal can also warmed up, and that heat wasn't included."
+    },
+    {
+     "q": "Suggest one change to the method, and explain how it would bring the result closer to the accepted value.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "A change such as a lid, a draught shield or insulation, or a bigger supply of oxygen",
+      "Linked to its effect, such as less heat lost to the air or more complete combustion"
+     ],
+     "modelAnswer": "Put a draught shield around the burner and a lid on the can. Less heat is lost to the air, so the temperature rise is bigger and the calculated value is closer to −1 367 kJ mol⁻¹."
+    }
+   ]
+  },
+  {
+   "topic": "R1.2 Energy cycles in reactions",
+   "title": "The combustion of ethanol from bond enthalpies",
+   "context": "C₂H₅OH(g) + 3O₂(g) → 2CO₂(g) + 3H₂O(g)",
+   "table": {
+    "head": [
+     "Bond",
+     "Average bond enthalpy (kJ mol⁻¹)"
+    ],
+    "rows": [
+     [
+      "C−H",
+      "413"
+     ],
+     [
+      "C−C",
+      "348"
+     ],
+     [
+      "C−O",
+      "358"
+     ],
+     [
+      "O−H",
+      "463"
+     ],
+     [
+      "O=O",
+      "498"
+     ],
+     [
+      "C=O in CO₂",
+      "805"
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "q": "Calculate the enthalpy change of combustion of gaseous ethanol from the bond enthalpies.",
+     "marks": 3,
+     "commandTerm": "Calculate",
+     "points": [
+      "Bonds broken: 5(C−H) + (C−C) + (C−O) + (O−H) + 3(O=O) = 4 728 kJ",
+      "Bonds formed: 4(C=O) + 6(O−H) = 5 998 kJ",
+      "ΔH = −1 270 kJ mol⁻¹"
+     ],
+     "modelAnswer": "Broken: 5(413) + 348 + 358 + 463 + 3(498) = 4 728 kJ. Formed: 4(805) + 6(463) = 5 998 kJ. ΔH = 4 728 − 5 998 = −1 270 kJ mol⁻¹."
+    },
+    {
+     "q": "Explain why this value isn't the same as the value found from enthalpies of formation.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Bond enthalpies are averages over many different compounds",
+      "Bond enthalpies apply to gases, while the standard value is for liquid ethanol and liquid water"
+     ],
+     "modelAnswer": "Bond enthalpies are averages from many compounds, so they aren't exact for ethanol. They also apply only to gases, while the standard enthalpy of combustion is for liquid ethanol that forms liquid water."
+    },
+    {
+     "q": "State Hess's law.",
+     "marks": 1,
+     "commandTerm": "State",
+     "points": [
+      "The enthalpy change of a reaction doesn't depend on the path taken, only on the initial and final states"
+     ],
+     "modelAnswer": "The total enthalpy change of a reaction is the same whatever route is taken, as long as the start and end conditions are the same."
+    },
+    {
+     "q": "Calculate the standard enthalpy change of combustion of liquid ethanol from these enthalpies of formation, in kJ mol⁻¹: CO₂(g) −393.5, H₂O(l) −285.8, C₂H₅OH(l) −277.0.",
+     "marks": 3,
+     "commandTerm": "Calculate",
+     "points": [
+      "Products: 2(−393.5) + 3(−285.8) = −1 644.4",
+      "Products minus reactants used, with O₂ as zero",
+      "−1 367.4 kJ mol⁻¹"
+     ],
+     "modelAnswer": "ΔH = [2(−393.5) + 3(−285.8)] − [−277.0 + 0] = −1 644.4 + 277.0 = −1 367.4 kJ mol⁻¹."
+    }
+   ]
+  },
+  {
+   "topic": "R2.2 How fast? Rates of reaction",
+   "title": "Magnesium and acid",
+   "context": "Identical strips of magnesium were added to excess hydrochloric acid. The time for each strip to disappear was recorded.",
+   "table": {
+    "head": [
+     "Experiment",
+     "Concentration of acid (mol dm⁻³)",
+     "Temperature (°C)",
+     "Time (s)"
+    ],
+    "rows": [
+     [
+      "1",
+      "0.5",
+      "20",
+      "120"
+     ],
+     [
+      "2",
+      "1.0",
+      "20",
+      "32"
+     ],
+     [
+      "3",
+      "0.5",
+      "40",
+      "31"
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "q": "Explain, using collision theory, why the reaction in experiment 2 is faster than in experiment 1.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "There are more acid particles in the same volume",
+      "Collisions with the magnesium are more frequent",
+      "So there are more successful collisions each second"
+     ],
+     "modelAnswer": "The acid in experiment 2 is twice as concentrated, so there are more H⁺ ions in the same volume. They collide with the magnesium more often, so there are more successful collisions each second."
+    },
+    {
+     "q": "Explain why the reaction in experiment 3 is faster than in experiment 1.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The particles have more kinetic energy",
+      "A larger fraction of particles have energy equal to or above the activation energy",
+      "Collisions are also more frequent, and more of them succeed"
+     ],
+     "modelAnswer": "At 40 °C the particles have a higher average kinetic energy. A larger fraction of them have at least the activation energy, so more of the collisions are successful. Collisions are also slightly more frequent."
+    },
+    {
+     "q": "Suggest one way, apart from timing, to follow the rate of this reaction.",
+     "marks": 1,
+     "commandTerm": "Suggest",
+     "points": [
+      "Measure the volume of hydrogen gas over time, or the mass of the flask over time, or the pH over time"
+     ],
+     "modelAnswer": "Collect the hydrogen in a gas syringe and record its volume at regular times."
+    },
+    {
+     "q": "Outline how a catalyst makes a reaction faster.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "It gives another reaction pathway",
+      "With a lower activation energy, so a larger fraction of particles can react"
+     ],
+     "modelAnswer": "A catalyst provides another pathway with a lower activation energy, so a larger fraction of the particles have enough energy to react."
+    }
+   ]
+  },
+  {
+   "topic": "R2.3 How far? Equilibrium",
+   "title": "Making sulfur trioxide",
+   "context": "2SO₂(g) + O₂(g) ⇌ 2SO₃(g)   ΔH = −197 kJ mol⁻¹",
+   "parts": [
+    {
+     "q": "Deduce the equilibrium constant expression, K, for this reaction.",
+     "marks": 1,
+     "commandTerm": "Deduce",
+     "points": [
+      "K = [SO₃]² ÷ ([SO₂]²[O₂])"
+     ],
+     "modelAnswer": "\\(K=\\dfrac{[\\mathrm{SO_3}]^2}{[\\mathrm{SO_2}]^2[\\mathrm{O_2}]}\\)"
+    },
+    {
+     "q": "Explain the effect of a higher temperature on the yield of SO₃.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The forward reaction is exothermic, so equilibrium shifts to the left (the endothermic direction)",
+      "The yield of SO₃ falls"
+     ],
+     "modelAnswer": "The forward reaction is exothermic. When the temperature rises, the equilibrium shifts in the endothermic direction, to the left, so the yield of SO₃ falls."
+    },
+    {
+     "q": "Explain the effect of a higher pressure on the yield of SO₃.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "There are 3 mol of gas on the left and 2 mol on the right",
+      "Equilibrium shifts to the right, so the yield rises"
+     ],
+     "modelAnswer": "There are fewer moles of gas on the right (2 instead of 3), so a higher pressure shifts the equilibrium to the right and the yield rises."
+    },
+    {
+     "q": "The process runs at about 450 °C with a V₂O₅ catalyst. Explain the choice of temperature, and the effect of the catalyst on K.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "A lower temperature would give a higher yield",
+      "But the reaction would be too slow, so 450 °C is a compromise",
+      "The catalyst speeds up the forward and the reverse reaction equally",
+      "K doesn't change"
+     ],
+     "modelAnswer": "A lower temperature would favour a higher yield but the reaction would be too slow. About 450 °C is a compromise between yield and rate. The catalyst speeds up both directions equally, so equilibrium is reached sooner but K and the yield don't change."
+    }
+   ]
+  },
+  {
+   "topic": "R3.1 Proton transfer reactions",
+   "title": "Two acids with the same concentration",
+   "context": "Two bottles hold hydrochloric acid and ethanoic acid. Both have a concentration of 0.050 mol dm⁻³.",
+   "parts": [
+    {
+     "q": "Calculate the pH of the hydrochloric acid.",
+     "marks": 1,
+     "commandTerm": "Calculate",
+     "points": [
+      "1.30"
+     ],
+     "modelAnswer": "HCl is a strong acid, so [H⁺] = 0.050 mol dm⁻³ and pH = −log₁₀(0.050) = 1.30."
+    },
+    {
+     "q": "Explain why the ethanoic acid has a higher pH than the hydrochloric acid.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Ethanoic acid is weak, so it only partly dissociates (ionizes)",
+      "Its solution has a lower concentration of H⁺ ions"
+     ],
+     "modelAnswer": "Hydrochloric acid is strong and dissociates completely. Ethanoic acid is weak and only partly dissociates, so at the same concentration it gives fewer H⁺ ions and a higher pH."
+    },
+    {
+     "q": "Identify the two conjugate acid-base pairs in CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺.",
+     "marks": 2,
+     "commandTerm": "Identify",
+     "points": [
+      "CH₃COOH and CH₃COO⁻",
+      "H₃O⁺ and H₂O"
+     ],
+     "modelAnswer": "CH₃COOH (acid) and CH₃COO⁻ (base). H₃O⁺ (acid) and H₂O (base)."
+    },
+    {
+     "q": "Outline two methods, apart from measuring pH, that would show which solution is which.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Electrical conductivity: higher for hydrochloric acid",
+      "Rate of reaction with magnesium or a carbonate: faster with hydrochloric acid"
+     ],
+     "modelAnswer": "Measure the electrical conductivity: hydrochloric acid conducts better because it has more ions. Or add magnesium to each: it fizzes faster in the hydrochloric acid."
+    },
+    {
+     "q": "20.0 cm³ of 0.100 mol dm⁻³ sodium hydroxide neutralizes 25.0 cm³ of another sample of hydrochloric acid. Calculate the concentration of this acid.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "n(NaOH) = 0.00200 mol = n(HCl)",
+      "0.0800 mol dm⁻³"
+     ],
+     "modelAnswer": "n(NaOH) = 0.0200 × 0.100 = 0.00200 mol. The ratio is 1 : 1, so the concentration of the acid is 0.00200 ÷ 0.0250 = 0.0800 mol dm⁻³."
+    }
+   ]
+  },
+  {
+   "topic": "R3.2 Electron transfer reactions",
+   "title": "Finding the iron in a solution",
+   "context": "25.0 cm³ of a solution of Fe²⁺ ions in acid needs 18.0 cm³ of 0.0200 mol dm⁻³ potassium manganate(VII) to react completely.",
+   "parts": [
+    {
+     "q": "Deduce the half-equations for the oxidation of Fe²⁺ and the reduction of MnO₄⁻ in acid, and the overall equation.",
+     "marks": 3,
+     "commandTerm": "Deduce",
+     "points": [
+      "Fe²⁺ → Fe³⁺ + e⁻",
+      "MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O",
+      "MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺"
+     ],
+     "modelAnswer": "Oxidation: Fe²⁺ → Fe³⁺ + e⁻. Reduction: MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O. The first is multiplied by 5 so that the electrons cancel: MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺."
+    },
+    {
+     "q": "Calculate the concentration of Fe²⁺ in the solution, in mol dm⁻³.",
+     "marks": 3,
+     "commandTerm": "Calculate",
+     "points": [
+      "n(MnO₄⁻) = 0.0180 × 0.0200 = 3.60 × 10⁻⁴ mol",
+      "n(Fe²⁺) = 5 × 3.60 × 10⁻⁴ = 1.80 × 10⁻³ mol",
+      "0.0720 mol dm⁻³"
+     ],
+     "modelAnswer": "n(MnO₄⁻) = 0.0180 × 0.0200 = 3.60 × 10⁻⁴ mol. n(Fe²⁺) = 5 × 3.60 × 10⁻⁴ = 1.80 × 10⁻³ mol. The concentration is 1.80 × 10⁻³ ÷ 0.0250 = 0.0720 mol dm⁻³."
+    },
+    {
+     "q": "State the oxidation state of manganese in MnO₄⁻, and identify the oxidizing agent.",
+     "marks": 2,
+     "commandTerm": "State",
+     "points": [
+      "+7",
+      "MnO₄⁻ (the manganate(VII) ion)"
+     ],
+     "modelAnswer": "Manganese is +7. MnO₄⁻ is the oxidizing agent, because it gains electrons and is reduced."
+    },
+    {
+     "q": "Suggest why no indicator is needed in this titration.",
+     "marks": 1,
+     "commandTerm": "Suggest",
+     "points": [
+      "MnO₄⁻ is purple and Mn²⁺ is almost colourless, so the first permanent pink colour shows the end point"
+     ],
+     "modelAnswer": "The purple MnO₄⁻ turns almost colourless as it reacts. When all the Fe²⁺ has been used, one more drop leaves a permanent pale pink colour."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2059 @@
+{
+  "slug": "dp-theory-of-knowledge",
+  "name": "Theory of Knowledge",
+  "description": "TOK asks how we know what we claim to know. It covers the core theme, two optional themes, five areas of knowledge, and the two assessments: the exhibition and the essay on a prescribed title (current guide, first assessment 2022).",
+  "level": "DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/theory-of-knowledge/",
+  "topics": [
+    {
+      "name": "Knowledge and the knower",
+      "summary": "The core theme asks you to reflect on yourself as a knower and on the communities that shape what you know, alongside two optional themes.",
+      "notes": [
+        "The core theme is compulsory and looks at you as a knower: what shapes your views, which communities you belong to, and why you trust some sources over others.",
+        "Typical issues include perspectives and bias, the role of experts, echo chambers and filter bubbles, and how we tell knowledge apart from belief or opinion.",
+        "You also study two of the five optional themes: knowledge and technology, knowledge and language, knowledge and politics, knowledge and religion, and knowledge and indigenous societies.",
+        "Each theme is explored through the same knowledge framework of scope, perspectives, methods and tools, and ethics, so the same questions can be asked across the whole course.",
+        "TOK work is driven by knowledge questions: open, contestable questions about knowledge itself, written in TOK concepts such as evidence, certainty, truth, interpretation and justification.",
+        "The exhibition must be linked to the core theme or to one of the optional themes, so this topic feeds directly into internal assessment."
+      ],
+      "definitions": [
+        [
+          "Knowledge question",
+          "An open, contestable question about knowledge itself (how it is produced, shared, justified or evaluated), phrased in general TOK terms rather than subject-specific content."
+        ],
+        [
+          "Knower",
+          "A person, or a community of people, who holds, produces or shares knowledge and whose position and background shape what they come to know."
+        ],
+        [
+          "Perspective",
+          "A particular point of view shaped by factors such as culture, values, experience, language and interests, which affects how a knower interprets information."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which of the following is best phrased as a TOK knowledge question?",
+          "options": [
+            "When did the French Revolution begin?",
+            "Is climate change caused by human activity?",
+            "To what extent does the community we belong to shape what we accept as evidence?",
+            "Which social media app has the most users?"
+          ],
+          "answer": 2,
+          "explanation": "It is open and contestable, uses TOK concepts (community, evidence) and is about knowledge itself rather than a fact within a subject."
+        },
+        {
+          "q": "How many of the optional themes must a TOK student study?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "All five"
+          ],
+          "answer": 1,
+          "explanation": "Students study the core theme plus two of the five optional themes."
+        },
+        {
+          "q": "Which of these is the term for an environment where a knower mostly meets views that repeat and reinforce their own?",
+          "options": [
+            "Echo chamber",
+            "Paradigm shift",
+            "Peer review",
+            "Falsification"
+          ],
+          "answer": 0,
+          "explanation": "An echo chamber limits exposure to opposing views, which can make beliefs feel more certain than the evidence supports."
+        },
+        {
+          "q": "Which of these is NOT one of the TOK optional themes?",
+          "options": [
+            "Knowledge and technology",
+            "Knowledge and language",
+            "Knowledge and politics",
+            "Knowledge and the economy"
+          ],
+          "answer": 3,
+          "explanation": "The five optional themes are technology, language, politics, religion and indigenous societies. The economy is not one of them."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does the core theme focus on?",
+          "You as a knower: your perspectives, the communities you belong to, and how you decide what to trust."
+        ],
+        [
+          "Name the five optional themes.",
+          "Knowledge and technology, knowledge and language, knowledge and politics, knowledge and religion, knowledge and indigenous societies."
+        ],
+        [
+          "Four elements of the knowledge framework",
+          "Scope, perspectives, methods and tools, ethics."
+        ],
+        [
+          "What makes a good knowledge question?",
+          "It is about knowledge itself, open to more than one reasonable answer, and phrased in general TOK concepts."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how the communities a knower belongs to can both help and limit what they come to know. Use one example.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States that communities give access to shared knowledge, methods or expertise.",
+              "keywords": [
+                "share",
+                "expert",
+                "access",
+                "tradition",
+                "methods"
+              ]
+            },
+            {
+              "point": "States that communities can limit knowledge through bias, shared assumptions or echo chambers.",
+              "keywords": [
+                "bias",
+                "echo chamber",
+                "assumption",
+                "conform",
+                "blind spot",
+                "groupthink"
+              ]
+            },
+            {
+              "point": "Gives a relevant real example of a community of knowers.",
+              "keywords": [
+                "for example",
+                "for instance",
+                "such as",
+                "e.g."
+              ]
+            },
+            {
+              "point": "Links the example back to how knowledge is gained or justified.",
+              "keywords": [
+                "justif",
+                "evidence",
+                "trust",
+                "accept"
+              ]
+            }
+          ],
+          "modelAnswer": "Communities give knowers access to shared methods and expertise that no single person could build alone. For example, a scientific community trains members in peer review, which helps them judge evidence more reliably. However, communities can also share assumptions or create echo chambers, so members may accept claims because they fit the group view rather than because they are well justified. A political online group, for instance, may treat weak evidence as strong because everyone around them repeats it."
+        }
+      ]
+    },
+    {
+      "name": "Optional themes",
+      "summary": "The five optional themes of the current TOK course, of which students study two: knowledge and technology, knowledge and language, knowledge and politics, knowledge and religion, and knowledge and indigenous societies.",
+      "notes": [
+        "Alongside the core theme, every student studies two of five optional themes: knowledge and technology, knowledge and language, knowledge and politics, knowledge and religion, and knowledge and indigenous societies.",
+        "Each theme is explored with the same four parts of the knowledge framework used for areas of knowledge: scope, perspectives, methods and tools, and ethics.",
+        "Knowledge and technology asks how tools such as search engines, algorithms and AI change what we know and how we know it, and who is responsible when a machine's output is wrong.",
+        "Knowledge and language looks at how words shape thought, how meaning can be lost in translation, and how naming or labelling something can carry a judgement.",
+        "Knowledge and politics, religion and indigenous societies ask who holds the power to decide what counts as knowledge, how faith and evidence relate, and how knowledge held by communities is passed on and protected.",
+        "Your exhibition can be based on the core theme or on one of your optional themes. The essay is written on a prescribed title, but examples from your optional themes can still support it."
+      ],
+      "definitions": [
+        [
+          "Optional theme",
+          "One of five TOK themes that link knowledge to a part of life, such as technology or politics. Students study two."
+        ],
+        [
+          "Knowledge framework",
+          "The four headings used to compare themes and areas of knowledge: scope, perspectives, methods and tools, and ethics."
+        ],
+        [
+          "Scope",
+          "What a theme or area of knowledge covers, the problems it deals with, and its limits."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "How many optional themes does a TOK student study?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "All five"
+          ],
+          "answer": 1,
+          "explanation": "Students study the core theme plus two of the five optional themes."
+        },
+        {
+          "q": "Which of these is one of the TOK optional themes?",
+          "options": [
+            "Knowledge and the natural sciences",
+            "Knowledge and sense perception",
+            "Knowledge and religion",
+            "Knowledge and memory"
+          ],
+          "answer": 2,
+          "explanation": "The five optional themes are technology, language, politics, religion and indigenous societies. The natural sciences is an area of knowledge."
+        },
+        {
+          "q": "A student asks whether a search engine's ranking of results affects which claims people accept as true. Which optional theme does this question fit best?",
+          "options": [
+            "Knowledge and language",
+            "Knowledge and indigenous societies",
+            "Knowledge and religion",
+            "Knowledge and technology"
+          ],
+          "answer": 3,
+          "explanation": "It is about how a technological tool shapes what we come to know."
+        },
+        {
+          "q": "What can a TOK exhibition be based on?",
+          "options": [
+            "The core theme or one optional theme",
+            "Only an area of knowledge",
+            "Any prescribed essay title",
+            "Only the ways of knowing"
+          ],
+          "answer": 0,
+          "explanation": "The exhibition explores how TOK shows up in the world around us through the core theme or one optional theme."
+        }
+      ],
+      "flashcards": [
+        [
+          "The five optional themes",
+          "Knowledge and technology, language, politics, religion, indigenous societies."
+        ],
+        [
+          "Four parts of the knowledge framework",
+          "Scope; perspectives; methods and tools; ethics."
+        ],
+        [
+          "Where ways of knowing went",
+          "The pre-2022 course listed eight ways of knowing. The current course dropped them as a requirement, though ideas such as perception or memory can still be discussed as tools."
+        ],
+        [
+          "A knowledge question for knowledge and politics",
+          "Who has the authority to decide which knowledge is taught in schools, and on what grounds?"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Using one optional theme you have studied, explain one way in which knowledge in that theme is shaped by power.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Names a valid optional theme",
+              "keywords": [
+                "technology",
+                "language",
+                "politics",
+                "religion",
+                "indigenous"
+              ]
+            },
+            {
+              "point": "Explains what power means in this context, such as control over which knowledge is shared or accepted",
+              "keywords": [
+                "power",
+                "control",
+                "authority",
+                "influence"
+              ]
+            },
+            {
+              "point": "Gives a specific example",
+              "keywords": [
+                "for example",
+                "example",
+                "such as"
+              ]
+            },
+            {
+              "point": "Links the example to how knowledge is produced, shared or accepted",
+              "keywords": [
+                "accept",
+                "shared",
+                "spread",
+                "produce",
+                "decide",
+                "trust"
+              ]
+            }
+          ],
+          "modelAnswer": "In knowledge and technology, power over knowledge often lies with the companies that design the tools we use to find information. For example, a social media platform's algorithm decides which posts a user sees first, so it has the power to influence which claims spread and which are ignored. This shapes what many people accept as known without them choosing it, which raises questions about trust and responsibility."
+        }
+      ]
+    },
+    {
+      "name": "Areas of knowledge",
+      "summary": "The five compulsory areas of knowledge (history, the human sciences, the natural sciences, mathematics and the arts), compared using the knowledge framework.",
+      "notes": [
+        "All five areas of knowledge are compulsory: history, the human sciences, the natural sciences, mathematics and the arts.",
+        "Each area is explored through the knowledge framework: scope (what the area studies and what it cannot answer), perspectives, methods and tools, and ethics.",
+        "The natural sciences rely on observation, experiment and hypothesis testing; claims are provisional and can be revised when new evidence appears.",
+        "Mathematics builds certainty through deductive proof from axioms, which makes its results very secure but raises the question of how far they describe the real world.",
+        "History and the human sciences study people, so interpretation, the selection of sources and the effect of the researcher on what is studied are central problems.",
+        "In the arts, knowledge often comes through interpretation and emotional response, which raises questions about whether there can be better or worse readings of a work."
+      ],
+      "definitions": [
+        [
+          "Area of knowledge",
+          "A branch of organised knowledge with its own scope, methods and ways of justifying claims; TOK studies five of them."
+        ],
+        [
+          "Knowledge framework",
+          "The four elements (scope, perspectives, methods and tools, ethics) used to analyse and compare themes and areas of knowledge."
+        ],
+        [
+          "Falsifiability",
+          "The idea, associated with Karl Popper, that a scientific claim must be testable in a way that could show it to be false."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "How many areas of knowledge are compulsory in the current TOK course?",
+          "options": [
+            "Three",
+            "Four",
+            "Five",
+            "Eight"
+          ],
+          "answer": 2,
+          "explanation": "History, the human sciences, the natural sciences, mathematics and the arts are all compulsory."
+        },
+        {
+          "q": "Which of these is NOT an element of the TOK knowledge framework?",
+          "options": [
+            "Scope",
+            "Language",
+            "Methods and tools",
+            "Ethics"
+          ],
+          "answer": 1,
+          "explanation": "The four elements are scope, perspectives, methods and tools, and ethics. Language is an optional theme, not a framework element."
+        },
+        {
+          "q": "What is the main way new knowledge is justified in mathematics?",
+          "options": [
+            "Deductive proof from axioms",
+            "Repeated experiments",
+            "Eyewitness testimony",
+            "Consensus among critics"
+          ],
+          "answer": 0,
+          "explanation": "Mathematical results are established by proof, which follows logically from axioms and earlier theorems."
+        },
+        {
+          "q": "A survey changes how people behave because they know they are being studied. Which area of knowledge most often faces this problem?",
+          "options": [
+            "Mathematics",
+            "The arts",
+            "The natural sciences",
+            "The human sciences"
+          ],
+          "answer": 3,
+          "explanation": "Because the human sciences study people, the act of observing can change behaviour, which makes results harder to generalise."
+        }
+      ],
+      "flashcards": [
+        [
+          "The five areas of knowledge",
+          "History, the human sciences, the natural sciences, mathematics, the arts."
+        ],
+        [
+          "Scope (knowledge framework)",
+          "What an area studies, what problems it tries to solve, and where its limits are."
+        ],
+        [
+          "Why is scientific knowledge called provisional?",
+          "It is accepted on current evidence but can be revised or replaced if new evidence contradicts it."
+        ],
+        [
+          "Main knowledge problem in history",
+          "We rely on incomplete, selected sources, and historians interpret them from their own perspective."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Compare the methods used to produce knowledge in mathematics and in the natural sciences.",
+          "marks": 4,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "States that mathematics uses deductive proof from axioms.",
+              "keywords": [
+                "proof",
+                "deduct",
+                "axiom"
+              ]
+            },
+            {
+              "point": "States that the natural sciences use observation, experiment or hypothesis testing.",
+              "keywords": [
+                "experiment",
+                "observ",
+                "hypothes",
+                "induct"
+              ]
+            },
+            {
+              "point": "Notes that mathematical results are certain once proved while scientific claims are provisional.",
+              "keywords": [
+                "provisional",
+                "revis",
+                "tentative",
+                "certain"
+              ]
+            },
+            {
+              "point": "Identifies a similarity, such as both using reasoning, models or peer checking.",
+              "keywords": [
+                "both",
+                "similar",
+                "peer review",
+                "logic",
+                "model"
+              ]
+            }
+          ],
+          "modelAnswer": "Mathematics produces knowledge by deductive proof: a theorem follows logically from axioms, so once proved it is certain within that system. The natural sciences rely on observation and experiment, using inductive reasoning to support hypotheses, so their claims stay provisional and can be revised by new evidence. Both areas rely on careful reasoning and on checking by other experts, such as peer review, and science often uses mathematical models to express its findings."
+        }
+      ]
+    },
+    {
+      "name": "Exhibition",
+      "summary": "The internally assessed TOK exhibition: three real-world objects linked to one IA prompt, with a written commentary of up to about 950 words.",
+      "notes": [
+        "You choose one of the 35 IA prompts in the TOK guide and select three objects (or images of objects) that show how TOK appears in the world around you.",
+        "All three objects must link to the same prompt, and the whole exhibition is based on the core theme or one of the optional themes, not on an area of knowledge.",
+        "Each object needs a written commentary that identifies it, explains its specific real-world context, justifies why it was chosen and links it clearly to the prompt; the total is a maximum of 950 words.",
+        "Objects work best when they are specific (this exact poster from this campaign) rather than generic (posters in general), and when each one adds a different angle.",
+        "The exhibition is marked by your teacher out of 10, moderated by the IB, and is worth one third of the TOK grade.",
+        "Include an image of each object and cite your sources; exhibitions may be shown at an event, but each student creates and submits their own."
+      ],
+      "definitions": [
+        [
+          "IA prompt",
+          "One of 35 knowledge questions set in the TOK guide; the exhibition must explore one of them through all three objects."
+        ],
+        [
+          "Object",
+          "A specific real-world item, or an image of one, with its own context, used to show how a TOK idea appears in the world."
+        ],
+        [
+          "Commentary",
+          "The written explanation for each object, identifying it, its context and its link to the chosen IA prompt, within 950 words in total."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "How many objects must a TOK exhibition contain?",
+          "options": [
+            "Two",
+            "Three",
+            "Four",
+            "Five"
+          ],
+          "answer": 1,
+          "explanation": "The exhibition is built on exactly three objects."
+        },
+        {
+          "q": "What is the maximum word count for the exhibition commentary?",
+          "options": [
+            "950 words",
+            "1,200 words",
+            "1,600 words",
+            "4,000 words"
+          ],
+          "answer": 0,
+          "explanation": "The exhibition commentary has a limit of 950 words in total. 1,600 words is the TOK essay limit."
+        },
+        {
+          "q": "Which framing is allowed for a TOK exhibition?",
+          "options": [
+            "An area of knowledge such as history",
+            "A different IA prompt for each object",
+            "A prescribed essay title",
+            "The core theme or one optional theme"
+          ],
+          "answer": 3,
+          "explanation": "The exhibition must be linked to the core theme or one optional theme, with one IA prompt for all three objects."
+        },
+        {
+          "q": "What fraction of the TOK grade does the exhibition count for?",
+          "options": [
+            "One quarter",
+            "One half",
+            "One third",
+            "Two thirds"
+          ],
+          "answer": 2,
+          "explanation": "The exhibition is one third and the essay is two thirds."
+        }
+      ],
+      "flashcards": [
+        [
+          "Exhibition basics",
+          "Three objects, one IA prompt, core theme or one optional theme, up to 950 words."
+        ],
+        [
+          "How is the exhibition assessed?",
+          "Internally by the teacher out of 10, moderated by the IB; worth one third of TOK."
+        ],
+        [
+          "What makes an object strong?",
+          "It is specific, has a clear real-world context, and links directly to the IA prompt with a different angle from the other two."
+        ],
+        [
+          "What must each commentary do?",
+          "Identify the object and its context, justify its inclusion and explain its link to the prompt."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain what makes an object a strong choice for the TOK exhibition.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States that the object should be specific with a real-world context.",
+              "keywords": [
+                "specific",
+                "context",
+                "real-world",
+                "real world",
+                "particular"
+              ]
+            },
+            {
+              "point": "States that it must link clearly to the chosen IA prompt.",
+              "keywords": [
+                "prompt",
+                "link",
+                "connect"
+              ]
+            },
+            {
+              "point": "States that its inclusion must be justified or that it should add a different angle from the other objects.",
+              "keywords": [
+                "justif",
+                "different",
+                "angle",
+                "perspective",
+                "reason"
+              ]
+            }
+          ],
+          "modelAnswer": "A strong object is a specific item with a clear real-world context, such as one particular news photograph rather than photographs in general. Its link to the chosen IA prompt should be direct and explained in the commentary. The student should justify why it was included and make sure it shows a different angle from the other two objects, so the exhibition builds a fuller answer to the prompt."
+        }
+      ]
+    },
+    {
+      "name": "Essay",
+      "summary": "The externally assessed TOK essay: a 1,600-word response to one of six prescribed titles, built on claims, counterclaims and real examples from areas of knowledge.",
+      "notes": [
+        "The IB releases six prescribed titles for each exam session and you write on one of them, using the title exactly as given.",
+        "The maximum length is 1,600 words; the essay is marked externally out of 10 and is worth two thirds of the TOK grade.",
+        "Titles usually ask you to work in areas of knowledge, and strong essays develop claims and counterclaims supported by specific, well-chosen examples.",
+        "Examiners reward a clear, sustained argument that stays focused on the title, evaluates different perspectives, and considers implications.",
+        "You have three documented interactions with your teacher during the process, recorded on the TOK essay planning and progress form.",
+        "TOK and the extended essay grades (A to E) combine in a matrix that awards up to 3 extra diploma points."
+      ],
+      "definitions": [
+        [
+          "Prescribed title",
+          "One of six essay questions set by the IB for an exam session; the essay must answer the title exactly as written."
+        ],
+        [
+          "Counterclaim",
+          "A point that challenges or qualifies a main claim, showing that other reasonable views exist."
+        ],
+        [
+          "Implication",
+          "A consequence of an argument or conclusion, showing why the answer to the title matters for knowledge."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the maximum length of the TOK essay?",
+          "options": [
+            "950 words",
+            "1,200 words",
+            "1,600 words",
+            "2,000 words"
+          ],
+          "answer": 2,
+          "explanation": "The TOK essay limit is 1,600 words."
+        },
+        {
+          "q": "How many prescribed titles are released for each exam session?",
+          "options": [
+            "Six",
+            "Four",
+            "Ten",
+            "Thirty-five"
+          ],
+          "answer": 0,
+          "explanation": "Six prescribed titles are released; 35 is the number of exhibition IA prompts."
+        },
+        {
+          "q": "Which feature is most likely to earn high marks in a TOK essay?",
+          "options": [
+            "A long list of definitions from a dictionary",
+            "A sustained argument with evaluated claims, counterclaims and specific examples",
+            "Summaries of every area of knowledge",
+            "A personal story with no link to the title"
+          ],
+          "answer": 1,
+          "explanation": "Examiners look for a focused, well-supported argument that answers the title and evaluates other perspectives."
+        },
+        {
+          "q": "What is the maximum number of diploma points awarded through the TOK and EE matrix?",
+          "options": [
+            "1",
+            "2",
+            "4",
+            "3"
+          ],
+          "answer": 3,
+          "explanation": "TOK and EE grades combine to give up to 3 points."
+        }
+      ],
+      "flashcards": [
+        [
+          "TOK essay basics",
+          "One of six prescribed titles, maximum 1,600 words, external, out of 10, two thirds of TOK."
+        ],
+        [
+          "What is a counterclaim for?",
+          "To test the main claim by presenting a reasonable opposing or qualifying view."
+        ],
+        [
+          "How many teacher interactions are required?",
+          "Three, recorded on the TOK essay planning and progress form."
+        ],
+        [
+          "Can you reword the prescribed title?",
+          "No. You must answer the title exactly as set."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline the main features of a well-structured TOK essay.",
+          "marks": 4,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Introduction that interprets the title and key terms and sets out a line of argument.",
+              "keywords": [
+                "introduc",
+                "key term",
+                "interpret",
+                "thesis",
+                "define"
+              ]
+            },
+            {
+              "point": "Claims developed in areas of knowledge with specific examples.",
+              "keywords": [
+                "claim",
+                "example",
+                "area of knowledge",
+                "areas of knowledge"
+              ]
+            },
+            {
+              "point": "Counterclaims or alternative perspectives that are evaluated.",
+              "keywords": [
+                "counterclaim",
+                "counter-claim",
+                "perspective",
+                "evaluat"
+              ]
+            },
+            {
+              "point": "Conclusion that answers the title and considers implications.",
+              "keywords": [
+                "conclu",
+                "implication",
+                "answer"
+              ]
+            }
+          ],
+          "modelAnswer": "The introduction interprets the prescribed title, clarifies key terms and states the line of argument. Body sections develop claims in two areas of knowledge, each supported by specific real examples. Each claim is tested with a counterclaim or another perspective, which is then evaluated. The conclusion gives a clear answer to the title and considers the implications of that answer for how we produce or share knowledge."
+        }
+      ]
+    },
+    {
+      "name": "K1 Knowledge questions and the framework",
+      "summary": "Questions about knowledge itself.",
+      "notes": [
+        "TOK asks how we know, and not mainly what we know.",
+        "A knowledge question is about knowledge, is open to debate and uses TOK concepts, for example: how can we judge which experts to trust?",
+        "Four parts of the framework: scope, perspectives, methods and tools, ethics.",
+        "Twelve concepts: evidence, certainty, truth, interpretation, power, justification, explanation, objectivity, perspective, culture, values, responsibility.",
+        "The knower brings experience, language, culture and interests.",
+        "Shared knowledge is built by groups. Personal knowledge comes from your own life.",
+        "Good TOK moves between a real example and a general question."
+      ],
+      "definitions": [
+        [
+          "Knowledge question",
+          "An open question about knowledge, and not about a fact."
+        ],
+        [
+          "Scope",
+          "What an area or theme covers and which problems it tries to solve."
+        ],
+        [
+          "Justification",
+          "Reasons that support a claim."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is a knowledge question?",
+          "options": [
+            "When did the war end?",
+            "Who won the match?",
+            "To what extent can history be objective?",
+            "How is bread made?"
+          ],
+          "answer": 2,
+          "explanation": "It is open and about knowledge."
+        },
+        {
+          "q": "Which part of the framework asks who is left out?",
+          "options": [
+            "Perspectives",
+            "Scope",
+            "Methods and tools",
+            "None"
+          ],
+          "answer": 0,
+          "explanation": "It looks at different points of view."
+        },
+        {
+          "q": "What is the difference between a TOK question and a history question?",
+          "options": [
+            "TOK asks for dates",
+            "TOK is always about science",
+            "There is none",
+            "TOK asks how the historian can know"
+          ],
+          "answer": 3,
+          "explanation": "It is one level above the subject."
+        },
+        {
+          "q": "Which is one of the twelve concepts?",
+          "options": [
+            "Gravity",
+            "Certainty",
+            "Inflation",
+            "Melody"
+          ],
+          "answer": 1,
+          "explanation": "Truth and power are also on the list."
+        },
+        {
+          "q": "Which belongs to methods and tools?",
+          "options": [
+            "A birthday",
+            "A favourite colour",
+            "A flag",
+            "Peer review"
+          ],
+          "answer": 3,
+          "explanation": "It is a way to test knowledge."
+        },
+        {
+          "q": "What does the knower bring to knowledge?",
+          "options": [
+            "Nothing",
+            "Only facts",
+            "Only errors",
+            "Experience, language and values"
+          ],
+          "answer": 3,
+          "explanation": "These shape what we notice."
+        }
+      ],
+      "flashcards": [
+        [
+          "Four parts of the framework",
+          "Scope, perspectives, methods and tools, and ethics."
+        ],
+        [
+          "Three marks of a knowledge question",
+          "About knowledge, open, and in general terms."
+        ],
+        [
+          "Shared knowledge",
+          "Knowledge built and checked by groups."
+        ],
+        [
+          "Real-life situation",
+          "A real example from which a knowledge question can be drawn."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Turn this into a knowledge question: Is this vaccine safe?",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "About knowledge",
+              "keywords": [
+                "know",
+                "evidence",
+                "certain"
+              ]
+            },
+            {
+              "point": "General",
+              "keywords": [
+                "how",
+                "what"
+              ]
+            }
+          ],
+          "modelAnswer": "How much evidence do we need before we can say that we know a medical treatment is safe?"
+        },
+        {
+          "q": "Explain why perspective matters in the search for knowledge.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Notice",
+              "keywords": [
+                "notice",
+                "see"
+              ]
+            },
+            {
+              "point": "Limits",
+              "keywords": [
+                "miss",
+                "bias"
+              ]
+            },
+            {
+              "point": "Several",
+              "keywords": [
+                "several",
+                "compare"
+              ]
+            }
+          ],
+          "modelAnswer": "Our perspective affects what we notice and which questions we ask. It can also make us miss things or lead to bias. When we compare several perspectives, we get closer to a fair picture."
+        },
+        {
+          "q": "Discuss the claim that we can only know what we have experienced ourselves.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "experience"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "trust",
+                "testimony"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Experience gives knowledge that words cannot, such as grief. But most of what we know, for example our date of birth, rests on trust in others. I conclude that experience is one strong source, while shared knowledge goes far beyond it."
+        }
+      ],
+      "syllabus": "Core theme: knowledge and the knower."
+    },
+    {
+      "name": "O1 Optional themes: technology and language",
+      "summary": "Tools that extend and limit what we know.",
+      "notes": [
+        "The five optional themes are technology, language, politics, religion and Indigenous societies.",
+        "Technology stores, finds, checks and creates knowledge. Is knowing where to find something the same as knowing it?",
+        "Algorithms choose what we see. AI can give answers without reasons that we can check.",
+        "Language describes, persuades, hides and does things. Names and categories shape attention.",
+        "Linguistic relativity: language may influence thought. The strong claim that it fixes thought is widely rejected.",
+        "Some knowledge is hard to put into words, such as riding a bike.",
+        "Translation loses and adds meaning."
+      ],
+      "definitions": [
+        [
+          "Linguistic relativity",
+          "The idea that language influences how people think."
+        ],
+        [
+          "Tacit knowledge",
+          "Knowledge that is hard to put into words."
+        ],
+        [
+          "Epistemic trust",
+          "Reliance on others as sources of knowledge."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is an example of tacit knowledge?",
+          "options": [
+            "The capital of France",
+            "The date of a treaty",
+            "Knowing how to balance on a bike",
+            "A chemical formula"
+          ],
+          "answer": 2,
+          "explanation": "It is known by the body."
+        },
+        {
+          "q": "Why can AI answers be a problem for justification?",
+          "options": [
+            "We may not see the reasons or sources",
+            "They are too short",
+            "They are always false",
+            "They use electricity"
+          ],
+          "answer": 0,
+          "explanation": "Knowledge needs more than a correct output."
+        },
+        {
+          "q": "Which statement is the weaker form of linguistic relativity?",
+          "options": [
+            "Language is a prison of thought",
+            "Language can influence what we notice",
+            "People without a word for blue are blind to it",
+            "All languages are the same"
+          ],
+          "answer": 1,
+          "explanation": "Evidence supports small effects."
+        },
+        {
+          "q": "One paper writes freedom fighter and another writes terrorist. What does this show?",
+          "options": [
+            "Papers cannot spell",
+            "Language is neutral",
+            "Facts do not exist",
+            "Words carry judgements"
+          ],
+          "answer": 3,
+          "explanation": "Naming shapes the view."
+        },
+        {
+          "q": "How many optional themes does a student study?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Five"
+          ],
+          "answer": 1,
+          "explanation": "They are chosen from five."
+        },
+        {
+          "q": "Which knowledge question fits technology?",
+          "options": [
+            "Who made the phone?",
+            "How much is a laptop?",
+            "Is this app free?",
+            "Does having access to information mean having knowledge?"
+          ],
+          "answer": 3,
+          "explanation": "It is about what knowing means."
+        }
+      ],
+      "flashcards": [
+        [
+          "Five optional themes",
+          "Technology, language, politics, religion and Indigenous societies."
+        ],
+        [
+          "Digital echo chamber",
+          "A space where we mostly meet views like our own."
+        ],
+        [
+          "Loaded language",
+          "Words chosen to cause an emotional reaction."
+        ],
+        [
+          "Knowing that and knowing how",
+          "Knowledge of facts, and knowledge of skills."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how language can shape what we accept as true.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Word choice",
+              "keywords": [
+                "word"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "collateral",
+                "illegal",
+                "reform"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "feel",
+                "accept"
+              ]
+            }
+          ],
+          "modelAnswer": "A choice of words can hide or stress parts of a fact. Collateral damage sounds technical, so we may accept it without seeing dead civilians. The same event in plain words would feel different."
+        },
+        {
+          "q": "Discuss whether using a search engine makes us know more.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "access"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "understand",
+                "rank"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "We have access to more information than any earlier people. But results are ranked by rules we do not see, and reading a line is not the same as being able to understand it. I conclude that search gives us material for knowledge, and we still have to do the knowing."
+        },
+        {
+          "q": "Give an example of something lost in translation and what it shows about knowledge.",
+          "marks": 2,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Example",
+              "keywords": [
+                "word",
+                "poem",
+                "joke"
+              ]
+            },
+            {
+              "point": "Point",
+              "keywords": [
+                "culture",
+                "meaning"
+              ]
+            }
+          ],
+          "modelAnswer": "A joke that depends on a double meaning dies in another language. It shows that some knowledge is tied to a language and its culture, though we can often explain the meaning with more words."
+        }
+      ],
+      "syllabus": "Optional themes (students study two of five)."
+    },
+    {
+      "name": "O2 Optional themes: politics, religion and Indigenous societies",
+      "summary": "Power, faith and knowledge held by communities.",
+      "notes": [
+        "Politics: who decides what counts as fact? Statistics, polls and history books can be political.",
+        "Being objective is not the same as giving two sides equal weight when the evidence is not equal.",
+        "Religion: sources include texts, tradition, experience, authority and reason. Is faith a kind of knowledge?",
+        "Believers and non-believers may use different standards of justification.",
+        "Indigenous knowledge is diverse. It often joins land, story, practice and duty, and passes on orally.",
+        "Colonial rule harmed many knowledge systems. Who may collect, own or publish this knowledge today?",
+        "Avoid treating any of these groups as one voice."
+      ],
+      "definitions": [
+        [
+          "False balance",
+          "Giving equal weight to views that do not have equal evidence."
+        ],
+        [
+          "Oral tradition",
+          "Knowledge passed on by speech, song and story."
+        ],
+        [
+          "Authority",
+          "A person or source that is trusted or has power to decide."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A programme gives equal time to climate scientists and one denier. What is the problem?",
+          "options": [
+            "Too much truth",
+            "Oral tradition",
+            "Peer review",
+            "False balance"
+          ],
+          "answer": 3,
+          "explanation": "Evidence is not equal."
+        },
+        {
+          "q": "Which is a respectful way to use Indigenous knowledge?",
+          "options": [
+            "Publish it at once",
+            "Say it belongs to nobody",
+            "Ask permission and credit the community",
+            "Test it in secret"
+          ],
+          "answer": 2,
+          "explanation": "Ownership and consent matter."
+        },
+        {
+          "q": "Which question is about religion and knowledge?",
+          "options": [
+            "When is the festival?",
+            "Can religious experience justify a claim?",
+            "How big is the temple?",
+            "Who built the church?"
+          ],
+          "answer": 1,
+          "explanation": "It asks about justification."
+        },
+        {
+          "q": "Why are oral traditions not simply unreliable?",
+          "options": [
+            "Many have careful rules for memory and checking",
+            "They are written down",
+            "They never change at all",
+            "They are used by one person only"
+          ],
+          "answer": 0,
+          "explanation": "Trained keepers and repeated performance protect them."
+        },
+        {
+          "q": "How can a statistic be political?",
+          "options": [
+            "Numbers have parties",
+            "It cannot",
+            "By its font",
+            "By the choice of what is counted"
+          ],
+          "answer": 3,
+          "explanation": "Definitions of unemployment are an example."
+        },
+        {
+          "q": "Which sentence avoids generalizing?",
+          "options": [
+            "Indigenous people think in circles",
+            "All tribes are close to nature",
+            "Some Yolngu elders in northern Australia teach through song",
+            "They have no science"
+          ],
+          "answer": 2,
+          "explanation": "It names a group, place and practice."
+        }
+      ],
+      "flashcards": [
+        [
+          "Sources of religious knowledge",
+          "Texts, tradition, experience, authority and reason."
+        ],
+        [
+          "Land-based knowledge",
+          "Knowledge learned from and tied to a place."
+        ],
+        [
+          "Propaganda",
+          "Information used to push a political aim."
+        ],
+        [
+          "Confirmation bias",
+          "Noticing mainly what supports our beliefs."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain why neutral reporting can be hard in politics.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Choice",
+              "keywords": [
+                "choose",
+                "select"
+              ]
+            },
+            {
+              "point": "Words",
+              "keywords": [
+                "word"
+              ]
+            },
+            {
+              "point": "Interest",
+              "keywords": [
+                "interest",
+                "power"
+              ]
+            }
+          ],
+          "modelAnswer": "Reporters must select which facts to show and which words to use. Governments and owners have an interest in the result. Even silence on a topic can help one side."
+        },
+        {
+          "q": "Discuss whether faith and knowledge are opposites.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Opposites",
+              "keywords": [
+                "evidence"
+              ]
+            },
+            {
+              "point": "Linked",
+              "keywords": [
+                "trust",
+                "scientists"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Some say that faith goes beyond evidence, while knowledge needs it. But scientists also trust things such as the order of nature, and many believers give reasons. I conclude that they differ in how they respond to doubt, but they are not simple opposites."
+        },
+        {
+          "q": "Suggest an ethical question about recording an oral tradition.",
+          "marks": 2,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Consent",
+              "keywords": [
+                "permission",
+                "consent"
+              ]
+            },
+            {
+              "point": "Use",
+              "keywords": [
+                "who"
+              ]
+            }
+          ],
+          "modelAnswer": "Who has the right to give permission to record and share a story that belongs to a whole community?"
+        }
+      ],
+      "syllabus": "Optional themes (students study two of five)."
+    },
+    {
+      "name": "A1 Areas of knowledge: natural and human sciences",
+      "summary": "Methods, models and their limits.",
+      "notes": [
+        "The five areas are history, the human sciences, the natural sciences, the arts and mathematics.",
+        "Natural sciences: observation, hypothesis, experiment, peer review, repetition. Claims stay open to change.",
+        "A theory in science is a well-tested explanation and not a guess.",
+        "Paradigm shifts change the whole framework, as with plate tectonics.",
+        "Human sciences study people, who react to being studied. Methods include surveys, experiments, interviews and models.",
+        "The replication crisis: many results in psychology did not appear again when tests were repeated.",
+        "Ethics limit both: we may not do every experiment that would give knowledge."
+      ],
+      "definitions": [
+        [
+          "Falsifiable",
+          "Able to be shown false by a possible test."
+        ],
+        [
+          "Peer review",
+          "Checking of work by other experts before it is published."
+        ],
+        [
+          "Observer effect",
+          "Change in behaviour caused by being watched."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Why is evolution called a theory?",
+          "options": [
+            "It is a guess",
+            "Nobody accepts it",
+            "It is a well-tested explanation",
+            "It is a law of maths"
+          ],
+          "answer": 2,
+          "explanation": "The word has a special meaning in science."
+        },
+        {
+          "q": "What makes the human sciences difficult?",
+          "options": [
+            "People change when they are studied",
+            "People are all the same",
+            "There is no data",
+            "There are no methods"
+          ],
+          "answer": 0,
+          "explanation": "They also give meaning to their acts."
+        },
+        {
+          "q": "Which case shows a paradigm shift?",
+          "options": [
+            "Measuring a table",
+            "Accepting that continents move",
+            "Repeating a test",
+            "Naming a star"
+          ],
+          "answer": 1,
+          "explanation": "It changed the framework of geology."
+        },
+        {
+          "q": "What did the replication crisis show?",
+          "options": [
+            "Science is useless",
+            "All studies are false",
+            "Repetition is not needed",
+            "Some published results do not hold when repeated"
+          ],
+          "answer": 3,
+          "explanation": "It also led to better methods."
+        },
+        {
+          "q": "Why do models leave things out?",
+          "options": [
+            "To make a complex world easier to study",
+            "To deceive",
+            "Because scientists are lazy",
+            "Because the law says so"
+          ],
+          "answer": 0,
+          "explanation": "A map of the same size as a city would be useless."
+        },
+        {
+          "q": "What stops some useful experiments?",
+          "options": [
+            "Mathematics",
+            "Grammar",
+            "Music",
+            "Ethics"
+          ],
+          "answer": 3,
+          "explanation": "We may not harm people for knowledge."
+        }
+      ],
+      "flashcards": [
+        [
+          "Five areas of knowledge",
+          "History, human sciences, natural sciences, the arts and mathematics."
+        ],
+        [
+          "Correlation and cause",
+          "Two things that change together may not cause each other."
+        ],
+        [
+          "Popper",
+          "Claims in science should be open to being proved false."
+        ],
+        [
+          "Reflexivity",
+          "Thinking about how the researcher affects the research."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain why scientific knowledge can be trusted although it changes.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Test",
+              "keywords": [
+                "test"
+              ]
+            },
+            {
+              "point": "Correct",
+              "keywords": [
+                "correct"
+              ]
+            },
+            {
+              "point": "Evidence",
+              "keywords": [
+                "evidence"
+              ]
+            }
+          ],
+          "modelAnswer": "It is tested by many people who try to find errors. When new evidence appears, the community can correct itself. Change is therefore a sign of a working method and not of weakness."
+        },
+        {
+          "q": "Compare the certainty of claims in physics and in economics.",
+          "marks": 3,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Physics",
+              "keywords": [
+                "control",
+                "repeat"
+              ]
+            },
+            {
+              "point": "Economics",
+              "keywords": [
+                "people"
+              ]
+            },
+            {
+              "point": "Limits",
+              "keywords": [
+                "predict"
+              ]
+            }
+          ],
+          "modelAnswer": "Physics can often control conditions and repeat a test. Economics studies people, who learn and react, so it can predict trends but less exactly. Both use models with limits."
+        },
+        {
+          "q": "Discuss whether science is free from culture.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "results",
+                "repeat"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "money",
+                "questions"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Anyone can repeat a test in any country, so good results do not depend on culture. But money and values decide which questions are asked, and women's bodies were long ignored in medicine. I conclude that methods aim beyond culture, while the choice of topics does not."
+        }
+      ],
+      "syllabus": "Areas of knowledge (all five are studied)."
+    },
+    {
+      "name": "A2 Areas of knowledge: history, the arts and mathematics",
+      "summary": "Stories of the past, works of imagination, and proof.",
+      "notes": [
+        "History studies the past through traces that remain. Historians select, interpret and explain.",
+        "Facts and interpretation differ: the date of a battle is one thing, its cause is another.",
+        "The arts can give knowledge of feeling, experience and possibility. Is there a truth in fiction?",
+        "Judging art: personal taste, trained judgement and culture all play a part.",
+        "Mathematics uses axioms and proof. A proved theorem is certain within its system.",
+        "Is mathematics discovered or invented? Its success in physics is one reason why people argue for discovery.",
+        "Ethics: who owns art taken in war? How should history books treat crimes?"
+      ],
+      "definitions": [
+        [
+          "Axiom",
+          "A starting statement accepted without proof."
+        ],
+        [
+          "Historiography",
+          "The study of how history is written."
+        ],
+        [
+          "Proof",
+          "A chain of logical steps from axioms to a conclusion."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Why do two honest historians disagree?",
+          "options": [
+            "They select and interpret evidence differently",
+            "One must be lying",
+            "The past changes",
+            "Dates do not exist"
+          ],
+          "answer": 0,
+          "explanation": "Questions and values differ."
+        },
+        {
+          "q": "What makes a theorem certain?",
+          "options": [
+            "Many examples",
+            "A vote",
+            "A famous author",
+            "Proof from axioms"
+          ],
+          "answer": 3,
+          "explanation": "A million examples are not a proof."
+        },
+        {
+          "q": "In what sense can a novel give knowledge?",
+          "options": [
+            "It proves facts",
+            "It replaces history",
+            "It can show what an experience is like",
+            "It measures data"
+          ],
+          "answer": 2,
+          "explanation": "This kind of insight is not a statistic."
+        },
+        {
+          "q": "Which is a question of ethics in the arts?",
+          "options": [
+            "Which blue is darker?",
+            "Should museums return works taken in war?",
+            "How long is the film?",
+            "Who played the piano?"
+          ],
+          "answer": 1,
+          "explanation": "It is about right and wrong."
+        },
+        {
+          "q": "Which view says that maths exists apart from us?",
+          "options": [
+            "It is discovered",
+            "It is invented",
+            "It is a language only",
+            "It is a game only"
+          ],
+          "answer": 0,
+          "explanation": "Platonists hold this view."
+        },
+        {
+          "q": "What is the role of imagination in history?",
+          "options": [
+            "To invent evidence",
+            "To write songs",
+            "None at all",
+            "To build a likely picture from incomplete traces"
+          ],
+          "answer": 3,
+          "explanation": "It must stay within the evidence."
+        }
+      ],
+      "flashcards": [
+        [
+          "Primary source",
+          "A trace from the time being studied."
+        ],
+        [
+          "Two views of mathematics",
+          "Discovered or invented."
+        ],
+        [
+          "Truth in fiction",
+          "Insight into life without being factual."
+        ],
+        [
+          "Hindsight",
+          "Knowing how things ended, which can distort the past."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain the difference between certainty in mathematics and in history.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Maths",
+              "keywords": [
+                "proof",
+                "axiom"
+              ]
+            },
+            {
+              "point": "History",
+              "keywords": [
+                "evidence",
+                "interpret"
+              ]
+            },
+            {
+              "point": "Difference",
+              "keywords": [
+                "new"
+              ]
+            }
+          ],
+          "modelAnswer": "In mathematics a proof from axioms gives certainty inside the system. In history we interpret incomplete evidence, and a new document can change the picture."
+        },
+        {
+          "q": "Discuss whether some works of art are better than others.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "skill",
+                "reasons"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "taste",
+                "culture"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "We give reasons for our judgements, such as skill, depth and influence, and people learn to see more. But taste and culture decide much of what is praised. I conclude that some judgements are better supported than others, though there is no single scale."
+        },
+        {
+          "q": "Suggest a real example that could start a discussion on how history is written.",
+          "marks": 2,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Example",
+              "keywords": [
+                "statue",
+                "textbook"
+              ]
+            },
+            {
+              "point": "Question",
+              "keywords": [
+                "who",
+                "how"
+              ]
+            }
+          ],
+          "modelAnswer": "A city removes the statue of a general and puts a sign in its place. It leads to the question of who decides how the past is remembered."
+        }
+      ],
+      "syllabus": "Areas of knowledge (all five are studied)."
+    },
+    {
+      "name": "X1 The exhibition",
+      "summary": "Three objects, one prompt.",
+      "notes": [
+        "You choose one of 35 prompts and show with three objects how TOK appears in the world.",
+        "The written commentary has up to 950 words. It is marked out of 10 by your teacher and moderated by the IB.",
+        "Objects should be real and specific: my grandmother's 1986 passport, and not a passport.",
+        "Digital objects, such as one post, are allowed. Something that you made may be used if it was not made for the exhibition.",
+        "For each object: identify it, explain its real-world context, link it to the prompt and justify why it is included.",
+        "Do not change the words of the prompt.",
+        "Each object should add something new, not repeat the same point."
+      ],
+      "definitions": [
+        [
+          "Prompt",
+          "One of the 35 questions set by the IB for the exhibition."
+        ],
+        [
+          "Commentary",
+          "The text that explains each object and its link to the prompt."
+        ],
+        [
+          "Context",
+          "The real time, place and use of an object."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which object is best for the exhibition?",
+          "options": [
+            "A ticket",
+            "The bus ticket I kept from my first day in a new country",
+            "Any picture of travel",
+            "The idea of travel"
+          ],
+          "answer": 1,
+          "explanation": "It is specific and has a real context."
+        },
+        {
+          "q": "How many objects are needed?",
+          "options": [
+            "Three",
+            "One",
+            "Two",
+            "Ten"
+          ],
+          "answer": 0,
+          "explanation": "All link to the same prompt."
+        },
+        {
+          "q": "What is the word limit of the commentary?",
+          "options": [
+            "950 words",
+            "300 words",
+            "1,600 words",
+            "4,000 words"
+          ],
+          "answer": 0,
+          "explanation": "The essay has 1,600."
+        },
+        {
+          "q": "What may you not do with the prompt?",
+          "options": [
+            "Read it twice",
+            "Write it as a title",
+            "Change its words",
+            "Choose it yourself"
+          ],
+          "answer": 2,
+          "explanation": "It must be used exactly as given."
+        },
+        {
+          "q": "Two of your objects make the same point. What should you do?",
+          "options": [
+            "Remove the prompt",
+            "Replace one so that it adds a new idea",
+            "Add ten more",
+            "Use a larger photo"
+          ],
+          "answer": 1,
+          "explanation": "Each object needs its own reason."
+        },
+        {
+          "q": "Which sentence justifies an object?",
+          "options": [
+            "This is a map",
+            "The map is old and nice",
+            "I found it at home",
+            "This map earns its place because it shows that experts can leave out a village on purpose"
+          ],
+          "answer": 3,
+          "explanation": "It says what the object adds to the prompt."
+        }
+      ],
+      "flashcards": [
+        [
+          "Number of prompts",
+          "35."
+        ],
+        [
+          "Four jobs of the commentary for each object",
+          "Identify, give context, link and justify."
+        ],
+        [
+          "Marks for the exhibition",
+          "10, one third of the TOK mark."
+        ],
+        [
+          "Good object",
+          "Real, specific and with a clear time and place."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Choose an object for a prompt about how we can judge evidence, and write three sentences on it.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Specific",
+              "keywords": [
+                "my",
+                "from",
+                "19",
+                "20"
+              ]
+            },
+            {
+              "point": "Context",
+              "keywords": [
+                "used",
+                "kept"
+              ]
+            },
+            {
+              "point": "Link",
+              "keywords": [
+                "evidence"
+              ]
+            }
+          ],
+          "modelAnswer": "The object is the paper weather diary that my grandfather kept in Sheki from 1974. He used a simple thermometer and wrote at the same hour each day. It shows that careful method can turn a personal habit into evidence that others can use."
+        },
+        {
+          "q": "Explain why a stock photo is usually a weak object.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "General",
+              "keywords": [
+                "general"
+              ]
+            },
+            {
+              "point": "Context",
+              "keywords": [
+                "context"
+              ]
+            }
+          ],
+          "modelAnswer": "A stock photo is general and could stand for anything. It has no clear time, place or use, so it is hard to explain its real-world context."
+        },
+        {
+          "q": "Outline how to check a draft of the commentary.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Prompt",
+              "keywords": [
+                "prompt"
+              ]
+            },
+            {
+              "point": "Each object",
+              "keywords": [
+                "each object"
+              ]
+            },
+            {
+              "point": "Length and sources",
+              "keywords": [
+                "950",
+                "source"
+              ]
+            }
+          ],
+          "modelAnswer": "Check that every paragraph answers the prompt. For each object ask what it adds. Cut to 950 words and list sources for images and facts."
+        }
+      ],
+      "syllabus": "Internal: one third of the TOK mark."
+    },
+    {
+      "name": "X2 The essay",
+      "summary": "Arguing about knowledge in 1,600 words.",
+      "notes": [
+        "You choose one of six titles set by the IB for your exam session. The limit is 1,600 words, and it is marked out of 10.",
+        "The question is judged as a whole: does the student give a clear, coherent and critical exploration of the title?",
+        "Unpack the title: key terms, assumptions and the areas of knowledge that it names.",
+        "Make a claim, give a real example, explain what it shows, test it with a counterclaim, and draw a mini-conclusion.",
+        "Use exact, real examples and not invented or worn ones.",
+        "Define terms through use, not with a dictionary quote.",
+        "Say what follows from your conclusion (implications). Keep the title in view all the time."
+      ],
+      "definitions": [
+        [
+          "Prescribed title",
+          "One of the six essay questions set by the IB for a session."
+        ],
+        [
+          "Counterclaim",
+          "A claim that challenges another claim."
+        ],
+        [
+          "Implication",
+          "What follows if a claim is true."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "How many titles are set for each session?",
+          "options": [
+            "Six",
+            "One",
+            "Three",
+            "Thirty-five"
+          ],
+          "answer": 0,
+          "explanation": "You choose one."
+        },
+        {
+          "q": "What is the word limit of the essay?",
+          "options": [
+            "950 words",
+            "2,200 words",
+            "4,000 words",
+            "1,600 words"
+          ],
+          "answer": 3,
+          "explanation": "Examiners stop reading after it."
+        },
+        {
+          "q": "Which opening is weakest?",
+          "options": [
+            "A surprising real case",
+            "The tension inside the title",
+            "The Oxford Dictionary defines knowledge as",
+            "A clear position"
+          ],
+          "answer": 2,
+          "explanation": "Quoting a dictionary rarely helps."
+        },
+        {
+          "q": "What should follow an example?",
+          "options": [
+            "Another example at once",
+            "What it shows about knowledge",
+            "The conclusion",
+            "A joke"
+          ],
+          "answer": 1,
+          "explanation": "The link is the analysis."
+        },
+        {
+          "q": "What does a good counterclaim do?",
+          "options": [
+            "Tests and refines the argument",
+            "Fills space",
+            "Repeats the claim",
+            "Changes the title"
+          ],
+          "answer": 0,
+          "explanation": "It should lead to a better position."
+        },
+        {
+          "q": "Which is a good example for an essay?",
+          "options": [
+            "Imagine that a scientist",
+            "Some people say",
+            "In the old days",
+            "The 2015 project that repeated 100 psychology studies"
+          ],
+          "answer": 3,
+          "explanation": "It is real, exact and can be checked."
+        }
+      ],
+      "flashcards": [
+        [
+          "Marks for the essay",
+          "10, two thirds of the TOK mark."
+        ],
+        [
+          "Pattern of a TOK paragraph",
+          "Claim, example, analysis, counterclaim and mini-conclusion."
+        ],
+        [
+          "Assumption in a title",
+          "Something that the title takes as true."
+        ],
+        [
+          "Planning form",
+          "The TPPF, which records three meetings with your teacher."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Unpack this practice title: Is certainty more dangerous than doubt in the search for knowledge?",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Terms",
+              "keywords": [
+                "certainty",
+                "dangerous"
+              ]
+            },
+            {
+              "point": "Assumption",
+              "keywords": [
+                "assum"
+              ]
+            },
+            {
+              "point": "Areas",
+              "keywords": [
+                "history",
+                "science",
+                "mathematics"
+              ]
+            }
+          ],
+          "modelAnswer": "Certainty may mean a feeling or a proof. Dangerous may mean that it stops inquiry or that it harms people. The title assumes that both can be compared. I could use mathematics, where proof gives certainty, and history, where certainty can close debate."
+        },
+        {
+          "q": "Write a claim and a counterclaim for that title in the natural sciences.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Claim",
+              "keywords": [
+                "certain"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "example",
+                "doctors",
+                "continental"
+              ]
+            },
+            {
+              "point": "Counterclaim",
+              "keywords": [
+                "however",
+                "but"
+              ]
+            }
+          ],
+          "modelAnswer": "Certainty can block progress: for example, many geologists were certain that continents do not move and ignored Wegener's evidence. However, doubt can be misused too, as when tobacco firms spread it to delay action, so both can harm knowledge."
+        },
+        {
+          "q": "Explain the difference between describing an example and analysing it.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Describe",
+              "keywords": [
+                "what happened"
+              ]
+            },
+            {
+              "point": "Analyse",
+              "keywords": [
+                "shows",
+                "knowledge"
+              ]
+            }
+          ],
+          "modelAnswer": "Description tells what happened. Analysis says what the case shows about knowledge, for example how a community decides that evidence is enough."
+        }
+      ],
+      "syllabus": "External: two thirds of the TOK mark."
+    }
+  ]
+}

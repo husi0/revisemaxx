@@ -1,0 +1,1265 @@
+{
+  "slug": "pre-dp-computer-science",
+  "name": "Computer Science",
+  "description": "The six units of the school's Pre-DP course, from images and video to code, hardware, networks, databases and new technology.",
+  "level": "Pre-DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/sciences/computer-science/",
+  "topics": [
+    {
+      "name": "Unit 1: Fundamentals of Digital Imaging and Video Technology",
+      "summary": "How computers store colour and images, how size and quality trade off, how to shoot and edit a simple video, and how to share it safely and fairly.",
+      "syllabus": "School plan: Unit 1. Starts week 4 of August, 8 weeks.",
+      "notes": [
+        "A digital image is a grid of pixels, and each pixel stores a colour as a number. More pixels show more detail but make a larger file.",
+        "RGB mixes red, green and blue light for screens, with each value from 0 to 255. White is (255, 255, 255). A hex code writes the same three values in base 16, so pure red is #FF0000.",
+        "CMYK mixes cyan, magenta, yellow and black ink for printing. Some bright screen colours cannot be printed, so change the mode and check the colours before you print.",
+        "Colour depth is the number of bits for each pixel. With 24 bits there are 2²⁴, about 16.8 million, possible colours. File size in bits = width × height × colour depth.",
+        "Lossy compression (JPEG) throws away detail that people hardly notice, so files are small but lose quality. Lossless compression (PNG) keeps every pixel. PNG also allows transparent backgrounds.",
+        "Bitmap images are made of pixels and blur when you enlarge them. Vector images, such as SVG, store shapes as instructions and stay sharp at any size.",
+        "Metadata is data about a file, such as the date, the camera and sometimes the GPS location. Remove the location before you share a photo publicly.",
+        "For video, keep the camera steady, frame with the rule of thirds, put the light in front of the subject and record clear sound close to the speaker. Frame rate is the number of images shown each second.",
+        "When editing, cut out what does not help the story, keep the sound level even, and export in a common format such as MP4.",
+        "Before you share, ask people for permission, respect copyright, credit your sources, and do not present an edited or AI-made image as real."
+      ],
+      "definitions": [
+        [
+          "Resolution",
+          "The number of pixels in an image, given as width × height, or how closely they are packed (pixels per inch)."
+        ],
+        [
+          "Metadata",
+          "Data that describes other data, such as the date, camera and location stored with a photo."
+        ],
+        [
+          "Lossy compression",
+          "Making a file smaller by permanently removing some of its data."
+        ]
+      ],
+      "formulas": [
+        "File size (bits) = width × height × colour depth",
+        "File size (bytes) = bits / 8",
+        "Number of colours = 2ⁿ, where n is the colour depth in bits"
+      ],
+      "mcq": [
+        {
+          "q": "Which colour is (0, 255, 0) in RGB?",
+          "options": [
+            "Green",
+            "Red",
+            "Blue",
+            "Black"
+          ],
+          "answer": 0,
+          "explanation": "The three values are red, green and blue. Only green is switched on, at full strength."
+        },
+        {
+          "q": "An image is 1,000 × 800 pixels with a colour depth of 24 bits. What is its uncompressed size in bytes?",
+          "options": [
+            "19,200,000",
+            "800,000",
+            "240,000",
+            "2,400,000"
+          ],
+          "answer": 3,
+          "explanation": "1,000 × 800 × 24 = 19,200,000 bits. Divide by 8 to get 2,400,000 bytes, about 2.4 MB."
+        },
+        {
+          "q": "Which format is best for a logo that must stay sharp on both a badge and a billboard?",
+          "options": [
+            "JPEG",
+            "PNG",
+            "SVG",
+            "MP4"
+          ],
+          "answer": 2,
+          "explanation": "SVG is a vector format, so it can be scaled to any size without losing quality."
+        },
+        {
+          "q": "A poster will be printed by a company. Which colour model should the final file use?",
+          "options": [
+            "RGB",
+            "CMYK",
+            "Hex",
+            "HTML"
+          ],
+          "answer": 1,
+          "explanation": "Printers mix cyan, magenta, yellow and black ink. RGB is for screens."
+        },
+        {
+          "q": "Why might you remove the metadata from a holiday photo before posting it?",
+          "options": [
+            "It may show exactly where the photo was taken",
+            "It always contains a virus",
+            "It makes the colours wrong",
+            "It stops the photo from opening"
+          ],
+          "answer": 0,
+          "explanation": "Phones can save GPS coordinates in the file, which is a privacy risk."
+        },
+        {
+          "q": "How many frames are in 10 seconds of video at 25 frames per second?",
+          "options": [
+            "25",
+            "35",
+            "2,500",
+            "250"
+          ],
+          "answer": 3,
+          "explanation": "25 × 10 = 250 frames."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does each value in RGB go up to?",
+          "255 (from 0)"
+        ],
+        [
+          "Lossy or lossless: JPEG?",
+          "Lossy"
+        ],
+        [
+          "What is the rule of thirds?",
+          "Place the subject on imaginary lines that divide the frame into three, instead of in the exact centre."
+        ],
+        [
+          "Bitmap or vector: which stays sharp when enlarged?",
+          "Vector"
+        ],
+        [
+          "How many bits are in a byte?",
+          "8 bits"
+        ],
+        [
+          "What is colour depth?",
+          "The number of bits used to store the colour of one pixel."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A student wants to put 40 large photos on a website. Explain which file format and which changes would help the pages load quickly.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Chooses JPEG or another compressed format",
+              "keywords": [
+                "jpeg",
+                "jpg",
+                "webp"
+              ]
+            },
+            {
+              "point": "Explains that compression makes files smaller",
+              "keywords": [
+                "smaller",
+                "file size",
+                "reduces the size"
+              ]
+            },
+            {
+              "point": "Suggests a lower resolution or resizing",
+              "keywords": [
+                "resolution",
+                "resize",
+                "fewer pixels"
+              ]
+            },
+            {
+              "point": "Mentions the trade-off with quality",
+              "keywords": [
+                "quality",
+                "detail"
+              ]
+            }
+          ],
+          "modelAnswer": "JPEG is a good choice, because lossy compression makes photo files much smaller. The student should also resize the photos, since a screen does not need the full camera resolution. Smaller files download faster. The trade-off is some loss of quality, so the compression should not be so strong that people notice it."
+        },
+        {
+          "q": "Discuss two ethical issues to think about before posting a video of your classmates online.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Raises consent or permission",
+              "keywords": [
+                "permission",
+                "consent"
+              ]
+            },
+            {
+              "point": "Explains the harm or privacy risk",
+              "keywords": [
+                "privacy",
+                "embarrass",
+                "safety",
+                "copied"
+              ]
+            },
+            {
+              "point": "Raises a second issue, such as copyright or misleading editing",
+              "keywords": [
+                "copyright",
+                "mislead",
+                "music",
+                "edited"
+              ]
+            },
+            {
+              "point": "Suggests a responsible action",
+              "keywords": [
+                "ask",
+                "credit",
+                "blur",
+                "remove"
+              ]
+            }
+          ],
+          "modelAnswer": "First, consent: classmates may not want to be seen online, and once a video is posted it can be copied, which affects their privacy. The student should ask everyone, and blur or remove anyone who says no. Second, copyright: adding a popular song without permission may break the law, so it is better to use free music and credit the artist."
+        }
+      ]
+    },
+    {
+      "name": "Unit 2: Computational Thinking and Programming",
+      "summary": "How a computer runs code, how logic gates work, and how to plan and write simple programs with variables, conditions and loops.",
+      "syllabus": "School plan: Unit 2. Starts week 1 of November, 7 weeks.",
+      "notes": [
+        "Computers run only machine code, made of 0s and 1s. A compiler translates a whole program before it runs. An interpreter translates and runs it one step at a time.",
+        "The processor repeats the fetch, decode, execute cycle: it gets an instruction from memory, works out what it means, then carries it out.",
+        "Logic gates are the building blocks of circuits. AND gives 1 only if both inputs are 1. OR gives 1 if at least one input is 1. NOT swaps 0 and 1. XOR gives 1 only if the inputs are different.",
+        "A truth table lists every combination of inputs. Two inputs need 4 rows and three inputs need 8, because the number of rows is 2ⁿ.",
+        "Computational thinking has four parts: decomposition (break the problem up), pattern recognition (spot what repeats), abstraction (ignore what does not matter) and algorithm design (write clear steps).",
+        "In a flowchart, ovals are start and end, parallelograms are input and output, rectangles are processes and diamonds are decisions. Pseudocode writes the same steps in plain, code-like lines.",
+        "A variable stores a value that can change. Data types include integer, float, string and Boolean. In Python, input() always gives a string, so convert it with int() before you do maths.",
+        "Selection (if, elif, else) chooses a path. Iteration repeats: use a for loop when you know how many times, and a while loop when you repeat until a condition changes.",
+        "Trace a program by writing the value of each variable after every line. Test it with normal values, values at the edge of a range, and invalid values."
+      ],
+      "definitions": [
+        [
+          "Algorithm",
+          "A clear, ordered set of steps that solves a problem and ends."
+        ],
+        [
+          "Abstraction",
+          "Keeping the details that matter to a problem and ignoring the rest."
+        ],
+        [
+          "Iteration",
+          "Repeating a set of instructions, using a loop."
+        ]
+      ],
+      "formulas": [
+        "Rows in a truth table = 2ⁿ, where n is the number of inputs"
+      ],
+      "mcq": [
+        {
+          "q": "Which gate gives 1 only when both inputs are 1?",
+          "options": [
+            "OR",
+            "XOR",
+            "AND",
+            "NOT"
+          ],
+          "answer": 2,
+          "explanation": "AND needs both inputs to be 1. OR needs at least one, and XOR needs exactly one."
+        },
+        {
+          "q": "What does this print?\n```\ntotal = 0\nfor i in range(1, 5):\n    total = total + i\nprint(total)\n```",
+          "options": [
+            "15",
+            "10",
+            "4",
+            "5"
+          ],
+          "answer": 1,
+          "explanation": "range(1, 5) gives 1, 2, 3 and 4. The upper limit 5 is not included. 1 + 2 + 3 + 4 = 10."
+        },
+        {
+          "q": "Which flowchart shape shows a decision?",
+          "options": [
+            "Diamond",
+            "Rectangle",
+            "Oval",
+            "Parallelogram"
+          ],
+          "answer": 0,
+          "explanation": "A diamond holds a question with two exits, such as yes and no."
+        },
+        {
+          "q": "A = 1, B = 0. What is the output of NOT (A AND B)?",
+          "options": [
+            "0",
+            "It depends on the clock",
+            "Both 0 and 1",
+            "1"
+          ],
+          "answer": 3,
+          "explanation": "1 AND 0 = 0, and NOT 0 = 1."
+        },
+        {
+          "q": "In Python, age = input('Age? ') and the user types 15. What data type is age?",
+          "options": [
+            "Integer",
+            "Boolean",
+            "String",
+            "Float"
+          ],
+          "answer": 2,
+          "explanation": "input() always returns text. Use int(age) before doing arithmetic."
+        },
+        {
+          "q": "Planning a school app by splitting it into login, timetable and messages is an example of...",
+          "options": [
+            "abstraction",
+            "decomposition",
+            "iteration",
+            "compilation"
+          ],
+          "answer": 1,
+          "explanation": "Decomposition breaks a big problem into smaller parts that are easier to solve."
+        },
+        {
+          "q": "Which loop suits 'keep asking until the password is correct'?",
+          "options": [
+            "A while loop",
+            "A for loop that runs once",
+            "No loop",
+            "An if statement"
+          ],
+          "answer": 0,
+          "explanation": "You do not know how many tries the user will need, so repeat while the password is wrong."
+        }
+      ],
+      "flashcards": [
+        [
+          "What are the three steps of the processor's cycle?",
+          "Fetch, decode, execute."
+        ],
+        [
+          "Compiler or interpreter: which translates the whole program first?",
+          "Compiler"
+        ],
+        [
+          "When does XOR give 1?",
+          "When the two inputs are different."
+        ],
+        [
+          "How many rows are in a truth table with 3 inputs?",
+          "8, because 2³ = 8."
+        ],
+        [
+          "What is a Boolean?",
+          "A data type with two values: true or false."
+        ],
+        [
+          "What does % do in Python?",
+          "It gives the remainder, so 7 % 2 is 1."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write pseudocode or Python that asks for a mark from 0 to 100 and prints 'pass' if it is 50 or more, or 'try again' if it is not.",
+          "marks": 4,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Reads the input",
+              "keywords": [
+                "input"
+              ]
+            },
+            {
+              "point": "Uses a condition with 50",
+              "keywords": [
+                ">= 50",
+                ">=50",
+                "50 or more",
+                "> 49"
+              ]
+            },
+            {
+              "point": "Outputs pass",
+              "keywords": [
+                "pass"
+              ]
+            },
+            {
+              "point": "Uses else for the other case",
+              "keywords": [
+                "else",
+                "otherwise"
+              ]
+            }
+          ],
+          "modelAnswer": "```\nmark = int(input('Mark? '))\nif mark >= 50:\n    print('pass')\nelse:\n    print('try again')\n```\nThe input is changed to an integer first so that it can be compared with 50."
+        },
+        {
+          "q": "Explain how decomposition and abstraction would help you design a program for a school library.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Explains decomposition as breaking into parts",
+              "keywords": [
+                "break",
+                "smaller parts",
+                "split"
+              ]
+            },
+            {
+              "point": "Gives library parts",
+              "keywords": [
+                "borrow",
+                "return",
+                "search",
+                "members"
+              ]
+            },
+            {
+              "point": "Explains abstraction as leaving out what is not needed",
+              "keywords": [
+                "ignore",
+                "leave out",
+                "only the details",
+                "not needed"
+              ]
+            },
+            {
+              "point": "Gives an example of a kept or ignored detail",
+              "keywords": [
+                "title",
+                "colour",
+                "cover",
+                "author",
+                "due date"
+              ]
+            }
+          ],
+          "modelAnswer": "Decomposition means that you break the problem into smaller parts, such as adding members, searching for books, borrowing and returning. Each part can be written and tested alone. Abstraction means that you keep only the details that matter, such as title, author and due date, and ignore others, such as the colour of the cover."
+        }
+      ]
+    },
+    {
+      "name": "Unit 3: Computer Fundamentals",
+      "summary": "What is inside a computer, why there are several kinds of memory, how devices and the operating system work together, and how computers developed.",
+      "syllabus": "School plan: Unit 3. Starts week 1 of January, 4 weeks.",
+      "notes": [
+        "The CPU carries out instructions. The control unit directs the work, the arithmetic logic unit (ALU) does calculations and comparisons, and registers hold the data being used at that moment.",
+        "Buses carry signals between the CPU and memory: the address bus says where, the data bus carries the data, and the control bus says whether to read or write.",
+        "In the von Neumann design, programs and data share the same main memory. That is why a computer can load a new program without being rebuilt.",
+        "CPU speed depends on the clock speed, the number of cores and the size of the cache. More cores help only if the work can be shared between them.",
+        "The memory hierarchy runs from fast, small and expensive to slow, large and cheap: registers, cache, RAM, then secondary storage.",
+        "RAM is volatile: it loses its contents when the power goes off, and it holds the programs in use. ROM is non-volatile and holds the start-up instructions.",
+        "Storage can be magnetic (hard disk), solid state (SSD, USB stick) or optical (DVD). SSDs are faster and have no moving parts. Hard disks usually cost less per gigabyte.",
+        "Input devices send data in (keyboard, sensor, microphone) and output devices present results (screen, speaker, motor). A touchscreen does both.",
+        "The operating system manages memory, files, devices and security, shares processor time between programs and provides the user interface. Utility software, such as backup and antivirus tools, looks after the system.",
+        "Early electronic computers in the 1940s used vacuum tubes. Transistors, integrated circuits and then microprocessors, from 1971, made computers smaller, faster, cheaper and more reliable."
+      ],
+      "definitions": [
+        [
+          "Register",
+          "A tiny, very fast store inside the CPU that holds data or an instruction being used."
+        ],
+        [
+          "Volatile memory",
+          "Memory that loses its contents when the power is turned off, such as RAM."
+        ],
+        [
+          "Operating system",
+          "Software that manages the hardware and runs programs, such as Windows, macOS, Linux or Android."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which part of the CPU compares two numbers?",
+          "options": [
+            "Control unit",
+            "ALU",
+            "Cache",
+            "Address bus"
+          ],
+          "answer": 1,
+          "explanation": "The arithmetic logic unit does calculations and logical comparisons."
+        },
+        {
+          "q": "Put these in order from fastest to slowest: RAM, register, SSD, cache.",
+          "options": [
+            "Register, cache, RAM, SSD",
+            "Cache, register, RAM, SSD",
+            "RAM, cache, register, SSD",
+            "SSD, RAM, cache, register"
+          ],
+          "answer": 0,
+          "explanation": "The closer memory is to the CPU core, the faster and smaller it is."
+        },
+        {
+          "q": "You lose an unsaved essay when the power fails. Why?",
+          "options": [
+            "It was held in ROM",
+            "The SSD was full",
+            "The ALU deleted it",
+            "It was held in RAM, which is volatile"
+          ],
+          "answer": 3,
+          "explanation": "Work that has not been saved is in RAM, which needs power to keep its contents."
+        },
+        {
+          "q": "Which bus carries the location of the data the CPU wants?",
+          "options": [
+            "Data bus",
+            "Control bus",
+            "Address bus",
+            "USB"
+          ],
+          "answer": 2,
+          "explanation": "The address bus carries the memory address, and the data bus carries the contents."
+        },
+        {
+          "q": "Which is a job of the operating system?",
+          "options": [
+            "Writing your homework",
+            "Sharing memory between running programs",
+            "Making the monitor larger",
+            "Raising the CPU's top speed"
+          ],
+          "answer": 1,
+          "explanation": "Managing memory is a main job of the operating system. The others are not jobs it can do."
+        },
+        {
+          "q": "Why does an SSD start a laptop faster than a hard disk?",
+          "options": [
+            "It has no moving parts, so data is found quickly",
+            "It is a kind of RAM",
+            "It uses a brighter screen",
+            "It is always larger"
+          ],
+          "answer": 0,
+          "explanation": "A hard disk must spin and move an arm to reach data. An SSD reads electronically."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does CPU stand for?",
+          "Central processing unit"
+        ],
+        [
+          "Name the three buses.",
+          "Address, data and control."
+        ],
+        [
+          "RAM or ROM: which holds the start-up instructions?",
+          "ROM"
+        ],
+        [
+          "What is cache for?",
+          "Keeping data that is used often close to the CPU, so that it is reached faster."
+        ],
+        [
+          "Give a device that is both input and output.",
+          "A touchscreen."
+        ],
+        [
+          "What replaced vacuum tubes?",
+          "Transistors, and later integrated circuits."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain why a computer uses several kinds of memory and not just one.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Says that fast memory is expensive or small",
+              "keywords": [
+                "expensive",
+                "cost"
+              ]
+            },
+            {
+              "point": "Says that slow storage is cheap and large",
+              "keywords": [
+                "cheap",
+                "large"
+              ]
+            },
+            {
+              "point": "Gives examples of levels",
+              "keywords": [
+                "cache",
+                "ram",
+                "register"
+              ]
+            },
+            {
+              "point": "Explains that often-used data is kept close to the CPU",
+              "keywords": [
+                "close to the cpu",
+                "near the cpu",
+                "often",
+                "needed now"
+              ]
+            }
+          ],
+          "modelAnswer": "Very fast memory, such as registers and cache, is expensive, so there is only a little of it. Hard disks and SSDs are slower but cheap and large, and they keep data without power. The computer keeps data that is used often close to the CPU, holds open programs in RAM and stores everything else on the disk, which gives good speed at a fair cost."
+        },
+        {
+          "q": "A student edits videos on a slow laptop with 4 GB of RAM and a hard disk. Suggest two hardware changes and justify them.",
+          "marks": 4,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Suggests more RAM",
+              "keywords": [
+                "ram"
+              ]
+            },
+            {
+              "point": "Explains that more data can be held at once",
+              "keywords": [
+                "at once",
+                "at the same time",
+                "several",
+                "without using the disk"
+              ]
+            },
+            {
+              "point": "Suggests an SSD, a faster CPU or more cores",
+              "keywords": [
+                "ssd",
+                "solid state",
+                "core",
+                "faster cpu"
+              ]
+            },
+            {
+              "point": "Explains the benefit for loading, saving or rendering",
+              "keywords": [
+                "load",
+                "save",
+                "render",
+                "faster access"
+              ]
+            }
+          ],
+          "modelAnswer": "First, add more RAM, so that the video software can hold larger clips at once without using the slow disk. Second, replace the hard disk with an SSD. Video files are large, and an SSD has no moving parts, so the project will load and save much faster."
+        }
+      ]
+    },
+    {
+      "name": "Unit 4: Web Technologies & Network",
+      "summary": "How computers connect and follow protocols, how HTML and CSS build a page, and how to design, look after and protect a website, including your own portfolio in Google Sites.",
+      "syllabus": "School plan: Unit 4. Starts week 1 of February, 6 weeks.",
+      "notes": [
+        "A LAN connects devices in one place, such as a school. A WAN connects networks over a large area. The internet is the global network, while the World Wide Web is the set of pages you reach over it.",
+        "Protocols are agreed rules. HTTP and HTTPS fetch web pages (HTTPS encrypts them), SMTP sends email, DNS turns names into IP addresses, and TCP/IP moves data across the internet.",
+        "Data travels in packets. Each packet carries addresses and a sequence number, may take a different route, and is put back in order when it arrives.",
+        "In a star topology every device joins a central switch, so one broken cable affects one device. In a bus topology all devices share one cable, so a break can stop everyone. A mesh has many routes, so it is reliable but costs more.",
+        "HTML gives a page its structure through tags, such as <h1> for a main heading, <p> for a paragraph, <a href> for a link and <img src alt> for an image.",
+        "CSS controls how the page looks. A rule has a selector, a property and a value, for example p { color: blue; }. One CSS file can style a whole site.",
+        "Good design puts the user first: clear menus, readable text, strong contrast, fast loading, alt text for images and a layout that works on a phone.",
+        "Look after a site by fixing broken links, updating content and making backups. Protect it with HTTPS, strong passwords, updates and careful sharing settings.",
+        "In Google Sites you build pages from blocks without writing code. For an IB portfolio, use one page for each subject or project, add a short reflection to each piece, and check who can view it before you publish."
+      ],
+      "definitions": [
+        [
+          "Protocol",
+          "An agreed set of rules for how devices exchange data."
+        ],
+        [
+          "IP address",
+          "A number that identifies a device on a network."
+        ],
+        [
+          "User experience (UX)",
+          "How easy, useful and pleasant a site or app is for the person using it."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which protocol gives a website an encrypted connection?",
+          "options": [
+            "HTTP",
+            "SMTP",
+            "HTTPS",
+            "DNS"
+          ],
+          "answer": 2,
+          "explanation": "HTTPS is HTTP with encryption, so other people cannot read the data on the way."
+        },
+        {
+          "q": "In a star network, one computer's cable breaks. What happens?",
+          "options": [
+            "The whole network stops",
+            "Only that computer loses its connection",
+            "Every second computer stops",
+            "The internet closes down"
+          ],
+          "answer": 1,
+          "explanation": "Each device has its own link to the central switch. The network would stop if the switch itself failed."
+        },
+        {
+          "q": "Which HTML line makes a link?",
+          "options": [
+            "<a href=\"page.html\">Open</a>",
+            "<img src=\"page.html\">",
+            "<p>page.html</p>",
+            "<h1 link=\"page.html\">"
+          ],
+          "answer": 0,
+          "explanation": "The a tag with href makes a link. The img tag is for images."
+        },
+        {
+          "q": "Which CSS rule makes every paragraph red?",
+          "options": [
+            "red { p: color; }",
+            "<p color=red>",
+            "p = red",
+            "p { color: red; }"
+          ],
+          "answer": 3,
+          "explanation": "A rule is selector { property: value; }. The selector p matches every paragraph."
+        },
+        {
+          "q": "What does DNS do?",
+          "options": [
+            "Encrypts passwords",
+            "Sends email",
+            "Turns a website name into an IP address",
+            "Styles web pages"
+          ],
+          "answer": 2,
+          "explanation": "Computers find each other by IP address, and DNS looks up the address that belongs to a name."
+        },
+        {
+          "q": "Why should images have alt text?",
+          "options": [
+            "It makes the image larger",
+            "Screen readers can describe the image to people who cannot see it",
+            "It hides the image from everyone",
+            "It changes the image format"
+          ],
+          "answer": 1,
+          "explanation": "Alt text also appears if the image does not load."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is the difference between HTML and CSS?",
+          "HTML gives structure and content. CSS controls appearance."
+        ],
+        [
+          "LAN or WAN: one school building?",
+          "LAN"
+        ],
+        [
+          "What is a packet?",
+          "A small piece of data sent over a network, with addresses and a sequence number."
+        ],
+        [
+          "Give one drawback of a mesh topology.",
+          "It is expensive, because it needs many connections."
+        ],
+        [
+          "Which tag makes the main heading?",
+          "<h1>"
+        ],
+        [
+          "What is the difference between the internet and the web?",
+          "The internet is the network. The web is the set of pages that use it."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how a web page reaches your browser after you type its address.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Says that DNS finds the IP address",
+              "keywords": [
+                "dns"
+              ]
+            },
+            {
+              "point": "Says that the browser sends a request to the server",
+              "keywords": [
+                "request"
+              ]
+            },
+            {
+              "point": "Says that data is sent in packets",
+              "keywords": [
+                "packet"
+              ]
+            },
+            {
+              "point": "Says that the browser puts the page together from HTML and CSS",
+              "keywords": [
+                "html"
+              ]
+            }
+          ],
+          "modelAnswer": "First, DNS turns the name into an IP address. The browser then sends a request to the web server at that address, using HTTP or HTTPS. The server sends back the files in packets, which are put in order when they arrive. Finally, the browser reads the HTML and CSS and shows the page."
+        },
+        {
+          "q": "Evaluate using Google Sites instead of writing HTML and CSS for a student portfolio.",
+          "marks": 4,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Gives an advantage, such as speed or no code",
+              "keywords": [
+                "no code",
+                "without code",
+                "quick",
+                "easy"
+              ]
+            },
+            {
+              "point": "Gives another advantage, such as free hosting or security",
+              "keywords": [
+                "free",
+                "hosting",
+                "google looks after"
+              ]
+            },
+            {
+              "point": "Gives a limitation, such as less control",
+              "keywords": [
+                "less control",
+                "limited",
+                "fewer",
+                "templates"
+              ]
+            },
+            {
+              "point": "Reaches a judgement for a portfolio",
+              "keywords": [
+                "overall",
+                "best",
+                "suitable",
+                "therefore"
+              ]
+            }
+          ],
+          "modelAnswer": "Google Sites is quick and needs no code, and hosting is free, so the student can focus on the content. The drawback is less control over the design, because pages use ready-made blocks and themes. Overall, it is suitable for a portfolio, where clear content matters most, while HTML and CSS are better for learning how web pages work."
+        }
+      ]
+    },
+    {
+      "name": "Unit 5: Database Fundamentals",
+      "summary": "What databases are for, how tables are linked and kept tidy, how to ask questions with SQL, and how to use Excel tables and formulas.",
+      "syllabus": "School plan: Unit 5. Starts week 1 of April, 4 weeks.",
+      "notes": [
+        "Data is raw facts, such as 38.5. Information is data with context and meaning, such as 'the patient's temperature is 38.5 °C, which is a fever'.",
+        "A database stores data in an organised way so that many people can search, sort and update it. In a relational database, each table holds one kind of thing.",
+        "A record is a row and a field is a column. The schema is the plan: which tables exist, which fields they have and how they are linked.",
+        "Choose the right data type for each field, such as integer, text, date or Boolean. Store phone numbers as text, because they may start with 0 and you never add them up.",
+        "A primary key identifies each record and is never repeated. A foreign key is a primary key from one table placed in another table to link them.",
+        "A one-to-many relationship is the most common, such as one teacher with many classes. A many-to-many relationship needs a third table in the middle.",
+        "Normalization splits data into tables so that each fact is stored once. In first normal form, every field holds a single value and there are no repeating groups.",
+        "SQL basics: SELECT chooses fields, FROM names the table, WHERE filters the records and ORDER BY sorts them. INSERT, UPDATE and DELETE change the data, and leaving out WHERE changes every record.",
+        "In Excel, a formula starts with =. Use SUM, AVERAGE, MAX, COUNT and IF, sort whole rows together, and use filters to hide rows. A $ fixes a cell reference, as in $B$1, when you copy the formula."
+      ],
+      "definitions": [
+        [
+          "Primary key",
+          "A field that identifies each record in a table, with no repeated or empty values."
+        ],
+        [
+          "Foreign key",
+          "A field in one table that holds the primary key of another table, linking the two."
+        ],
+        [
+          "Normalization",
+          "Organising tables so that each fact is stored only once, which avoids repeats and mistakes."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is the best primary key for a table of students?",
+          "options": [
+            "First name",
+            "Student ID number",
+            "Date of birth",
+            "Class"
+          ],
+          "answer": 1,
+          "explanation": "Two students can share a name, a birthday or a class, but not an ID number."
+        },
+        {
+          "q": "What does this return?  SELECT name FROM students WHERE age > 15 ORDER BY name;",
+          "options": [
+            "The names of students older than 15, in alphabetical order",
+            "All the details of every student",
+            "The ages of students called name",
+            "The names of students aged 15 and over"
+          ],
+          "answer": 0,
+          "explanation": "WHERE keeps ages above 15, not 15 itself. SELECT name returns only that field, and ORDER BY sorts it."
+        },
+        {
+          "q": "A 'phones' field holds '050 111, 055 222'. Which rule does this break?",
+          "options": [
+            "A table needs a title",
+            "Keys must be numbers",
+            "Fields must be in alphabetical order",
+            "First normal form: one value in each field"
+          ],
+          "answer": 3,
+          "explanation": "Two values in one field are hard to search and update, so they belong in separate records."
+        },
+        {
+          "q": "Students can join many clubs, and each club has many students. How should this be stored?",
+          "options": [
+            "In one table with a column for every club",
+            "By repeating each student's details for each club",
+            "With a third table that links student IDs and club IDs",
+            "It cannot be stored"
+          ],
+          "answer": 2,
+          "explanation": "A many-to-many relationship is split into two one-to-many relationships by a linking table."
+        },
+        {
+          "q": "Which is information, not just data?",
+          "options": [
+            "12",
+            "Sales rose by 12% in March",
+            "March",
+            "0, 1, 1, 0"
+          ],
+          "answer": 1,
+          "explanation": "The figure has context and meaning. The others are raw values."
+        },
+        {
+          "q": "Cell B1 holds a tax rate. Which formula in C3 can be copied down column C and still use B1?",
+          "options": [
+            "=A3*$B$1",
+            "=A3*B1",
+            "=A$3*B1",
+            "A3*$B$1"
+          ],
+          "answer": 0,
+          "explanation": "The $ signs fix B1. Without them the reference moves to B2, B3 and so on. The last option has no = sign, so it is just text."
+        }
+      ],
+      "flashcards": [
+        [
+          "Record or field: a row in a table?",
+          "A record"
+        ],
+        [
+          "What is a schema?",
+          "The plan of a database: its tables, fields, data types and links."
+        ],
+        [
+          "Which SQL word filters records?",
+          "WHERE"
+        ],
+        [
+          "Why store a phone number as text?",
+          "It may start with 0 and you never do arithmetic with it."
+        ],
+        [
+          "Give one problem caused by repeated data.",
+          "If it changes, you may update one copy and miss another."
+        ],
+        [
+          "What does =AVERAGE(B2:B10) do?",
+          "Finds the mean of the values in cells B2 to B10."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A table called books has the fields title, author, year and copies. Write an SQL query that shows the title and author of books published after 2015, with the newest first.",
+          "marks": 4,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Selects title and author",
+              "keywords": [
+                "select title, author",
+                "select title,author",
+                "select author, title",
+                "select author,title"
+              ]
+            },
+            {
+              "point": "Uses the books table",
+              "keywords": [
+                "from books"
+              ]
+            },
+            {
+              "point": "Filters year > 2015",
+              "keywords": [
+                "year > 2015",
+                "year>2015",
+                "year >= 2016"
+              ]
+            },
+            {
+              "point": "Sorts by year, newest first",
+              "keywords": [
+                "order by year desc"
+              ]
+            }
+          ],
+          "modelAnswer": "SELECT title, author FROM books WHERE year > 2015 ORDER BY year DESC;"
+        },
+        {
+          "q": "Explain why a school keeps students and classes in separate linked tables and not in one large table.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Says that one table would repeat data",
+              "keywords": [
+                "repeat",
+                "duplicate",
+                "redundan"
+              ]
+            },
+            {
+              "point": "Explains the problem when data changes",
+              "keywords": [
+                "update",
+                "change",
+                "mistake",
+                "inconsisten"
+              ]
+            },
+            {
+              "point": "Says that keys link the tables",
+              "keywords": [
+                "foreign key",
+                "primary key",
+                "keys"
+              ]
+            }
+          ],
+          "modelAnswer": "In one large table, the details of a class, such as its teacher and room, would be repeated for every student. If the room changed, someone might update one row and miss another, which causes mistakes. With two tables, each fact is stored once and a foreign key links each student to a class."
+        }
+      ]
+    },
+    {
+      "name": "Unit 6: Emerging Technologies",
+      "summary": "What AI, the Internet of Things, blockchain, virtual and augmented reality, and 3D printing do, and the ethical, social and environmental questions they raise.",
+      "syllabus": "School plan: Unit 6. Starts week 1 of May, 3 weeks.",
+      "notes": [
+        "Artificial intelligence is software that does tasks we link with human thinking, such as understanding speech. Machine learning is a part of AI in which a program finds patterns in data instead of following rules written by hand.",
+        "Supervised learning uses labelled examples. Unsupervised learning looks for groups in data without labels. Reinforcement learning improves through reward and penalty.",
+        "A model is only as good as its data. If some groups are missing from the training data or shown unfairly, the results can be biased.",
+        "The Internet of Things (IoT) links everyday objects with sensors to the internet, such as a smart thermostat. It can save time and energy, but every device is another way in for attackers.",
+        "A blockchain is a shared record kept by many computers. Each block contains a hash of the one before, so changing an old record would break the chain and be noticed.",
+        "Virtual reality (VR) replaces what you see with a digital world. Augmented reality (AR) adds digital objects to the real one.",
+        "3D printing builds an object in layers from a digital model. It suits prototypes, medical parts and single items, but it is slow for large numbers.",
+        "Weigh each technology for its effect on privacy, jobs, fairness, safety and the environment. Data centres and some blockchains use a lot of electricity, and old devices become e-waste."
+      ],
+      "definitions": [
+        [
+          "Machine learning",
+          "A kind of AI in which a program improves at a task by finding patterns in data."
+        ],
+        [
+          "Internet of Things",
+          "Everyday objects with sensors and software that send and receive data over the internet."
+        ],
+        [
+          "Algorithmic bias",
+          "Unfair results from a system, often because its training data was incomplete or unfair."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A program learns to spot spam from thousands of emails already marked 'spam' or 'not spam'. Which type of learning is this?",
+          "options": [
+            "Unsupervised learning",
+            "Supervised learning",
+            "Reinforcement learning",
+            "No learning"
+          ],
+          "answer": 1,
+          "explanation": "The examples come with labels, so the program learns from known answers."
+        },
+        {
+          "q": "Pointing a phone at a room to see how a new sofa would look there is an example of...",
+          "options": [
+            "augmented reality",
+            "virtual reality",
+            "blockchain",
+            "3D printing"
+          ],
+          "answer": 0,
+          "explanation": "The digital sofa is added to a view of the real room. VR would replace the whole view."
+        },
+        {
+          "q": "Why is it hard to change an old record in a blockchain secretly?",
+          "options": [
+            "The record is written on paper",
+            "Only one person has the file",
+            "Old blocks are deleted",
+            "Each block holds a hash of the one before, and many computers keep copies"
+          ],
+          "answer": 3,
+          "explanation": "A change would alter the hash and no longer match the other copies."
+        },
+        {
+          "q": "A face recognition system works badly for older people. What is the most likely cause?",
+          "options": [
+            "The camera is too expensive",
+            "Older people do not use computers",
+            "Too few older people in the training data",
+            "The code has too many loops"
+          ],
+          "answer": 2,
+          "explanation": "A model learns from its examples, so a group that is missing from the data gets worse results."
+        },
+        {
+          "q": "Which is an IoT device?",
+          "options": [
+            "A paper calendar",
+            "A watering system that checks soil moisture and reports to your phone",
+            "A calculator with no connection",
+            "A printed book"
+          ],
+          "answer": 1,
+          "explanation": "It has a sensor and sends data over the internet."
+        },
+        {
+          "q": "For which job is 3D printing most suitable?",
+          "options": [
+            "One custom-made part for a patient",
+            "Ten million identical bottle caps",
+            "Sending an email",
+            "Storing a database"
+          ],
+          "answer": 0,
+          "explanation": "3D printing suits single or custom items. Factory moulding is faster and cheaper for very large numbers."
+        }
+      ],
+      "flashcards": [
+        [
+          "Is all AI machine learning?",
+          "No. Machine learning is one part of AI."
+        ],
+        [
+          "VR or AR: which hides the real world?",
+          "VR (virtual reality)"
+        ],
+        [
+          "Give one security risk of IoT.",
+          "Weak passwords can let attackers into a home network."
+        ],
+        [
+          "What does a hash do in a blockchain?",
+          "It works like a fingerprint for a block, so any change shows."
+        ],
+        [
+          "How does a 3D printer make an object?",
+          "It adds material layer by layer from a digital model."
+        ],
+        [
+          "Give one environmental cost of new technology.",
+          "Electricity use by data centres, or e-waste from old devices."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Discuss whether schools should use AI to mark student essays.",
+          "marks": 5,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Gives a benefit, such as speed or quick feedback",
+              "keywords": [
+                "quick",
+                "fast",
+                "time"
+              ]
+            },
+            {
+              "point": "Raises bias, mistakes or fairness",
+              "keywords": [
+                "bias",
+                "mistake",
+                "unfair",
+                "fair"
+              ]
+            },
+            {
+              "point": "Raises privacy or responsibility",
+              "keywords": [
+                "privacy",
+                "data",
+                "responsib"
+              ]
+            },
+            {
+              "point": "Suggests a role for teachers",
+              "keywords": [
+                "teacher"
+              ]
+            },
+            {
+              "point": "Reaches a judgement",
+              "keywords": [
+                "overall",
+                "on balance",
+                "in conclusion"
+              ]
+            }
+          ],
+          "modelAnswer": "AI marking is quick and could give students feedback the same day, which saves teachers' time. However, it can make mistakes, and it may be biased against unusual writing styles. Essays are also personal data, so privacy must be protected. Overall, AI could help with practice work, but a teacher should check any mark that counts and take responsibility for it."
+        },
+        {
+          "q": "Explain one benefit and one risk of using IoT devices in a hospital.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Gives a benefit, such as constant monitoring",
+              "keywords": [
+                "monitor",
+                "heart rate",
+                "sensor"
+              ]
+            },
+            {
+              "point": "Explains how patients gain",
+              "keywords": [
+                "alert",
+                "warn",
+                "quickly",
+                "earlier"
+              ]
+            },
+            {
+              "point": "Gives a risk, such as hacking or failure",
+              "keywords": [
+                "hack",
+                "attack",
+                "fail",
+                "stolen"
+              ]
+            },
+            {
+              "point": "Explains the harm",
+              "keywords": [
+                "private",
+                "harm",
+                "danger",
+                "treatment"
+              ]
+            }
+          ],
+          "modelAnswer": "A benefit is that sensors can monitor a patient's heart rate all the time and alert a nurse quickly if something changes. A risk is that connected devices can be hacked. Private medical data could be stolen, or a device could stop working, which might delay treatment."
+        }
+      ]
+    }
+  ]
+}

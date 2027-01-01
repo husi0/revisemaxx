@@ -1,0 +1,389 @@
+{
+  "slug": "pre-dp-study-skills",
+  "name": "Study skills",
+  "description": "The habits the IB Diploma expects from day one: taking useful notes, managing a two-year workload, finding and judging sources, revising in ways that actually stick, and keeping your work honest.",
+  "level": "Pre-DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/",
+  "topics": [
+    {
+      "name": "Note-taking",
+      "summary": "Turning lessons, readings and videos into short, organised notes in your own words that you can later test yourself from.",
+      "syllabus": "Extra foundation topic. It isn't one of the school units, but DP courses build on it.",
+      "notes": [
+        "Good notes are selective: you record key ideas, definitions, examples and links between them, and leave out filler, so your notes should be much shorter than the source.",
+        "Writing notes in your own words forces you to process the meaning, which helps understanding and memory far more than copying sentences word for word.",
+        "The Cornell method splits a page into a narrow cue column on the left, a wide notes column on the right and a summary box at the bottom, so every page is ready for self-testing.",
+        "Mind maps and flow charts suit topics with many connections or sequences (causes of a war, steps in a process), while linear bullet notes suit content that follows a clear order.",
+        "Abbreviations and symbols (→ for leads to, ∴ for therefore, ↑ for increase) speed up note-taking in class, but keep a consistent set so you can still read them months later.",
+        "Notes only help if you return to them: review and tidy them within a day or two, add questions in the margin, and fill gaps from the textbook while the lesson is still fresh."
+      ],
+      "definitions": [
+        ["Cornell method", "A note-taking layout with a cue column for questions or keywords, a main notes column, and a short summary at the bottom of each page."],
+        ["Paraphrase", "Restating an idea fully in your own words and sentence structure while keeping its original meaning."],
+        ["Active processing", "Doing something with information as you record it, such as summarising, questioning or linking it to what you already know, rather than copying it passively."]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "In the Cornell method, what is the left-hand cue column mainly used for?",
+          "options": ["Copying the teacher's slides word for word", "Writing questions or keywords that prompt recall of the notes beside them", "Listing the page numbers of the textbook", "Drawing diagrams that do not fit in the main column"],
+          "answer": 1,
+          "explanation": "The cue column holds short questions or keywords. Later you cover the notes column and use the cues to test whether you can recall the content."
+        },
+        {
+          "q": "A student copies a whole paragraph from a history textbook into their notes without changing it. What is the main weakness of this approach?",
+          "options": ["It takes up too little space on the page", "It makes the notes impossible to read later", "It means the student has not had to understand or select the key ideas", "It is always classed as plagiarism even in private notes"],
+          "answer": 2,
+          "explanation": "Copying word for word lets you skip the thinking. Selecting and rewording ideas is what builds understanding. Private notes are not plagiarism, but copied phrases can slip into later work, so mark any direct quotes clearly."
+        },
+        {
+          "q": "Which note format is usually best for showing how several causes link to a single event?",
+          "options": ["A mind map or concept map", "A word-for-word transcript", "A single long paragraph", "A list of page numbers"],
+          "answer": 0,
+          "explanation": "A mind map or concept map shows relationships visually, with the event in the centre and branches for each cause and how they connect."
+        },
+        {
+          "q": "When is the most useful time to first review and tidy notes from a lesson?",
+          "options": ["Only the night before the exam", "At the end of the school year", "Never, because the act of writing is enough", "Within a day or two of the lesson"],
+          "answer": 3,
+          "explanation": "Memory of a lesson fades quickly. Reviewing within a day or two lets you fix gaps and unclear points while you can still remember what was said."
+        }
+      ],
+      "flashcards": [
+        ["What goes in the bottom section of a Cornell page?", "A two or three sentence summary of the whole page in your own words."],
+        ["Why should notes be in your own words?", "Rewording makes you process the meaning, which improves understanding and memory, and it reduces the risk of copied phrases ending up in assessed work."],
+        ["How should you record a direct quote in your notes?", "Put it in quotation marks and write the source and page number next to it, so you never mistake it for your own words later."],
+        ["When does linear (bullet) note-taking work best?", "When content follows a clear order, such as a sequence of events or a step-by-step method."]
+      ],
+      "free": [
+        {
+          "q": "Describe how a student could use the Cornell method to take and then revise notes from a biology lesson.",
+          "marks": 4,
+          "commandTerm": "Describe",
+          "markScheme": [
+            { "point": "Divides the page into a main notes column, a cue column and a summary section", "keywords": ["column", "section", "divide", "split"] },
+            { "point": "Records key points in own words in the main notes column during the lesson", "keywords": ["own words", "key point", "main idea", "during the lesson", "in class"] },
+            { "point": "Adds questions or keywords in the cue column after the lesson", "keywords": ["question", "keyword", "cue", "prompt"] },
+            { "point": "Writes a summary at the bottom and later covers the notes to test recall from the cues", "keywords": ["summary", "summarise", "summarize", "cover", "test", "recall"] }
+          ],
+          "modelAnswer": "The student divides each page into a wide notes column, a narrow cue column on the left and a summary box at the bottom. During the lesson they write the key points about, say, enzymes in their own words in the notes column. Afterwards they add questions such as 'What happens to an enzyme above its optimum temperature?' in the cue column and write a short summary at the bottom. To revise, they cover the notes column and try to answer each cue question from memory, then check."
+        },
+        {
+          "q": "Explain two reasons why notes written in your own words are more useful than notes copied word for word.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "Rewording requires understanding or processing the content, which improves memory", "keywords": ["understand", "process", "think", "memory", "remember", "meaning"] },
+            { "point": "Reduces the risk of accidental plagiarism, or makes notes shorter and more selective", "keywords": ["plagiar", "shorter", "concise", "select", "academic honesty", "academic integrity"] }
+          ],
+          "modelAnswer": "To put an idea in your own words you have to understand it first, and that extra processing makes it much more likely you will remember it. Reworded notes are also shorter and more selective, and they reduce the risk of copied phrases slipping into an essay later, which could count as plagiarism."
+        }
+      ]
+    },
+    {
+      "name": "Time management",
+      "summary": "Planning and protecting your time so that coursework deadlines, revision, CAS and rest all fit into a realistic week.",
+      "syllabus": "Extra foundation topic. It isn't one of the school units, but DP courses build on it.",
+      "notes": [
+        "The IB Diploma has many long pieces of work with deadlines spread over two years (internal assessments, the extended essay, the TOK essay and exhibition, CAS), so working back from each final deadline matters more than in earlier years.",
+        "Break large tasks into small, concrete steps with their own mini-deadlines: 'write the methodology section by Friday' is easier to start than 'do the IA'.",
+        "The Eisenhower matrix sorts tasks by urgent and important, so you do important and urgent work first, schedule important but not urgent work, and limit the rest.",
+        "Short focused blocks with planned breaks, such as the Pomodoro technique (about 25 minutes of work then a 5 minute break, with a longer break after four rounds), help you start and keep concentration.",
+        "Procrastination is often about avoiding a task that feels unclear or unpleasant, so making the first step tiny and specific is one of the best fixes.",
+        "A weekly plan should include sleep, exercise and free time, because tired students learn less in the same number of hours."
+      ],
+      "definitions": [
+        ["Eisenhower matrix", "A two-by-two grid that sorts tasks by whether they are urgent and whether they are important, to decide what to do now, schedule, delegate or drop."],
+        ["Procrastination", "Putting off a task you intend to do, even though you expect the delay to make things worse."],
+        ["SMART goal", "A goal that is Specific, Measurable, Achievable, Relevant and Time-bound."]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Using the Eisenhower matrix, where does 'start research for an extended essay due in four months' belong?",
+          "options": ["Urgent and important", "Urgent but not important", "Important but not urgent", "Neither urgent nor important"],
+          "answer": 2,
+          "explanation": "The extended essay matters a lot, so it is important, but the deadline is months away, so it is not yet urgent. These tasks should be scheduled so they do not become urgent later."
+        },
+        {
+          "q": "Which of these is a SMART goal?",
+          "options": ["Get better at chemistry", "Complete 10 past-style mole calculation questions and check them by 6 pm Thursday", "Study more this term", "Try hard in the exam"],
+          "answer": 1,
+          "explanation": "It is specific (mole calculations), measurable (10 questions), achievable, relevant to chemistry, and time-bound (6 pm Thursday). The others are vague."
+        },
+        {
+          "q": "In the Pomodoro technique, what normally happens after four work periods?",
+          "options": ["The student takes a longer break", "The student stops studying for the day", "The work period is doubled", "The student switches to a new subject without a break"],
+          "answer": 0,
+          "explanation": "Each work period of about 25 minutes is followed by a short break, and after four rounds you take a longer break of roughly 15 to 30 minutes."
+        },
+        {
+          "q": "A student keeps delaying a history essay because they do not know how to begin. Which strategy best targets the cause?",
+          "options": ["Wait until they feel motivated", "Move the essay to the bottom of the to-do list", "Work on it only in the last 24 hours to create pressure", "Set a small first step, such as writing three possible arguments in 15 minutes"],
+          "answer": 3,
+          "explanation": "Procrastination often comes from a task feeling unclear. A tiny, specific first step removes that barrier and builds momentum."
+        }
+      ],
+      "flashcards": [
+        ["What does the T in SMART stand for?", "Time-bound: the goal has a clear deadline."],
+        ["Why break a big task into smaller steps?", "Small concrete steps are easier to start, easier to schedule, and show progress, which reduces procrastination."],
+        ["What is 'backwards planning'?", "Starting from a final deadline and working back to set dates for each earlier step."],
+        ["Why include sleep and exercise in a study plan?", "Rest and exercise support concentration and memory, so the hours you do study are more effective."]
+      ],
+      "free": [
+        {
+          "q": "A student has a science IA draft due in three weeks, weekly football training and a part-time job at weekends. Outline a plan they could use to meet the deadline.",
+          "marks": 4,
+          "commandTerm": "Outline",
+          "markScheme": [
+            { "point": "Breaks the IA into smaller stages (for example research, method, data collection, analysis, writing)", "keywords": ["break", "stage", "step", "smaller", "section", "chunk"] },
+            { "point": "Sets mini-deadlines working back from the due date", "keywords": ["mini-deadline", "mini deadline", "deadline", "backward", "by the end of week", "week 1", "week one"] },
+            { "point": "Schedules study time around fixed commitments such as training and work", "keywords": ["timetable", "schedule", "calendar", "around", "fixed", "free time slot", "planner"] },
+            { "point": "Builds in a buffer or review time, or prioritises the IA using urgency and importance", "keywords": ["buffer", "spare", "extra time", "review", "check", "prioriti", "important"] }
+          ],
+          "modelAnswer": "First the student breaks the IA into stages: background research, method, collecting data, processing data and writing up. Working back from the deadline, they set mini-deadlines, for example research and method by the end of week 1, data by the end of week 2 and the full draft by day 18. They put these sessions into a weekly calendar around football and their weekend job, using evenings that are free. They leave two or three days spare as a buffer in case an experiment has to be repeated."
+        },
+        {
+          "q": "Explain why the Eisenhower matrix can help a Pre-DP student manage their workload.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "Sorts tasks by urgency and importance", "keywords": ["urgent", "urgency"] },
+            { "point": "Helps the student decide what to do first or prioritise", "keywords": ["prioriti", "first", "order", "decide"] },
+            { "point": "Ensures important long-term tasks are scheduled before they become urgent, or reduces time on unimportant tasks", "keywords": ["long-term", "long term", "schedule", "before", "last minute", "last-minute", "waste", "unimportant", "drop"] }
+          ],
+          "modelAnswer": "The matrix sorts each task by whether it is urgent and whether it is important. This shows the student which tasks to do first and which can wait or be dropped. Most usefully, it highlights important but not urgent tasks, such as starting an extended essay, so they can be scheduled early instead of turning into a last-minute rush."
+        }
+      ]
+    },
+    {
+      "name": "Research skills",
+      "summary": "Finding relevant sources efficiently, judging whether they can be trusted, and recording them so they can be cited.",
+      "syllabus": "Extra foundation topic. It isn't one of the school units, but DP courses build on it.",
+      "notes": [
+        "Start research with a focused question, because a narrow question tells you which sources are relevant and stops you collecting everything on a broad topic.",
+        "Search engines and library databases respond to keywords: use specific terms, synonyms, quotation marks for exact phrases, and Boolean operators AND, OR and NOT to widen or narrow results.",
+        "A primary source is first-hand evidence from the time or the person involved (a diary, original data, a speech), while a secondary source interprets or analyses primary sources (a textbook, a review article).",
+        "Evaluate every source before you use it, for example with the CRAAP test: Currency, Relevance, Authority, Accuracy and Purpose.",
+        "Peer-reviewed journal articles have been checked by other experts before publication, which makes them more reliable for scientific claims, though not infallible.",
+        "Record full source details (author, title, date, publisher or URL, page, date accessed) as you go, because finding them again at the end of a project wastes hours."
+      ],
+      "definitions": [
+        ["Primary source", "Original, first-hand material created at the time or by someone directly involved, such as a letter, a photograph or raw experimental data."],
+        ["Secondary source", "A source that describes, interprets or analyses primary sources, such as a textbook, a documentary or a biography."],
+        ["Peer review", "The process in which experts in a field check a piece of research for quality and accuracy before it is published."]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which search will return the fewest, most focused results?",
+          "options": ["plastic OR ocean", "plastic", "\"microplastics\" AND \"coral reefs\"", "plastic OR microplastics OR ocean"],
+          "answer": 2,
+          "explanation": "AND requires both terms to appear, and quotation marks require the exact phrase, so this search is the narrowest. OR widens a search."
+        },
+        {
+          "q": "Which of these is a primary source for a study of the 1969 Moon landing?",
+          "options": ["A recorded transcript of the astronauts' radio messages from the mission", "A 2019 textbook chapter on the space race", "A documentary made 50 years later", "A website summary written by a student"],
+          "answer": 0,
+          "explanation": "The radio transcript was produced at the time by the people involved. The other options interpret the event later, so they are secondary."
+        },
+        {
+          "q": "In the CRAAP test, what does 'Authority' ask you to check?",
+          "options": ["Whether the source was published recently", "Whether the source matches your research question", "Whether the source is free to access", "Who wrote or published the source and whether they have relevant expertise"],
+          "answer": 3,
+          "explanation": "Authority is about the author or publisher: their qualifications, reputation and whether they are an expert in the field."
+        },
+        {
+          "q": "A website about the health effects of a drink is published by the company that sells the drink. Which CRAAP criterion is the biggest concern?",
+          "options": ["Currency", "Purpose", "Relevance", "Length"],
+          "answer": 1,
+          "explanation": "The company has a commercial reason to present the drink positively, so the purpose of the source (to sell) may bias the information."
+        }
+      ],
+      "flashcards": [
+        ["What does the Boolean operator OR do to a search?", "It widens the search by returning results that contain either term, useful for synonyms."],
+        ["List the five parts of the CRAAP test.", "Currency, Relevance, Authority, Accuracy, Purpose."],
+        ["Why is a narrow research question helpful?", "It tells you which sources are relevant, so you can search and read with focus instead of collecting everything."],
+        ["What details should you record for a website source?", "Author or organisation, title, date published, URL and the date you accessed it."]
+      ],
+      "free": [
+        {
+          "q": "Evaluate the reliability of a blog post, written by an anonymous author in 2012, that claims a herbal tea cures colds.",
+          "marks": 4,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            { "point": "Anonymous author means authority or expertise cannot be checked", "keywords": ["anonymous", "author", "expert", "authority", "qualif"] },
+            { "point": "The source is old or out of date, so newer research may contradict it", "keywords": ["2012", "old", "out of date", "outdated", "currency", "recent"] },
+            { "point": "No evidence of peer review or cited studies, so accuracy is doubtful", "keywords": ["evidence", "peer review", "peer-review", "cite", "study", "studies", "accura", "verify"] },
+            { "point": "Reaches a judgement, for example that it has low reliability and claims should be checked against reliable sources", "keywords": ["unreliable", "not reliable", "low reliability", "cross-check", "cross check", "corroborate", "compare with"] }
+          ],
+          "modelAnswer": "The author is anonymous, so there is no way to check whether they have medical expertise. The post is from 2012, so it may be out of date. There is no sign of peer review or references to clinical studies, so its accuracy cannot be verified, and the strong claim that the tea 'cures' colds goes beyond what most evidence supports. Overall it has low reliability, and the claim should be checked against peer-reviewed or official health sources before being used."
+        },
+        {
+          "q": "Distinguish between a primary source and a secondary source, using an example of each for a project on climate change.",
+          "marks": 3,
+          "commandTerm": "Distinguish",
+          "markScheme": [
+            { "point": "Primary source is first-hand or original material from the time or the people involved", "keywords": ["first-hand", "first hand", "original", "raw", "direct"] },
+            { "point": "Secondary source interprets, analyses or summarises primary sources", "keywords": ["interpret", "analys", "summar", "second-hand", "second hand", "about"] },
+            { "point": "Gives a valid example of each for climate change (for example temperature records or ice core data versus a textbook or news article)", "keywords": ["data", "record", "measurement", "ice core", "textbook", "article", "documentary", "report"] }
+          ],
+          "modelAnswer": "A primary source is original, first-hand material, such as the raw temperature records from a weather station or ice core measurements. A secondary source interprets or summarises primary material, such as a textbook chapter or a news article that explains what those temperature records show."
+        }
+      ]
+    },
+    {
+      "name": "Revision techniques",
+      "summary": "Evidence-based ways to move knowledge into long-term memory and practise using it under exam conditions.",
+      "syllabus": "Extra foundation topic. It isn't one of the school units, but DP courses build on it.",
+      "notes": [
+        "Retrieval practice (testing yourself from memory with flashcards, blank-page recall or practice questions) builds stronger memories than rereading or highlighting.",
+        "Spaced practice means returning to a topic several times with growing gaps between sessions, which works against the forgetting curve far better than one long cram.",
+        "Interleaving mixes different topics or question types in one session, so you learn to choose the right method instead of repeating the same one on autopilot.",
+        "Elaboration (asking 'why' and 'how' and linking new ideas to ones you know) and dual coding (pairing words with diagrams or timelines) make knowledge easier to recall.",
+        "Rereading notes feels productive because the material looks familiar, but recognising something is not the same as being able to recall and use it in an exam.",
+        "Practise under exam conditions with timed questions and use mark schemes to check your answers, so you learn command terms and how marks are awarded."
+      ],
+      "definitions": [
+        ["Retrieval practice", "Actively recalling information from memory, for example by self-testing, rather than looking at it again."],
+        ["Spaced practice", "Spreading study of a topic over several sessions separated by increasing time gaps instead of cramming it in one go."],
+        ["Interleaving", "Mixing practice of different topics or problem types within a single study session."]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which revision method is best supported by research for long-term memory?",
+          "options": ["Highlighting the textbook", "Rereading notes several times", "Copying notes out neatly", "Answering practice questions from memory"],
+          "answer": 3,
+          "explanation": "Answering questions from memory is retrieval practice, which strengthens recall. Highlighting, rereading and copying are mostly passive."
+        },
+        {
+          "q": "A student revises photosynthesis on Monday, again on Wednesday, then the following Monday, then two weeks later. Which technique is this?",
+          "options": ["Interleaving", "Spaced practice", "Dual coding", "Massed practice"],
+          "answer": 1,
+          "explanation": "Returning to the same topic with increasing gaps between sessions is spaced practice. Massed practice is cramming in one block."
+        },
+        {
+          "q": "In a maths session, a student mixes questions on trigonometry, quadratics and sequences in random order. What is the main benefit?",
+          "options": ["They must decide which method each question needs", "It makes the session shorter", "It avoids the need for a mark scheme", "It means they only practise their favourite topic"],
+          "answer": 0,
+          "explanation": "Interleaving trains you to recognise which method fits a problem, which is exactly what an exam paper demands."
+        },
+        {
+          "q": "Why can rereading notes give a false sense of being ready for an exam?",
+          "options": ["Notes are always inaccurate", "Rereading takes too little time", "Familiar material feels known even if you cannot recall it unaided", "Rereading uses retrieval practice too much"],
+          "answer": 2,
+          "explanation": "Recognising material when it is in front of you is easier than recalling it from a blank page, so rereading can make you overestimate how well you know it."
+        }
+      ],
+      "flashcards": [
+        ["What is the 'forgetting curve'?", "The pattern, first described by Hermann Ebbinghaus, in which memory of new information drops quickly unless it is reviewed."],
+        ["Give two forms of retrieval practice.", "Any two of: flashcards, blank-page recall, practice questions, past-style papers, explaining a topic aloud without notes."],
+        ["What is dual coding?", "Combining words with visuals, such as a labelled diagram or a timeline, so there are two routes to recall the idea."],
+        ["How should you use a mark scheme after a practice question?", "Compare your answer point by point, note which marks you missed and why, and redo the question later."]
+      ],
+      "free": [
+        {
+          "q": "Explain why spaced retrieval practice is more effective than cramming the night before an exam.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "Retrieval practice means recalling from memory, which strengthens memory more than rereading", "keywords": ["recall", "from memory", "retriev", "self-test", "self test", "test yourself"] },
+            { "point": "Spacing means revisiting a topic over several sessions with gaps", "keywords": ["gap", "spread", "several sessions", "over time", "interval", "revisit"] },
+            { "point": "Each review interrupts forgetting, or the effort of recalling after a gap makes the memory stronger and longer lasting", "keywords": ["forget", "long-term", "long term", "longer", "stronger", "last"] },
+            { "point": "Cramming may help briefly but the information is quickly forgotten, and it causes fatigue or stress", "keywords": ["short-term", "short term", "quickly forgotten", "forgotten", "tired", "fatigue", "stress", "sleep"] }
+          ],
+          "modelAnswer": "Retrieval practice means pulling information out of memory, for example with flashcards or questions, and this strengthens memories more than rereading. Spacing these sessions over days and weeks means you revisit each topic just as you start to forget it, and the effort of recalling after a gap makes the memory longer lasting. Cramming may let you hold information for a few hours, but it is quickly forgotten afterwards and it costs sleep, which makes you tired and stressed on exam day."
+        },
+        {
+          "q": "Design a one-week revision plan for two subjects that uses at least two evidence-based techniques. Justify your choices.",
+          "marks": 4,
+          "commandTerm": "Design",
+          "markScheme": [
+            { "point": "Includes a technique based on retrieval or self-testing", "keywords": ["flashcard", "retriev", "practice question", "self-test", "self test", "blank page", "past paper", "past-style"] },
+            { "point": "Spaces topics across different days rather than one block", "keywords": ["spac", "different days", "revisit", "monday", "day 1", "return"] },
+            { "point": "Mixes topics or subjects within sessions (interleaving) or uses another valid technique such as dual coding", "keywords": ["interleav", "mix", "dual coding", "diagram", "elaborat"] },
+            { "point": "Justifies at least one choice with a reason linked to memory or exam performance", "keywords": ["because", "so that", "strengthen", "memory", "remember", "recall"] }
+          ],
+          "modelAnswer": "Monday: 30 minutes of biology flashcards on cells and 30 minutes of mixed history questions. Wednesday: blank-page recall of cells, then a timed history essay plan. Friday: mixed biology questions covering cells and enzymes. Sunday: redo every question I got wrong in both subjects. I use flashcards and blank-page recall because retrieval practice strengthens memory more than rereading. I return to each topic on different days so it is spaced, which slows forgetting, and I mix question types so I learn to pick the right approach, as I will need to in the exam."
+        }
+      ]
+    },
+    {
+      "name": "Academic honesty",
+      "summary": "Producing work that is your own, crediting other people's ideas properly, and understanding what the IB treats as academic misconduct.",
+      "syllabus": "Extra foundation topic. It isn't one of the school units, but DP courses build on it.",
+      "notes": [
+        "The IB calls this academic integrity: every piece of work you submit must be your own, and any idea, words, data, image or tool output from someone else must be acknowledged.",
+        "Plagiarism is presenting someone else's words or ideas as your own, and it covers paraphrasing without a citation as well as copying word for word.",
+        "Collaboration (working together on shared tasks when allowed) is fine, but collusion (helping someone else submit work as their own, or letting them copy yours) is misconduct for both students.",
+        "Other forms of misconduct include duplicating the same work for two assessment components, fabricating or altering data, and cheating in an exam, for example bringing in unauthorised material.",
+        "Each in-text citation should link to a full entry in a bibliography or works cited list, and you must use one recognised style (such as APA or MLA) consistently.",
+        "AI tools such as chatbots must be treated like any other source: the IB expects you to acknowledge any AI-generated material you use, and the work you submit must still be your own thinking and writing."
+      ],
+      "definitions": [
+        ["Plagiarism", "Presenting another person's words, ideas or work as your own without proper acknowledgement."],
+        ["Collusion", "Supporting another student's misconduct, for example by allowing your work to be copied or submitted by someone else."],
+        ["Citation", "A reference in your text that shows where a specific idea, quote or piece of data came from, linked to a full entry in the bibliography."]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A student rewrites a paragraph from a journal article in their own words but does not cite it. Is this plagiarism?",
+          "options": ["No, because the words are different", "No, as long as the article is listed in the bibliography only", "Yes, because the idea still belongs to the original author and needs an in-text citation", "Only if more than half the words are the same"],
+          "answer": 2,
+          "explanation": "Paraphrasing changes the words but the idea is still someone else's, so it needs an in-text citation as well as a bibliography entry."
+        },
+        {
+          "q": "Two students write separate lab reports after collecting data together, as their teacher allowed. One then lets the other copy their conclusion. What best describes this?",
+          "options": ["Collusion", "Collaboration", "Duplication", "Fair use"],
+          "answer": 0,
+          "explanation": "Sharing data when permitted is collaboration, but letting someone copy your conclusion so they can submit it as their own is collusion."
+        },
+        {
+          "q": "Which of these does NOT normally need a citation?",
+          "options": ["A statistic from a government report", "A graph copied from a website", "A paraphrased argument from a historian", "The fact that water is made of hydrogen and oxygen"],
+          "answer": 3,
+          "explanation": "Widely known, easily checked facts are common knowledge. Statistics, images and other people's arguments must be cited."
+        },
+        {
+          "q": "A student uses a chatbot to suggest an outline for an essay and keeps some of its structure. What should they do?",
+          "options": ["Nothing, because AI output is not a real source", "Acknowledge the AI tool's use, following school and IB guidance", "Delete their own ideas and submit the chatbot text", "Cite the chatbot only if a teacher asks"],
+          "answer": 1,
+          "explanation": "The IB expects AI-generated material to be acknowledged like any other source, and the submitted work must still be the student's own."
+        }
+      ],
+      "flashcards": [
+        ["What is the difference between collaboration and collusion?", "Collaboration is permitted teamwork; collusion is helping another student present work as their own, such as letting them copy you."],
+        ["What is 'duplication of work'?", "Submitting the same piece of work, or a large part of it, for two different assessment components."],
+        ["Why must a citation appear in the text, not only in the bibliography?", "The reader needs to know exactly which idea or quote came from which source at the point it is used."],
+        ["What is data fabrication?", "Making up or altering results, for example inventing measurements for a lab report."]
+      ],
+      "free": [
+        {
+          "q": "Explain the difference between plagiarism and collusion, giving an example of each.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "Plagiarism is presenting someone else's words or ideas as your own without acknowledgement", "keywords": ["someone else's", "another person", "without acknowledg", "without citing", "without citation", "as your own", "as their own"] },
+            { "point": "Valid example of plagiarism (for example copying or paraphrasing a website without citing it)", "keywords": ["copy", "website", "paraphras", "article", "book"] },
+            { "point": "Collusion is supporting another student's misconduct, such as allowing your work to be copied or submitted", "keywords": ["another student", "allow", "let", "help", "support", "share"] },
+            { "point": "Valid example of collusion (for example sending your essay to a friend who submits parts of it)", "keywords": ["friend", "classmate", "send", "copy your", "copies your", "copied my"] }
+          ],
+          "modelAnswer": "Plagiarism is presenting someone else's words or ideas as your own without acknowledging them, for example paraphrasing a paragraph from a website into an essay without a citation. Collusion is supporting another student's misconduct, for example sending your finished essay to a friend who then copies sections of it into their own work. In collusion both students can be penalised."
+        },
+        {
+          "q": "Suggest three habits that help a student avoid accidental plagiarism during a research project.",
+          "marks": 3,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            { "point": "Record full source details while researching", "keywords": ["record", "source details", "note the source", "keep track", "reference list", "bibliography"] },
+            { "point": "Mark direct quotes clearly in notes with quotation marks", "keywords": ["quotation mark", "quote", "speech mark", "inverted comma"] },
+            { "point": "Cite as you write, or check the draft with a citation style or similarity checker", "keywords": ["cite as", "in-text", "in text", "citation", "apa", "mla", "check", "turnitin"] }
+          ],
+          "modelAnswer": "First, record the author, title, date and URL or page of every source as soon as you read it. Second, put any exact words you copy into notes inside quotation marks with the source next to them, so you never mistake them for your own. Third, add in-text citations as you write each paragraph, in one consistent style such as APA, instead of trying to add them all at the end."
+        }
+      ]
+    }
+  ]
+}

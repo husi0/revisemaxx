@@ -1,0 +1,484 @@
+{
+ "also": [],
+ "questions": [
+  {
+   "topic": "A.1 Kinematics",
+   "title": "A ball kicked across a field",
+   "context": "A ball is kicked from flat ground at 20 m s⁻¹, at 30° above the horizontal. Ignore air resistance unless you are told otherwise. Use g = 9.81 m s⁻².",
+   "parts": [
+    {
+     "q": "Calculate the horizontal and the vertical component of the initial velocity.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Horizontal: 20 cos 30° = 17 m s⁻¹",
+      "Vertical: 20 sin 30° = 10 m s⁻¹"
+     ],
+     "modelAnswer": "Horizontal: 20 cos 30° = 17 m s⁻¹. Vertical: 20 sin 30° = 10 m s⁻¹."
+    },
+    {
+     "q": "Determine the maximum height of the ball.",
+     "marks": 2,
+     "commandTerm": "Determine",
+     "points": [
+      "Uses v² = u² + 2as with v = 0 for the vertical motion",
+      "5.1 m"
+     ],
+     "modelAnswer": "At the highest point the vertical velocity is zero. 0 = 10² − 2 × 9.81 × h, so h = 100 ÷ 19.62 = 5.1 m."
+    },
+    {
+     "q": "Determine the horizontal distance the ball travels before it lands.",
+     "marks": 3,
+     "commandTerm": "Determine",
+     "points": [
+      "Time to the top is 10 ÷ 9.81 = 1.02 s",
+      "Total time is 2.04 s",
+      "Distance is 17.3 × 2.04 = 35 m"
+     ],
+     "modelAnswer": "Time to the top: 10 ÷ 9.81 = 1.02 s. The total time is twice this, 2.04 s. The horizontal velocity is constant, so the distance is 17.3 × 2.04 = 35 m."
+    },
+    {
+     "q": "Describe how air resistance would change the maximum height, the range and the shape of the path.",
+     "marks": 3,
+     "commandTerm": "Describe",
+     "points": [
+      "The maximum height is lower",
+      "The range is shorter",
+      "The path isn't symmetrical: it falls more steeply than it rises"
+     ],
+     "modelAnswer": "Air resistance acts against the motion, so the ball reaches a lower maximum height and lands closer. The path is no longer a symmetrical parabola, because the ball comes down more steeply than it went up."
+    }
+   ]
+  },
+  {
+   "topic": "A.2 Forces and momentum",
+   "title": "A car hits a van",
+   "context": "A car of mass 1 200 kg moves at 18 m s⁻¹ and hits a van of mass 1 500 kg that isn't moving. They stick together.",
+   "parts": [
+    {
+     "q": "State the principle of conservation of linear momentum.",
+     "marks": 1,
+     "commandTerm": "State",
+     "points": [
+      "The total momentum of a system stays constant if no resultant external force acts on it"
+     ],
+     "modelAnswer": "The total momentum of a system stays constant as long as no resultant external force acts on it."
+    },
+    {
+     "q": "Calculate the speed of the car and van just after the collision.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "1 200 × 18 = (1 200 + 1 500) × v",
+      "8.0 m s⁻¹"
+     ],
+     "modelAnswer": "1 200 × 18 = 2 700 × v, so v = 21 600 ÷ 2 700 = 8.0 m s⁻¹."
+    },
+    {
+     "q": "Show that the collision is inelastic.",
+     "marks": 3,
+     "commandTerm": "Show that",
+     "points": [
+      "Kinetic energy before = ½ × 1 200 × 18² = 1.9 × 10⁵ J",
+      "Kinetic energy after = ½ × 2 700 × 8.0² = 8.6 × 10⁴ J",
+      "Kinetic energy isn't conserved, so the collision is inelastic"
+     ],
+     "modelAnswer": "Before: ½ × 1 200 × 18² = 1.94 × 10⁵ J. After: ½ × 2 700 × 8.0² = 8.6 × 10⁴ J. Kinetic energy is lost, so the collision is inelastic."
+    },
+    {
+     "q": "The collision lasts 0.20 s. Calculate the average force on the van.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Change in momentum of the van = 1 500 × 8.0 = 1.2 × 10⁴ N s",
+      "6.0 × 10⁴ N"
+     ],
+     "modelAnswer": "The momentum of the van changes by 1 500 × 8.0 = 12 000 N s. F = 12 000 ÷ 0.20 = 6.0 × 10⁴ N."
+    },
+    {
+     "q": "Explain how a crumple zone makes the force on the passengers smaller.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "It makes the collision last longer",
+      "The change in momentum is the same, so the force (rate of change of momentum) is smaller"
+     ],
+     "modelAnswer": "The crumple zone folds up and makes the collision last longer. The change in momentum is the same, and force is the change in momentum divided by time, so the average force is smaller."
+    }
+   ]
+  },
+  {
+   "topic": "A.3 Work, energy and power",
+   "title": "A motor that lifts bricks",
+   "context": "An electric motor with an input power of 6.0 kW lifts 800 kg of bricks through 12 m at a constant speed. This takes 20 s. Use g = 9.81 m s⁻².",
+   "parts": [
+    {
+     "q": "Calculate the useful work done on the bricks.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "W = mgh = 800 × 9.81 × 12",
+      "9.4 × 10⁴ J"
+     ],
+     "modelAnswer": "W = mgh = 800 × 9.81 × 12 = 9.4 × 10⁴ J."
+    },
+    {
+     "q": "Calculate the efficiency of the motor.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Useful power = 9.4 × 10⁴ ÷ 20 = 4.7 × 10³ W",
+      "0.78 or 78%"
+     ],
+     "modelAnswer": "Useful power is 9.42 × 10⁴ ÷ 20 = 4.7 × 10³ W. Efficiency is 4.7 × 10³ ÷ 6.0 × 10³ = 0.78, or 78%."
+    },
+    {
+     "q": "Explain what happens to the rest of the energy supplied to the motor.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "It's transferred to thermal energy in the motor (friction or heating in the coils)",
+      "It spreads out into the surroundings, some of it as sound"
+     ],
+     "modelAnswer": "The rest becomes thermal energy, because of friction in the moving parts and heating in the coils of the motor. It spreads into the surroundings, together with a little sound."
+    },
+    {
+     "q": "One brick falls from a height of 12 m. Determine its speed just before it hits the ground, and state the assumption you make.",
+     "marks": 3,
+     "commandTerm": "Determine",
+     "points": [
+      "mgh = ½mv²",
+      "v = √(2 × 9.81 × 12) = 15 m s⁻¹",
+      "Air resistance is ignored"
+     ],
+     "modelAnswer": "The potential energy becomes kinetic energy: mgh = ½mv², so v = √(2 × 9.81 × 12) = 15 m s⁻¹. This ignores air resistance."
+    }
+   ]
+  },
+  {
+   "topic": "B.1 Thermal energy transfers",
+   "title": "Heating water in a beaker",
+   "context": "A 500 W heater at the bottom of a beaker heats 0.25 kg of water. The specific heat capacity of water is 4 180 J kg⁻¹ K⁻¹.",
+   "parts": [
+    {
+     "q": "Calculate the energy needed to heat the water from 20 °C to 80 °C.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Q = mcΔT = 0.25 × 4 180 × 60",
+      "6.3 × 10⁴ J"
+     ],
+     "modelAnswer": "Q = mcΔT = 0.25 × 4 180 × 60 = 6.3 × 10⁴ J."
+    },
+    {
+     "q": "Calculate the shortest time this could take.",
+     "marks": 1,
+     "commandTerm": "Calculate",
+     "points": [
+      "125 s (accept 130 s)"
+     ],
+     "modelAnswer": "t = 62 700 ÷ 500 = 125 s."
+    },
+    {
+     "q": "Explain why the real time is longer.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Energy is transferred to the beaker and the surroundings",
+      "So less than 500 W heats the water"
+     ],
+     "modelAnswer": "Some energy heats the beaker and some is lost to the air, so less than 500 J reaches the water each second."
+    },
+    {
+     "q": "The water reaches 100 °C and boils. Explain, in terms of particles, why its temperature stays constant although the heater is still on.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The energy goes into separating the molecules (overcoming the forces between them)",
+      "The potential energy of the molecules increases",
+      "Their average kinetic energy stays the same, and temperature is a measure of average kinetic energy"
+     ],
+     "modelAnswer": "While the water boils, the energy is used to overcome the forces between the molecules. Their potential energy increases, but their average kinetic energy doesn't. Temperature is a measure of average kinetic energy, so it stays constant."
+    },
+    {
+     "q": "Outline how convection spreads thermal energy through the water.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Warm water at the bottom expands and becomes less dense, so it rises",
+      "Cooler, denser water sinks to take its place, which makes a current"
+     ],
+     "modelAnswer": "Water near the heater warms up, expands and becomes less dense, so it rises. Cooler, denser water sinks and takes its place, and this makes a convection current."
+    }
+   ]
+  },
+  {
+   "topic": "B.3 Gas laws",
+   "title": "Gas in a sealed container",
+   "context": "A sealed container with a fixed volume of 3.0 × 10⁻³ m³ holds an ideal gas at a pressure of 2.0 × 10⁵ Pa and a temperature of 300 K. Use R = 8.31 J K⁻¹ mol⁻¹.",
+   "parts": [
+    {
+     "q": "Calculate the amount of gas, in moles.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "n = PV ÷ RT = (2.0 × 10⁵ × 3.0 × 10⁻³) ÷ (8.31 × 300)",
+      "0.24 mol"
+     ],
+     "modelAnswer": "n = PV ÷ RT = (2.0 × 10⁵ × 3.0 × 10⁻³) ÷ (8.31 × 300) = 0.24 mol."
+    },
+    {
+     "q": "The gas is heated to 450 K and its volume stays the same. Calculate the new pressure.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "P ÷ T is constant",
+      "3.0 × 10⁵ Pa"
+     ],
+     "modelAnswer": "The volume is constant, so P ÷ T is constant. P = 2.0 × 10⁵ × 450 ÷ 300 = 3.0 × 10⁵ Pa."
+    },
+    {
+     "q": "Explain, using the movement of the molecules, why the pressure rises.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The molecules have a higher average speed (kinetic energy)",
+      "They hit the walls more often",
+      "Each collision has a bigger change in momentum, so the force on the walls, and the pressure, is larger"
+     ],
+     "modelAnswer": "At a higher temperature the molecules move faster on average. They hit the walls more often, and each collision has a larger change in momentum. The average force on the walls is larger, so the pressure is higher."
+    },
+    {
+     "q": "State two assumptions of the ideal gas model.",
+     "marks": 2,
+     "commandTerm": "State",
+     "points": [
+      "The volume of the molecules is negligible compared with the volume of the gas",
+      "There are no forces between the molecules except during collisions",
+      "Collisions are elastic",
+      "The molecules move randomly",
+      "Collisions take a negligible time"
+     ],
+     "modelAnswer": "The molecules take up a negligible volume, and there are no forces between them except when they collide."
+    }
+   ]
+  },
+  {
+   "topic": "B.5 Current and circuits",
+   "title": "A battery with internal resistance",
+   "context": "A battery with an emf of 12 V and an internal resistance of 2.0 Ω is connected to a 4.0 Ω resistor.",
+   "parts": [
+    {
+     "q": "Calculate the current in the circuit.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "ε = I(R + r), so I = 12 ÷ (4.0 + 2.0)",
+      "2.0 A"
+     ],
+     "modelAnswer": "I = ε ÷ (R + r) = 12 ÷ 6.0 = 2.0 A."
+    },
+    {
+     "q": "Calculate the potential difference across the terminals of the battery.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "V = ε − Ir = 12 − 2.0 × 2.0 (or V = IR)",
+      "8.0 V"
+     ],
+     "modelAnswer": "V = ε − Ir = 12 − 2.0 × 2.0 = 8.0 V."
+    },
+    {
+     "q": "Calculate the power dissipated in the 4.0 Ω resistor.",
+     "marks": 1,
+     "commandTerm": "Calculate",
+     "points": [
+      "16 W"
+     ],
+     "modelAnswer": "P = I²R = 2.0² × 4.0 = 16 W."
+    },
+    {
+     "q": "A second 4.0 Ω resistor is connected in parallel with the first. Explain what happens to the current in the battery and to the terminal potential difference.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "The total external resistance falls (to 2.0 Ω)",
+      "The current in the battery rises (to 3.0 A)",
+      "The potential difference lost across the internal resistance rises (to 6.0 V)",
+      "The terminal potential difference falls (to 6.0 V)"
+     ],
+     "modelAnswer": "Two equal resistors in parallel have half the resistance, 2.0 Ω. The current rises to 12 ÷ (2.0 + 2.0) = 3.0 A. More potential difference is lost across the internal resistance, 3.0 × 2.0 = 6.0 V, so the terminal potential difference falls from 8.0 V to 6.0 V."
+    }
+   ]
+  },
+  {
+   "topic": "C.3 Wave phenomena",
+   "title": "Light through two slits",
+   "context": "Coherent light with a wavelength of 6.0 × 10⁻⁷ m passes through two narrow slits 0.40 mm apart and falls on a screen 2.0 m away.",
+   "parts": [
+    {
+     "q": "Explain how the bright and the dark fringes form.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Light diffracts at each slit and the waves overlap (superpose)",
+      "Bright: the path difference is a whole number of wavelengths, so the waves arrive in phase and interfere constructively",
+      "Dark: the path difference is a whole number of wavelengths plus a half, so they arrive in antiphase and interfere destructively"
+     ],
+     "modelAnswer": "Light spreads out at each slit and the two sets of waves overlap. Where the path difference is a whole number of wavelengths they arrive in phase, add up and give a bright fringe. Where it's an odd number of half wavelengths they arrive in antiphase, cancel and give a dark fringe."
+    },
+    {
+     "q": "Calculate the distance between neighbouring bright fringes.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "s = λD ÷ d = (6.0 × 10⁻⁷ × 2.0) ÷ (0.40 × 10⁻³)",
+      "3.0 × 10⁻³ m"
+     ],
+     "modelAnswer": "s = λD ÷ d = (6.0 × 10⁻⁷ × 2.0) ÷ (4.0 × 10⁻⁴) = 3.0 × 10⁻³ m, or 3.0 mm."
+    },
+    {
+     "q": "Predict what happens to the distance between fringes when (i) the slits are moved closer together and (ii) blue light is used instead.",
+     "marks": 2,
+     "commandTerm": "Predict",
+     "points": [
+      "(i) It increases",
+      "(ii) It decreases, because blue light has a shorter wavelength"
+     ],
+     "modelAnswer": "(i) s = λD ÷ d, so a smaller d gives a larger distance. (ii) Blue light has a shorter wavelength, so the fringes are closer together."
+    },
+    {
+     "q": "Explain why two separate lamps would not give a pattern of fringes that you could see.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Two lamps aren't coherent",
+      "Their phase difference keeps changing, so the pattern changes too fast to see"
+     ],
+     "modelAnswer": "Two lamps aren't coherent. The phase difference between their waves changes randomly and very fast, so the places of constructive and destructive interference keep moving and no steady pattern appears."
+    }
+   ]
+  },
+  {
+   "topic": "D.1 Gravitational fields",
+   "title": "A satellite in orbit",
+   "context": "A satellite moves in a circular orbit 4.0 × 10⁵ m above the surface of the Earth. The mass of the Earth is 5.97 × 10²⁴ kg and its radius is 6.37 × 10⁶ m. Use G = 6.67 × 10⁻¹¹ N m² kg⁻².",
+   "parts": [
+    {
+     "q": "Calculate the gravitational field strength at the height of the satellite.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Uses r = 6.77 × 10⁶ m, measured from the centre of the Earth",
+      "8.7 N kg⁻¹"
+     ],
+     "modelAnswer": "r = 6.37 × 10⁶ + 4.0 × 10⁵ = 6.77 × 10⁶ m. g = GM ÷ r² = (6.67 × 10⁻¹¹ × 5.97 × 10²⁴) ÷ (6.77 × 10⁶)² = 8.7 N kg⁻¹."
+    },
+    {
+     "q": "Show that the speed of the satellite is about 7.7 × 10³ m s⁻¹.",
+     "marks": 3,
+     "commandTerm": "Show that",
+     "points": [
+      "The gravitational force is the centripetal force: GMm ÷ r² = mv² ÷ r",
+      "v = √(GM ÷ r)",
+      "Substitution that gives 7.67 × 10³ m s⁻¹"
+     ],
+     "modelAnswer": "The gravitational force provides the centripetal force: GMm ÷ r² = mv² ÷ r, so v = √(GM ÷ r) = √(3.98 × 10¹⁴ ÷ 6.77 × 10⁶) = 7.67 × 10³ m s⁻¹, which is about 7.7 × 10³ m s⁻¹."
+    },
+    {
+     "q": "Calculate the time for one orbit.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "T = 2πr ÷ v",
+      "5.5 × 10³ s (about 92 minutes)"
+     ],
+     "modelAnswer": "T = 2πr ÷ v = 2π × 6.77 × 10⁶ ÷ 7.67 × 10³ = 5.5 × 10³ s, about 92 minutes."
+    },
+    {
+     "q": "Explain why an astronaut in the satellite feels weightless although gravity still acts on them.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The astronaut and the satellite are both in free fall, with the same acceleration towards the Earth",
+      "So there is no contact (normal) force on the astronaut"
+     ],
+     "modelAnswer": "The astronaut and the satellite fall towards the Earth with the same acceleration. The floor doesn't push on the astronaut, and without this contact force they feel weightless."
+    }
+   ]
+  },
+  {
+   "topic": "E.3 Radioactive decay",
+   "title": "Measuring a half-life",
+   "context": "A detector close to a radioactive source gave these readings. With no source there, the detector counts 20 per minute from background radiation.",
+   "table": {
+    "head": [
+     "Time (min)",
+     "Reading (counts per minute)"
+    ],
+    "rows": [
+     [
+      "0",
+      "820"
+     ],
+     [
+      "5",
+      "420"
+     ],
+     [
+      "10",
+      "220"
+     ],
+     [
+      "15",
+      "120"
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "q": "Determine the half-life of the source, allowing for the background count.",
+     "marks": 3,
+     "commandTerm": "Determine",
+     "points": [
+      "Subtracts 20 from each reading: 800, 400, 200, 100",
+      "The corrected count halves every 5 minutes",
+      "5.0 minutes"
+     ],
+     "modelAnswer": "Without the background the counts are 800, 400, 200 and 100. The count halves every 5 minutes, so the half-life is 5.0 minutes."
+    },
+    {
+     "q": "Predict the reading on the detector after 20 minutes.",
+     "marks": 2,
+     "commandTerm": "Predict",
+     "points": [
+      "The corrected count is 50",
+      "50 + 20 = 70 counts per minute"
+     ],
+     "modelAnswer": "After another half-life the corrected count is 50. With the background, the detector reads 70 counts per minute."
+    },
+    {
+     "q": "State what it means that radioactive decay is random and spontaneous.",
+     "marks": 2,
+     "commandTerm": "State",
+     "points": [
+      "Random: we can't predict which nucleus will decay next, or when",
+      "Spontaneous: it isn't affected by outside conditions such as temperature or pressure"
+     ],
+     "modelAnswer": "Random means that nobody can predict when a certain nucleus will decay. Spontaneous means that the decay isn't caused or changed by outside conditions such as temperature or pressure."
+    },
+    {
+     "q": "The source emits beta-minus radiation. Outline what happens in the nucleus, and how a test with absorbers could show that the radiation is beta and not alpha or gamma.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "A neutron turns into a proton, and an electron and an antineutrino are emitted",
+      "It passes through paper, so it isn't alpha",
+      "A few millimetres of aluminium stop it, so it isn't gamma"
+     ],
+     "modelAnswer": "In the nucleus a neutron turns into a proton and emits an electron and an antineutrino. Paper would stop alpha radiation but not beta. A few millimetres of aluminium stop beta radiation but let most gamma radiation through."
+    }
+   ]
+  }
+ ]
+}

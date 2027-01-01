@@ -1,0 +1,923 @@
+{
+ "also": [],
+ "questions": [
+  {
+   "topic": "2.1 Change",
+   "title": "Who drives change?",
+   "parts": [
+    {
+     "q": "Define technological determinism.",
+     "marks": 2,
+     "commandTerm": "Define",
+     "points": [
+      "The view that technology is the main cause of social change",
+      "And that society has to adapt to it"
+     ],
+     "modelAnswer": "It is the idea that technology drives how society changes, and that people mainly have to adapt."
+    },
+    {
+     "q": "Explain, with the example of smartphones, why many researchers think that change goes both ways.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Phones changed how people meet, pay and get news",
+      "People also use phones in ways nobody had planned",
+      "Companies react to what users want",
+      "Laws and schools limit their use, so society also shapes technology"
+     ],
+     "modelAnswer": "Phones changed habits, for example how we find our way. But users invented new uses, firms changed the phones after seeing them, and many schools have banned phones in class. So technology and society shape each other."
+    },
+    {
+     "q": "Suggest two groups that may be affected differently when a bank closes its branches and works only online.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Young people with smartphones gain time",
+      "Older people, or people without internet, lose access"
+     ],
+     "modelAnswer": "People with a smartphone save time. Older people without one can no longer pay their bills alone."
+    }
+   ]
+  },
+  {
+   "topic": "2.2 Expression",
+   "title": "Speaking freely online",
+   "parts": [
+    {
+     "q": "Explain how the format of a platform shapes what people say on it.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Limits on length lead to short, sharp messages",
+      "Likes and rankings reward posts that cause strong feelings",
+      "Filters, sounds and templates lead to similar content"
+     ],
+     "modelAnswer": "A short limit leaves no room for detail. As posts with strong feelings get more likes, people write more extreme things. Ready-made sounds and filters make many videos look alike."
+    },
+    {
+     "q": "Discuss whether platforms should delete posts that are offensive but legal.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "Offensive posts can drive others out of the discussion",
+      "Platforms are private and may set rules",
+      "Companies then decide what millions may say",
+      "Rules may be applied unevenly, so clear rules and a way to appeal are needed"
+     ],
+     "modelAnswer": "Hateful posts can silence others, so removing them can protect free speech for many. But a few companies would decide what may be said, and software often makes mistakes. Clear rules, reasons for each decision and the chance to appeal are the least that users should get."
+    },
+    {
+     "q": "Outline one legal question about memes or remixes.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "They use pictures or music that belong to someone else (copyright)",
+      "Some laws allow parody or quotation within limits"
+     ],
+     "modelAnswer": "A meme often uses a protected picture. Many countries allow parody, but the limits aren't clear everywhere."
+    }
+   ]
+  },
+  {
+   "topic": "2.3 Identity",
+   "title": "The profile that isn't you",
+   "parts": [
+    {
+     "q": "Distinguish between the identity that people present online and the one that systems make from data.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Presented: chosen name, pictures and posts",
+      "Made from data: age, interests or income guessed from clicks and places",
+      "The person often doesn't see the second one and can't correct it"
+     ],
+     "modelAnswer": "People choose how they show themselves in posts. Systems build another profile from clicks, purchases and places. The person usually can't see this profile and may not agree with it."
+    },
+    {
+     "q": "Explain how a wrong data profile can harm a person.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Refusal of a loan or a job",
+      "Advertising that uses a weakness, such as gambling",
+      "It is hard to find out about it and to correct it"
+     ],
+     "modelAnswer": "A bank's software may see someone as risky because of where they live, and refuse a loan. The person may never learn the reason."
+    },
+    {
+     "q": "Discuss whether people should have to use their real names on social media.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "It may lower abuse, as people can be held responsible",
+      "Studies and cases show that people also insult others under real names",
+      "Anonymity protects critics of governments, victims and minorities",
+      "A compromise is that the platform knows the name but doesn't show it"
+     ],
+     "modelAnswer": "Real names could make people think twice. But many insults come from people who use their names, and a false name protects those who live in danger. If the platform knows the identity without showing it, crimes can still be followed up."
+    }
+   ]
+  },
+  {
+   "topic": "2.4 Power",
+   "title": "Platforms with power",
+   "parts": [
+    {
+     "q": "Explain how network effects help a messaging service to become dominant.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Each new user makes the service more useful for the others",
+      "So people join the service where their friends are",
+      "Leaving is hard, and new competitors have no chance"
+     ],
+     "modelAnswer": "A messenger is useful only if friends use it. So people join the largest one, which makes it larger still. A better but empty service can hardly compete."
+    },
+    {
+     "q": "Evaluate two ways in which governments can limit the power of large technology companies.",
+     "marks": 4,
+     "commandTerm": "Evaluate",
+     "points": [
+      "Data protection laws give users rights over their data",
+      "They work only if they are enforced, and people often click \"agree\" anyway",
+      "Competition law can fine companies or force them to open their systems",
+      "Cases take years, and companies act worldwide"
+     ],
+     "modelAnswer": "Data protection laws such as the GDPR give people rights, but most just click \"agree\". Competition law can force messengers to work together, but cases take years. Both work better when many countries act together."
+    },
+    {
+     "q": "Outline how users themselves can have power over a platform.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "They can leave, protest or change how they use it",
+      "Such as a boycott, a hashtag campaign or a change to another service"
+     ],
+     "modelAnswer": "When many users protest or switch to another service, the platform loses income and often changes its rules."
+    }
+   ]
+  },
+  {
+   "topic": "2.5 Space",
+   "title": "Maps and invisible borders",
+   "parts": [
+    {
+     "q": "Explain why a digital map is never completely neutral.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Someone decides what is shown, such as shops that pay",
+      "Names and borders that are disputed may differ from country to country",
+      "Poorer areas may have less detail"
+     ],
+     "modelAnswer": "Makers decide which places appear first. Disputed borders can be shown differently, depending on where the user is. Areas that bring no profit are often mapped badly."
+    },
+    {
+     "q": "Discuss whether cities should collect data from phones to plan traffic.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "Planners see where buses and roads are needed",
+      "It is cheaper and more up to date than counting",
+      "Movements show private things, such as visits to a doctor",
+      "Data can be made anonymous and grouped, but people without phones are missing"
+     ],
+     "modelAnswer": "The data shows where buses are full and roads blocked. But movement data can reveal where someone lives, prays or gets treatment, even without a name. The city should use only grouped data, delete it soon and remember that some people have no phone."
+    },
+    {
+     "q": "Distinguish between virtual reality and augmented reality.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Virtual reality: a fully digital space that replaces the surroundings",
+      "Augmented reality: digital objects added to the real view"
+     ],
+     "modelAnswer": "In virtual reality the user is in a computer-made space. In augmented reality digital images are laid over the real world, for example arrows on a street."
+    }
+   ]
+  },
+  {
+   "topic": "2.6 Systems",
+   "title": "A system and its surprises",
+   "parts": [
+    {
+     "q": "Explain what feedback means, using a video platform.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The user watches a video (input to the system)",
+      "The system shows more of the same kind",
+      "The user watches this too, so the interest becomes stronger in the data"
+     ],
+     "modelAnswer": "If someone watches a football video, the platform suggests more football. The person clicks on it, so the system is even surer, and other topics disappear."
+    },
+    {
+     "q": "A school starts to use an app for homework. Explain two results that were planned and two that may not have been.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Planned: all tasks are in one place",
+      "Planned: teachers see who has finished",
+      "Not planned: students without a good device fall behind",
+      "Not planned: messages late in the evening cause stress, or data goes to a company"
+     ],
+     "modelAnswer": "Tasks are easy to find and teachers get a quick overview. But students who share one computer at home fall behind, and tasks that arrive at ten at night cause stress."
+    },
+    {
+     "q": "Explain why it helps to draw a diagram of such a system.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "It shows parts, people and links between them",
+      "So one can see who is affected and where a problem can start"
+     ],
+     "modelAnswer": "A diagram shows the students, teachers, the company, data and devices and how they are linked. This makes side effects easier to find."
+    }
+   ]
+  },
+  {
+   "topic": "2.7 Values and ethics",
+   "title": "Right and wrong in code",
+   "parts": [
+    {
+     "q": "Explain how values can be built into technology without anyone saying so.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Defaults, such as \"share with all\", decide for most users",
+      "The aim of the system, such as keeping people online as long as possible",
+      "The data or the testers come from one group only"
+     ],
+     "modelAnswer": "If a profile is public by default, the maker has decided that sharing matters more than privacy. A feed that aims at long use puts profit above rest. A camera tested only on light skin works worse for others."
+    },
+    {
+     "q": "A self-driving car can't avoid an accident. Compare how a thinker who looks at results and one who looks at duties would want it to decide.",
+     "marks": 4,
+     "commandTerm": "Compare",
+     "points": [
+      "Results: choose what causes the least harm in total",
+      "So it might harm one to save several",
+      "Duties: some acts are wrong whatever the result",
+      "So the car shouldn't choose victims by age or worth, and it should follow rules that hold for all"
+     ],
+     "modelAnswer": "The first would program the car so that as few people as possible are hurt. The second would say that people mustn't be weighed against each other, for example by age, and that the car should keep to rules, such as braking and staying in its lane."
+    },
+    {
+     "q": "Suggest who should decide about such rules, with a reason.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Parliament or a public body, as all road users are affected",
+      "And not only the maker, who has its own interests"
+     ],
+     "modelAnswer": "Elected lawmakers, with advice from experts, because everyone on the road is affected and the company has an interest in sales."
+    }
+   ]
+  },
+  {
+   "topic": "3.1 Data",
+   "title": "From data to decisions",
+   "parts": [
+    {
+     "q": "Distinguish between data, information and knowledge, with the example of a temperature.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Data: the raw number 39.5",
+      "Information: a patient's temperature is 39.5 °C, so with meaning",
+      "Knowledge: this is a fever and needs action"
+     ],
+     "modelAnswer": "39.5 is data. \"The patient has a temperature of 39.5 °C\" is information. Knowing that this is a high fever and what to do is knowledge."
+    },
+    {
+     "q": "Explain why metadata can say a lot about a person, even without the content of a message.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "It shows who was called, when, where and how often",
+      "Patterns show friends, habits or illness",
+      "Example: several calls to a clinic"
+     ],
+     "modelAnswer": "If someone calls a cancer clinic three times and then the family, one can guess what happened without hearing a word."
+    },
+    {
+     "q": "Suggest four rules that a school should follow when it collects data about students.",
+     "marks": 4,
+     "commandTerm": "Suggest",
+     "points": [
+      "Collect only what is needed",
+      "Tell students and parents why, and ask for consent where necessary",
+      "Store it safely and limit who can see it",
+      "Delete it when it is no longer needed, and let people correct mistakes"
+     ],
+     "modelAnswer": "The school should collect only what it needs, explain the purpose, protect the data with passwords and limited access, and delete it after a set time."
+    }
+   ]
+  },
+  {
+   "topic": "3.2 Algorithms",
+   "title": "When the algorithm decides",
+   "parts": [
+    {
+     "q": "Define an algorithm.",
+     "marks": 2,
+     "commandTerm": "Define",
+     "points": [
+      "A clear series of steps",
+      "To solve a problem or finish a task"
+     ],
+     "modelAnswer": "An algorithm is a clear set of steps that solves a problem, such as sorting names."
+    },
+    {
+     "q": "Explain four points at which bias can enter an algorithm that decides about loans.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "The training data contains unfair decisions of the past",
+      "Some groups are missing or rare in the data",
+      "Features such as the postcode stand for origin or income",
+      "The aim is set by people, such as profit only, or nobody checks the results for different groups"
+     ],
+     "modelAnswer": "Old decisions may have treated some groups unfairly. Some groups may hardly appear in the data. The postcode can stand for ethnic origin. If only profit counts, unfair results may not be noticed."
+    },
+    {
+     "q": "Discuss whether people should have a right to an explanation of such a decision.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "They could find mistakes and object",
+      "It makes companies more careful",
+      "Some models are hard to explain, and companies want to protect secrets, but a summary of the main reasons is possible"
+     ],
+     "modelAnswer": "Without reasons nobody can object to a refusal. Companies say that their models are secret or too complex. A short statement of the main factors would be fair and possible."
+    }
+   ]
+  },
+  {
+   "topic": "3.3 Computers",
+   "title": "Inside and outside the computer",
+   "parts": [
+    {
+     "q": "Outline the difference between processor, RAM and storage.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Processor: carries out instructions",
+      "RAM: holds data in use and is emptied when the power is off",
+      "Storage: keeps data for a long time, such as an SSD"
+     ],
+     "modelAnswer": "The processor calculates. RAM holds what is being used now and forgets it when the computer is off. Storage keeps files for years."
+    },
+    {
+     "q": "Discuss whether a school should buy one laptop per student.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "All have the same chance to work digitally",
+      "Lessons can be more individual",
+      "It is expensive, and devices must be repaired and replaced",
+      "Screens can distract, and studies show that devices help little without good teaching"
+     ],
+     "modelAnswer": "It makes access fairer and allows individual tasks. But the money is then missing elsewhere, and laptops distract as well. They help only if teachers are trained and use them for clear aims."
+    },
+    {
+     "q": "Explain what cloud computing means for a user with an old computer.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Calculation and storage happen on distant servers",
+      "So a simple device is enough, but a good connection is needed"
+     ],
+     "modelAnswer": "The heavy work is done on servers far away. An old computer is enough, as long as the internet is fast."
+    }
+   ]
+  },
+  {
+   "topic": "3.4 Networks and the internet",
+   "title": "Connected or cut off",
+   "parts": [
+    {
+     "q": "Distinguish between the internet and the World Wide Web.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Internet: the worldwide network of connected networks",
+      "Web: pages joined by links, a service that uses the internet"
+     ],
+     "modelAnswer": "The internet is the network that links computers. The Web is one service on it, made of linked pages. Email is another."
+    },
+    {
+     "q": "Explain three reasons for the digital divide inside one country.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Cost of devices and connections",
+      "No fast lines in the countryside",
+      "Lack of skills, language or access for people with disabilities"
+     ],
+     "modelAnswer": "Some families can't pay for a connection. Companies build few lines in remote areas. Others lack the skills to use what there is."
+    },
+    {
+     "q": "Discuss whether access to the internet should be a human right.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "School, work, health and politics depend on it more and more",
+      "Shutting it down silences people",
+      "It is a tool, while the right behind it is access to information and expression",
+      "States would have to pay, although some people still lack clean water"
+     ],
+     "modelAnswer": "Without the internet it is hard to find work or take part in public life. But it is a means and not an aim in itself, and existing rights to information may already cover it. As a duty for states to widen access, the idea makes sense."
+    }
+   ]
+  },
+  {
+   "topic": "3.5 Media",
+   "title": "False news travels fast",
+   "parts": [
+    {
+     "q": "Distinguish between misinformation and disinformation.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Misinformation: false, but without the aim to deceive",
+      "Disinformation: false and spread on purpose to deceive"
+     ],
+     "modelAnswer": "An aunt who shares a false health tip in good faith spreads misinformation. A group that invents a story to influence an election spreads disinformation."
+    },
+    {
+     "q": "Explain why false news often spreads faster than corrections.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "It is new and surprising and causes strong feelings",
+      "Algorithms push posts that get many reactions",
+      "People share without reading, or it fits what they already believe"
+     ],
+     "modelAnswer": "False stories are often more surprising, so people share them at once. Platforms show posts with many reactions to even more people. A correction is less exciting and comes later."
+    },
+    {
+     "q": "Suggest four steps with which a student can check a post before sharing it.",
+     "marks": 4,
+     "commandTerm": "Suggest",
+     "points": [
+      "Look for the original source and the author",
+      "Check whether trusted sites report the same",
+      "Look at the date and search for the picture (reverse image search)",
+      "Ask what the post wants me to feel, and wait before sharing"
+     ],
+     "modelAnswer": "Find out who wrote it, see whether reliable media report it, check with an image search whether the picture is old, and ask whether the post only wants to make you angry."
+    }
+   ]
+  },
+  {
+   "topic": "3.6 Artificial intelligence",
+   "title": "A machine that writes",
+   "parts": [
+    {
+     "q": "Explain in simple terms how a large language model produces a text.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "It was trained on a very large amount of text",
+      "It learned which words or parts of words are likely to follow others",
+      "It builds the answer step by step, without checking whether it is true"
+     ],
+     "modelAnswer": "The model has learned patterns from huge amounts of text. It adds one likely piece after the other. It doesn't look up facts by itself, so it can sound sure and still be wrong."
+    },
+    {
+     "q": "Discuss whether students should be allowed to use such tools for homework.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "They can explain things and give feedback at any time",
+      "Not everyone has a tutor, so they may make learning fairer",
+      "Students learn less if the tool does the thinking",
+      "Answers can be wrong, and hidden use is dishonest, so clear rules are needed"
+     ],
+     "modelAnswer": "The tools can explain a topic in new words, which helps students without a tutor. But those who copy answers don't learn, and mistakes may go unnoticed. A fair rule is that they may be used for ideas and questions, that this must be stated, and that the work must be the student's own."
+    },
+    {
+     "q": "Outline one question about the data used for training.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Texts and pictures were often used without asking the authors",
+      "Or data contains prejudice or personal information"
+     ],
+     "modelAnswer": "Many authors and artists weren't asked whether their works could be used, and courts are dealing with this."
+    }
+   ]
+  },
+  {
+   "topic": "3.7 Robots and autonomous technologies",
+   "title": "Robots at work and in war",
+   "parts": [
+    {
+     "q": "Distinguish between a remote-controlled, a partly autonomous and a fully autonomous vehicle.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Remote-controlled: a person steers from a distance",
+      "Partly autonomous: the system helps, but a person must watch and take over",
+      "Fully autonomous: it drives without a person"
+     ],
+     "modelAnswer": "A person steers a remote-controlled vehicle from afar. A partly autonomous car keeps its lane, but the driver must be ready. A fully autonomous one needs no driver."
+    },
+    {
+     "q": "Discuss whether weapons that choose their targets without a human should be banned.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "They react fast and could put fewer soldiers in danger",
+      "They don't act from fear or anger",
+      "Nobody is clearly responsible for a mistake, and machines can't judge a situation like a person",
+      "War may become easier to start, and a ban is hard to check"
+     ],
+     "modelAnswer": "Supporters say that machines are fast and don't take revenge. But a machine can't understand that someone is giving up, and no one would be clearly responsible for a wrongful death. Many states and groups want a rule that a human must always decide, although it is hard to check."
+    },
+    {
+     "q": "Suggest one advantage and one problem of a robot that keeps older people company.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "It gives reminders and someone to talk to",
+      "It may replace human contact, or it records private life"
+     ],
+     "modelAnswer": "It can remind people to take medicine and lower loneliness. But it may give families an excuse to visit less often."
+    }
+   ]
+  },
+  {
+   "topic": "4.1 Cultural contexts",
+   "title": "Heritage in pixels",
+   "parts": [
+    {
+     "q": "A museum in a rich country scans objects that were taken from a colony and puts the scans online. Discuss who should decide about these scans.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "People all over the world can see and study the objects",
+      "The community of origin may see some objects as sacred or secret",
+      "The museum may earn money or control the use of the scans",
+      "The community should agree and share control, and a scan doesn't replace giving the object back"
+     ],
+     "modelAnswer": "The scans let everybody see the objects. But some must not be shown according to the community they come from, and the museum would profit from colonial theft a second time. The community should decide together with the museum, and the question of returning the originals remains."
+    },
+    {
+     "q": "Explain how digital tools can both help and harm small languages.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Apps, videos and recordings help to learn and store them",
+      "Speakers who live far apart can meet online",
+      "Most content is in a few large languages, so young people switch to these"
+     ],
+     "modelAnswer": "Recordings and apps save words and help learners. But games, films and search results are mostly in English or other large languages, so young people use their own language less."
+    }
+   ]
+  },
+  {
+   "topic": "4.2 Economic contexts",
+   "title": "Working for an app",
+   "parts": [
+    {
+     "q": "Explain two advantages and two disadvantages for a person who delivers food through an app.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Free choice of hours",
+      "Easy to start without an interview",
+      "No sick pay, holidays or safe income",
+      "An algorithm gives out jobs and ratings, and it is hard to object"
+     ],
+     "modelAnswer": "Drivers can choose when to work and start quickly. But they earn nothing when ill, and the app decides who gets jobs. A bad rating can end the work without a talk."
+    },
+    {
+     "q": "Discuss whether automation will take more jobs than it creates.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "Routine tasks, such as at the till, disappear",
+      "New jobs appear, and often only parts of a job are automated",
+      "The new jobs may need other skills or be in other places, so training decides who gains"
+     ],
+     "modelAnswer": "Machines take over routine tasks, but earlier waves of technology also created new jobs. The problem is that a cashier can't become a programmer overnight. So much depends on training and support."
+    },
+    {
+     "q": "Outline one benefit and one risk of paying without cash.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Fast, and useful for online shopping or people without a bank nearby (mobile money)",
+      "Every payment is recorded, or people without a phone are left out"
+     ],
+     "modelAnswer": "Mobile payment is quick and reaches people far from a bank. But each payment leaves a trace."
+    }
+   ]
+  },
+  {
+   "topic": "4.3 Environmental contexts",
+   "title": "The weight of the cloud",
+   "parts": [
+    {
+     "q": "Explain the effect of a smartphone on the environment in each part of its life: mining, making, use and waste.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Mining: damage to land and water, for metals such as cobalt",
+      "Making: much energy, so most of its emissions arise here",
+      "Use: electricity for the phone, networks and data centres",
+      "Waste: toxic substances, if it isn't recycled"
+     ],
+     "modelAnswer": "Mining for metals harms land and rivers. Making the phone causes most of its emissions. Use needs electricity, also in data centres. As waste it can poison soil if it isn't recycled properly."
+    },
+    {
+     "q": "Explain why using a phone for five years instead of two makes a large difference.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Most emissions come from making it",
+      "So fewer phones are made for the same years of use"
+     ],
+     "modelAnswer": "Since most emissions arise in production, each phone that isn't made saves much more than careful charging does."
+    },
+    {
+     "q": "Discuss whether digital technology does more good or harm to the climate.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "Data centres and devices need more and more electricity, also for AI",
+      "Smart grids, sensors and video meetings can save energy",
+      "Savings can be eaten up by more use (rebound effect)",
+      "The result depends on clean electricity and on what the technology is used for"
+     ],
+     "modelAnswer": "Data centres use a growing amount of electricity. At the same time sensors help to save energy, and video calls replace flights. But if things get cheaper, people often use more of them. What counts is whether the power is clean and what the systems are for."
+    }
+   ]
+  },
+  {
+   "topic": "4.4 Health contexts",
+   "title": "The doctor on the screen",
+   "parts": [
+    {
+     "q": "Evaluate telemedicine for a region with few doctors.",
+     "marks": 4,
+     "commandTerm": "Evaluate",
+     "points": [
+      "Patients save long journeys and get advice quickly",
+      "Specialists can be reached",
+      "A doctor can't touch or examine the patient properly",
+      "People without fast internet or skills are left out, so it should add to local care"
+     ],
+     "modelAnswer": "Patients reach a specialist without a day of travel. But some illnesses can't be seen on a screen, and those with a bad connection, often old and poor people, are left out. It works best together with a local nurse."
+    },
+    {
+     "q": "Explain one benefit and two risks of a watch that measures heart rate and sleep.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "It can show problems early or motivate people to move",
+      "It may cause worry or false alarms",
+      "Sensitive data can reach insurers or advertisers"
+     ],
+     "modelAnswer": "The watch may notice an irregular heartbeat early. But false alarms worry healthy people, and the data may be sold or stolen."
+    },
+    {
+     "q": "Suggest who should own the data of such a watch, with a reason.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "The user",
+      "As it is about their body, so they should decide who sees it"
+     ],
+     "modelAnswer": "The user should, because health data is very personal, and only they should decide who may use it."
+    }
+   ]
+  },
+  {
+   "topic": "4.5 Human knowledge contexts",
+   "title": "Who do we ask?",
+   "parts": [
+    {
+     "q": "Explain how search engines and AI answers influence what people know.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Most people read only the first results or the summary",
+      "The order depends on an algorithm and on advertising",
+      "Other views stay unseen, and people check sources less"
+     ],
+     "modelAnswer": "Few people look beyond the first results. An algorithm that nobody sees decides the order. If a summary gives one answer, readers don't notice that experts disagree."
+    },
+    {
+     "q": "Discuss whether Wikipedia is a good source for school work.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "It gives a quick overview and has links to sources",
+      "Many people correct mistakes",
+      "Anyone can edit, and some topics or regions are badly covered",
+      "So it is good as a start, and the sources should be read and cited"
+     ],
+     "modelAnswer": "It is up to date and lists sources. But articles can contain errors, and most writers come from a few countries, so some topics are thin. It is a good place to start and not the place to stop."
+    },
+    {
+     "q": "Outline what open access to research means and one advantage.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Everyone can read research papers online without paying",
+      "Doctors, students and poorer countries benefit"
+     ],
+     "modelAnswer": "Scientific papers can be read free of charge, so a doctor in a poor country can use the newest results."
+    }
+   ]
+  },
+  {
+   "topic": "4.6 Political contexts",
+   "title": "Clicks and votes",
+   "parts": [
+    {
+     "q": "Discuss whether elections should be held online.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "Voting is easy for people abroad or with disabilities, and turnout might rise",
+      "Counting is fast",
+      "Hacking or errors could change results without being noticed",
+      "Voters can't see how votes are counted, and someone may watch them at home, so trust can suffer"
+     ],
+     "modelAnswer": "Online voting helps people who can't travel, and Estonia has used it since 2005. But a paper vote can be counted again in front of witnesses, while few people can check software. As trust is the basis of an election, many experts advise caution."
+    },
+    {
+     "q": "Explain how political advertising can be aimed at single groups, and why this is a problem.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Data about interests and fears is used to choose who sees what",
+      "Each group sees a different promise",
+      "The public can't check or discuss them, so voters can be misled"
+     ],
+     "modelAnswer": "Parties can send one message to young parents and another to pensioners. Nobody sees all the messages, so contradictions stay hidden."
+    },
+    {
+     "q": "Outline why some governments shut down the internet during protests.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "To stop people from organizing or sending pictures abroad",
+      "But this also harms business and emergency help"
+     ],
+     "modelAnswer": "They want to stop protesters from meeting and showing violence to the world. Shops and hospitals suffer as well."
+    }
+   ]
+  },
+  {
+   "topic": "4.7 Social contexts",
+   "title": "Friends, family and feeds",
+   "parts": [
+    {
+     "q": "\"Digital media make people lonelier.\" Discuss.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "Time online can replace meetings, and comparison can hurt",
+      "People keep contact over long distances",
+      "People with rare interests or problems find others like them",
+      "It depends on how the media are used, and studies show mixed results"
+     ],
+     "modelAnswer": "Someone who scrolls alone all evening may feel lonelier. But a migrant who sees the family by video every day feels closer to them. Research finds small and mixed effects, so the kind of use matters more than the time."
+    },
+    {
+     "q": "Explain how being visible online can help a minority and also put it in danger.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "People find support and can tell their own stories",
+      "They can organize for their rights",
+      "They can be found and attacked or watched by the state"
+     ],
+     "modelAnswer": "A minority can show its life in its own words and find allies. At the same time attackers or a hostile government can find its members."
+    },
+    {
+     "q": "Suggest one rule for phones that a family could agree on, and explain it.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Such as no phones at the table or in the bedroom at night",
+      "Because this protects talks or sleep, and it should also hold for parents"
+     ],
+     "modelAnswer": "No phones at dinner, for parents as well, so that people really talk with each other."
+    }
+   ]
+  },
+  {
+   "topic": "5.1 Global well-being (HL)",
+   "title": "A safer life online (HL)",
+   "parts": [
+    {
+     "q": "A government wants to ban social media for all children under 16. Evaluate this intervention.",
+     "marks": 4,
+     "commandTerm": "Evaluate",
+     "points": [
+      "It protects children from bullying, addictive design and harmful content",
+      "It helps parents, as the same rule holds for all",
+      "Children can get round it or move to less safe places",
+      "Checking age needs data about everyone, and young people lose contacts and information, so better design of platforms may work better"
+     ],
+     "modelAnswer": "The ban, as Australia introduced in December 2025, takes pressure off families and could reduce harm. But teenagers find ways around it, and checking everyone's age raises questions of privacy. Rules that force platforms to change addictive features would reach the cause."
+    },
+    {
+     "q": "Suggest three questions that help to judge any digital intervention.",
+     "marks": 3,
+     "commandTerm": "Suggest",
+     "points": [
+      "Does it work, and how do we know?",
+      "Who gains and who is harmed or left out?",
+      "What does it cost, and are there better ways?"
+     ],
+     "modelAnswer": "Is there evidence that it works? Whom does it help and whom does it harm? Is there a cheaper or fairer way to reach the same aim?"
+    }
+   ]
+  },
+  {
+   "topic": "5.2 Governance and human rights (HL)",
+   "title": "Rules for a borderless world (HL)",
+   "parts": [
+    {
+     "q": "Explain why it is hard to make laws for the digital world.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Services work across borders, but laws end there",
+      "Technology changes faster than laws",
+      "Companies know more than lawmakers and lobby strongly"
+     ],
+     "modelAnswer": "A site can be run from another country where other laws hold. New technology appears every year, while a law takes several. Companies have more knowledge and try to influence the rules."
+    },
+    {
+     "q": "Compare regulation by the state with self-regulation by companies.",
+     "marks": 4,
+     "commandTerm": "Compare",
+     "points": [
+      "State: binding, with fines, and made by elected people",
+      "State: slow and may be misused for censorship",
+      "Companies: fast and with technical knowledge",
+      "Companies: put profit first and can change the rules at any time"
+     ],
+     "modelAnswer": "State laws bind everyone and can be enforced, but they are slow, and some governments use them against critics. Companies can react quickly, but they are guided by profit. Many countries therefore let companies act under laws that are checked by independent bodies."
+    },
+    {
+     "q": "Outline one human right that surveillance can harm.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Privacy, or freedom of expression or of assembly",
+      "As people who feel watched no longer speak or meet freely"
+     ],
+     "modelAnswer": "It harms the right to privacy, and people who feel watched often don't dare to say what they think."
+    }
+   ]
+  },
+  {
+   "topic": "5.3 Sustainable development (HL)",
+   "title": "Sensors for the planet (HL)",
+   "parts": [
+    {
+     "q": "Farmers in a dry region get sensors and an app that tell them when to water. Evaluate this intervention.",
+     "marks": 4,
+     "commandTerm": "Evaluate",
+     "points": [
+      "It saves water and can raise harvests",
+      "Farmers can plan better, for example with weather data",
+      "Poor farmers may not be able to pay or have no signal",
+      "They depend on a company that owns the data, so training and shared ownership are needed"
+     ],
+     "modelAnswer": "Sensors save water and money. But small farmers may lack money and internet, and the company gains control over their data. If a cooperative owns the system and gives training, more people benefit."
+    },
+    {
+     "q": "Explain what is meant by saying that such a solution treats a social problem as a technical one.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Water shortage also comes from unfair distribution or prices",
+      "A sensor doesn't change who owns the land or the water",
+      "So the real causes stay if only technology is offered"
+     ],
+     "modelAnswer": "If large plantations take most of the water, an app for small farmers doesn't solve the problem. The question of fair distribution is political."
+    },
+    {
+     "q": "Suggest how one could find out after three years whether it worked.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Compare water use and income before and after, and with farms without the app",
+      "Ask the farmers themselves, also those who stopped"
+     ],
+     "modelAnswer": "Compare the water use and income of farms with and without the app, and interview farmers, also those who gave it up."
+    }
+   ]
+  }
+ ]
+}

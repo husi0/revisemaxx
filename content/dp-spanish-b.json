@@ -1,0 +1,2041 @@
+{
+  "slug": "dp-spanish-b",
+  "name": "Spanish B",
+  "description": "Spanish B is a language acquisition course for students with some prior Spanish, built around five themes explored through texts from Spain and Latin America. It covers Paper 1 writing, Paper 2 listening and reading, and the individual oral, with two literary works at HL (current guide, first assessment 2020).",
+  "level": "DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/language-acquisition/language-b/",
+  "topics": [
+    {
+      "name": "Identidades",
+      "summary": "This theme explores who we are: lifestyles, health and well-being, beliefs and values, subcultures, and the link between language and identity in the Spanish-speaking world.",
+      "notes": [
+        "Spanish B follows the Language B guide first assessed in 2020, built around five prescribed themes: identidades, experiencias, ingenio humano, organización social and compartir el planeta.",
+        "Recommended topics for identidades are lifestyles (los estilos de vida), health and well-being (la salud y el bienestar), beliefs and values, subcultures, and language and identity.",
+        "The Spanish-speaking world gives strong examples of bilingual identity: Spanish and Catalan in Barcelona, Spanish and Quechua in Peru, and Spanglish among Latino communities in the United States.",
+        "Use ser for identity, origin and lasting traits (soy colombiana, es tímido) and estar for states and feelings (estoy nervioso, está contenta).",
+        "Give opinions with creo que, pienso que or me parece que (followed by the indicative), but no creo que is followed by the subjunctive (no creo que sea justo).",
+        "Themes give the content, while the five concepts of audience, context, purpose, meaning and variation guide how you read and write every text."
+      ],
+      "definitions": [
+        [
+          "El mestizaje",
+          "The mixing of Indigenous, European and African peoples and cultures in Latin America, an important part of many Latin American identities."
+        ],
+        [
+          "El bienestar",
+          "Well-being: a state of feeling healthy, comfortable and content in body and mind."
+        ],
+        [
+          "Ser and estar",
+          "The two Spanish verbs for 'to be': ser for identity, origin and lasting traits, estar for location, temporary states and feelings."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which of these is NOT one of the five Spanish B themes?",
+          "options": [
+            "Identidades",
+            "Compartir el planeta",
+            "Política global",
+            "Ingenio humano"
+          ],
+          "answer": 2,
+          "explanation": "The five themes are identidades, experiencias, ingenio humano, organización social and compartir el planeta."
+        },
+        {
+          "q": "Choose the correct verb: 'Mi abuela ___ de Oaxaca, pero ahora vive en Los Ángeles.'",
+          "options": [
+            "es",
+            "está",
+            "son",
+            "ser"
+          ],
+          "answer": 0,
+          "explanation": "Origin is expressed with ser, and mi abuela is third-person singular, so es is correct."
+        },
+        {
+          "q": "Choose the correct verb: 'No creo que la presión de grupo ___ siempre negativa.'",
+          "options": [
+            "es",
+            "será",
+            "era",
+            "sea"
+          ],
+          "answer": 3,
+          "explanation": "A negative opinion phrase (no creo que) is followed by the subjunctive, and sea is the present subjunctive of ser."
+        },
+        {
+          "q": "What does 'la autoestima' mean?",
+          "options": [
+            "Self-portrait",
+            "Self-esteem",
+            "Independence",
+            "Self-service"
+          ],
+          "answer": 1,
+          "explanation": "La autoestima means self-esteem. A self-portrait is un autorretrato and self-service is el autoservicio."
+        }
+      ],
+      "flashcards": [
+        [
+          "la presión de grupo",
+          "peer pressure"
+        ],
+        [
+          "el estilo de vida",
+          "lifestyle"
+        ],
+        [
+          "las creencias",
+          "beliefs"
+        ],
+        [
+          "sentirse orgulloso/a de",
+          "to feel proud of"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a paragraph of about 80 words in Spanish for a school blog explaining how speaking two languages has shaped your identity. Then state, in English, two features that make your paragraph suitable for a blog.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Uses a personal, first-person voice in Spanish.",
+              "keywords": [
+                "yo ",
+                "mi ",
+                "mis ",
+                "me ",
+                "hablo",
+                "first person"
+              ]
+            },
+            {
+              "point": "Links languages clearly to identity.",
+              "keywords": [
+                "lengua",
+                "idioma",
+                "bilingüe",
+                "identidad",
+                "language",
+                "identity"
+              ]
+            },
+            {
+              "point": "Expresses an opinion with a suitable Spanish phrase.",
+              "keywords": [
+                "en mi opinión",
+                "creo que",
+                "pienso que",
+                "me parece",
+                "opinion"
+              ]
+            },
+            {
+              "point": "Includes a blog feature such as a title, direct address to readers or an invitation to comment.",
+              "keywords": [
+                "título",
+                "title",
+                "lectores",
+                "readers",
+                "comentario",
+                "comment",
+                "question"
+              ]
+            }
+          ],
+          "modelAnswer": "Título: ¿Dos lenguas, dos personas? En casa hablo quechua con mis abuelos, pero en el colegio hablo español con mis amigos. Durante años me sentía dividida entre dos mundos. Hoy, en mi opinión, es una suerte: cada idioma me muestra una parte distinta de quién soy. Y tú, ¿te sientes diferente cuando cambias de idioma? ¡Déjame un comentario! The paragraph suits a blog because it uses a personal first-person voice and a friendly register, and it has a title and a question that invites readers to comment."
+        }
+      ]
+    },
+    {
+      "name": "Experiencias",
+      "summary": "This theme explores the events and journeys that shape our lives: leisure, holidays and travel, life stories, rites of passage, customs and traditions, and migration.",
+      "notes": [
+        "Recommended topics are leisure activities (el ocio), holidays and travel, life stories, rites of passage, customs and traditions, and migration.",
+        "To narrate, use the preterite for completed actions and the imperfect for background, description and habits: 'Llovía cuando llegamos a Lima.'",
+        "Cultural examples suit this theme well: la quinceañera, el Día de Muertos in Mexico, las Fallas in Valencia and the pilgrimage of el Camino de Santiago.",
+        "Paper 1 is the writing paper, worth 25%: you choose one of three tasks, each asking for a different text type; SL write 250 to 400 words in 1 hour 15 minutes, HL write 450 to 600 words in 1 hour 30 minutes.",
+        "Paper 1 is marked out of 30: criterion A language (12), criterion B message (12) and criterion C conceptual understanding (6), which rewards the right text type, register and format.",
+        "Text types fall into three groups: personal (blog, diario, carta informal), professional (carta formal, correo electrónico, informe, propuesta) and mass media (artículo, reseña, discurso, folleto, entrevista)."
+      ],
+      "definitions": [
+        [
+          "Pretérito indefinido",
+          "The Spanish simple past (preterite), used for completed actions at a specific time, such as fui a Lima el año pasado."
+        ],
+        [
+          "Pretérito imperfecto",
+          "The Spanish past tense used for description, background and repeated past actions, such as cuando era niño, jugaba al fútbol."
+        ],
+        [
+          "La quinceañera",
+          "A celebration of a girl's fifteenth birthday in many Latin American communities, marking the move from childhood to adulthood."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Choose the correct verb: 'El verano pasado mi familia y yo ___ a Cartagena.'",
+          "options": [
+            "íbamos",
+            "fueron",
+            "fuimos",
+            "vamos"
+          ],
+          "answer": 2,
+          "explanation": "Mi familia y yo means nosotros, and a single completed trip at a specific time needs the preterite: fuimos."
+        },
+        {
+          "q": "Choose the correct verb: 'Cuando era pequeña, ___ a casa de mis abuelos todos los domingos.'",
+          "options": [
+            "fui",
+            "iba",
+            "iré",
+            "vaya"
+          ],
+          "answer": 1,
+          "explanation": "Todos los domingos shows a repeated habit in the past, so the imperfect iba is needed."
+        },
+        {
+          "q": "How long is the SL Paper 1 writing response?",
+          "options": [
+            "250 to 400 words",
+            "450 to 600 words",
+            "100 to 200 words",
+            "600 to 800 words"
+          ],
+          "answer": 0,
+          "explanation": "SL students write 250 to 400 words; HL students write 450 to 600 words."
+        },
+        {
+          "q": "A Paper 1 task asks you to share your exchange trip to Chile with other students online. Which text type fits best?",
+          "options": [
+            "Un informe",
+            "Una carta formal",
+            "Unas instrucciones",
+            "Un blog"
+          ],
+          "answer": 3,
+          "explanation": "A blog is a personal text type suited to sharing experiences with a wide, informal audience."
+        }
+      ],
+      "flashcards": [
+        [
+          "el intercambio",
+          "exchange (such as a school exchange)"
+        ],
+        [
+          "las costumbres",
+          "customs"
+        ],
+        [
+          "echar de menos",
+          "to miss (someone or something)"
+        ],
+        [
+          "la familia de acogida",
+          "host family"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write the opening of a diary entry in Spanish, about 60 words, describing your first day in a new country. Use at least one verb in the preterite and one in the imperfect.",
+          "marks": 4,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Uses diary conventions such as a date or 'Querido diario'.",
+              "keywords": [
+                "querido diario",
+                "lunes",
+                "martes",
+                "miércoles",
+                "jueves",
+                "viernes",
+                "sábado",
+                "domingo",
+                "date"
+              ]
+            },
+            {
+              "point": "Uses the preterite correctly for a completed action.",
+              "keywords": [
+                "llegué",
+                "llegamos",
+                "fui",
+                "viajé",
+                "aterrizó",
+                "cenamos",
+                "preterite",
+                "pretérito"
+              ]
+            },
+            {
+              "point": "Uses the imperfect correctly for background or feelings.",
+              "keywords": [
+                "estaba",
+                "era de",
+                "llovía",
+                "hacía",
+                "había",
+                "esperaba",
+                "imperfect"
+              ]
+            },
+            {
+              "point": "Describes feelings about arriving in a new place.",
+              "keywords": [
+                "nervios",
+                "cansad",
+                "content",
+                "miedo",
+                "emocionad",
+                "feeling"
+              ]
+            }
+          ],
+          "modelAnswer": "Lunes, 3 de septiembre. Querido diario: ¡por fin llegué a Buenos Aires! Cuando el avión aterrizó, ya era de noche y llovía. Estaba cansada y un poco nerviosa, pero mi familia de acogida me esperaba en el aeropuerto con un cartel con mi nombre. Cenamos empanadas juntos y enseguida olvidé mis nervios. The entry uses the preterite for completed actions (llegué, aterrizó, cenamos) and the imperfect for background and feelings (era de noche, llovía, estaba cansada)."
+        }
+      ]
+    },
+    {
+      "name": "Ingenio humano",
+      "summary": "This theme explores how human creativity and innovation affect the world: entertainment, artistic expression, communication and media, technology and scientific innovation.",
+      "notes": [
+        "Recommended topics are entertainment (el entretenimiento), artistic expressions, communication and media, technology, and scientific innovation.",
+        "Typical questions: how do the arts express who we are, how do social networks change the way we communicate, and what are the ethical limits of science?",
+        "Paper 2 tests receptive skills in two sections, listening and reading, together worth 50% of the final grade.",
+        "The listening section uses three audio texts and lasts 45 minutes at SL and 1 hour at HL (25 marks); the reading section uses three written texts and lasts 1 hour (40 marks).",
+        "Paper 2 questions are in Spanish and include multiple choice, short answers, verdadero o falso with a justification from the text, matching, and finding a word in the text that means the same as a given word.",
+        "To discuss what technology will or might do, use the future (crearemos) and the conditional (podríamos): si plus present leads to the future, si plus imperfect subjunctive leads to the conditional (si tuviera tiempo, aprendería a programar)."
+      ],
+      "definitions": [
+        [
+          "Las redes sociales",
+          "Social networks: online platforms where users share content and interact with each other."
+        ],
+        [
+          "La desinformación",
+          "False information spread on purpose to mislead people."
+        ],
+        [
+          "Condicional",
+          "The Spanish verb form for hypothetical or polite statements (me gustaría, podríamos), formed by adding -ía endings to the infinitive or to an irregular stem."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Choose the correct verb: 'Si los robots reemplazaran a los profesores, los alumnos ___ menos motivados.'",
+          "options": [
+            "estarán",
+            "estarían",
+            "están",
+            "estén"
+          ],
+          "answer": 1,
+          "explanation": "Si plus the imperfect subjunctive (reemplazaran) is followed by the conditional, so estarían is correct."
+        },
+        {
+          "q": "What does 'un descubrimiento' mean?",
+          "options": [
+            "A cover",
+            "A disappointment",
+            "A download",
+            "A discovery"
+          ],
+          "answer": 3,
+          "explanation": "Un descubrimiento comes from descubrir, to discover. A download is una descarga and a disappointment is una decepción."
+        },
+        {
+          "q": "How long is the Paper 2 reading section?",
+          "options": [
+            "1 hour",
+            "45 minutes",
+            "1 hour 30 minutes",
+            "2 hours"
+          ],
+          "answer": 0,
+          "explanation": "The reading section lasts 1 hour at both SL and HL and is marked out of 40."
+        },
+        {
+          "q": "In a 'verdadero o falso' item on Paper 2, what must you do as well as ticking true or false?",
+          "options": [
+            "Translate the sentence into English",
+            "Give a personal opinion",
+            "Justify your choice with words from the text",
+            "Summarise the whole text"
+          ],
+          "answer": 2,
+          "explanation": "A correct tick earns no mark without a justification quoted from the text."
+        }
+      ],
+      "flashcards": [
+        [
+          "descargar",
+          "to download"
+        ],
+        [
+          "el ordenador / la computadora",
+          "computer (Spain / Latin America)"
+        ],
+        [
+          "las noticias falsas",
+          "fake news"
+        ],
+        [
+          "el invento",
+          "invention"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Read this extract: 'Para algunos, los auriculares traductores harán inútil aprender idiomas. Sin embargo, según los profesores, una máquina puede traducir palabras, pero no puede entender un chiste, percibir una emoción ni crear una amistad.' Explain the teachers' view of the earbuds, using evidence from the text.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States that the teachers think learning languages is still worthwhile because machines cannot replace it.",
+              "keywords": [
+                "still",
+                "worth",
+                "not useless",
+                "no es inútil",
+                "cannot replace",
+                "can't replace",
+                "only translate",
+                "limit"
+              ]
+            },
+            {
+              "point": "Uses the evidence that a machine cannot understand a joke or sense an emotion.",
+              "keywords": [
+                "chiste",
+                "joke",
+                "emoción",
+                "emotion",
+                "feeling"
+              ]
+            },
+            {
+              "point": "Uses the evidence that a machine cannot create a friendship or human connection.",
+              "keywords": [
+                "amistad",
+                "friendship",
+                "relationship",
+                "human connection",
+                "connect"
+              ]
+            }
+          ],
+          "modelAnswer": "The teachers believe that learning languages is still worthwhile, because translation earbuds have clear limits: they can only translate words. According to the text, a machine cannot understand a joke (un chiste) or sense an emotion, and it cannot build a friendship (una amistad). So for the teachers, real communication between people still needs a shared language."
+        }
+      ]
+    },
+    {
+      "name": "Organización social",
+      "summary": "This theme explores how people organise themselves in groups and systems: social relationships, community, social engagement, education, the working world, and law and order.",
+      "notes": [
+        "Recommended topics are social relationships, community, social engagement, education, the working world (el mundo laboral), and law and order.",
+        "The individual oral is internally assessed, lasts 12 to 15 minutes after 15 minutes of supervised preparation, and is worth 25% of the grade.",
+        "At SL the oral is based on a visual stimulus linked to one of the themes; at HL it is based on an extract from one of the two literary works studied in Spanish.",
+        "The oral has three parts: a 3 to 4 minute presentation, a 4 to 5 minute follow-up discussion of the stimulus, then a 5 to 6 minute general conversation on at least one other theme.",
+        "It is marked out of 30: A language (12), B1 message about the stimulus or extract (6), B2 message in the conversation (6) and C interactive skills (6).",
+        "Formal letters and emails use usted, open with a greeting followed by a colon, such as 'Estimada señora:', and close with a formula such as 'Atentamente,'."
+      ],
+      "definitions": [
+        [
+          "El voluntariado",
+          "Unpaid voluntary work done to help other people or a community; it can also mean the group of volunteers."
+        ],
+        [
+          "Usted",
+          "The formal 'you' in Spanish, used with third-person verb forms (usted tiene) for strangers, older people and formal letters."
+        ],
+        [
+          "Estímulo visual",
+          "The photo or image, linked to a theme, on which the SL individual oral presentation is based."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which greeting is most suitable to open a formal letter in Spanish to a company director?",
+          "options": [
+            "¡Hola, jefe!",
+            "Querido amigo:",
+            "Estimado señor director:",
+            "¿Qué tal?"
+          ],
+          "answer": 2,
+          "explanation": "Estimado señor director: is formal and correctly followed by a colon; the other three are informal."
+        },
+        {
+          "q": "Choose the correct verb: 'Es importante que todos los jóvenes ___ en su comunidad.'",
+          "options": [
+            "participan",
+            "participen",
+            "participarán",
+            "participaban"
+          ],
+          "answer": 1,
+          "explanation": "Es importante que is followed by the subjunctive, and the present subjunctive of participar for ellos is participen."
+        },
+        {
+          "q": "What does 'el desempleo' mean?",
+          "options": [
+            "Unemployment",
+            "A job interview",
+            "A salary",
+            "A strike"
+          ],
+          "answer": 0,
+          "explanation": "El desempleo means unemployment. A job interview is una entrevista de trabajo, a salary is un sueldo and a strike is una huelga."
+        },
+        {
+          "q": "What is the SL individual oral presentation based on?",
+          "options": [
+            "An extract from a literary work",
+            "A written essay",
+            "A recorded podcast",
+            "A visual stimulus linked to a theme"
+          ],
+          "answer": 3,
+          "explanation": "SL students present on a visual stimulus; HL students present on an extract from a literary work."
+        }
+      ],
+      "flashcards": [
+        [
+          "la entrevista de trabajo",
+          "job interview"
+        ],
+        [
+          "el acoso escolar",
+          "school bullying"
+        ],
+        [
+          "hacer voluntariado",
+          "to do voluntary work"
+        ],
+        [
+          "la ley",
+          "the law"
+        ]
+      ],
+      "free": [
+        {
+          "q": "An SL oral stimulus shows teenagers cleaning up a city park, with the caption 'Nuestro barrio, nuestra responsabilidad'. Outline three points a student could make in the presentation, linking the image to the theme of organización social.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Describes what the image shows.",
+              "keywords": [
+                "describ",
+                "photo",
+                "foto",
+                "image",
+                "se ve",
+                "jóvenes",
+                "teenagers",
+                "young people"
+              ]
+            },
+            {
+              "point": "Links the image to community or social engagement.",
+              "keywords": [
+                "comunidad",
+                "community",
+                "compromiso",
+                "voluntar",
+                "volunteer",
+                "barrio",
+                "neighbourhood"
+              ]
+            },
+            {
+              "point": "Relates the stimulus to personal experience or a Spanish-speaking culture.",
+              "keywords": [
+                "mi colegio",
+                "my school",
+                "own experience",
+                "personal",
+                "en mi ciudad",
+                "hispan",
+                "latin",
+                "in my town"
+              ]
+            }
+          ],
+          "modelAnswer": "First, the student describes the image: en la foto se ven unos jóvenes que recogen basura en un parque. Second, they link it to community and social engagement, explaining that the caption suggests young people share responsibility for their barrio and that voluntariado builds a sense of belonging. Third, they relate it to personal experience, for example a clean-up day at their own school, or a similar project in a Spanish-speaking city."
+        }
+      ]
+    },
+    {
+      "name": "Compartir el planeta",
+      "summary": "This theme explores the challenges and opportunities facing people and the planet: the environment, human rights, peace and conflict, equality, globalisation, ethics, and urban and rural life.",
+      "notes": [
+        "Recommended topics are the environment (el medio ambiente), human rights, peace and conflict, equality, globalisation, ethics, and urban and rural environments.",
+        "Typical questions: what do we owe future generations, how does globalisation affect local cultures, and what does equality look like in practice?",
+        "These topics suit persuasive text types such as speeches, opinion articles and letters to the editor, so practise rhetorical questions, the inclusive nosotros, commands (¡actuemos!) and es necesario que plus the subjunctive.",
+        "HL students also study two literary works in Spanish, which can be linked to any theme and are the basis of the HL individual oral.",
+        "Variation is one of the five concepts: Spain says ordenador, coche and vosotros, while much of Latin America says computadora, carro or auto, and ustedes for both formal and informal 'you all'.",
+        "Final grade weighting is the same at SL and HL: Paper 1 25%, Paper 2 50% and the individual oral 25%; HL differs through longer writing, harder texts and literature."
+      ],
+      "definitions": [
+        [
+          "La globalización",
+          "Globalisation: the growing links between countries through trade, travel, media and technology."
+        ],
+        [
+          "El desarrollo sostenible",
+          "Sustainable development: meeting the needs of people today without harming the ability of future generations to meet theirs."
+        ],
+        [
+          "La huella de carbono",
+          "Carbon footprint: the total amount of greenhouse gases caused by a person, product or activity."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Choose the correct verb: 'Para proteger el planeta, es necesario que (nosotros) ___ menos plástico.'",
+          "options": [
+            "usamos",
+            "usaremos",
+            "usemos",
+            "usáis"
+          ],
+          "answer": 2,
+          "explanation": "Es necesario que needs the subjunctive. For nosotros, the present subjunctive of usar is usemos."
+        },
+        {
+          "q": "What does 'el calentamiento global' mean?",
+          "options": [
+            "Global warming",
+            "Climate refugee",
+            "Heat wave",
+            "Weather forecast"
+          ],
+          "answer": 0,
+          "explanation": "El calentamiento global is global warming. A heat wave is una ola de calor and a weather forecast is el pronóstico del tiempo."
+        },
+        {
+          "q": "Which feature is most typical of a persuasive speech?",
+          "options": [
+            "A bibliography",
+            "Rhetorical questions and the inclusive 'nosotros'",
+            "Numbered step-by-step instructions",
+            "A dated diary heading"
+          ],
+          "answer": 1,
+          "explanation": "Speeches persuade by involving listeners: rhetorical questions and nosotros make the audience feel part of the cause."
+        },
+        {
+          "q": "Which recommended topic belongs to the theme compartir el planeta?",
+          "options": [
+            "Los ritos de paso",
+            "La educación",
+            "La salud y el bienestar",
+            "La globalización"
+          ],
+          "answer": 3,
+          "explanation": "Globalisation sits under compartir el planeta; rites of passage are experiencias, education is organización social and health is identidades."
+        }
+      ],
+      "flashcards": [
+        [
+          "las energías renovables",
+          "renewable energy"
+        ],
+        [
+          "el desperdicio de alimentos",
+          "food waste"
+        ],
+        [
+          "los derechos humanos",
+          "human rights"
+        ],
+        [
+          "separar la basura",
+          "to sort rubbish for recycling"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write the opening of a speech in Spanish, about 80 words, to your school assembly encouraging students to reduce food waste. Then identify, in English, two persuasive techniques you used.",
+          "marks": 4,
+          "commandTerm": "Identify",
+          "markScheme": [
+            {
+              "point": "Addresses the audience directly, as a speech should.",
+              "keywords": [
+                "queridos",
+                "queridas",
+                "compañeros",
+                "estudiantes",
+                "señoras",
+                "address"
+              ]
+            },
+            {
+              "point": "Stays on the topic of food waste.",
+              "keywords": [
+                "desperdici",
+                "comida",
+                "alimentos",
+                "basura",
+                "tiramos",
+                "food waste"
+              ]
+            },
+            {
+              "point": "Uses and identifies a rhetorical question.",
+              "keywords": [
+                "¿",
+                "?",
+                "rhetorical"
+              ]
+            },
+            {
+              "point": "Uses and identifies another technique such as inclusive nosotros, a command or a statistic.",
+              "keywords": [
+                "podemos",
+                "juntos",
+                "actuemos",
+                "inclusive",
+                "command",
+                "imperative",
+                "statistic",
+                "tercio"
+              ]
+            }
+          ],
+          "modelAnswer": "Queridos compañeros: ¿sabían que cerca de un tercio de los alimentos que se producen en el mundo termina en la basura? Cada día, en el comedor, tiramos bandejas todavía llenas. Sin embargo, juntos podemos cambiar esta situación. Basta con servirnos solo lo que vamos a comer y compartir lo que sobra. ¡Actuemos desde hoy: nuestro planeta no puede esperar! I used a rhetorical question with a striking statistic to catch the audience's attention, and the inclusive first-person plural with the command actuemos to make every listener feel responsible."
+        }
+      ]
+    },
+    {
+      "name": "G1 Los tiempos del pasado",
+      "summary": "Telling a story in the past.",
+      "notes": [
+        "Pretérito indefinido is for finished events: ayer comí, viajó en 2020.",
+        "Imperfecto is for description, habits and background: era tarde, jugaba cada día.",
+        "Pretérito perfecto links with now: hoy he desayunado. In much of Latin America the indefinido is used here.",
+        "Pluscuamperfecto is for an earlier past: ya habían salido.",
+        "Irregular indefinido: fui, hice, tuve, estuve, dije, puse, vine, quise.",
+        "Irregular participles: hecho, dicho, visto, escrito, puesto, abierto, vuelto.",
+        "The only irregular verbs in the imperfecto are ser, ir and ver."
+      ],
+      "definitions": [
+        [
+          "El pretérito indefinido",
+          "The past tense for completed events."
+        ],
+        [
+          "El imperfecto",
+          "The past tense for description, habits and background."
+        ],
+        [
+          "El pluscuamperfecto",
+          "The tense for an action before another past action."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Completa: Cuando era niño, siempre ___ en el parque.",
+          "options": [
+            "jugué",
+            "jugaba",
+            "he jugado",
+            "jugaré"
+          ],
+          "answer": 1,
+          "explanation": "A habit takes the imperfecto."
+        },
+        {
+          "q": "Completa: Ayer ellos ___ la tarea a las diez.",
+          "options": [
+            "hicieron",
+            "hacían siempre",
+            "han hecho",
+            "harán"
+          ],
+          "answer": 0,
+          "explanation": "Ayer marks a finished event."
+        },
+        {
+          "q": "Completa: Cuando llegué, la película ya ___.",
+          "options": [
+            "empieza",
+            "empezará",
+            "ha empezado",
+            "había empezado"
+          ],
+          "answer": 3,
+          "explanation": "It began before I arrived."
+        },
+        {
+          "q": "¿Cuál es el participio de escribir?",
+          "options": [
+            "escribido",
+            "escribiendo",
+            "escrito",
+            "escribió"
+          ],
+          "answer": 2,
+          "explanation": "It is irregular."
+        },
+        {
+          "q": "Completa: Llovía mucho cuando nosotros ___ de casa.",
+          "options": [
+            "salíamos siempre",
+            "salimos",
+            "saldremos",
+            "hemos salido"
+          ],
+          "answer": 1,
+          "explanation": "One event happens against the background."
+        },
+        {
+          "q": "¿Qué verbo es irregular en el imperfecto?",
+          "options": [
+            "ser",
+            "hablar",
+            "comer",
+            "vivir"
+          ],
+          "answer": 0,
+          "explanation": "The others are ir and ver."
+        }
+      ],
+      "flashcards": [
+        [
+          "Yo (hacer), indefinido",
+          "hice"
+        ],
+        [
+          "Yo (ir), imperfecto",
+          "iba"
+        ],
+        [
+          "Palabras con el indefinido",
+          "Ayer, anoche, la semana pasada, en 2019."
+        ],
+        [
+          "Palabras con el imperfecto",
+          "Siempre, a menudo, todos los días, mientras."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Escribe dos frases sobre un viaje con un imperfecto y un indefinido.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Imperfecto",
+              "keywords": [
+                "hacía",
+                "era",
+                "estaba",
+                "había"
+              ]
+            },
+            {
+              "point": "Indefinido",
+              "keywords": [
+                "visitamos",
+                "fuimos",
+                "llegamos",
+                "comimos"
+              ]
+            }
+          ],
+          "modelAnswer": "Hacía mucho calor y las calles estaban llenas de música. El último día visitamos un mercado pequeño."
+        },
+        {
+          "q": "Explica en inglés la diferencia entre conocía a Ana y conocí a Ana.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Imperfecto",
+              "keywords": [
+                "knew"
+              ]
+            },
+            {
+              "point": "Indefinido",
+              "keywords": [
+                "met"
+              ]
+            }
+          ],
+          "modelAnswer": "Conocía a Ana means that I knew Ana, a state in the past. Conocí a Ana means that I met her for the first time, a single event."
+        },
+        {
+          "q": "Corrige: Ayer yo hací la cena y mi hermana ha ponido la mesa.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Hacer",
+              "keywords": [
+                "hice"
+              ]
+            },
+            {
+              "point": "Poner",
+              "keywords": [
+                "puso"
+              ]
+            }
+          ],
+          "modelAnswer": "Ayer yo hice la cena y mi hermana puso la mesa."
+        }
+      ],
+      "syllabus": "Language: pretérito, imperfecto, perfecto y pluscuamperfecto."
+    },
+    {
+      "name": "G2 Futuro, condicional y frases con si",
+      "summary": "Plans, dreams and polite requests.",
+      "notes": [
+        "Ir a + infinitive: voy a estudiar.",
+        "Futuro: infinitive plus -é, -ás, -á, -emos, -éis, -án: hablaré. Irregular stems: tendr-, podr-, har-, dir-, saldr-, vendr-, pondr-, sabr-.",
+        "Condicional: the same stem plus -ía, -ías, -ía, -íamos, -íais, -ían: me gustaría.",
+        "Si + presente, futuro: Si llueve, nos quedaremos en casa.",
+        "Si + imperfecto de subjuntivo, condicional: Si tuviera tiempo, viajaría.",
+        "Si + pluscuamperfecto de subjuntivo, condicional compuesto: Si hubiera sabido, habría venido.",
+        "Never use the futuro or condicional right after si in these sentences."
+      ],
+      "definitions": [
+        [
+          "El futuro simple",
+          "The future tense made with the infinitive and endings such as -é."
+        ],
+        [
+          "El condicional",
+          "The form for wishes, politeness and unreal results."
+        ],
+        [
+          "La oración condicional",
+          "A sentence with si and a result."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Completa: Si ___ más dinero, ayudaría a más gente.",
+          "options": [
+            "tengo",
+            "tendría",
+            "tuviera",
+            "tendré"
+          ],
+          "answer": 2,
+          "explanation": "An unreal condition takes the imperfecto de subjuntivo."
+        },
+        {
+          "q": "Completa: Mañana nosotros ___ la verdad.",
+          "options": [
+            "saberemos",
+            "sabremos",
+            "sabíamos",
+            "supiéramos"
+          ],
+          "answer": 1,
+          "explanation": "The stem is sabr-."
+        },
+        {
+          "q": "Completa: Si estudias, ___ el examen.",
+          "options": [
+            "aprobarás",
+            "aprobaste",
+            "aprobaras",
+            "habrías aprobado"
+          ],
+          "answer": 0,
+          "explanation": "A real condition takes the future in the result."
+        },
+        {
+          "q": "¿Qué frase es más cortés?",
+          "options": [
+            "¡Ayúdame ya!",
+            "¿Me ayudas?",
+            "Tienes que ayudarme",
+            "¿Podría ayudarme, por favor?"
+          ],
+          "answer": 3,
+          "explanation": "The condicional with usted is polite."
+        },
+        {
+          "q": "Completa: Si hubieras venido, te ___ divertido.",
+          "options": [
+            "has",
+            "habrás",
+            "habrías",
+            "hayas"
+          ],
+          "answer": 2,
+          "explanation": "An unreal past takes the condicional compuesto."
+        },
+        {
+          "q": "¿Cuál es la raíz del futuro de hacer?",
+          "options": [
+            "hacer-",
+            "har-",
+            "haz-",
+            "hic-"
+          ],
+          "answer": 1,
+          "explanation": "Haré, harás, hará."
+        }
+      ],
+      "flashcards": [
+        [
+          "Me gustaría",
+          "I would like."
+        ],
+        [
+          "Raíz del futuro de tener",
+          "tendr-"
+        ],
+        [
+          "Raíz del futuro de decir",
+          "dir-"
+        ],
+        [
+          "Si tuviera",
+          "If I had (unreal present)."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Escribe una frase con si sobre el medio ambiente.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Condición",
+              "keywords": [
+                "si "
+              ]
+            },
+            {
+              "point": "Resultado",
+              "keywords": [
+                "ría",
+                "rían",
+                "remos",
+                "rá"
+              ]
+            }
+          ],
+          "modelAnswer": "Si usáramos menos plástico, el mar estaría más limpio."
+        },
+        {
+          "q": "Explica en inglés cómo se forma el condicional.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Stem",
+              "keywords": [
+                "infinitive",
+                "future stem"
+              ]
+            },
+            {
+              "point": "Endings",
+              "keywords": [
+                "-ía"
+              ]
+            }
+          ],
+          "modelAnswer": "Take the infinitive, or the irregular future stem such as tendr-. Add the endings -ía, -ías, -ía, -íamos, -íais, -ían."
+        },
+        {
+          "q": "Escribe una petición cortés al director de un museo.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Cortés",
+              "keywords": [
+                "podría",
+                "me gustaría",
+                "querría"
+              ]
+            },
+            {
+              "point": "Petición",
+              "keywords": [
+                "visita",
+                "entrada",
+                "grupo"
+              ]
+            }
+          ],
+          "modelAnswer": "Estimado señor director: me gustaría organizar una visita para mi clase. ¿Podría decirme qué días están libres?"
+        }
+      ],
+      "syllabus": "Language: future, conditional and si clauses."
+    },
+    {
+      "name": "G3 El subjuntivo",
+      "summary": "Saying what you want others to do and how you feel.",
+      "notes": [
+        "Use it after querer que, es importante que, no creo que, dudar que, me alegra que, para que, and cuando with future meaning.",
+        "Form: take the yo form, drop -o and change the vowel: hable, coma, viva.",
+        "Irregular: sea, esté, vaya, haya, sepa, dé.",
+        "Creo que takes the indicativo, no creo que takes the subjuntivo.",
+        "Cuando llegues, llámame is about the future. Cuando llego a casa, como is a habit.",
+        "Ojalá is followed by the subjuntivo: ¡Ojalá venga!",
+        "If the subject is the same, use the infinitive: quiero salir."
+      ],
+      "definitions": [
+        [
+          "El subjuntivo",
+          "A verb form used after wishes, doubt, feelings and need."
+        ],
+        [
+          "El indicativo",
+          "The verb forms for facts."
+        ],
+        [
+          "Ojalá",
+          "I hope or if only, followed by the subjunctive."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Completa: Quiero que tú ___ la verdad.",
+          "options": [
+            "digas",
+            "dices",
+            "dirás",
+            "decir"
+          ],
+          "answer": 0,
+          "explanation": "Querer que with another subject takes the subjuntivo."
+        },
+        {
+          "q": "Completa: Creo que Marta ___ razón.",
+          "options": [
+            "tenga",
+            "tuviera",
+            "tener",
+            "tiene"
+          ],
+          "answer": 3,
+          "explanation": "Creo que takes the indicativo."
+        },
+        {
+          "q": "Completa: Cuando ___ dieciocho años, votaré.",
+          "options": [
+            "tengo",
+            "tendré",
+            "tenga",
+            "tenía"
+          ],
+          "answer": 2,
+          "explanation": "Cuando with future meaning takes the subjuntivo."
+        },
+        {
+          "q": "Completa: Es importante que todos ___ agua limpia.",
+          "options": [
+            "tienen",
+            "tengan",
+            "tendrán",
+            "tener"
+          ],
+          "answer": 1,
+          "explanation": "Es importante que needs the subjuntivo."
+        },
+        {
+          "q": "¿Qué frase es correcta?",
+          "options": [
+            "Quiero aprender guitarra",
+            "Quiero que yo aprenda guitarra",
+            "Quiero que aprender guitarra",
+            "Quiero aprendo guitarra"
+          ],
+          "answer": 0,
+          "explanation": "The same subject takes the infinitive."
+        },
+        {
+          "q": "Completa: ¡Ojalá no ___ mañana!",
+          "options": [
+            "llueve",
+            "lloverá",
+            "llovía",
+            "llueva"
+          ],
+          "answer": 3,
+          "explanation": "Ojalá takes the subjuntivo."
+        }
+      ],
+      "flashcards": [
+        [
+          "Que yo (ir)",
+          "vaya"
+        ],
+        [
+          "Que ellos (hacer)",
+          "hagan"
+        ],
+        [
+          "Que nosotros (ser)",
+          "seamos"
+        ],
+        [
+          "Expresiones con subjuntivo",
+          "Es necesario que, para que, dudo que, me alegra que."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Da dos consejos a un amigo con problemas de sueño usando es importante que o te recomiendo que.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Expresión",
+              "keywords": [
+                "es importante que",
+                "te recomiendo que"
+              ]
+            },
+            {
+              "point": "Subjuntivo",
+              "keywords": [
+                "apagues",
+                "duermas",
+                "hagas",
+                "tomes"
+              ]
+            }
+          ],
+          "modelAnswer": "Es importante que apagues el móvil una hora antes. Te recomiendo que no tomes café por la tarde."
+        },
+        {
+          "q": "Explica en inglés la diferencia entre cuando llego y cuando llegue.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Habit",
+              "keywords": [
+                "habit"
+              ]
+            },
+            {
+              "point": "Future",
+              "keywords": [
+                "future"
+              ]
+            }
+          ],
+          "modelAnswer": "Cuando llego is for a habit: whenever I arrive. Cuando llegue is about a future moment that has not happened yet, so it takes the subjunctive."
+        },
+        {
+          "q": "Expresa una opinión y una duda sobre las redes sociales.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Opinión",
+              "keywords": [
+                "creo que",
+                "pienso que",
+                "en mi opinión"
+              ]
+            },
+            {
+              "point": "Duda",
+              "keywords": [
+                "no creo que",
+                "dudo que"
+              ]
+            }
+          ],
+          "modelAnswer": "Creo que las redes sociales unen a las familias que viven lejos. Sin embargo, dudo que sean buenas para el sueño de los adolescentes."
+        }
+      ],
+      "syllabus": "Language: present subjunctive after wish, doubt, feeling and need."
+    },
+    {
+      "name": "G4 Pronombres y conectores",
+      "summary": "Avoiding repetition and joining ideas.",
+      "notes": [
+        "Direct object: lo, la, los, las. Indirect object: le, les. Le becomes se before lo or la: se lo doy.",
+        "Pronouns go before a conjugated verb, or join an infinitive: lo quiero ver, quiero verlo.",
+        "Por: cause, exchange, movement through, duration. Para: aim, deadline, receiver, direction.",
+        "Relatives: que, quien, donde, lo que, cuyo.",
+        "Add: además, también. Contrast: sin embargo, aunque, en cambio, a pesar de.",
+        "Cause: porque, ya que, debido a. Result: por eso, por lo tanto, así que.",
+        "Order: en primer lugar, luego, por último."
+      ],
+      "definitions": [
+        [
+          "Por y para",
+          "Two prepositions: por for cause or exchange, para for aim or receiver."
+        ],
+        [
+          "Un conector",
+          "A word that links ideas."
+        ],
+        [
+          "Cuyo",
+          "Whose; it agrees with the thing owned."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Completa: Estudio mucho ___ ser médica.",
+          "options": [
+            "por la",
+            "porque",
+            "para",
+            "por eso"
+          ],
+          "answer": 2,
+          "explanation": "It shows an aim."
+        },
+        {
+          "q": "Reemplaza: Doy el libro a Juan.",
+          "options": [
+            "Le lo doy",
+            "Se lo doy",
+            "Lo le doy",
+            "Se le doy"
+          ],
+          "answer": 1,
+          "explanation": "Le becomes se before lo."
+        },
+        {
+          "q": "Completa: ___ estaba cansado, terminó la carrera.",
+          "options": [
+            "Aunque",
+            "Por eso",
+            "Además",
+            "Debido a"
+          ],
+          "answer": 0,
+          "explanation": "It shows contrast."
+        },
+        {
+          "q": "Completa: Cancelaron el vuelo ___ la tormenta.",
+          "options": [
+            "sin embargo",
+            "para que",
+            "aunque",
+            "debido a"
+          ],
+          "answer": 3,
+          "explanation": "It shows cause."
+        },
+        {
+          "q": "¿Qué frase usa bien los pronombres?",
+          "options": [
+            "Quiero la ver mañana",
+            "La quiero verla mañana",
+            "Quiero verla mañana",
+            "Quiero ver ella mañana"
+          ],
+          "answer": 2,
+          "explanation": "The pronoun joins the infinitive."
+        },
+        {
+          "q": "Completa: No entiendo ___ dices.",
+          "options": [
+            "cuyo",
+            "lo que",
+            "el que quien",
+            "donde"
+          ],
+          "answer": 1,
+          "explanation": "It means what."
+        }
+      ],
+      "flashcards": [
+        [
+          "Gracias por y un regalo para",
+          "Thanks for, and a present for."
+        ],
+        [
+          "Sin embargo",
+          "However."
+        ],
+        [
+          "Por lo tanto",
+          "Therefore."
+        ],
+        [
+          "Le + lo",
+          "Se lo."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Une las ideas con aunque: La aplicación es gratis. Vende nuestros datos.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Aunque",
+              "keywords": [
+                "aunque"
+              ]
+            },
+            {
+              "point": "Ideas",
+              "keywords": [
+                "datos"
+              ]
+            }
+          ],
+          "modelAnswer": "Aunque la aplicación es gratis, vende nuestros datos."
+        },
+        {
+          "q": "Escribe tres frases sobre el trabajo voluntario con en primer lugar, sin embargo y por eso.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Orden",
+              "keywords": [
+                "en primer lugar"
+              ]
+            },
+            {
+              "point": "Contraste",
+              "keywords": [
+                "sin embargo"
+              ]
+            },
+            {
+              "point": "Resultado",
+              "keywords": [
+                "por eso"
+              ]
+            }
+          ],
+          "modelAnswer": "En primer lugar, el voluntariado ayuda a la comunidad. Sin embargo, muchos jóvenes no tienen tiempo. Por eso, mi escuela da una tarde libre al mes."
+        },
+        {
+          "q": "Explica en inglés dos usos de por y dos de para.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Por",
+              "keywords": [
+                "cause",
+                "exchange",
+                "through"
+              ]
+            },
+            {
+              "point": "Para",
+              "keywords": [
+                "aim",
+                "deadline",
+                "receiver"
+              ]
+            }
+          ],
+          "modelAnswer": "Por shows cause, as in por la lluvia, and exchange, as in pagué diez euros por el libro. Para shows an aim, as in para aprender, and a deadline, as in para el lunes."
+        }
+      ],
+      "syllabus": "Language: pronouns, ser and estar, por and para, linking words."
+    },
+    {
+      "name": "V1 Vocabulario de los cinco temas",
+      "summary": "Useful words and examples from the Spanish-speaking world.",
+      "notes": [
+        "Identidades: el bienestar, la autoestima, las raíces, pertenecer, los prejuicios.",
+        "Experiencias: un viaje, una costumbre, un recuerdo, superar un reto, en el extranjero.",
+        "Ingenio humano: una herramienta, un avance, la inteligencia artificial, las redes sociales, una obra.",
+        "Organización social: el voluntariado, la desigualdad, el desempleo, un ciudadano, la vivienda.",
+        "Compartir el planeta: el cambio climático, la basura, las energías renovables, la pobreza, los derechos humanos.",
+        "Spanish is an official language in about twenty countries. Vocabulary varies: ordenador in Spain, computadora in Latin America.",
+        "Use exact examples: el Día de Muertos en México, la minga en Ecuador, las Fallas en Valencia."
+      ],
+      "definitions": [
+        [
+          "El voluntariado",
+          "Voluntary work."
+        ],
+        [
+          "La desigualdad",
+          "Inequality."
+        ],
+        [
+          "Superar un reto",
+          "To overcome a challenge."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "¿Qué palabra se usa en gran parte de Latinoamérica para ordenador?",
+          "options": [
+            "heladera",
+            "carretera",
+            "impresora",
+            "computadora"
+          ],
+          "answer": 3,
+          "explanation": "Vocabulary changes by region."
+        },
+        {
+          "q": "¿Qué es la desigualdad?",
+          "options": [
+            "Quality",
+            "Sameness",
+            "Silence",
+            "Inequality"
+          ],
+          "answer": 3,
+          "explanation": "It fits organización social."
+        },
+        {
+          "q": "¿En qué país es famosa la celebración del Día de Muertos?",
+          "options": [
+            "México",
+            "Argentina",
+            "España",
+            "Chile"
+          ],
+          "answer": 0,
+          "explanation": "Families build altars for people who have died."
+        },
+        {
+          "q": "¿Qué verbo va con basura?",
+          "options": [
+            "casarse",
+            "votar",
+            "nacer",
+            "reciclar"
+          ],
+          "answer": 3,
+          "explanation": "Reciclar la basura means to recycle waste."
+        },
+        {
+          "q": "¿Cuál es un falso amigo?",
+          "options": [
+            "música, que significa music",
+            "éxito, que significa success",
+            "animal, que significa animal",
+            "hotel, que significa hotel"
+          ],
+          "answer": 1,
+          "explanation": "Exit is salida."
+        },
+        {
+          "q": "Completa: El sol y el viento son energías ___.",
+          "options": [
+            "peligrosas",
+            "agotadas",
+            "renovables",
+            "fósiles"
+          ],
+          "answer": 2,
+          "explanation": "It means renewable."
+        }
+      ],
+      "flashcards": [
+        [
+          "Las raíces",
+          "Roots, also cultural origins."
+        ],
+        [
+          "Embarazada",
+          "Pregnant (a false friend: not embarrassed)."
+        ],
+        [
+          "La vivienda",
+          "Housing."
+        ],
+        [
+          "La minga",
+          "Shared community work in the Andes."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Escribe dos frases sobre la ciudad con tres palabras del tema organización social.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Palabra 1",
+              "keywords": [
+                "vivienda"
+              ]
+            },
+            {
+              "point": "Palabra 2",
+              "keywords": [
+                "desigualdad",
+                "desempleo"
+              ]
+            },
+            {
+              "point": "Palabra 3",
+              "keywords": [
+                "voluntari",
+                "ciudadano"
+              ]
+            }
+          ],
+          "modelAnswer": "En mi ciudad la vivienda es cada vez más cara y la desigualdad crece. Por eso, un grupo de voluntarios ayuda a las familias a encontrar casa."
+        },
+        {
+          "q": "Da un ejemplo cultural hispano para el tema de experiencias.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Lugar",
+              "keywords": [
+                "méxico",
+                "españa",
+                "perú",
+                "ecuador",
+                "valencia"
+              ]
+            },
+            {
+              "point": "Detalle",
+              "keywords": [
+                "fiesta",
+                "altar",
+                "flores",
+                "familia"
+              ]
+            }
+          ],
+          "modelAnswer": "En México, las familias preparan un altar con flores y fotos para el Día de Muertos."
+        },
+        {
+          "q": "Explica en inglés dos falsos amigos.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "First",
+              "keywords": [
+                "success"
+              ]
+            },
+            {
+              "point": "Second",
+              "keywords": [
+                "pregnant"
+              ]
+            }
+          ],
+          "modelAnswer": "Éxito means success and not exit. Embarazada means pregnant and not embarrassed."
+        }
+      ],
+      "syllabus": "Identidades, experiencias, ingenio humano, organización social, compartir el planeta."
+    },
+    {
+      "name": "T1 Los tipos de texto",
+      "summary": "Letters, emails, blogs, articles and speeches.",
+      "notes": [
+        "Choose tú, vos or usted and keep it to the end.",
+        "Formal letter: place and date, Estimado señor or Estimada señora, purpose, and a closing such as Le saluda atentamente.",
+        "Friendly message: Hola or Querido or Querida, warm tone, Un abrazo or Besos.",
+        "Article: title, short introduction (entradilla), paragraphs, conclusion.",
+        "Blog: title, date, direct address, ¿Y ustedes, qué opinan?",
+        "Speech: Queridos compañeros or Señoras y señores, repetition, thanks.",
+        "Remember the opening marks: ¿ and ¡."
+      ],
+      "definitions": [
+        [
+          "La despedida",
+          "The closing of a letter or message."
+        ],
+        [
+          "El registro",
+          "The level of formality."
+        ],
+        [
+          "El destinatario",
+          "The person who receives a text."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "¿Qué saludo sirve para una carta a la directora?",
+          "options": [
+            "Hola, guapa",
+            "Estimada señora directora",
+            "¿Qué tal, tía?",
+            "Querido diario"
+          ],
+          "answer": 1,
+          "explanation": "The register is formal."
+        },
+        {
+          "q": "¿Qué despedida es formal?",
+          "options": [
+            "Le saluda atentamente",
+            "Un besote",
+            "Nos vemos",
+            "Chao"
+          ],
+          "answer": 0,
+          "explanation": "The others are for friends."
+        },
+        {
+          "q": "¿Qué falta en esta frase: Qué opinas de esto?",
+          "options": [
+            "Una coma final",
+            "Un guion",
+            "Las comillas",
+            "El signo de apertura ¿"
+          ],
+          "answer": 3,
+          "explanation": "Spanish opens questions with ¿."
+        },
+        {
+          "q": "¿Qué frase cierra bien un blog?",
+          "options": [
+            "Atentamente, el director",
+            "Fdo.: María López",
+            "¿Y ustedes, qué opinan? Dejen su comentario",
+            "Por la presente"
+          ],
+          "answer": 2,
+          "explanation": "It speaks to readers."
+        },
+        {
+          "q": "¿Qué error se debe evitar?",
+          "options": [
+            "Poner un título",
+            "Mezclar tú y usted",
+            "Saludar al público",
+            "Usar párrafos"
+          ],
+          "answer": 1,
+          "explanation": "The form should not change."
+        },
+        {
+          "q": "¿Qué texto es personal y privado?",
+          "options": [
+            "El diario",
+            "El discurso",
+            "El informe",
+            "El folleto"
+          ],
+          "answer": 0,
+          "explanation": "It is written for oneself."
+        }
+      ],
+      "flashcards": [
+        [
+          "Asunto",
+          "The subject line of an email."
+        ],
+        [
+          "Inicio de una carta formal",
+          "Me dirijo a usted para..."
+        ],
+        [
+          "Despedida amistosa",
+          "Un abrazo, Besos, Hasta pronto."
+        ],
+        [
+          "Folleto",
+          "A leaflet."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Escribe el inicio de una carta formal para pedir información sobre un curso.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Saludo",
+              "keywords": [
+                "estimado",
+                "estimada"
+              ]
+            },
+            {
+              "point": "Propósito",
+              "keywords": [
+                "me dirijo a usted",
+                "le escribo"
+              ]
+            },
+            {
+              "point": "Petición",
+              "keywords": [
+                "información"
+              ]
+            }
+          ],
+          "modelAnswer": "Estimada señora: Me dirijo a usted para pedir información sobre el curso de verano que ofrece su escuela."
+        },
+        {
+          "q": "Cambia a registro formal: Hola, ¿me mandas los papeles?",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Usted",
+              "keywords": [
+                "podría",
+                "le agradecería"
+              ]
+            },
+            {
+              "point": "Palabra",
+              "keywords": [
+                "documentos"
+              ]
+            }
+          ],
+          "modelAnswer": "Buenos días, señor García: ¿Podría enviarme los documentos, por favor?"
+        },
+        {
+          "q": "Escribe el final de un discurso sobre el respeto en la escuela.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Llamada",
+              "keywords": [
+                "juntos",
+                "podemos"
+              ]
+            },
+            {
+              "point": "Gracias",
+              "keywords": [
+                "gracias"
+              ]
+            }
+          ],
+          "modelAnswer": "Compañeros, juntos podemos crear una escuela donde nadie coma solo. Muchas gracias."
+        }
+      ],
+      "syllabus": "Paper 1: conventions in Spanish."
+    },
+    {
+      "name": "S1 Preparar los exámenes",
+      "summary": "What the exams ask and how to practise.",
+      "notes": [
+        "Paper 1, writing: SL 1 h 15 min and 250 to 400 words; HL 1 h 30 min and 450 to 600 words.",
+        "Paper 2: listening (SL 45 min, HL 1 h) and reading (1 h). Each is worth 25 per cent.",
+        "Oral: at SL a photo, at HL an extract from a literary work. Present for 3 to 4 minutes, then talk.",
+        "Useful for a photo: En primer plano, al fondo, parece que, esta foto se relaciona con el tema de.",
+        "To win time: Es una pregunta interesante; déjeme pensar.",
+        "Listen to accents from Spain, Mexico, the Caribbean and the Andes.",
+        "A new guide is first examined in May 2029. The IB says that the assessment model stays the same."
+      ],
+      "definitions": [
+        [
+          "En primer plano",
+          "In the foreground."
+        ],
+        [
+          "La comprensión auditiva",
+          "Listening comprehension."
+        ],
+        [
+          "Justificar",
+          "To give proof from the text."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "¿Cuántas palabras se escriben en el nivel superior?",
+          "options": [
+            "De 450 a 600 palabras",
+            "De 100 a 150 palabras",
+            "De 250 a 400 palabras",
+            "Más de 1000 palabras"
+          ],
+          "answer": 0,
+          "explanation": "SL writes 250 to 400."
+        },
+        {
+          "q": "¿Con qué empieza el oral en el nivel medio?",
+          "options": [
+            "Con un poema propio",
+            "Con un examen de verbos",
+            "Con una canción",
+            "Con una foto"
+          ],
+          "answer": 3,
+          "explanation": "HL uses a literary extract."
+        },
+        {
+          "q": "¿Qué frase ayuda a ganar tiempo?",
+          "options": [
+            "No quiero hablar",
+            "Ya terminé",
+            "Déjeme pensar un momento",
+            "Adiós"
+          ],
+          "answer": 2,
+          "explanation": "It is natural and polite."
+        },
+        {
+          "q": "¿Qué se hace antes de escuchar?",
+          "options": [
+            "Escribir una carta",
+            "Leer las preguntas",
+            "Cerrar el cuaderno",
+            "Traducir el título"
+          ],
+          "answer": 1,
+          "explanation": "You know what to listen for."
+        },
+        {
+          "q": "¿Qué significa al fondo?",
+          "options": [
+            "In the background",
+            "At the bottom of the sea",
+            "At the end of the exam",
+            "On the left"
+          ],
+          "answer": 0,
+          "explanation": "It is used to describe a photo."
+        },
+        {
+          "q": "¿Qué respuesta muestra interacción?",
+          "options": [
+            "Sí",
+            "No sé",
+            "Tal vez",
+            "Sí, y en mi barrio pasa lo mismo. ¿Usted qué piensa?"
+          ],
+          "answer": 3,
+          "explanation": "It adds and asks back."
+        }
+      ],
+      "flashcards": [
+        [
+          "Al fondo",
+          "In the background."
+        ],
+        [
+          "Para dar un ejemplo",
+          "Por ejemplo, tomemos el caso de..."
+        ],
+        [
+          "Para matizar",
+          "Depende, hasta cierto punto..."
+        ],
+        [
+          "Para pedir repetición",
+          "¿Podría repetir, por favor?"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe en tres frases una foto de vecinos que plantan árboles.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Plano",
+              "keywords": [
+                "en primer plano"
+              ]
+            },
+            {
+              "point": "Tema",
+              "keywords": [
+                "compartir el planeta",
+                "organización social"
+              ]
+            },
+            {
+              "point": "Opinión",
+              "keywords": [
+                "en mi opinión",
+                "creo que"
+              ]
+            }
+          ],
+          "modelAnswer": "En primer plano, unos vecinos plantan árboles en una plaza. La foto se relaciona con el tema de compartir el planeta. En mi opinión, trabajar juntos también crea amistad."
+        },
+        {
+          "q": "Outline a plan for one Paper 1 task in ten minutes.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Audience",
+              "keywords": [
+                "audience"
+              ]
+            },
+            {
+              "point": "Type",
+              "keywords": [
+                "text type"
+              ]
+            },
+            {
+              "point": "Ideas",
+              "keywords": [
+                "ideas"
+              ]
+            }
+          ],
+          "modelAnswer": "Decide the audience, purpose and text type, and choose tú or usted. Note three ideas with an example each. Add two connectors, one si sentence and one subjunctive that you want to use."
+        },
+        {
+          "q": "Responde: ¿Se deben prohibir los móviles en la escuela?",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Posición",
+              "keywords": [
+                "creo que",
+                "en mi opinión",
+                "pienso que"
+              ]
+            },
+            {
+              "point": "Razón",
+              "keywords": [
+                "porque",
+                "ya que"
+              ]
+            },
+            {
+              "point": "Matiz",
+              "keywords": [
+                "sin embargo",
+                "pero"
+              ]
+            }
+          ],
+          "modelAnswer": "Creo que se deben limitar, porque distraen a los alumnos. Sin embargo, pueden ser útiles en algunas clases. En mi escuela los guardamos por la mañana y los usamos en el recreo."
+        }
+      ],
+      "syllabus": "Paper 1 (25%), Paper 2 (50%) and individual oral (25%)."
+    }
+  ]
+}

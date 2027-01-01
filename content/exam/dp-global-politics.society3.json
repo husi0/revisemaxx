@@ -1,0 +1,1348 @@
+{
+ "also": [],
+ "questions": [
+  {
+   "topic": "P1 Political actors and stakeholders",
+   "title": "Who has a say?",
+   "parts": [
+    {
+     "q": "Distinguish between a political actor and a stakeholder, with an example.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "An actor takes part and can influence politics, such as a government or an NGO",
+      "A stakeholder has an interest in the issue or is affected by it, whether or not it has influence"
+     ],
+     "modelAnswer": "An actor acts and has influence, for example a state that signs a treaty. A stakeholder is affected by an issue, for example fishers whose coast is flooding, even if nobody listens to them."
+    },
+    {
+     "q": "Explain, with examples, how two kinds of non-state actors can influence global politics.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "NGOs collect evidence and put pressure on states, such as Amnesty International",
+      "This can lead to new laws or treaties, such as the ban on landmines",
+      "Multinational companies bring jobs and taxes",
+      "So they can press governments over laws and wages"
+     ],
+     "modelAnswer": "NGOs publish reports and run campaigns: the campaign against landmines helped to bring about the treaty of 1997. Multinational companies can invest or leave, so governments often listen to their wishes about taxes and rules."
+    },
+    {
+     "q": "\"States are still the most important actors in global politics.\" Give one argument for and one against, and reach a conclusion.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "For: only states make laws, sign treaties and command armies",
+      "Against: companies, IGOs and armed groups can act across borders, and some have more money than small states",
+      "A conclusion that depends on the issue or the state"
+     ],
+     "modelAnswer": "Only states make laws, control armies and vote in the UN. But some companies earn more than many states, and problems such as climate change need many actors. States are still central in questions of security, and less so in trade or technology."
+    }
+   ]
+  },
+  {
+   "topic": "P2 Systems, norms and institutions",
+   "title": "The structure of world politics",
+   "parts": [
+    {
+     "q": "Outline what is meant by systems, norms and institutions in global politics, with an example of each.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "System: actors that are linked by regular interaction, such as the states system or world trade",
+      "Norm: a shared expectation of how to behave, such as not using chemical weapons",
+      "Institution: a lasting organization or set of rules, such as the UN"
+     ],
+     "modelAnswer": "The international system is the network of states and other actors. A norm is an expectation, such as that diplomats aren't harmed. An institution is a body with rules, such as the World Trade Organization."
+    },
+    {
+     "q": "Explain how a norm can change what states do even when no one can force them.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "States care about their reputation",
+      "Breaking it can bring criticism, loss of trust or sanctions",
+      "People inside the state can use the norm to put pressure on the government",
+      "Example: most states have stopped using landmines or slavery is illegal everywhere"
+     ],
+     "modelAnswer": "States want to be seen as reliable partners. If they break a norm they are criticized at the UN and by their own citizens. For example, many states that never signed the landmine treaty have still stopped using them."
+    },
+    {
+     "q": "Outline what is meant by describing the world as multipolar.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Power is shared between several strong states",
+      "And not held by one (unipolar) or two (bipolar), as in the Cold War"
+     ],
+     "modelAnswer": "In a multipolar world several states have great power. In the Cold War the world was bipolar, with the USA and the USSR."
+    }
+   ]
+  },
+  {
+   "topic": "P3 Ways of understanding power",
+   "title": "What do we mean by power?",
+   "parts": [
+    {
+     "q": "Outline the difference between \"power over\", \"power to\" and \"power with\".",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Power over: making others do what they wouldn't do otherwise",
+      "Power to: being able to act and reach aims",
+      "Power with: acting together with others"
+     ],
+     "modelAnswer": "\"Power over\" controls others. \"Power to\" is the ability to act yourself. \"Power with\" comes from working together, as in a movement or an alliance."
+    },
+    {
+     "q": "Explain Steven Lukes's three faces of power with a short example of each.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "First: winning open decisions, such as a vote",
+      "Second: deciding what is discussed (setting the agenda)",
+      "Third: shaping what people want and believe",
+      "An example for at least two of them"
+     ],
+     "modelAnswer": "The first face is winning an open conflict, such as a vote in parliament. The second is keeping a topic off the agenda, so it is never voted on. The third shapes what people think, for example by propaganda, so that they accept things that harm them."
+    },
+    {
+     "q": "Discuss whether power can be measured.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "Some parts can, such as GDP, soldiers or weapons",
+      "Others, such as reputation or influence, are hard to count",
+      "Resources don't always bring results, as shown when strong states lose wars against weaker ones"
+     ],
+     "modelAnswer": "Armies and economies can be counted. But influence and respect can't. The USA had far more weapons than North Vietnam and still didn't reach its aims, so resources and real power are different things."
+    }
+   ]
+  },
+  {
+   "topic": "S1 State sovereignty",
+   "title": "What makes a state sovereign?",
+   "parts": [
+    {
+     "q": "Define state sovereignty.",
+     "marks": 2,
+     "commandTerm": "Define",
+     "points": [
+      "The highest authority of a state over its territory and people",
+      "Without interference from outside, and with recognition by other states"
+     ],
+     "modelAnswer": "Sovereignty means that a state has the highest authority in its territory and is independent from outside control."
+    },
+    {
+     "q": "Outline the four features of a state in the Montevideo Convention of 1933.",
+     "marks": 4,
+     "commandTerm": "Outline",
+     "points": [
+      "A permanent population",
+      "A defined territory",
+      "A government",
+      "The capacity to enter into relations with other states"
+     ],
+     "modelAnswer": "A state has a permanent population, a defined territory, a government and the ability to deal with other states."
+    },
+    {
+     "q": "Distinguish between internal and external sovereignty.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Internal: control inside the borders, over laws and force",
+      "External: independence and equal standing with other states"
+     ],
+     "modelAnswer": "Internal sovereignty is the government's control within the country. External sovereignty is its independence from and recognition by other states."
+    },
+    {
+     "q": "Discuss whether a state that joins the European Union gives up sovereignty.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "EU law comes before national law in some areas, so some control is lost",
+      "States join by choice and can leave, as the United Kingdom did",
+      "By sharing sovereignty they gain influence, for example in trade talks"
+     ],
+     "modelAnswer": "Members must follow common rules, for example on trade, so they can't decide everything alone. But they joined freely and can leave, as the UK did in 2020. Many say that sovereignty is shared rather than lost."
+    }
+   ]
+  },
+  {
+   "topic": "L2 Non-state actors and legitimation",
+   "title": "Legitimacy without a state",
+   "parts": [
+    {
+     "q": "Define legitimacy.",
+     "marks": 2,
+     "commandTerm": "Define",
+     "points": [
+      "The acceptance of an actor's power as right",
+      "By the people or other actors concerned"
+     ],
+     "modelAnswer": "Legitimacy means that people accept that someone has the right to hold power, and don't only obey out of fear."
+    },
+    {
+     "q": "Explain two ways in which non-state actors can gain legitimacy.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "They provide services, such as schools or health care, where the state fails",
+      "So people come to trust and support them",
+      "They have expert knowledge or moral authority, such as the Red Cross",
+      "Or they are recognized by states or the UN"
+     ],
+     "modelAnswer": "A group that runs clinics where the state is absent gains the support of the people. The Red Cross is respected because of its neutrality and experience, and states accept its role in treaties."
+    },
+    {
+     "q": "Discuss whether an armed group that gives food and safety to a region can be legitimate.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "People may accept it because their needs are met",
+      "Support may be based on fear, as there are no free elections",
+      "Other states may refuse to recognize it, so legitimacy depends on who is asked"
+     ],
+     "modelAnswer": "If the population supports it freely, it has some legitimacy on the ground. But it is hard to know whether people support it or fear it. Other states usually see only the government as legitimate."
+    }
+   ]
+  },
+  {
+   "topic": "I1 Global governance and international law",
+   "title": "A world without a government",
+   "parts": [
+    {
+     "q": "Outline what global governance means.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Cooperation by states and other actors to deal with shared problems",
+      "Through rules and organizations, without a world government"
+     ],
+     "modelAnswer": "Global governance is the way in which states, organizations and others manage shared problems by agreements and institutions, although there is no world government."
+    },
+    {
+     "q": "Outline two sources of international law.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Treaties",
+      "Custom, which means what states have long done and see as law"
+     ],
+     "modelAnswer": "Treaties that states sign, and custom, which is long practice that states accept as law."
+    },
+    {
+     "q": "Explain the difference between the International Court of Justice and the International Criminal Court.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The ICJ is a UN court and settles disputes between states",
+      "The ICC tries individuals",
+      "For genocide, crimes against humanity, war crimes and the crime of aggression"
+     ],
+     "modelAnswer": "The ICJ decides cases between states, for example about borders. The ICC tries persons who are accused of genocide, crimes against humanity, war crimes or aggression."
+    },
+    {
+     "q": "Discuss whether international law is really law if it can't always be enforced.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "There is no world police, and strong states can ignore it",
+      "Most states follow most rules most of the time, as it is in their interest",
+      "Reputation, sanctions and courts have some effect"
+     ],
+     "modelAnswer": "Powerful states sometimes break the law without punishment. But planes fly, ships sail and diplomats work every day because states follow common rules. It is weaker than national law, but it does shape behaviour."
+    }
+   ]
+  },
+  {
+   "topic": "I3 Cooperation, treaties and alliances",
+   "title": "Alliances and treaties",
+   "parts": [
+    {
+     "q": "Distinguish between collective security and collective defence.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Collective security: all members act against any member who breaks the peace, as in the UN",
+      "Collective defence: allies protect each other against an attack from outside, as in NATO"
+     ],
+     "modelAnswer": "In collective security all states promise to act against any aggressor, also one among them. In collective defence allies protect each other from an outside attack, as in Article 5 of the NATO treaty."
+    },
+    {
+     "q": "Explain two reasons why states cooperate and two reasons why cooperation can fail.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Problems such as climate change can't be solved alone",
+      "Trade and security bring gains for all",
+      "States may try to profit without paying (free riding)",
+      "They may fear that others gain more, or governments and interests change"
+     ],
+     "modelAnswer": "States cooperate because pandemics and pollution cross borders, and because trade makes them richer. Cooperation fails when some let others do the work or fear that a rival will gain more."
+    },
+    {
+     "q": "Outline the difference between signing and ratifying a treaty.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Signing shows that the state agrees in principle and plans to join",
+      "Ratifying makes it binding, often after a vote in parliament"
+     ],
+     "modelAnswer": "A signature shows the intention to join. With ratification, usually after approval at home, the state is legally bound."
+    }
+   ]
+  },
+  {
+   "topic": "T1 Realism and liberalism",
+   "title": "Two ways to see the world",
+   "parts": [
+    {
+     "q": "Compare realism and liberalism in how they see states, conflict and cooperation.",
+     "marks": 4,
+     "commandTerm": "Compare",
+     "points": [
+      "Both see the international system as one without a world government (anarchy)",
+      "Realists: states seek power and security, and can trust only themselves",
+      "Liberals: cooperation is possible through institutions, trade and democracy",
+      "Realists see conflict as normal, liberals think that it can be reduced"
+     ],
+     "modelAnswer": "Both agree that there is no world government. Realists conclude that states must look after themselves and compete for power, so war is always possible. Liberals think that trade, democracy and organizations such as the UN create common interests and make war less likely."
+    },
+    {
+     "q": "A country doubles its army, and its neighbour does the same. Explain this with the realist idea of the security dilemma.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The first country wants to feel safer",
+      "The neighbour can't be sure of its intentions and feels threatened",
+      "It arms as well, so both are less safe than before"
+     ],
+     "modelAnswer": "The first state may only want to defend itself. But its neighbour can't know that, so it also arms. In the end both have spent more and feel less secure."
+    },
+    {
+     "q": "Explain how a liberal would try to solve this problem.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Agreements to limit weapons, with inspections",
+      "Institutions where states talk and build trust",
+      "Trade, so that war becomes too costly"
+     ],
+     "modelAnswer": "A liberal would suggest an arms control treaty with inspections, regular talks in an organization, and more trade between the two countries, so that both have much to lose from a war."
+    }
+   ]
+  },
+  {
+   "topic": "T2 Critical theories",
+   "title": "Asking who benefits",
+   "parts": [
+    {
+     "q": "Outline the main idea of each approach: Marxism, feminism and postcolonialism.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Marxism: world politics is shaped by economic classes and the exploitation of poor by rich",
+      "Feminism: politics is shaped by gender, and women's experience has been left out",
+      "Postcolonialism: colonial rule still shapes power, wealth and ideas"
+     ],
+     "modelAnswer": "Marxism looks at classes and at how rich countries gain from poor ones. Feminism asks where women are and how ideas about gender shape politics. Postcolonialism shows how empires still affect borders, economies and ways of thinking."
+    },
+    {
+     "q": "Explain how a feminist and a postcolonial thinker might look at a clothing factory in South Asia that produces for Europe.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Feminist: most workers are women with low pay, whose work is seen as less valuable",
+      "Postcolonial: the pattern goes back to colonial trade, when colonies supplied Europe",
+      "Both question who has power and who gains"
+     ],
+     "modelAnswer": "The feminist notices that most sewers are women whose work is paid badly. The postcolonial thinker sees an old pattern in which former colonies produce cheaply for Europe. Both ask who profits."
+    },
+    {
+     "q": "Outline what constructivists mean when they say that \"anarchy is what states make of it\".",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "The lack of a world government doesn't lead to conflict by itself",
+      "Ideas and identities decide whether states see each other as friends or enemies"
+     ],
+     "modelAnswer": "Alexander Wendt argued that the system has no fixed result. How states behave depends on how they see each other: Canada doesn't fear American weapons, but other states may."
+    }
+   ]
+  },
+  {
+   "topic": "T3 Using theories and models",
+   "title": "Using a theory well",
+   "parts": [
+    {
+     "q": "Explain how a theory can help and how it can mislead when a political event is studied.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "It shows what to look for and links facts together",
+      "It simplifies, so it leaves things out",
+      "It may lead people to see only what fits it"
+     ],
+     "modelAnswer": "A theory helps to sort many facts and to ask why something happened. But each theory leaves out something: realism sees armies but may miss the role of ideas. People may then ignore facts that don't fit."
+    },
+    {
+     "q": "Suggest how a realist and a liberal could each explain why states join the Paris Agreement on climate change, and what each would find hard to explain.",
+     "marks": 4,
+     "commandTerm": "Suggest",
+     "points": [
+      "Liberal: a shared problem needs an institution, and all gain from cooperation",
+      "Liberal finds it hard to explain why some states leave or do little",
+      "Realist: states join when it costs little or suits their interests",
+      "Realist finds it hard to explain why states accept costs for the common good"
+     ],
+     "modelAnswer": "A liberal says that states cooperate through an institution to solve a common problem, but has trouble with states that leave or miss their targets. A realist says that states sign because the targets are chosen by themselves and cost little, but has trouble with states that make real sacrifices."
+    },
+    {
+     "q": "Suggest why good essays often use more than one theory.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Each shows a different side of the same event",
+      "Comparing them helps to judge which explains the evidence best"
+     ],
+     "modelAnswer": "One theory may explain the military side and another the role of ideas. Comparing them leads to a balanced judgement."
+    }
+   ]
+  },
+  {
+   "topic": "R1 Rights, justice, liberty and equality",
+   "title": "Four ideas about fairness",
+   "parts": [
+    {
+     "q": "Distinguish between rights, justice, liberty and equality.",
+     "marks": 4,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Rights: claims that people have and that others must respect",
+      "Justice: fair treatment and a fair distribution",
+      "Liberty: freedom to act and think without unfair limits",
+      "Equality: the same value, treatment or chances for all"
+     ],
+     "modelAnswer": "Rights are claims that others must respect, such as the right to a fair trial. Justice means that people are treated fairly. Liberty is the freedom to live as one chooses. Equality means that all count the same, for example before the law."
+    },
+    {
+     "q": "Explain, with an example, how liberty and equality can come into conflict.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Freedom to earn and keep money leads to unequal wealth",
+      "Taxes that make people more equal limit what some can do with their money",
+      "Different societies choose a different balance"
+     ],
+     "modelAnswer": "If people are free to earn as much as they can, large differences appear. A government that wants more equality raises taxes on the rich, which limits their freedom over their money. Countries balance this differently."
+    },
+    {
+     "q": "Distinguish between negative and positive rights.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Negative: others must not interfere, such as freedom of speech",
+      "Positive: others, mostly the state, must provide something, such as education"
+     ],
+     "modelAnswer": "A negative right asks others to leave you alone, such as freedom of religion. A positive right asks the state to do something, such as to offer schools."
+    }
+   ]
+  },
+  {
+   "topic": "R2 Codification and rights frameworks",
+   "title": "Rights on paper",
+   "parts": [
+    {
+     "q": "Outline the importance of the Universal Declaration of Human Rights of 1948.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "It was the first list of rights meant for all people everywhere",
+      "It isn't a treaty, so it wasn't legally binding in itself",
+      "It is the basis of later treaties, such as the two Covenants of 1966, and of many constitutions"
+     ],
+     "modelAnswer": "It was adopted by the UN General Assembly as a common standard for all peoples. It isn't a binding treaty, but it led to the two Covenants of 1966 and shaped many national constitutions."
+    },
+    {
+     "q": "Distinguish between civil and political rights and economic, social and cultural rights, with an example of each.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Civil and political: such as the right to vote",
+      "Economic, social and cultural: such as the right to health or work"
+     ],
+     "modelAnswer": "The right to vote and to a fair trial are civil and political rights. The right to education and to health are economic, social and cultural rights."
+    },
+    {
+     "q": "Discuss the claim that human rights are Western ideas that don't fit every culture.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "Many authors of the early texts and the most powerful states were Western",
+      "Some societies put duties and the community before the individual",
+      "People from many countries helped to write the Declaration, and people on all continents demand these rights",
+      "Leaders may use \"culture\" as an excuse for abuse"
+     ],
+     "modelAnswer": "Critics say that the focus on the individual is Western and ignores duties to the community. But people from China, Lebanon, India, Chile and other countries worked on the Declaration, and people all over the world ask for these rights. Rulers sometimes use culture as an excuse. Rights can be universal while the way they are put into practice differs."
+    }
+   ]
+  },
+  {
+   "topic": "R3 Protection, monitoring and courts",
+   "title": "Who protects our rights?",
+   "parts": [
+    {
+     "q": "Outline how states, courts and NGOs can each protect human rights.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "States: laws, police and independent courts",
+      "Regional courts: people can bring cases against states, as at the European Court of Human Rights",
+      "NGOs: they collect evidence, inform the public and help victims"
+     ],
+     "modelAnswer": "States protect rights through laws and fair courts. Regional courts, such as the European Court of Human Rights, can judge a state. NGOs report abuses and support victims in court."
+    },
+    {
+     "q": "Explain two limits of the International Criminal Court.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Not all states are members, for example the USA, Russia, China and India",
+      "It has no police and depends on states to arrest suspects",
+      "So some accused persons are never tried"
+     ],
+     "modelAnswer": "Several large states haven't joined, so it often can't judge crimes there. It has no police of its own, so suspects stay free when states refuse to arrest them."
+    },
+    {
+     "q": "Discuss whether monitoring by NGOs makes a difference.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "Reports bring facts to the public and can shame governments",
+      "They are used in courts or by the UN",
+      "Some governments ignore them, ban NGOs or call them agents of other countries"
+     ],
+     "modelAnswer": "Reports can lead to pressure, sanctions or trials. But governments that don't depend on foreign opinion can ignore them or close the organizations. Monitoring works best together with action by states and courts."
+    }
+   ]
+  },
+  {
+   "topic": "R4 World norms and the Responsibility to Protect",
+   "title": "The Responsibility to Protect",
+   "parts": [
+    {
+     "q": "Outline the three pillars of the Responsibility to Protect (R2P).",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Each state must protect its people from mass crimes",
+      "Other states should help it to do so",
+      "If a state clearly fails, the international community should act, through the UN"
+     ],
+     "modelAnswer": "First, each state must protect its people from genocide, war crimes, ethnic cleansing and crimes against humanity. Second, other states should help it. Third, if the state clearly fails, the international community should act in time through the UN, with force only as a last resort."
+    },
+    {
+     "q": "Explain why the use of force in Libya in 2011 is often discussed as a turning point for R2P.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The Security Council allowed force to protect civilians",
+      "The action went on until the government fell",
+      "Russia, China and others felt misled and became less willing to agree to later actions, as in Syria"
+     ],
+     "modelAnswer": "In 2011 the Security Council allowed member states to protect civilians. The air campaign continued until the regime fell, which critics saw as going beyond the mandate. Afterwards Russia and China blocked action in Syria several times."
+    },
+    {
+     "q": "Discuss whether R2P strengthens or weakens state sovereignty.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "Weakens: others may act inside a state",
+      "Strengthens: it sees sovereignty as a duty, and helps states to protect their people",
+      "It may be misused by strong states for their own interests"
+     ],
+     "modelAnswer": "On one hand, it allows action against the will of a government. On the other hand, it says that sovereignty includes a duty, so a state that protects its people has nothing to fear. The risk is that strong states use it as an excuse."
+    }
+   ]
+  },
+  {
+   "topic": "R5 Violations and responses",
+   "title": "When rights are violated",
+   "parts": [
+    {
+     "q": "Suggest three ways in which other states can respond to serious violations of human rights in a country.",
+     "marks": 3,
+     "commandTerm": "Suggest",
+     "points": [
+      "Diplomatic pressure or public criticism",
+      "Sanctions, such as frozen accounts of leaders",
+      "Support for courts, or asylum for refugees"
+     ],
+     "modelAnswer": "They can criticize the government at the UN, freeze the accounts of its leaders, and support an investigation by an international court."
+    },
+    {
+     "q": "Evaluate the use of economic sanctions against a government that violates human rights.",
+     "marks": 4,
+     "commandTerm": "Evaluate",
+     "points": [
+      "They put pressure on without war",
+      "They show that the act isn't accepted",
+      "Ordinary people may suffer more than the leaders",
+      "They work badly if other countries go on trading, so targeted and joint sanctions are better"
+     ],
+     "modelAnswer": "Sanctions are less bloody than war and send a clear message. But broad sanctions can bring hunger to ordinary people while leaders stay rich, and they fail if others go on trading. Sanctions aimed at leaders and supported by many states are more likely to work."
+    },
+    {
+     "q": "Outline what a truth commission does.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "It collects the stories of victims and those responsible after a conflict or dictatorship",
+      "To find out the truth and help people to live together, as in South Africa"
+     ],
+     "modelAnswer": "It hears victims and offenders and records what happened, so that society can deal with the past. South Africa had one after apartheid."
+    }
+   ]
+  },
+  {
+   "topic": "D1 Development, sustainability, poverty and inequality",
+   "title": "What is development?",
+   "parts": [
+    {
+     "q": "Distinguish between development, economic growth and sustainability.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Growth: an increase in output or income",
+      "Development: a broader improvement of life, with health, education and freedom",
+      "Sustainability: today's needs are met without harming future generations"
+     ],
+     "modelAnswer": "Growth means that an economy produces more. Development means that people live better, with more health, education and choice. Sustainability means that this can go on without harming later generations."
+    },
+    {
+     "q": "Explain Amartya Sen's idea of \"development as freedom\".",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Development is about what people are able to do and to be",
+      "Income is only a means",
+      "Freedoms such as education, health and political rights are goals and also help development"
+     ],
+     "modelAnswer": "Sen says that development should widen people's real freedoms. Money helps, but a person who can't read, see a doctor or vote isn't free. These freedoms also make further development possible."
+    },
+    {
+     "q": "Explain why a country can grow richer while many of its people stay poor.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The gains go to a small group",
+      "Little is spent on schools, health or poorer regions"
+     ],
+     "modelAnswer": "If the income from oil goes to a few families and little is spent on public services, the average rises but most people don't notice it."
+    }
+   ]
+  },
+  {
+   "topic": "D2 Measuring development and sustainability",
+   "title": "Measuring progress",
+   "parts": [
+    {
+     "q": "Evaluate the Human Development Index as a measure of development.",
+     "marks": 3,
+     "commandTerm": "Evaluate",
+     "points": [
+      "It combines health, education and income, so it is broader than income alone",
+      "It lets countries be compared and shows change over time",
+      "It leaves out inequality, freedom and the environment"
+     ],
+     "modelAnswer": "The HDI is broader than GDP and easy to compare. But it is an average, so it hides inequality between regions or genders, and it says nothing about political freedom or the environment."
+    },
+    {
+     "q": "Outline what the Sustainable Development Goals are, and one criticism of them.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "17 goals that all UN members agreed on in 2015",
+      "To be reached by 2030, for example ending extreme poverty",
+      "Criticism: they aren't binding, or there are too many, or some conflict with each other"
+     ],
+     "modelAnswer": "They are 17 goals for all countries, agreed in 2015 with a target date of 2030. Critics say that they aren't binding and that some goals, such as growth and climate protection, can conflict."
+    },
+    {
+     "q": "Suggest why a government might prefer one indicator to another.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "It chooses the one that makes it look good",
+      "Or the one that fits its aims, such as growth or equality"
+     ],
+     "modelAnswer": "A government with fast growth but great inequality will talk about GDP and not about the Gini coefficient."
+    }
+   ]
+  },
+  {
+   "topic": "D3 Pathways to development",
+   "title": "Different roads to development",
+   "parts": [
+    {
+     "q": "Compare a neoliberal pathway with a state-led pathway to development.",
+     "marks": 4,
+     "commandTerm": "Compare",
+     "points": [
+      "Neoliberal: free markets, privatization and open trade",
+      "State-led: the government plans, protects and invests in chosen industries",
+      "Neoliberal reforms can attract investment but may raise inequality or cut public services",
+      "State-led growth, as in South Korea, can be fast, but can lead to corruption or bad investments"
+     ],
+     "modelAnswer": "Neoliberal policy opens markets and reduces the role of the state, as in many structural adjustment programmes. State-led policy protects and supports chosen industries, as South Korea did. The first can bring investment but hurt the poor. The second can bring fast growth but depends on a capable state."
+    },
+    {
+     "q": "Explain the main idea of dependency theory.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Poor countries sell cheap raw materials and buy expensive manufactured goods",
+      "So wealth flows from the periphery to the core",
+      "Poverty is a result of this system, and not of a lack of effort"
+     ],
+     "modelAnswer": "The world economy has a rich core and a poor periphery. The periphery sells raw materials cheaply and buys expensive goods, so it stays poor. In this view the system causes poverty."
+    },
+    {
+     "q": "Suggest why a pathway that worked in one country may fail in another.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "History, resources, institutions and location differ",
+      "The world economy has changed since then"
+     ],
+     "modelAnswer": "Countries differ in history, institutions and resources. South Korea also grew at a time when rich markets were open to its goods."
+    }
+   ]
+  },
+  {
+   "topic": "D5 Actors in development and sustainability",
+   "title": "Who drives development?",
+   "parts": [
+    {
+     "q": "Explain the role of two different actors in development, with one strength and one weakness of each.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "The World Bank lends money and gives advice for large projects",
+      "Its conditions can limit a government's choices",
+      "Local NGOs know the needs of the people",
+      "They have little money and reach few people"
+     ],
+     "modelAnswer": "The World Bank can pay for large projects such as power lines, but its conditions may not suit the country. Local NGOs know what people need, but they are small and depend on donations."
+    },
+    {
+     "q": "Discuss whether loans from a powerful state for roads and ports help a poorer country.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "They build things that the country needs, and quickly",
+      "Debt can become too high and give the lender influence",
+      "It depends on the terms, and on whether the project earns money"
+     ],
+     "modelAnswer": "New ports can raise trade, and other lenders often say no. But if the debt can't be paid back, the lender gains influence over the country. Open contracts and useful projects lower this risk."
+    },
+    {
+     "q": "Suggest why including women in projects often improves the results.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "They often look after food, water and children, so they know the needs",
+      "Their income is often spent on children's health and schooling"
+     ],
+     "modelAnswer": "Women often collect water and care for children, so they know what is needed, and their income often goes to food and school."
+    }
+   ]
+  },
+  {
+   "topic": "D6 Debates on development and sustainability",
+   "title": "Growth or nature?",
+   "parts": [
+    {
+     "q": "\"Poor countries should be free to pollute until they are developed.\" Discuss.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "Rich countries became rich by burning coal and caused most past emissions",
+      "People in poverty need energy, jobs and roads now",
+      "Climate change harms poor countries most",
+      "Clean technology can now give cheap energy, with money from rich countries"
+     ],
+     "modelAnswer": "It seems unfair to forbid what rich countries did for 200 years, and people need energy to escape poverty. But climate change hits poor countries hardest. Solar power is now cheap, so with support from richer countries they can grow in a cleaner way. Different duties for different countries is a fair compromise."
+    },
+    {
+     "q": "Explain the principle of \"common but differentiated responsibilities\".",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "All states share the duty to protect the climate",
+      "Those that caused more and can pay more should do more"
+     ],
+     "modelAnswer": "Every state must help, but richer states, which caused more emissions and have more means, should do more."
+    },
+    {
+     "q": "Outline one argument for and one against the view that aid does more harm than good, and give a conclusion.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "For: it can feed corruption or dependence",
+      "Against: vaccines and schools have saved and changed many lives",
+      "Conclusion: it depends on how it is given"
+     ],
+     "modelAnswer": "Aid can keep bad governments in power. But vaccination programmes paid by aid have saved millions of lives. So the question is less whether to give aid and more how."
+    }
+   ]
+  },
+  {
+   "topic": "C1 Peace, conflict, violence and non-violence",
+   "title": "What is peace?",
+   "parts": [
+    {
+     "q": "Distinguish between negative and positive peace.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Negative: no war or direct violence",
+      "Positive: also justice and no structural violence, so the causes of conflict are removed"
+     ],
+     "modelAnswer": "Negative peace is the absence of direct violence, as after a ceasefire. Positive peace also means just structures and good relations."
+    },
+    {
+     "q": "Outline Galtung's three types of violence, with an example of each.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Direct: such as killing or beating",
+      "Structural: harm built into society, such as unequal access to health care",
+      "Cultural: ideas that make violence seem right, such as racist beliefs"
+     ],
+     "modelAnswer": "Direct violence is physical harm. Structural violence comes from unfair systems, for example when a group has no access to doctors. Cultural violence is made of beliefs that justify the others, such as racism."
+    },
+    {
+     "q": "Discuss whether a country with a ceasefire and a separation wall can be called peaceful.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "There is negative peace, since the shooting has stopped",
+      "The causes of the conflict and mistrust are still there",
+      "So it isn't positive peace, although lives are saved"
+     ],
+     "modelAnswer": "People are no longer killed, which is a real gain. But the wall shows that mistrust and the causes remain, so there is only negative peace and the conflict could return."
+    }
+   ]
+  },
+  {
+   "topic": "C2 Parties to conflict and third parties",
+   "title": "People in a conflict",
+   "parts": [
+    {
+     "q": "Outline three kinds of parties that can be involved in a civil war.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "The government and its army",
+      "Armed groups, such as rebels or militias",
+      "Outside states that send weapons or troops",
+      "Civilians, refugees or peacekeepers"
+     ],
+     "modelAnswer": "The government army fights against rebel groups. Other states may support one side with weapons. Civilians are caught between them, and some help one side."
+    },
+    {
+     "q": "Explain how a third party can help to end a conflict, and why it can also make it longer.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "It can bring the sides together as a mediator",
+      "It can offer money or guarantees for an agreement",
+      "Weapons or money for one side keep it fighting",
+      "The third party may have its own interests"
+     ],
+     "modelAnswer": "A neutral state can invite both sides to talks and guarantee the result, as Norway did in several peace talks. But when outside states send weapons to their side, neither side has to give up, and the war goes on."
+    },
+    {
+     "q": "Suggest why a mediator should be seen as neutral.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Both sides must trust the mediator",
+      "Otherwise one side refuses to talk or to accept the result"
+     ],
+     "modelAnswer": "If one side thinks that the mediator favours the other, it won't share information or accept the agreement."
+    }
+   ]
+  },
+  {
+   "topic": "C4 Conflict types and dynamics",
+   "title": "From tension to war",
+   "parts": [
+    {
+     "q": "Distinguish between an interstate, an intrastate and an asymmetric conflict.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Interstate: between states",
+      "Intrastate: inside one state, such as a civil war",
+      "Asymmetric: between sides of very unequal strength, such as an army and guerrillas"
+     ],
+     "modelAnswer": "An interstate conflict is between two or more states. An intrastate conflict is within one, such as a civil war. In an asymmetric conflict a strong army faces a weaker group that uses guerrilla methods or terrorism."
+    },
+    {
+     "q": "Describe the usual stages of a conflict cycle.",
+     "marks": 3,
+     "commandTerm": "Describe",
+     "points": [
+      "Tension grows from a hidden to an open conflict",
+      "It escalates to violence and reaches a peak or stalemate",
+      "It de-escalates, and an agreement and rebuilding may follow, or it may start again"
+     ],
+     "modelAnswer": "At first there is tension under the surface. It turns into open conflict and escalates to violence. After a peak or stalemate it de-escalates, and peace talks and rebuilding can follow. Without a real solution it can start again."
+    },
+    {
+     "q": "Explain why conflicts are often easier to stop early than late.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Few people have been killed, so there is less hatred",
+      "Leaders haven't yet promised victory, so they can compromise",
+      "Later, some groups earn money or power from the war"
+     ],
+     "modelAnswer": "At an early stage there is less to avenge and leaders can still give way without losing face. After years of war hatred is deep and some leaders live from the fighting."
+    }
+   ]
+  },
+  {
+   "topic": "C6 Peacebuilding and reconciliation",
+   "title": "After the war",
+   "parts": [
+    {
+     "q": "Distinguish between peacekeeping and peacebuilding.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Peacekeeping: soldiers or observers watch over a ceasefire",
+      "Peacebuilding: long-term work on the causes, such as institutions, jobs and trust"
+     ],
+     "modelAnswer": "Peacekeeping keeps the sides apart after a ceasefire. Peacebuilding changes the conditions that led to the war, for example with fair courts and jobs."
+    },
+    {
+     "q": "Explain four steps that can help a country to rebuild after a civil war.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Disarm fighters and help them to return to civilian life",
+      "Build courts, police and elections that people trust",
+      "Rebuild schools, roads and jobs",
+      "Deal with the past, for example with trials or a truth commission"
+     ],
+     "modelAnswer": "Fighters hand in their weapons and get training for a job. New police and courts treat all groups fairly. Schools and roads are rebuilt so that people see a benefit from peace. Trials or a truth commission deal with crimes."
+    },
+    {
+     "q": "Discuss whether trials or forgiveness help more after mass violence.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "Trials bring justice and show that crimes have consequences",
+      "They take long, and may bring back anger or stop leaders from making peace",
+      "Amnesties can end the fighting, but victims may feel betrayed, so many countries combine both"
+     ],
+     "modelAnswer": "Trials give victims justice and may prevent new crimes. But if leaders fear prison they may fight on. Rwanda combined an international court with local gacaca courts, which shows that a mixture is possible."
+    }
+   ]
+  },
+  {
+   "topic": "C7 Debates on violence and protest",
+   "title": "When is violence justified?",
+   "parts": [
+    {
+     "q": "Outline three conditions of just war theory.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "A just cause, such as self-defence",
+      "Last resort, after other means have failed",
+      "Proportionality, so that the good is larger than the harm",
+      "Civilians must not be attacked"
+     ],
+     "modelAnswer": "There must be a just cause, such as defence against an attack. War must be the last resort. The force must be in proportion to the aim, and civilians must be protected."
+    },
+    {
+     "q": "Discuss whether non-violent protest is more effective than violent protest.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "More people can join, and it keeps moral support, as with Gandhi or Martin Luther King",
+      "Violence gives the state a reason to strike back",
+      "Some rulers crush peaceful protest without a second thought",
+      "Some groups say that violence was the only way, as in some struggles against colonial rule"
+     ],
+     "modelAnswer": "Peaceful movements can include many people and win sympathy, as in the US civil rights movement. A study by Chenoweth and Stephan of campaigns between 1900 and 2006 found that non-violent ones succeeded about twice as often. But against a ruler who doesn't care about public opinion they can fail, and some liberation movements turned to violence for that reason."
+    },
+    {
+     "q": "Suggest why people disagree about whether a group is made up of \"terrorists\" or \"freedom fighters\".",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "The word depends on whether people support the aim",
+      "There is no single definition that all states accept"
+     ],
+     "modelAnswer": "People who share the aim call them freedom fighters, and those who are attacked call them terrorists. States haven't agreed on one definition."
+    }
+   ]
+  },
+  {
+   "topic": "H1 Environment (HL)",
+   "title": "Politics of the environment",
+   "parts": [
+    {
+     "q": "Explain why the environment is a political issue and not only a scientific one.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Protection has costs, and people disagree about who pays",
+      "Pollution crosses borders, so states have to negotiate",
+      "Those with power often cause the harm, and others suffer from it"
+     ],
+     "modelAnswer": "Science can tell how warm it may get, but politics decides who has to cut emissions and who pays. Rivers and air cross borders. Often the people who suffer most have the least say."
+    },
+    {
+     "q": "Discuss whether environmental problems lead more to cooperation or to conflict.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "Shared problems can bring states together, as with the Montreal Protocol",
+      "Many states that share rivers have signed treaties",
+      "Lack of water or land can add to tension",
+      "It mostly makes existing conflicts worse and is rarely the only cause"
+     ],
+     "modelAnswer": "The agreement on the ozone layer shows that all states can work together, and many rivers are managed by treaties. But drought can increase tension over land and water. It is usually one factor among several, so good institutions decide which way things go."
+    },
+    {
+     "q": "Suggest one case that you could use for this challenge and one concept that links to it.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "A real case, such as a dam on a shared river",
+      "A concept, such as sovereignty, power or sustainability, with the link"
+     ],
+     "modelAnswer": "The Grand Ethiopian Renaissance Dam on the Blue Nile links to sovereignty: Ethiopia says that it may use its own river, while Egypt fears for its water."
+    }
+   ]
+  },
+  {
+   "topic": "H2 Poverty (HL)",
+   "title": "Politics of poverty",
+   "parts": [
+    {
+     "q": "Explain how poverty can be seen as a violation of human rights.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "People without money may lack food, health and education, which are rights",
+      "They often have less voice in politics or before the law",
+      "States have promised to work for these rights, so poverty isn't only bad luck"
+     ],
+     "modelAnswer": "Poor people may lack food, clean water and schools, which are human rights. They often can't defend themselves in court or be heard. As states have promised to respect these rights, poverty is also a question of justice."
+    },
+    {
+     "q": "Compare two views of the causes of global poverty: causes inside countries and causes in the world system.",
+     "marks": 4,
+     "commandTerm": "Compare",
+     "points": [
+      "Inside: corruption, war or weak institutions",
+      "This view asks for reforms at home",
+      "World system: colonial history, unfair trade or debt",
+      "This view asks for changes in global rules, and most cases show both"
+     ],
+     "modelAnswer": "One view blames bad government and conflict and asks for reforms at home. The other blames colonialism, debt and unfair trade and asks rich countries to change the rules. In most cases both work together: weak institutions are often a result of colonial rule."
+    },
+    {
+     "q": "Outline one policy against poverty and one possible problem of it.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Such as cash transfers to poor families",
+      "Such as the cost, or missing the people who need it most"
+     ],
+     "modelAnswer": "Cash payments to families whose children go to school, as in Brazil, can lower poverty. But they cost the state money, and families without papers may be left out."
+    }
+   ]
+  },
+  {
+   "topic": "H3 Health (HL)",
+   "title": "Politics of health",
+   "parts": [
+    {
+     "q": "Explain how a pandemic shows both the need for global cooperation and its limits.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Diseases cross borders, so information and vaccines must be shared",
+      "The WHO can advise but can't force states",
+      "Rich states bought most vaccines first in the COVID-19 pandemic"
+     ],
+     "modelAnswer": "A virus doesn't stop at borders, so states need to share data and vaccines. But the WHO has no power to force them, and during COVID-19 rich countries secured most of the first vaccines."
+    },
+    {
+     "q": "Discuss whether patents on medicines should be lifted in a global health crisis.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "More producers could make cheap medicine and save lives",
+      "Public money often paid for part of the research",
+      "Companies may invest less in future research",
+      "Production also needs knowledge and factories, so other steps, such as licences, may work better"
+     ],
+     "modelAnswer": "Lifting patents could lower prices and increase supply, and taxpayers often helped to pay for the research. But companies might invest less next time, and a patent alone doesn't build a factory. Shared licences with training for producers in other countries may be a better way."
+    },
+    {
+     "q": "Suggest how health is linked to inequality inside a country.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Poor people have less access to doctors, clean air or good food",
+      "So they are ill more often and earn less"
+     ],
+     "modelAnswer": "Poorer people often live in worse housing and see a doctor later. Illness then costs them work and money."
+    }
+   ]
+  },
+  {
+   "topic": "H4 Identity (HL)",
+   "title": "Politics of identity",
+   "parts": [
+    {
+     "q": "Explain how political leaders can use identity to gain power, with one risk.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "They appeal to a shared nation, religion or ethnic group",
+      "This creates loyalty and a feeling of \"us\"",
+      "It can turn a group into \"them\" and lead to discrimination or violence"
+     ],
+     "modelAnswer": "A leader may say that only he or she speaks for the \"real\" people. This brings votes, but those who don't fit are treated as outsiders and may be attacked."
+    },
+    {
+     "q": "Discuss whether a state should give special rights to minority groups, such as schools in their own language.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "It protects a culture that could disappear",
+      "It can correct past injustice",
+      "Others may see it as unfair or as a danger to unity",
+      "A lack of recognition can itself lead to conflict"
+     ],
+     "modelAnswer": "Such rights help a language to survive and make up for past oppression. Critics fear that the state will split. But when minorities are ignored, conflict often gets worse, so recognition can support unity."
+    },
+    {
+     "q": "Distinguish between a nation and a state.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Nation: people who feel that they belong together, by culture, language or history",
+      "State: a political unit with territory and government"
+     ],
+     "modelAnswer": "A nation is a group with a shared identity. A state is a political unit. The Kurds are often called a nation without a state."
+    }
+   ]
+  },
+  {
+   "topic": "H5 Borders (HL)",
+   "title": "Politics of borders",
+   "parts": [
+    {
+     "q": "Distinguish between a refugee and an economic migrant.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "A refugee flees from persecution or war and has a right to protection in law",
+      "An economic migrant moves mainly for work or a better life"
+     ],
+     "modelAnswer": "A refugee has left the country because of a well-founded fear of persecution and is protected by the Refugee Convention of 1951. An economic migrant moves mainly to find work."
+    },
+    {
+     "q": "Explain how borders can both protect people and harm them.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "They give a community control over laws and who enters",
+      "They can protect from smuggling or attack",
+      "They separate families or peoples, especially where colonial powers drew them",
+      "Closed borders push people onto dangerous routes"
+     ],
+     "modelAnswer": "Borders let a society make its own laws and check who enters. But many borders in Africa and the Middle East were drawn by colonial powers and divide peoples. When legal ways are closed, migrants risk their lives at sea."
+    },
+    {
+     "q": "Discuss whether globalization has made borders less important.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "Goods, money and information cross them easily",
+      "People are stopped more strictly than goods, and many new walls have been built",
+      "So borders have changed, and matter most to those with little money or a weak passport"
+     ],
+     "modelAnswer": "Money and data cross borders in seconds. But many states have built fences and tightened visa rules. Borders matter little to a business traveller and very much to a refugee."
+    }
+   ]
+  },
+  {
+   "topic": "H6 Security (HL)",
+   "title": "Politics of security",
+   "parts": [
+    {
+     "q": "Distinguish between national security and human security.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "National: protects the state, its borders and its government",
+      "Human: protects people from fear and want, such as hunger or violence"
+     ],
+     "modelAnswer": "National security protects the state from attack. Human security looks at the safety of people, including food, health and protection from violence."
+    },
+    {
+     "q": "Discuss whether governments should limit privacy to prevent terrorism.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "Data can help the police to find attackers in time",
+      "The first duty of a state is to protect life",
+      "Mass surveillance touches many innocent people",
+      "Powers can be misused against critics, so clear laws and courts are needed"
+     ],
+     "modelAnswer": "Surveillance has helped to stop some attacks. But watching everyone treats all people as suspects, and a government may use the data against critics. Limited powers under the control of independent judges are a reasonable balance."
+    },
+    {
+     "q": "Outline what it means to \"securitize\" an issue such as migration.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Leaders present it as a threat to survival",
+      "So that unusual measures seem right"
+     ],
+     "modelAnswer": "Politicians talk about the issue as a danger to the nation, so that people accept special measures such as emergency laws."
+    }
+   ]
+  },
+  {
+   "topic": "H7 Equality (HL)",
+   "title": "Politics of equality",
+   "parts": [
+    {
+     "q": "Distinguish between equality of opportunity and equality of outcome.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Opportunity: all have the same chances at the start",
+      "Outcome: results, such as income, are about the same"
+     ],
+     "modelAnswer": "Equality of opportunity gives everyone a fair start, such as good schools for all. Equality of outcome means that people end up with similar incomes."
+    },
+    {
+     "q": "Discuss the use of quotas for women in parliament.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "They raise the number of women quickly, as in Rwanda",
+      "Role models and new topics enter politics",
+      "Critics say that people should be chosen by ability only",
+      "Women may still have little real power in the party"
+     ],
+     "modelAnswer": "Quotas work fast: Rwanda, which has them, has had one of the highest shares of women in parliament. They bring new topics and role models. Critics say that they are unfair to men, and that some women are only placed on lists without real influence. As barriers have kept women out for so long, quotas can be fair for a limited time."
+    },
+    {
+     "q": "Outline what intersectionality means.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "People belong to several groups at once, such as gender, class and race",
+      "These can add up to a special kind of disadvantage"
+     ],
+     "modelAnswer": "A person can be disadvantaged in several ways at once. A poor woman from a minority faces problems that a rich woman or a poor man doesn't."
+    }
+   ]
+  },
+  {
+   "topic": "H8 Technology (HL)",
+   "title": "Politics of technology",
+   "parts": [
+    {
+     "q": "Explain how social media can both support and harm democracy.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "People can organize protests and speak without the control of the state media",
+      "False news spreads quickly",
+      "Governments or companies can use data to influence or watch voters"
+     ],
+     "modelAnswer": "Social media helped people to organize in the Arab Spring of 2011. But lies also spread fast, and governments can use the same tools to watch critics."
+    },
+    {
+     "q": "Discuss whether large technology companies have too much political power.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "They decide what billions of people see",
+      "They earn more than many states and influence laws by lobbying",
+      "States can still regulate, fine or ban them, as the EU has done",
+      "Users and competitors can leave, although this is hard"
+     ],
+     "modelAnswer": "A few companies decide which posts are seen or deleted, without being elected. They also spend much on lobbying. But states aren't helpless: the EU has passed strict laws and imposed large fines. Their power is large, and it depends on how willing states are to use the law."
+    },
+    {
+     "q": "Outline one reason why cyberattacks are hard to punish.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "It is hard to prove who did it",
+      "Attackers sit in another state, which may not cooperate"
+     ],
+     "modelAnswer": "Attackers hide their traces, and they often work from a country that refuses to hand them over."
+    }
+   ]
+  },
+  {
+   "topic": "H9 Linking challenges and case studies (HL)",
+   "title": "Linking the challenges",
+   "parts": [
+    {
+     "q": "A long drought hits a poor region on a border between two states. Explain how four of the HL challenges come together in this case.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Environment: the drought and climate change",
+      "Poverty: farmers lose their income",
+      "Health: hunger and dirty water",
+      "Borders: people cross into the neighbouring state",
+      "Security: conflict over water and land"
+     ],
+     "modelAnswer": "The drought is an environmental problem. Farmers lose harvests, so poverty grows. Hunger and dirty water damage health. Families cross the border, and tension with the people there can become a security problem."
+    },
+    {
+     "q": "Explain what makes a good case study for this kind of question.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "It is real and recent, with a clear time and place",
+      "It has several actors with different views",
+      "It links to more than one challenge or concept"
+     ],
+     "modelAnswer": "A good case is a real event with place, dates and facts. It involves several actors with different interests, and it can be linked to several challenges."
+    },
+    {
+     "q": "Suggest how to use a case in an essay without only telling its story.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Use a fact from the case as evidence for a claim",
+      "Explain what it shows about the question, and compare it with another case"
+     ],
+     "modelAnswer": "Start with a claim, bring in one fact from the case and explain what it proves. A second case shows whether the claim is true elsewhere."
+    }
+   ]
+  }
+ ]
+}

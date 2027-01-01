@@ -1,0 +1,1065 @@
+{
+ "also": [],
+ "questions": [
+  {
+   "topic": "A1.1 Ergonomics",
+   "title": "A desk for every student",
+   "parts": [
+    {
+     "q": "Determine the range of seat heights that an adjustable chair needs to suit 90% of the students.",
+     "marks": 2,
+     "commandTerm": "Determine",
+     "points": [
+      "From the 5th to the 95th percentile",
+      "370 mm to 495 mm"
+     ],
+     "modelAnswer": "The middle 90% lie between the 5th and the 95th percentile, so the seat should go from 370 mm to 495 mm."
+    },
+    {
+     "q": "Explain why a chair with a fixed height of 430 mm is not a good solution.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "430 mm is the median, so it suits few people exactly",
+      "Shorter students can't put their feet flat on the floor, which presses on the thighs",
+      "Taller students sit with their knees too high"
+     ],
+     "modelAnswer": "A chair for the \"average\" student suits only the few who are close to it. For shorter students the feet hang in the air and the seat presses on the thighs. Taller students have to bend their knees too much."
+    },
+    {
+     "q": "Distinguish between static and dynamic (functional) anthropometric data.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Static: measured while the body is still, such as height",
+      "Dynamic: measured during movement, such as how far a person can reach"
+     ],
+     "modelAnswer": "Static data is measured on a body at rest, for example hand length. Dynamic data is measured during movement, for example the reach from a seat."
+    },
+    {
+     "q": "Suggest which percentile should be used for the height of a doorway and for the height of a shelf that all must reach.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Doorway: 95th percentile or more",
+      "Shelf: 5th percentile of reach"
+     ],
+     "modelAnswer": "A doorway should let tall people through, so use the 95th percentile (or more) of height. A shelf must be reached by short people, so use the 5th percentile of reach."
+    }
+   ],
+   "context": "The table shows the popliteal height (from the floor to the back of the knee) of students aged 14 to 18, in millimetres.",
+   "table": {
+    "head": [
+     "Percentile",
+     "Popliteal height"
+    ],
+    "rows": [
+     [
+      "5th",
+      "370"
+     ],
+     [
+      "50th",
+      "430"
+     ],
+     [
+      "95th",
+      "495"
+     ]
+    ]
+   }
+  },
+  {
+   "topic": "A2.1 User-centred research methods",
+   "title": "Finding out what users need",
+   "parts": [
+    {
+     "q": "Compare a questionnaire with a user observation as a way to learn about a kitchen tool.",
+     "marks": 3,
+     "commandTerm": "Compare",
+     "points": [
+      "A questionnaire reaches many people cheaply and gives data that is easy to compare",
+      "An observation shows what people really do, also things they don't notice themselves",
+      "Observation takes more time, covers few people, and people may act differently when they are watched"
+     ],
+     "modelAnswer": "A questionnaire gives answers from many people quickly, but only what they say. Observation shows real behaviour, such as an awkward grip, but takes more time and fewer people take part."
+    },
+    {
+     "q": "Outline what a persona is and how a design team uses it.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "A made-up but realistic user, based on research",
+      "It has a name, age, goals and problems",
+      "The team checks decisions against the needs of the persona"
+     ],
+     "modelAnswer": "A persona is a made-up person that stands for a group of users and is built from real research. The team asks for each decision whether it helps this person."
+    },
+    {
+     "q": "Suggest two reasons why observing five users can already be very useful.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "The most serious problems show up quickly",
+      "It is cheap, so the design can be improved and tested again"
+     ],
+     "modelAnswer": "Big problems are usually met by most users, so a few tests find many of them. The team can then improve the product and test again with other users."
+    }
+   ]
+  },
+  {
+   "topic": "A2.2 Prototyping techniques",
+   "title": "From cardboard to 3D print",
+   "parts": [
+    {
+     "q": "Compare a low-fidelity with a high-fidelity prototype.",
+     "marks": 3,
+     "commandTerm": "Compare",
+     "points": [
+      "Low-fidelity: quick and cheap, such as paper or cardboard, for early ideas",
+      "High-fidelity: close to the final product in look or function",
+      "High-fidelity takes more time and money, but gives more reliable feedback on details"
+     ],
+     "modelAnswer": "A low-fidelity prototype, such as a cardboard model, is quick and helps to compare ideas early. A high-fidelity prototype looks or works almost like the product and is used for detailed tests later."
+    },
+    {
+     "q": "Explain why 3D printing is often used for prototypes but less often for making 100 000 identical parts.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "No mould or special tool is needed, so a change costs little",
+      "Complex shapes can be made directly from a CAD file",
+      "Each part takes a long time, so the cost per part doesn't fall as much as with injection moulding"
+     ],
+     "modelAnswer": "A new version needs only a new file and no expensive mould. But every part takes a long time to print. For large numbers injection moulding is far faster, and the cost of the mould is shared by all parts."
+    },
+    {
+     "q": "Outline one way in which a virtual prototype can save material.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "The product is tested on a computer, for example with finite element analysis",
+      "Weak points are found before anything is made"
+     ],
+     "modelAnswer": "A computer simulation can show where a part would break. The shape is changed on screen, so fewer real prototypes are needed."
+    }
+   ]
+  },
+  {
+   "topic": "A3.1 Material classification and properties",
+   "title": "Properties of materials",
+   "parts": [
+    {
+     "q": "Distinguish between strength, hardness and toughness.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Strength: resists a force without breaking or deforming for good",
+      "Hardness: resists scratching or denting",
+      "Toughness: absorbs energy without breaking, for example in an impact"
+     ],
+     "modelAnswer": "Strength is how much stress a material can take. Hardness is resistance to scratches and dents. Toughness is the energy it can absorb before it breaks. Glass is hard but not tough."
+    },
+    {
+     "q": "Compare thermoplastics with thermosetting plastics.",
+     "marks": 3,
+     "commandTerm": "Compare",
+     "points": [
+      "Thermoplastics soften when heated and can be shaped again, thermosets can't",
+      "Thermosets have strong cross-links between the chains",
+      "So thermoplastics are easier to recycle, while thermosets resist heat better"
+     ],
+     "modelAnswer": "The chains of a thermoplastic are held by weak forces, so it softens when heated and can be recycled. A thermoset has covalent cross-links, so it keeps its shape when hot but can't be melted again."
+    },
+    {
+     "q": "Explain why carbon fibre composite is used for the frame of a racing bicycle.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "High strength (or stiffness) for a low mass",
+      "Fibres can be laid in the direction of the forces"
+     ],
+     "modelAnswer": "It is very stiff and strong for its mass, so the bicycle is light. The fibres can be placed along the directions of the largest forces."
+    },
+    {
+     "q": "Outline what an alloy is and why alloys are often harder than pure metals.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "A mixture of a metal with other elements",
+      "Atoms of a different size stop the layers from sliding"
+     ],
+     "modelAnswer": "An alloy is a metal mixed with at least one other element. Atoms of a different size disturb the regular layers, so they can't slide over each other easily."
+    }
+   ]
+  },
+  {
+   "topic": "A3.2 Introduction to structural systems (HL)",
+   "title": "Pulling on a steel rod",
+   "parts": [
+    {
+     "q": "Calculate the stress in the rod.",
+     "marks": 1,
+     "commandTerm": "Calculate",
+     "points": [
+      "10 000 ÷ 50 = 200 N mm⁻² (200 MPa)"
+     ],
+     "modelAnswer": "Stress = force ÷ area = 10 000 ÷ 50 = 200 MPa."
+    },
+    {
+     "q": "Calculate the strain.",
+     "marks": 1,
+     "commandTerm": "Calculate",
+     "points": [
+      "0.001"
+     ],
+     "modelAnswer": "Strain = extension ÷ original length = 2.0 ÷ 2000 = 0.001."
+    },
+    {
+     "q": "Calculate Young's modulus of the steel.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "200 MPa ÷ 0.001",
+      "200 000 MPa = 200 GPa"
+     ],
+     "modelAnswer": "E = stress ÷ strain = 200 ÷ 0.001 = 200 000 MPa = 200 GPa."
+    },
+    {
+     "q": "The yield stress of this steel is 350 MPa. Calculate the factor of safety and explain what it means.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "350 ÷ 200 = 1.75",
+      "The rod could carry 1.75 times this load before it deforms for good"
+     ],
+     "modelAnswer": "350 ÷ 200 = 1.75. The load could be 1.75 times as large before the rod deforms permanently."
+    },
+    {
+     "q": "Distinguish between elastic and plastic deformation.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Elastic: the material returns to its shape when the load is removed",
+      "Plastic: the change of shape stays"
+     ],
+     "modelAnswer": "After elastic deformation the material goes back to its original shape. After plastic deformation it stays changed."
+    }
+   ],
+   "context": "A steel rod is 2.0 m long and has a cross-section of 50 mm². A force of 10 000 N pulls it, and it gets 2.0 mm longer."
+  },
+  {
+   "topic": "A3.3 Introduction to mechanical systems (HL)",
+   "title": "Gears and levers",
+   "parts": [
+    {
+     "q": "Calculate the gear ratio and the speed of the second gear.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "60 ÷ 15 = 4 (4 : 1)",
+      "300 revolutions per minute"
+     ],
+     "modelAnswer": "The ratio is 60 : 15 = 4 : 1. The second gear turns at 1200 ÷ 4 = 300 revolutions per minute."
+    },
+    {
+     "q": "State what happens to the torque and to the direction of rotation.",
+     "marks": 2,
+     "commandTerm": "State",
+     "points": [
+      "The torque is about four times as large (without friction)",
+      "The direction is reversed"
+     ],
+     "modelAnswer": "The torque becomes four times as large if losses are ignored, and the second gear turns the other way."
+    },
+    {
+     "q": "A crowbar has an effort arm of 90 cm and a load arm of 6 cm. Calculate its mechanical advantage and the effort needed to lift 1500 N, without friction.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "90 ÷ 6 = 15",
+      "100 N"
+     ],
+     "modelAnswer": "MA = 90 ÷ 6 = 15. Effort = 1500 ÷ 15 = 100 N."
+    },
+    {
+     "q": "Explain why a real machine never has an efficiency of 100%.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Friction between the moving parts",
+      "Some input energy becomes heat or sound"
+     ],
+     "modelAnswer": "Friction turns part of the input energy into heat and sound, so less useful work comes out than was put in."
+    }
+   ],
+   "context": "A motor drives a gear with 15 teeth. This gear turns a second gear with 60 teeth. The motor runs at 1200 revolutions per minute."
+  },
+  {
+   "topic": "A3.4 Introduction to electronic systems (HL)",
+   "title": "A night light",
+   "parts": [
+    {
+     "q": "Identify the input, the process and the output of this system.",
+     "marks": 3,
+     "commandTerm": "Identify",
+     "points": [
+      "Input: the LDR measures light",
+      "Process: the microcontroller compares the value with a limit",
+      "Output: the LED gives light"
+     ],
+     "modelAnswer": "The LDR is the input, the microcontroller does the processing and the LED is the output."
+    },
+    {
+     "q": "Calculate the resistance of the resistor that must be in series with the LED.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Voltage across it 5.0 − 2.0 = 3.0 V",
+      "3.0 ÷ 0.020 = 150 Ω"
+     ],
+     "modelAnswer": "The resistor takes 5.0 − 2.0 = 3.0 V. R = V ÷ I = 3.0 ÷ 0.020 = 150 Ω."
+    },
+    {
+     "q": "Explain why the LED needs this resistor.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "It limits the current",
+      "Without it the current would get too large and destroy the LED"
+     ],
+     "modelAnswer": "The resistance of an LED falls sharply above its working voltage. The resistor keeps the current at a safe value."
+    },
+    {
+     "q": "Explain one advantage of a microcontroller over a circuit without a program.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The behaviour can be changed by changing the program",
+      "The same hardware can do more, such as a timer, and fewer parts are needed"
+     ],
+     "modelAnswer": "The limit or a timer can be changed in the program without new parts, and one chip can replace many components."
+    }
+   ],
+   "context": "A light sensor (LDR), a fixed resistor, a microcontroller and an LED make a lamp that switches on in the dark. The LED needs 2.0 V and 20 mA. The supply is 5.0 V."
+  },
+  {
+   "topic": "A4.1 Manufacturing techniques (HL)",
+   "title": "Choosing how to make a part",
+   "parts": [
+    {
+     "q": "Suggest a suitable technique for each part and give a reason: a plastic bottle, a plastic toy brick, a long aluminium window frame, a wooden sign with a carved logo.",
+     "marks": 4,
+     "commandTerm": "Suggest",
+     "points": [
+      "Bottle: blow moulding, as it is a hollow thin-walled shape",
+      "Brick: injection moulding, as it is a precise solid shape in very large numbers",
+      "Frame: extrusion, as it has the same cross-section along its length",
+      "Sign: CNC routing (or laser cutting), as it cuts a drawing exactly"
+     ],
+     "modelAnswer": "Bottle: blow moulding, because it is hollow. Toy brick: injection moulding, because millions of exact copies are needed. Window frame: extrusion, because the profile is the same along its whole length. Sign: CNC routing, because it cuts the logo straight from a CAD file."
+    },
+    {
+     "q": "Explain the difference between wasting (subtractive), additive and shaping techniques, with an example of each.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Wasting removes material, such as milling or drilling",
+      "Additive builds up material in layers, such as 3D printing",
+      "Shaping changes the form without removing much, such as moulding or casting"
+     ],
+     "modelAnswer": "Wasting cuts material away, as in milling. Additive techniques build up layers, as in 3D printing. Shaping forces material into a form, as in casting."
+    },
+    {
+     "q": "Explain why injection moulding is expensive for 50 parts but cheap for 500 000.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The mould costs a lot at the start (fixed cost)",
+      "With many parts this cost is shared, and each part takes only seconds"
+     ],
+     "modelAnswer": "The steel mould can cost many thousands. Shared by 50 parts that is a lot per part, but shared by 500 000 it is almost nothing."
+    }
+   ]
+  },
+  {
+   "topic": "B1.1 User-centred design (UCD)",
+   "title": "A ticket machine that people understand",
+   "parts": [
+    {
+     "q": "Outline three principles of user-centred design.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "The design is based on an understanding of users, tasks and places of use",
+      "Users are involved during the whole process",
+      "The design is improved again and again with the results of tests (iteration)"
+     ],
+     "modelAnswer": "Designers first study the users and where they will use the product. Users take part during the whole project. The design is tested and improved in several rounds."
+    },
+    {
+     "q": "Explain how a team could use this process to redesign a ticket machine that tourists find confusing.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Observe and interview tourists at the machine to find the problems",
+      "Write requirements, such as buying a ticket in under one minute",
+      "Make simple prototypes of the screens",
+      "Test them with tourists, improve them and test again"
+     ],
+     "modelAnswer": "The team watches tourists at the machine and asks about problems. From this it sets goals, such as a ticket in less than a minute. It draws screens on paper, lets tourists try them, changes what causes mistakes and tests again."
+    },
+    {
+     "q": "Suggest two objectives of usability that could be measured in these tests.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Efficiency: the time to buy a ticket",
+      "Effectiveness: the share of users who succeed, or the number of mistakes",
+      "Satisfaction: a rating by the users"
+     ],
+     "modelAnswer": "The time needed (efficiency) and the percentage of users who buy the right ticket without help (effectiveness)."
+    }
+   ]
+  },
+  {
+   "topic": "B2.1 The design process",
+   "title": "A lunch box from idea to product",
+   "parts": [
+    {
+     "q": "Distinguish between a design brief and a design specification.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Brief: a short statement of the problem, the users and the goal",
+      "Specification: a detailed list of requirements",
+      "Each requirement can be tested, such as \"holds 800 ml\""
+     ],
+     "modelAnswer": "A design brief describes the problem and what should be reached in a few sentences. A specification lists the exact requirements, such as size, cost and materials, so that the result can be checked."
+    },
+    {
+     "q": "Construct three points of a specification for a lunch box for children, each of which can be tested.",
+     "marks": 3,
+     "commandTerm": "Construct",
+     "points": [
+      "Size, such as fits in a bag space of 20 × 15 × 7 cm",
+      "Safety, such as food-safe material with no sharp edges",
+      "Use, such as a child of six can open it without help",
+      "Cost, such as under 10 euros"
+     ],
+     "modelAnswer": "It must be no larger than 20 × 15 × 7 cm. It must be made of food-safe plastic that survives the dishwasher. Nine out of ten six-year-olds must be able to open it without help."
+    },
+    {
+     "q": "Explain what is meant by divergent and convergent thinking in the process.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Divergent: making many different ideas",
+      "Convergent: comparing them and choosing the best against the specification"
+     ],
+     "modelAnswer": "In divergent thinking the team collects as many ideas as possible. In convergent thinking it compares them with the specification and picks a few."
+    }
+   ]
+  },
+  {
+   "topic": "B2.2 Modelling and prototyping",
+   "title": "Models for a new lamp",
+   "parts": [
+    {
+     "q": "Distinguish between a conceptual, an aesthetic and a functional model.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Conceptual: shows the idea, for example a sketch or a diagram",
+      "Aesthetic: shows the look, but doesn't have to work",
+      "Functional: works and can be tested"
+     ],
+     "modelAnswer": "A conceptual model, such as a sketch, shows the basic idea. An aesthetic model looks like the product but doesn't work. A functional model works, although it may not look finished."
+    },
+    {
+     "q": "Compare surface modelling with solid modelling in CAD.",
+     "marks": 3,
+     "commandTerm": "Compare",
+     "points": [
+      "Surface models show the outside only and suit complex curves",
+      "Solid models have volume, so mass can be calculated",
+      "Solid models can be used for tests such as finite element analysis and for manufacture"
+     ],
+     "modelAnswer": "A surface model is a skin without an inside, good for smooth curves and pictures. A solid model has volume and material, so the mass can be calculated and the part tested in a simulation."
+    },
+    {
+     "q": "Explain why several prototypes are usually made instead of one.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Each prototype answers different questions, such as size, look or function",
+      "Mistakes are found early, when a change is still cheap"
+     ],
+     "modelAnswer": "One prototype may test the grip and another the electronics. Testing early and often finds mistakes before expensive tools are made."
+    }
+   ]
+  },
+  {
+   "topic": "B3.1 Material selection",
+   "title": "Choosing a material for a pan handle",
+   "parts": [
+    {
+     "q": "Explain why aluminium is not suitable for this handle, although it is good for the pan.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "It conducts heat well, so the handle would get hot",
+      "In the pan this spreads the heat evenly"
+     ],
+     "modelAnswer": "Aluminium conducts heat very well. In the pan this is an advantage, but the handle would burn the hand."
+    },
+    {
+     "q": "Discuss whether phenolic resin or beech wood is the better choice.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "Both conduct little heat, and wood is slightly lighter and cheaper per kg",
+      "Wood absorbs water and suffers in a dishwasher or near flames",
+      "The resin resists heat and water, and can be moulded in large numbers, but it is hard to recycle"
+     ],
+     "modelAnswer": "Both stay cool. Wood is renewable, light and cheap, but it cracks in the dishwasher. The resin stands heat and water and is moulded quickly in one step, although it can't be melted down again. For a pan used every day the resin is the more practical choice."
+    },
+    {
+     "q": "Outline two other factors that affect the choice of a material.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Environmental effect, such as source or recycling",
+      "Look and feel, availability, or how it can be processed"
+     ],
+     "modelAnswer": "The team should also look at the effect on the environment, and at how the material looks and feels."
+    }
+   ],
+   "context": "The table compares three materials. The handle should not get hot, should last long and shouldn't cost much.",
+   "table": {
+    "head": [
+     "Material",
+     "Thermal conductivity (W m⁻¹ K⁻¹)",
+     "Density (g cm⁻³)",
+     "Cost per kg (€)"
+    ],
+    "rows": [
+     [
+      "Aluminium",
+      "237",
+      "2.7",
+      "2.5"
+     ],
+     [
+      "Phenolic resin (thermoset)",
+      "0.25",
+      "1.4",
+      "2.0"
+     ],
+     [
+      "Beech wood",
+      "0.17",
+      "0.7",
+      "1.5"
+     ]
+    ]
+   }
+  },
+  {
+   "topic": "B3.2 Structural systems application and selection (HL)",
+   "title": "A simple bridge",
+   "parts": [
+    {
+     "q": "Identify the type of force in each part: the cables of a suspension bridge, the towers, and a bolt that holds two plates which are pulled in opposite directions.",
+     "marks": 3,
+     "commandTerm": "Identify",
+     "points": [
+      "Cables: tension",
+      "Towers: compression",
+      "Bolt: shear"
+     ],
+     "modelAnswer": "The cables are in tension, the towers in compression and the bolt in shear."
+    },
+    {
+     "q": "Explain why trusses in bridges are made of triangles.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "A triangle can't change its shape unless a side changes length",
+      "A square can fold sideways into a parallelogram",
+      "The members are mostly only in tension or compression, so little material is needed"
+     ],
+     "modelAnswer": "A triangle is rigid, while a square of rods can be pushed over. In a truss the forces run along the members as tension or compression, so thin members are enough."
+    },
+    {
+     "q": "Explain why an I-beam is nearly as stiff as a solid beam of the same height.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "In bending the largest stresses are at the top and the bottom",
+      "The I-shape puts the material there and saves it in the middle"
+     ],
+     "modelAnswer": "When a beam bends, the top is pressed and the bottom is stretched, while the middle carries little. The I-beam keeps its material where the stress is large."
+    },
+    {
+     "q": "Outline the difference between a static and a dynamic load on a bridge.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Static: doesn't change, such as the weight of the bridge",
+      "Dynamic: changes, such as traffic or wind"
+     ],
+     "modelAnswer": "The weight of the bridge itself is a static load. Moving lorries and gusts of wind are dynamic loads."
+    }
+   ]
+  },
+  {
+   "topic": "B3.3 Mechanical systems application and selection (HL)",
+   "title": "Turning motion into motion",
+   "parts": [
+    {
+     "q": "Suggest a mechanism for each task: a windscreen wiper, a car jack, a sliding gate driven by a motor, a bicycle drive over a distance.",
+     "marks": 4,
+     "commandTerm": "Suggest",
+     "points": [
+      "Wiper: a crank and link (linkage), which turns rotation into a swinging movement",
+      "Jack: a screw thread, which turns rotation into slow linear movement with a large force",
+      "Gate: rack and pinion, which turns rotation into linear movement",
+      "Bicycle: chain and sprocket, which passes on rotation without slipping"
+     ],
+     "modelAnswer": "Wiper: a crank with a linkage. Car jack: a screw. Sliding gate: rack and pinion. Bicycle: chain and sprockets."
+    },
+    {
+     "q": "Compare a belt drive with a chain drive.",
+     "marks": 3,
+     "commandTerm": "Compare",
+     "points": [
+      "A belt is quieter and needs no oil",
+      "A belt can slip, which protects a motor but loses exact timing",
+      "A chain doesn't slip and passes on larger forces, but needs oil and is noisier"
+     ],
+     "modelAnswer": "A belt is quiet, cheap and can slip when overloaded, which protects the motor. A chain can't slip and carries larger forces, but it is louder and has to be oiled."
+    },
+    {
+     "q": "Explain why a low gear helps a cyclist on a hill.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The wheel turns fewer times for each turn of the pedals",
+      "So the torque at the wheel is larger for the same force on the pedals, at a lower speed"
+     ],
+     "modelAnswer": "In a low gear each turn of the pedals moves the bicycle a shorter way, so less force is needed for the climb, but the speed is lower."
+    }
+   ]
+  },
+  {
+   "topic": "B3.4 Electronic systems application and selection (HL)",
+   "title": "Choosing parts for a plant monitor",
+   "parts": [
+    {
+     "q": "Suggest a suitable sensor, a processor and an output, with a reason for each.",
+     "marks": 3,
+     "commandTerm": "Suggest",
+     "points": [
+      "A soil moisture sensor, as it gives a value that depends on water in the soil",
+      "A microcontroller with Wi-Fi or Bluetooth, as it processes the value and sends data",
+      "A message on the phone or an LED, as the user must notice it"
+     ],
+     "modelAnswer": "A capacitive moisture sensor, because it measures water without rusting quickly. A microcontroller with Bluetooth or Wi-Fi, because it can read the sensor and send data. A message on the phone, with a small LED on the device as a back-up."
+    },
+    {
+     "q": "The battery holds 2000 mAh. The device uses 0.5 mA on average. Calculate how many days it lasts.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "2000 ÷ 0.5 = 4000 h",
+      "About 167 days"
+     ],
+     "modelAnswer": "2000 ÷ 0.5 = 4000 hours. 4000 ÷ 24 = 167 days."
+    },
+    {
+     "q": "Suggest two ways to make the battery last longer.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Let the microcontroller sleep and measure only a few times a day",
+      "Send data only when the plant needs water, or add a small solar cell"
+     ],
+     "modelAnswer": "The device can sleep and wake up only a few times a day. It can also send a message only when the soil is dry."
+    }
+   ],
+   "context": "A small device measures the moisture of the soil and sends a message to a phone when the plant needs water. It runs on a battery."
+  },
+  {
+   "topic": "B4.1 Production systems (HL)",
+   "title": "Making 50, 5000 or 500 000",
+   "parts": [
+    {
+     "q": "Distinguish between craft (one-off) production, batch production and continuous production.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "One-off: one or a few products, made for one client by skilled workers",
+      "Batch: a set number of the same product, then the machines are changed",
+      "Continuous: runs without stopping for very large amounts, such as paper or steel"
+     ],
+     "modelAnswer": "In one-off production a single product is made for a client. In batch production a group of equal products is made before switching to another. Continuous production runs day and night for very large amounts."
+    },
+    {
+     "q": "Outline what mass customization means, with an example and one advantage for the buyer.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Products made in large numbers are changed for each customer",
+      "Example: shoes with colours chosen online",
+      "The buyer gets a personal product at nearly the price of a mass-produced one"
+     ],
+     "modelAnswer": "Mass customization combines mass production with choices for each customer, such as sneakers in chosen colours. The buyer gets a personal product for only a little more money."
+    },
+    {
+     "q": "Outline how just-in-time production works, and one risk.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Parts arrive just when they are needed",
+      "Less money and space is tied up in stock",
+      "A late delivery can stop the whole line"
+     ],
+     "modelAnswer": "Parts are delivered shortly before use, so the factory needs little storage. If one supplier is late, production stops."
+    }
+   ]
+  },
+  {
+   "topic": "C1.1 Responsibility of the designer",
+   "title": "The designer's responsibility",
+   "parts": [
+    {
+     "q": "Explain what planned obsolescence is and why a company may use it.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Products are made to last or stay in fashion only for a limited time",
+      "Example: a phone whose battery can't be changed",
+      "Customers have to buy again, so sales go on"
+     ],
+     "modelAnswer": "Planned obsolescence means that a product is designed to be replaced after a certain time, for example because the battery is glued in. The company sells more products in the long term."
+    },
+    {
+     "q": "Discuss whether a designer should refuse to work on such a product.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "It creates waste and costs users money",
+      "The designer has duties to the client and may risk the job",
+      "There are ways in between, such as suggesting a battery that can be changed"
+     ],
+     "modelAnswer": "Designers share responsibility for waste, so refusing can be right. But they also depend on their employer. A sensible first step is to propose a longer-lasting version and show that it can be sold as an advantage."
+    },
+    {
+     "q": "Outline two groups besides the buyer that a designer should think about.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Workers who make the product",
+      "People affected by its waste, or future generations"
+     ],
+     "modelAnswer": "The workers in the factory, who need safe conditions, and the people who live near the place where the waste ends up."
+    }
+   ]
+  },
+  {
+   "topic": "C1.2 Inclusive design",
+   "title": "Design for all",
+   "parts": [
+    {
+     "q": "Explain how three features of a kitchen could help a person in a wheelchair and other users too.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Worktops with adjustable height suit short, tall and seated people",
+      "Space under the worktop lets a wheelchair in, and others can sit while they work",
+      "Drawers or pull-out shelves are easier to reach for everybody",
+      "Lever taps also help people with weak hands"
+     ],
+     "modelAnswer": "A worktop with adjustable height suits seated and standing cooks. Drawers instead of low cupboards save everyone from bending down. Lever taps can be used with weak or full hands."
+    },
+    {
+     "q": "Distinguish between inclusive design and a special product for people with a disability.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Inclusive design: one product that as many people as possible can use",
+      "Special product: made for the needs of one group, such as a prosthesis"
+     ],
+     "modelAnswer": "Inclusive design tries to make the standard product usable for as many people as possible. A special product meets the needs of one group, for example a hearing aid."
+    },
+    {
+     "q": "Outline two ways to make a website usable for people with low vision.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "High contrast and text that can be made larger",
+      "Text descriptions for images, so that a screen reader can read them"
+     ],
+     "modelAnswer": "Use strong contrast and text that can be enlarged, and give each picture a text description for screen readers."
+    }
+   ]
+  },
+  {
+   "topic": "C1.3 Beyond usability (HL)",
+   "title": "Products that people love",
+   "parts": [
+    {
+     "q": "Outline the four pleasures of the four-pleasure framework by giving examples for any three of them.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Physio-pleasure: the body and senses, such as a soft grip",
+      "Socio-pleasure: relations with others, such as status or sharing",
+      "Psycho-pleasure: the mind, such as the good feeling when a task is easy",
+      "Ideo-pleasure: values, such as a product made of recycled material"
+     ],
+     "modelAnswer": "Physio-pleasure comes from the senses, such as the feel of a wooden handle. Socio-pleasure comes from other people, such as a talking point at dinner. Psycho-pleasure comes from finishing a task easily. Ideo-pleasure comes from values, such as fair production."
+    },
+    {
+     "q": "Explain how emotional design can make people keep a product longer.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "People feel attached to it, through its look, memories or story",
+      "They repair it instead of replacing it",
+      "So there is less waste"
+     ],
+     "modelAnswer": "If a product gives pleasure or is linked to memories, people care about it. They repair a favourite chair instead of throwing it away, so fewer resources are used."
+    },
+    {
+     "q": "Suggest one danger of designing products so that people feel attached to them.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "It can be used to make people use or buy more than is good for them",
+      "Example: an app that uses rewards to keep people online"
+     ],
+     "modelAnswer": "Emotions can be used to manipulate people, as in apps with endless rewards that keep users online for hours."
+    }
+   ]
+  },
+  {
+   "topic": "C2.1 Design for sustainability",
+   "title": "A greener chair",
+   "parts": [
+    {
+     "q": "Outline the three parts of sustainable development (the triple bottom line) for a chair maker.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Environmental: wood from managed forests, little waste",
+      "Social: fair pay and safe work",
+      "Economic: enough profit to stay in business"
+     ],
+     "modelAnswer": "Environment: use wood from well-managed forests. Society: pay fairly and keep work safe. Economy: earn enough to go on."
+    },
+    {
+     "q": "Suggest three changes to the design of a chair that lower its effect on the environment.",
+     "marks": 3,
+     "commandTerm": "Suggest",
+     "points": [
+      "Use less material, or recycled material",
+      "Use screws instead of glue, so parts can be replaced and separated",
+      "Deliver it flat, so more fit on one lorry",
+      "Make it stackable or longer lasting"
+     ],
+     "modelAnswer": "Use recycled wood, join the parts with screws so that a broken leg can be replaced, and pack the chair flat so that transport uses less fuel."
+    },
+    {
+     "q": "Explain what is meant by greenwashing.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "A company makes its product look greener than it is",
+      "Example: advertising a small green detail while the product as a whole does much harm"
+     ],
+     "modelAnswer": "Greenwashing means claiming more care for the environment than is true, for example by praising a recycled label on a throw-away product."
+    }
+   ]
+  },
+  {
+   "topic": "C2.2 Design for a circular economy",
+   "title": "Closing the loop",
+   "parts": [
+    {
+     "q": "Distinguish between a linear and a circular economy.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Linear: take, make, use, throw away",
+      "Circular: products and materials stay in use by repair, reuse and recycling"
+     ],
+     "modelAnswer": "In a linear economy products become waste after use. In a circular economy they are repaired, reused, remade or recycled, so that materials stay in use."
+    },
+    {
+     "q": "Explain how leasing washing machines instead of selling them could lead to better design.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The company still owns the machine and pays for repairs",
+      "So it gains from machines that last and are easy to repair",
+      "It gets the machine back and can reuse parts and materials"
+     ],
+     "modelAnswer": "If the company only rents the machine out, a breakdown costs the company money. It will design a machine that lasts, can be repaired fast and can be taken apart at the end."
+    },
+    {
+     "q": "Outline three features of a product that is designed for disassembly.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Screws or clips instead of glue",
+      "Few different materials, each marked",
+      "Parts that are easy to reach with standard tools"
+     ],
+     "modelAnswer": "It uses screws or snap fits instead of glue, has few materials that are clearly marked, and can be opened with ordinary tools."
+    }
+   ]
+  },
+  {
+   "topic": "C3.1 Product analysis and evaluation",
+   "title": "Testing a water bottle",
+   "parts": [
+    {
+     "q": "Suggest a test and a criterion for each of three properties of a reusable water bottle.",
+     "marks": 3,
+     "commandTerm": "Suggest",
+     "points": [
+      "Leaks: turn it upside down for ten minutes, and no drops come out",
+      "Strength: drop it from 1 m, and it doesn't crack",
+      "Use: nine out of ten users can open it with one hand"
+     ],
+     "modelAnswer": "Leaks: fill it, turn it over for ten minutes, and no water may come out. Strength: drop it from 1 m three times, and there may be no cracks. Use: at least nine of ten testers can open it with one hand."
+    },
+    {
+     "q": "Distinguish between quantitative and qualitative data from these tests.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Quantitative: numbers, such as drops per minute",
+      "Qualitative: descriptions, such as \"the lid feels cheap\""
+     ],
+     "modelAnswer": "The number of drops is quantitative. A comment such as \"the lid feels cheap\" is qualitative."
+    },
+    {
+     "q": "Compare a user trial with an expert appraisal.",
+     "marks": 3,
+     "commandTerm": "Compare",
+     "points": [
+      "User trial: typical users try the product, which shows real problems",
+      "Expert appraisal: a specialist checks it with knowledge and experience, quickly",
+      "Experts may miss what beginners find hard, or may be biased, while users may not be able to explain a problem"
+     ],
+     "modelAnswer": "In a user trial typical users do real tasks, which shows real mistakes. An expert finds technical faults quickly but may not notice what is hard for a beginner. Using both gives the best picture."
+    }
+   ]
+  },
+  {
+   "topic": "C3.2 Life cycle analysis (HL)",
+   "title": "The life of a cotton bag",
+   "parts": [
+    {
+     "q": "Calculate how many times the cotton bag must be used to be better than using a new plastic bag each time.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Totals 50 g and 2000 g",
+      "More than 40 times (2000 ÷ 50 = 40)"
+     ],
+     "modelAnswer": "The plastic bag releases 50 g and the cotton bag 2000 g. 2000 ÷ 50 = 40, so it is better from the 41st use."
+    },
+    {
+     "q": "Outline the main stages of a life cycle analysis.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Goal and scope: what is compared and where the limits are",
+      "Inventory: data on all inputs and outputs",
+      "Impact assessment (and interpretation): what the data means for the environment"
+     ],
+     "modelAnswer": "First the goal and the limits of the study are set. Then data on materials, energy and emissions is collected for every stage. Last, the effects are assessed and conclusions are drawn."
+    },
+    {
+     "q": "Evaluate the use of this table to decide which bag is better.",
+     "marks": 3,
+     "commandTerm": "Evaluate",
+     "points": [
+      "It shows clearly how much depends on reuse",
+      "It looks only at carbon dioxide, and not at water, land or litter",
+      "The numbers depend on assumptions, such as how clean the electricity is"
+     ],
+     "modelAnswer": "The table is useful, as it shows that a cotton bag only makes sense if it is used often. But it leaves out the water used for cotton and the plastic that ends up in the sea. The values also depend on assumptions about energy and transport."
+    }
+   ],
+   "context": "The table shows the carbon dioxide released for one bag over its life, in grams (example data).",
+   "table": {
+    "head": [
+     "Stage",
+     "Plastic bag",
+     "Cotton bag"
+    ],
+    "rows": [
+     [
+      "Materials and making",
+      "45",
+      "1900"
+     ],
+     [
+      "Transport",
+      "3",
+      "60"
+     ],
+     [
+      "End of life",
+      "2",
+      "40"
+     ]
+    ]
+   }
+  },
+  {
+   "topic": "C4.1 Design for manufacture strategies (HL)",
+   "title": "Fewer parts, faster assembly",
+   "parts": [
+    {
+     "q": "Explain how three design changes can make a product easier to assemble.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Fewer parts, for example by joining several into one moulding",
+      "Snap fits instead of screws, so no tools are needed",
+      "Symmetrical parts, or parts that fit only one way, so there are fewer mistakes",
+      "Standard parts used all over the product"
+     ],
+     "modelAnswer": "Combine several parts into one moulding. Replace screws with snap fits. Shape the parts so that they fit in only one way, which prevents mistakes."
+    },
+    {
+     "q": "Suggest one conflict between design for assembly and design for disassembly.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Parts that are fixed for good, by glue or one-way clips, are quick to assemble",
+      "But they are hard to separate for repair or recycling"
+     ],
+     "modelAnswer": "Gluing or one-way snap fits save time in the factory, but the product can't be opened later for repair without breaking it."
+    },
+    {
+     "q": "Outline what design for materials, design for process and design for assembly each try to improve.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Materials: the choice and amount of material, for cost or properties",
+      "Process: the shape is adapted to the way of making, such as rounded corners for moulding",
+      "Assembly: the number of parts and steps to put the product together"
+     ],
+     "modelAnswer": "Design for materials chooses the right material and uses less of it. Design for process fits the shape to the technique, for example draft angles for a mould. Design for assembly cuts the number of parts and steps."
+    }
+   ]
+  }
+ ]
+}

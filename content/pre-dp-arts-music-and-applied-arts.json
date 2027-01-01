@@ -1,0 +1,638 @@
+{
+  "slug": "pre-dp-arts-music-and-applied-arts",
+  "name": "Arts (Music and Applied Arts)",
+  "description": "The three units of the school's Pre-DP arts course: making and recording music, applied arts and branding, and music production.",
+  "level": "Pre-DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/the-arts/",
+  "topics": [
+    {
+      "name": "Unit 1: Dough the Sound",
+      "summary": "Making music in different styles, playing together, recording audio and MIDI, editing in a DAW, and using AI music tools with care.",
+      "syllabus": "School plan: Unit 1. Starts week 4 of August, 18 weeks.",
+      "notes": [
+        "Describe any piece with the elements of music: melody, harmony, rhythm, tempo, dynamics, texture, timbre and structure. Name the element, say what it does, then say what effect it has.",
+        "To investigate a genre, listen to several examples and note the instruments, rhythm, scale, structure and where and why the music is performed. Azerbaijani mugham, for example, uses modes and a lot of improvisation.",
+        "When you play in an ensemble, listen more than you play. Balance your volume, keep a shared pulse, watch for cues and rehearse the difficult joins slowly.",
+        "In a group project, agree on roles, deadlines and how you will decide. Keep a short log of what you tried and what you changed, because it is evidence of your process.",
+        "Audio recording captures real sound with a microphone or a cable. MIDI records instructions, such as which note, how hard and how long, so you can change the notes or the instrument later.",
+        "For a clean recording, use a quiet room, place the microphone close, set the level so that the loudest part does not distort (clip), and record a test first.",
+        "In a Digital Audio Workstation (DAW), each sound has its own track. Editing includes cutting, looping and quantising (moving notes onto the beat). Mixing sets volume, panning and effects such as reverb and EQ.",
+        "AI music generators can suggest ideas or backing tracks quickly. Say when you have used one, check the licence, and change the result in a DAW so that the musical decisions are yours."
+      ],
+      "definitions": [
+        [
+          "DAW",
+          "Digital Audio Workstation: software for recording, editing and mixing music."
+        ],
+        [
+          "MIDI",
+          "A way to store musical instructions, such as pitch, length and loudness, instead of the sound itself."
+        ],
+        [
+          "Timbre",
+          "The quality of a sound that lets you tell one instrument or voice from another."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "You recorded a melody and now want it to sound like a flute, not a piano. Which recording lets you change this most easily?",
+          "options": [
+            "Audio from a microphone",
+            "A printed score only",
+            "A photo of the keyboard",
+            "MIDI"
+          ],
+          "answer": 3,
+          "explanation": "MIDI stores the notes as instructions, so you can choose another instrument to play them."
+        },
+        {
+          "q": "What does quantising do?",
+          "options": [
+            "Makes the track louder",
+            "Adds an echo",
+            "Moves notes onto the beat",
+            "Changes the key"
+          ],
+          "answer": 2,
+          "explanation": "It corrects timing by pulling notes to the nearest beat or part of a beat."
+        },
+        {
+          "q": "Your recording sounds harsh and distorted at the loudest moments. What went wrong?",
+          "options": [
+            "The tempo was too slow",
+            "The input level was too high",
+            "There were too few tracks",
+            "The room was too quiet"
+          ],
+          "answer": 1,
+          "explanation": "When the level goes over the maximum, the sound clips."
+        },
+        {
+          "q": "Which element of music is about how loud or quiet the sound is?",
+          "options": [
+            "Dynamics",
+            "Tempo",
+            "Texture",
+            "Pitch"
+          ],
+          "answer": 0,
+          "explanation": "Dynamics are about volume. Tempo is speed and texture is how the layers combine."
+        },
+        {
+          "q": "What should you do when you use an AI music generator in schoolwork?",
+          "options": [
+            "Hide it",
+            "Claim you played every part",
+            "Delete your log",
+            "Say that you used it and what you changed"
+          ],
+          "answer": 3,
+          "explanation": "Being honest about tools is part of academic integrity and shows your own decisions."
+        },
+        {
+          "q": "Two instruments play different melodies at the same time. What does this describe?",
+          "options": [
+            "Tempo",
+            "Dynamics",
+            "Texture",
+            "Timbre"
+          ],
+          "answer": 2,
+          "explanation": "Texture is how many layers there are and how they fit together. This one is polyphonic."
+        }
+      ],
+      "flashcards": [
+        [
+          "Audio or MIDI: which records real sound?",
+          "Audio"
+        ],
+        [
+          "What is panning?",
+          "Placing a sound to the left, to the right or in the centre."
+        ],
+        [
+          "What does reverb do?",
+          "Makes it sound as if the music is in a larger space."
+        ],
+        [
+          "What is an ensemble?",
+          "A group of musicians who play or sing together."
+        ],
+        [
+          "Name four elements of music.",
+          "Any four of melody, harmony, rhythm, tempo, dynamics, texture, timbre and structure."
+        ],
+        [
+          "What is a loop?",
+          "A short section that repeats without a gap."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain two differences between recording audio and recording MIDI.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Says that audio captures real sound",
+              "keywords": [
+                "real sound",
+                "microphone",
+                "actual sound"
+              ]
+            },
+            {
+              "point": "Says that MIDI stores instructions or note data",
+              "keywords": [
+                "instructions",
+                "note data",
+                "which note"
+              ]
+            },
+            {
+              "point": "Says that MIDI can be changed easily, such as the instrument or notes",
+              "keywords": [
+                "change the instrument",
+                "change the notes",
+                "another instrument",
+                "wrong note"
+              ]
+            },
+            {
+              "point": "Mentions a strength of audio, such as natural tone",
+              "keywords": [
+                "natural",
+                "voice",
+                "expression"
+              ]
+            }
+          ],
+          "modelAnswer": "Audio captures the real sound of a performance through a microphone, so it keeps the natural tone of a voice or guitar. MIDI stores instructions such as which note was played and for how long. This means that you can correct a wrong note or change the instrument later, which is much harder with audio."
+        },
+        {
+          "q": "Reflect on how a group could improve an ensemble performance that keeps speeding up.",
+          "marks": 4,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Suggests using a metronome or click",
+              "keywords": [
+                "metronome",
+                "click"
+              ]
+            },
+            {
+              "point": "Suggests slow practice",
+              "keywords": [
+                "slow"
+              ]
+            },
+            {
+              "point": "Suggests listening or watching for cues",
+              "keywords": [
+                "listen",
+                "watch",
+                "cue"
+              ]
+            },
+            {
+              "point": "Suggests recording and reviewing",
+              "keywords": [
+                "record"
+              ]
+            }
+          ],
+          "modelAnswer": "The group could practise slowly with a metronome and raise the tempo only when it is steady. One player should keep the pulse while the others listen and watch for cues. They could record each run and note the bars where the speed changes, then work on those bars."
+        }
+      ]
+    },
+    {
+      "name": "Unit 2: Applied art technology, brands and creation",
+      "summary": "Art you can use: jewellery, furniture, buildings, toys, photography and interiors, and how function, beauty, material and brand come together.",
+      "syllabus": "School plan: Unit 2.",
+      "notes": [
+        "Applied art has a practical purpose as well as beauty. A painting is usually fine art, while a chair or a ring is applied art, although the line between them is not always clear.",
+        "The disciplines in this unit are jewellery design, furniture making, architectural prototypes, toy design, photography and interior design. Each has its own materials, tools and safety needs.",
+        "Function and aesthetics should support each other. Ask what the object must do, who will use it and where, then choose the form, colour and texture to fit.",
+        "Materials carry meaning as well as strength: silver suggests value, rough wood suggests nature, bright plastic suggests play. The technique, such as weaving, carving or laser cutting, also gives an object its character.",
+        "A brand is more than a logo. It is the set of ideas people link with a name, built through a steady use of shape, colour, lettering, material and tone.",
+        "Look at influences from culture, history and technology. Azerbaijani carpets, for example, use patterns that differ from region to region, and digital tools now let makers test such patterns before they cut anything.",
+        "The design process moves from research and a brief, through sketches and models, to a final piece and an evaluation. Keep the ideas you rejected and say why.",
+        "If you use traditional patterns, find out what they mean, credit the source and avoid copying another maker's design."
+      ],
+      "definitions": [
+        [
+          "Applied art",
+          "Art that gives beauty to objects made for use, such as furniture, jewellery or buildings."
+        ],
+        [
+          "Aesthetics",
+          "How something looks and feels, and why people find it beautiful or not."
+        ],
+        [
+          "Brand identity",
+          "The visual and other features, such as logo, colour and style, that make a brand easy to recognise."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is the clearest example of applied art?",
+          "options": [
+            "An abstract painting on a gallery wall",
+            "A symphony",
+            "A poem",
+            "A handmade oak chair"
+          ],
+          "answer": 3,
+          "explanation": "The chair is made to be used as well as to look good."
+        },
+        {
+          "q": "A designer makes a beautiful teapot that burns your hand. What has been forgotten?",
+          "options": [
+            "Aesthetics",
+            "Branding",
+            "Function",
+            "History"
+          ],
+          "answer": 2,
+          "explanation": "An applied art object has to do its job safely as well as look good."
+        },
+        {
+          "q": "Which set shows brand identity?",
+          "options": [
+            "A new logo every week",
+            "The same logo, colours and lettering on boxes, website and shop",
+            "A product with no name",
+            "One low price"
+          ],
+          "answer": 1,
+          "explanation": "Using the same features everywhere makes a brand easy to recognise."
+        },
+        {
+          "q": "Why do designers build a scale model of a building?",
+          "options": [
+            "To test and show ideas before building",
+            "To sell it as the finished building",
+            "To avoid making sketches",
+            "To hide problems from the client"
+          ],
+          "answer": 0,
+          "explanation": "A model is cheap to change and helps other people understand the idea."
+        },
+        {
+          "q": "What should you do before using a traditional pattern in your work?",
+          "options": [
+            "Change the colours and claim it as new",
+            "Use it without checking",
+            "Ask only about its price",
+            "Research its meaning and credit the source"
+          ],
+          "answer": 3,
+          "explanation": "This respects the culture and is honest about your influences."
+        },
+        {
+          "q": "What belongs at the end of the design process?",
+          "options": [
+            "Writing the brief",
+            "First research",
+            "Evaluation against the brief",
+            "Choosing the target user"
+          ],
+          "answer": 2,
+          "explanation": "You check whether the piece does what the brief asked and say what you would improve."
+        }
+      ],
+      "flashcards": [
+        [
+          "Fine art or applied art: a wedding ring?",
+          "Applied art"
+        ],
+        [
+          "Name three applied art disciplines.",
+          "Jewellery design, furniture making and interior design (also toys, photography and architectural prototypes)."
+        ],
+        [
+          "What is a design brief?",
+          "A short statement of what must be made, for whom and within which limits."
+        ],
+        [
+          "What is a prototype?",
+          "An early model used to test an idea."
+        ],
+        [
+          "Give one way that technology has changed applied art.",
+          "Laser cutters, 3D printers or digital design tools make testing faster."
+        ],
+        [
+          "What does form mean in design?",
+          "The shape and structure of an object."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Choose an everyday object and explain how its designer joined function and aesthetics.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Names a clear function",
+              "keywords": [
+                "function",
+                "so that",
+                "used to",
+                "holds"
+              ]
+            },
+            {
+              "point": "Describes a feature that supports the function",
+              "keywords": [
+                "handle",
+                "shape",
+                "weight",
+                "height",
+                "curved"
+              ]
+            },
+            {
+              "point": "Describes an aesthetic feature",
+              "keywords": [
+                "colour",
+                "texture",
+                "line",
+                "looks",
+                "smooth"
+              ]
+            },
+            {
+              "point": "Explains the effect on the user",
+              "keywords": [
+                "comfortable",
+                "easy",
+                "pleas",
+                "feels"
+              ]
+            }
+          ],
+          "modelAnswer": "A desk lamp's function is to light a page without shining in your eyes. The curved, jointed arm supports this, because the user can move the light to the right height. The smooth metal and single bold colour make it look calm and modern. Together these make it easy to use and pleasing to keep on a desk."
+        },
+        {
+          "q": "Explain how material and technique can shape the identity of a jewellery brand.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Gives an example of a material",
+              "keywords": [
+                "silver",
+                "gold",
+                "recycled",
+                "wood",
+                "glass"
+              ]
+            },
+            {
+              "point": "Explains what the material suggests",
+              "keywords": [
+                "suggest",
+                "value",
+                "nature",
+                "luxury",
+                "care"
+              ]
+            },
+            {
+              "point": "Gives an example of a technique",
+              "keywords": [
+                "hand",
+                "engrav",
+                "weav",
+                "3d print",
+                "filigree"
+              ]
+            },
+            {
+              "point": "Links both to a brand that people recognise",
+              "keywords": [
+                "recognis",
+                "recogniz",
+                "brand"
+              ]
+            }
+          ],
+          "modelAnswer": "A brand that uses recycled silver suggests care for nature as well as value. If every piece is finished by hand and small marks are left visible, customers feel that a person made it. Using the same material and technique every time helps people recognise the brand without seeing its logo."
+        }
+      ]
+    },
+    {
+      "name": "Unit 2: Music and Technology",
+      "summary": "Creating and producing your own tracks: sequencing, MIDI programming, sound design, effects and mixing.",
+      "syllabus": "School plan: starts week 2 of February, 16 weeks.",
+      "notes": [
+        "Sequencing means arranging notes, loops and recordings along a timeline. Start with a short idea of four or eight bars, then build a structure such as intro, verse, chorus and ending.",
+        "Set the tempo in beats per minute (BPM) and the time signature before you start. At 120 BPM, one beat lasts half a second.",
+        "Each style has its own habits: tempo, drum pattern, instruments and structure. Study two or three tracks in the style before you write your own.",
+        "Build texture in layers: drums, bass, chords, melody, then details. Take layers away as well as adding them, because contrast keeps a listener interested.",
+        "In MIDI programming, change velocity (how hard a note is played) and move some notes slightly off the grid, so that the part sounds less mechanical.",
+        "Sound design often starts with an oscillator (the raw wave), then a filter (which removes some frequencies) and an envelope: attack, decay, sustain, release. A short attack sounds sharp, and a long attack fades in.",
+        "Use effects with a reason. EQ gives each part its own space, compression evens out the volume, reverb and delay add depth. Too much reverb makes a mix unclear.",
+        "Mix at a moderate volume, compare your track with a professional one, listen on both headphones and speakers, and leave a little headroom so that nothing clips. Then export, for example as WAV for quality or MP3 for a small file."
+      ],
+      "definitions": [
+        [
+          "Sequencing",
+          "Arranging notes, loops and recordings in order on a timeline to build a piece."
+        ],
+        [
+          "Velocity",
+          "How hard a MIDI note is played, stored as a number from 0 to 127."
+        ],
+        [
+          "Equalisation (EQ)",
+          "Raising or lowering certain frequencies so that each part of a mix is clear."
+        ]
+      ],
+      "formulas": [
+        "Length of one beat (seconds) = 60 / BPM",
+        "Length of one bar (seconds) = beats per bar × 60 / BPM"
+      ],
+      "mcq": [
+        {
+          "q": "A song is at 120 BPM in 4/4. How long does one bar last?",
+          "options": [
+            "2 seconds",
+            "0.5 seconds",
+            "4 seconds",
+            "1 second"
+          ],
+          "answer": 0,
+          "explanation": "Each beat lasts 60 ÷ 120 = 0.5 seconds, and there are four beats in the bar: 4 × 0.5 = 2 seconds."
+        },
+        {
+          "q": "Your programmed drums sound robotic. What is a good first fix?",
+          "options": [
+            "Make every note the same volume",
+            "Raise the master volume",
+            "Delete the bass",
+            "Vary the velocity of the notes"
+          ],
+          "answer": 3,
+          "explanation": "Real players never hit every note equally hard, so small changes sound more natural."
+        },
+        {
+          "q": "The bass and the kick drum sound muddy together. Which tool helps most?",
+          "options": [
+            "Reverb",
+            "A faster tempo",
+            "EQ",
+            "A longer intro"
+          ],
+          "answer": 2,
+          "explanation": "EQ can cut some low frequencies from one part to make room for the other."
+        },
+        {
+          "q": "Which envelope setting makes a sound fade in slowly?",
+          "options": [
+            "A short attack",
+            "A long attack",
+            "A short release",
+            "No sustain"
+          ],
+          "answer": 1,
+          "explanation": "Attack is the time a sound takes to reach full volume."
+        },
+        {
+          "q": "Which file type keeps the full recording quality?",
+          "options": [
+            "WAV",
+            "MP3",
+            "JPEG",
+            "TXT"
+          ],
+          "answer": 0,
+          "explanation": "WAV files are normally uncompressed. MP3 is lossy: it removes some of the data to save space."
+        },
+        {
+          "q": "Why listen to your mix on more than one system?",
+          "options": [
+            "It makes the file smaller",
+            "It changes the key",
+            "It removes the MIDI",
+            "Balance can sound different on headphones and speakers"
+          ],
+          "answer": 3,
+          "explanation": "A mix that works only on your headphones may lose its bass, or have too much, elsewhere."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does BPM mean?",
+          "Beats per minute."
+        ],
+        [
+          "What does ADSR stand for?",
+          "Attack, decay, sustain, release."
+        ],
+        [
+          "What does compression do in a mix?",
+          "It makes loud and quiet parts closer in volume."
+        ],
+        [
+          "What is headroom?",
+          "The space left between the loudest part of the mix and the maximum level."
+        ],
+        [
+          "What does a low-pass filter do?",
+          "It lets low frequencies through and cuts high ones."
+        ],
+        [
+          "How long is one beat at 60 BPM?",
+          "One second."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Plan a one-minute track in a style you know. Describe its tempo, layers, structure and one production effect, with a reason for each choice.",
+          "marks": 4,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Gives a tempo that suits the style",
+              "keywords": [
+                "bpm"
+              ]
+            },
+            {
+              "point": "Describes several layers or instruments",
+              "keywords": [
+                "drums",
+                "bass",
+                "chords",
+                "melody"
+              ]
+            },
+            {
+              "point": "Describes a structure",
+              "keywords": [
+                "intro",
+                "chorus",
+                "verse",
+                "section"
+              ]
+            },
+            {
+              "point": "Names an effect and says why it is used",
+              "keywords": [
+                "reverb",
+                "delay",
+                "eq",
+                "filter",
+                "compression"
+              ]
+            }
+          ],
+          "modelAnswer": "I would make a lo-fi hip-hop track at 80 BPM, because the style is slow and relaxed. The layers are soft drums, a simple bass, jazz piano chords and a short melody. It starts with an eight-bar intro of piano, adds the drums for the main section, then drops back to piano at the end. I would use a low-pass filter on the piano to give it a warm, old sound."
+        },
+        {
+          "q": "Explain how you would make a crowded mix clearer.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Lowers or removes parts",
+              "keywords": [
+                "remove",
+                "lower",
+                "mute",
+                "volume"
+              ]
+            },
+            {
+              "point": "Uses EQ to separate frequencies",
+              "keywords": [
+                "eq",
+                "frequenc"
+              ]
+            },
+            {
+              "point": "Uses panning to spread sounds",
+              "keywords": [
+                "pan"
+              ]
+            },
+            {
+              "point": "Controls reverb or compares with a reference track",
+              "keywords": [
+                "reverb",
+                "reference",
+                "compare"
+              ]
+            }
+          ],
+          "modelAnswer": "First I would mute parts that add nothing and lower the volume of those that support the melody. Next I would use EQ to cut low frequencies from the guitars, so that the bass has space. I would pan similar sounds left and right, and reduce the reverb, because too much of it blurs the details."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,641 @@
+{
+  "slug": "sat-math-geometry-and-trigonometry",
+  "name": "SAT Math: Geometry and Trigonometry",
+  "description": "The smallest Math domain on the Digital SAT: area and volume of plane figures and solids, lines, angles and triangles, right triangles and trigonometry, and circles in the plane with their angles, arcs and sectors. A reference sheet of area, volume and special-triangle formulas appears on screen throughout the 70-minute, 44-question Math section.",
+  "level": "SAT",
+  "officialUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test",
+  "topics": [
+    {
+      "name": "Area and volume",
+      "summary": "Area and perimeter of plane figures, volume and surface area of prisms, cylinders, cones, pyramids and spheres, and how area and volume change when lengths are scaled.",
+      "notes": [
+        "The reference sheet on screen gives the volumes of a rectangular solid, cylinder, sphere, cone and pyramid, so spend your time setting the problem up rather than trying to recall them.",
+        "A cone or pyramid has one third of the volume of the cylinder or prism with the same base and height, which is a quick way to check an answer.",
+        "Many questions give the volume and ask for a missing dimension, so be ready to rearrange the formula rather than only substituting into it.",
+        "If every length of a solid is multiplied by k, the surface area is multiplied by k² and the volume by k³, so doubling a radius makes a sphere eight times as large.",
+        "Watch the units: a radius may be given as a diameter, lengths may be mixed between centimetres and metres, and 1 m³ is 1,000 litres, not 100.",
+        "Leave an answer in terms of π when the choices contain π, and only switch to a decimal when the question or the response box asks for one."
+      ],
+      "definitions": [
+        [
+          "Volume",
+          "The amount of space a solid occupies, measured in cubic units such as cm³ or m³."
+        ],
+        [
+          "Surface area",
+          "The total area of all the faces or curved surfaces of a solid, measured in square units."
+        ],
+        [
+          "Scale factor",
+          "The number every length is multiplied by when a figure is enlarged, so areas scale by its square and volumes by its cube."
+        ]
+      ],
+      "formulas": [
+        "Rectangle: A = lw;  triangle: A = ½bh;  trapezoid: A = ½(b₁ + b₂)h",
+        "Rectangular solid: V = lwh;  cylinder: V = πr²h",
+        "Sphere: \\(V = \\frac{4}{3}\\pi r^3\\), surface area = 4πr²",
+        "Cone: \\(V = \\frac{1}{3}\\pi r^2 h\\);  pyramid: \\(V = \\frac{1}{3}Bh\\) with B the base area",
+        "Cylinder surface area = 2πr² + 2πrh",
+        "Scale factor k: areas × k², volumes × k³;  1 m³ = 1000 L"
+      ],
+      "mcq": [
+        {
+          "q": "A cylinder has a radius of 3 cm and a height of 10 cm. What is its volume?",
+          "options": [
+            "30π cm³",
+            "60π cm³",
+            "90π cm³",
+            "180π cm³"
+          ],
+          "answer": 2,
+          "explanation": "V = πr²h = π × 3² × 10 = 90π cm³, which is about 283 cm³. Using 2πrh instead would give the curved surface area, 60π cm²."
+        },
+        {
+          "q": "The radius of a sphere is doubled. By what factor is its volume multiplied?",
+          "options": [
+            "2",
+            "4",
+            "6",
+            "8"
+          ],
+          "answer": 3,
+          "explanation": "Volume depends on r³, so doubling the radius multiplies the volume by 2³ = 8. The surface area, which depends on r², is multiplied by 4."
+        },
+        {
+          "q": "A rectangular box has a volume of 480 cm³, a length of 12 cm and a width of 5 cm. What is its height?",
+          "options": [
+            "8 cm",
+            "9 cm",
+            "10 cm",
+            "12 cm"
+          ],
+          "answer": 0,
+          "explanation": "V = lwh, so 480 = 12 × 5 × h = 60h, giving h = 8 cm. Check: 12 × 5 × 8 = 480 cm³."
+        },
+        {
+          "q": "A cone and a cylinder have the same radius and the same height. The cylinder has a volume of 54 cm³. What is the volume of the cone?",
+          "options": [
+            "6 cm³",
+            "18 cm³",
+            "27 cm³",
+            "162 cm³"
+          ],
+          "answer": 1,
+          "explanation": "A cone holds one third of the matching cylinder, so its volume is 54 ÷ 3 = 18 cm³. Halving instead of taking a third would give 27 cm³."
+        }
+      ],
+      "flashcards": [
+        [
+          "Volume of a cone in terms of the matching cylinder",
+          "One third of it, V = ⅓πr²h."
+        ],
+        [
+          "Lengths multiplied by 3: what happens to volume?",
+          "It is multiplied by 3³ = 27."
+        ],
+        [
+          "Surface area of a sphere of radius r",
+          "4πr²"
+        ],
+        [
+          "How many litres are in 1 m³?",
+          "1,000 litres."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A cylindrical water tank has a diameter of 1.2 m and a height of 2 m. Calculate its volume in m³ to 3 significant figures, then calculate how many whole 20-litre buckets can be filled from a full tank.",
+          "marks": 4,
+          "commandTerm": "Calculate",
+          "markScheme": [
+            {
+              "point": "Uses a radius of 0.6 m, not the diameter",
+              "keywords": [
+                "0.6",
+                "radius is 0.6",
+                "half the diameter",
+                "r = 0.6"
+              ]
+            },
+            {
+              "point": "Calculates the volume as about 2.26 m³",
+              "keywords": [
+                "2.26",
+                "0.72π",
+                "2.262"
+              ]
+            },
+            {
+              "point": "Converts to about 2,262 litres",
+              "keywords": [
+                "2262",
+                "2,262",
+                "2260",
+                "2,260",
+                "× 1000",
+                "x 1000"
+              ]
+            },
+            {
+              "point": "States 113 whole buckets",
+              "keywords": [
+                "113"
+              ]
+            }
+          ],
+          "modelAnswer": "The radius is half the diameter, so r = 0.6 m. The volume is V = πr²h = π × 0.36 × 2 = 0.72π = 2.26 m³ to 3 significant figures. Since 1 m³ is 1,000 litres, the tank holds about 2,262 litres. Dividing by 20 gives 113.1, so 113 whole buckets can be filled."
+        },
+        {
+          "q": "A pyramid has a square base of side 6 cm and a volume of 96 cm³. Calculate its height.",
+          "marks": 3,
+          "commandTerm": "Calculate",
+          "markScheme": [
+            {
+              "point": "Finds the base area as 36 cm²",
+              "keywords": [
+                "36"
+              ]
+            },
+            {
+              "point": "Sets up 96 = ⅓ × 36 × h, or 12h = 96",
+              "keywords": [
+                "12h",
+                "12 h",
+                "1/3 × 36",
+                "⅓ × 36",
+                "(1/3)(36)"
+              ]
+            },
+            {
+              "point": "States the height as 8 cm",
+              "keywords": [
+                "8 cm",
+                "8cm",
+                "h = 8"
+              ]
+            }
+          ],
+          "modelAnswer": "The base is a square of side 6 cm, so its area is B = 36 cm². The volume of a pyramid is V = ⅓Bh, so 96 = ⅓ × 36 × h = 12h, giving h = 8 cm. Checking, ⅓ × 36 × 8 = 96 cm³."
+        }
+      ]
+    },
+    {
+      "name": "Lines, angles and triangles",
+      "summary": "Angle facts for intersecting and parallel lines, angle sums in triangles and polygons, and congruent and similar triangles.",
+      "notes": [
+        "Vertical angles, formed opposite each other when two lines cross, are equal. Angles on a straight line add to 180°.",
+        "When a transversal crosses parallel lines, corresponding angles are equal, alternate interior angles are equal, and same-side interior angles add to 180°.",
+        "The angles in a triangle add to 180°, and an exterior angle equals the sum of the two interior angles opposite it. In an isosceles triangle the angles opposite the equal sides are equal.",
+        "The interior angles of a polygon with n sides add to (n − 2) × 180°. Each interior angle of a regular hexagon is 720° ÷ 6 = 120°.",
+        "Similar triangles have equal angles and sides in the same ratio. If the scale factor is k, the areas are in the ratio k². Two pairs of equal angles are enough to prove two triangles are similar.",
+        "Congruent triangles are identical in shape and size. They can be shown congruent by SSS, SAS, ASA, AAS, or, for right triangles, hypotenuse and one leg."
+      ],
+      "definitions": [
+        [
+          "Transversal",
+          "A line that crosses two or more other lines."
+        ],
+        [
+          "Similar triangles",
+          "Triangles with the same angles, so their corresponding sides are in the same ratio."
+        ],
+        [
+          "Exterior angle",
+          "The angle between one side of a polygon and the extension of the side next to it."
+        ]
+      ],
+      "formulas": [
+        "Angles on a straight line sum to 180°; angles around a point sum to 360°",
+        "Triangle angle sum = 180°; exterior angle = sum of the two opposite interior angles",
+        "Polygon interior angle sum = (n − 2) × 180°",
+        "Similar figures with scale factor k: lengths × k, areas × k², volumes × k³"
+      ],
+      "mcq": [
+        {
+          "q": "Two parallel lines are cut by a transversal. One of the angles formed is 65°. What is the measure of a same-side interior angle paired with it?",
+          "options": [
+            "65°",
+            "25°",
+            "115°",
+            "130°"
+          ],
+          "answer": 2,
+          "explanation": "Same-side interior angles add to 180°, so 180° − 65° = 115°."
+        },
+        {
+          "q": "In triangle ABC, angle A = 40° and angle B = 75°. What is the exterior angle at C?",
+          "options": [
+            "115°",
+            "65°",
+            "140°",
+            "105°"
+          ],
+          "answer": 0,
+          "explanation": "The exterior angle equals the sum of the two opposite interior angles: 40° + 75° = 115°."
+        },
+        {
+          "q": "What is the sum of the interior angles of an octagon?",
+          "options": [
+            "720°",
+            "1440°",
+            "900°",
+            "1080°"
+          ],
+          "answer": 3,
+          "explanation": "(8 − 2) × 180° = 1080°."
+        },
+        {
+          "q": "Two similar triangles have corresponding sides of 6 and 9. If the smaller triangle has area 20, what is the area of the larger one?",
+          "options": [
+            "30",
+            "45",
+            "40",
+            "60"
+          ],
+          "answer": 1,
+          "explanation": "Scale factor 9 ÷ 6 = 1.5, so area × 1.5² = 20 × 2.25 = 45."
+        }
+      ],
+      "flashcards": [
+        [
+          "Angles with parallel lines",
+          "Corresponding equal, alternate interior equal, same-side interior add to 180°."
+        ],
+        [
+          "Exterior angle of a triangle",
+          "Equals the sum of the two interior angles not next to it."
+        ],
+        [
+          "Interior angle sum of an n-sided polygon",
+          "(n − 2) × 180°."
+        ],
+        [
+          "Area scale factor",
+          "If lengths scale by k, areas scale by k²."
+        ]
+      ],
+      "free": [
+        {
+          "q": "In an isosceles triangle, one of the base angles is 50°. Find the other two angles, and explain your reasoning.",
+          "marks": 2,
+          "commandTerm": "Find",
+          "markScheme": [
+            {
+              "point": "States that the base angles of an isosceles triangle are equal, so the other base angle is 50°",
+              "keywords": [
+                "50"
+              ]
+            },
+            {
+              "point": "Uses the angle sum of 180° to find the third angle as 80°",
+              "keywords": [
+                "80",
+                "180"
+              ]
+            }
+          ],
+          "modelAnswer": "The base angles of an isosceles triangle are equal, so the other base angle is also 50°. The angles of a triangle add to 180°, so the third angle is 180° − 50° − 50° = 80°."
+        }
+      ]
+    },
+    {
+      "name": "Right triangles and trigonometry",
+      "summary": "The Pythagorean theorem, the sine, cosine and tangent ratios, the special 45-45-90 and 30-60-90 triangles, and the relationship between the sine and cosine of complementary angles.",
+      "notes": [
+        "Label the three sides relative to the angle you are working with: the opposite faces that angle, the adjacent touches it, and the hypotenuse is always opposite the right angle.",
+        "The reference sheet gives the Pythagorean theorem and the side ratios of the two special right triangles, so a 45-45-90 triangle has sides x, x and x√2 and a 30-60-90 triangle has sides x, x√3 and 2x.",
+        "Recognising a 3-4-5, 5-12-13 or 8-15-17 triple saves time, and any multiple of these works too, so legs of 9 and 12 give a hypotenuse of 15.",
+        "Because the two acute angles in a right triangle add to 90°, sin θ = cos(90° − θ), and questions often test this identity rather than a calculation.",
+        "Check the angle mode on the built-in calculator before using an inverse trig function, since a degree answer read in radians looks reasonable but is wrong.",
+        "Keep units consistent and give the answer the question asks for, whether that is an angle to one decimal place or a length to three significant figures."
+      ],
+      "definitions": [
+        [
+          "Hypotenuse",
+          "The longest side of a right triangle, opposite the right angle."
+        ],
+        [
+          "Tangent ratio",
+          "For an acute angle in a right triangle, the length of the opposite side divided by the length of the adjacent side."
+        ],
+        [
+          "Special right triangle",
+          "A 45-45-90 or 30-60-90 triangle, whose side lengths are in a fixed ratio given on the reference sheet."
+        ]
+      ],
+      "formulas": [
+        "a² + b² = c², with c the hypotenuse",
+        "sin θ = opposite / hypotenuse,  cos θ = adjacent / hypotenuse,  tan θ = opposite / adjacent",
+        "45-45-90 triangle: sides x, x, x√2",
+        "30-60-90 triangle: sides x, x√3, 2x",
+        "sin θ = cos(90° − θ) and cos θ = sin(90° − θ)",
+        "Common triples: 3-4-5, 5-12-13, 8-15-17"
+      ],
+      "mcq": [
+        {
+          "q": "In a right triangle, the side opposite angle θ has length 7 and the hypotenuse has length 25. What is sin θ?",
+          "options": [
+            "7/25",
+            "24/25",
+            "7/24",
+            "25/7"
+          ],
+          "answer": 0,
+          "explanation": "Sine is opposite over hypotenuse, so sin θ = 7/25 = 0.28. The other leg is 24 by the 7-24-25 triple, which gives cos θ = 24/25 and tan θ = 7/24."
+        },
+        {
+          "q": "A right triangle has legs of length 9 and 12. What is the length of its hypotenuse?",
+          "options": [
+            "13",
+            "15",
+            "21",
+            "√63"
+          ],
+          "answer": 1,
+          "explanation": "By the Pythagorean theorem, c² = 81 + 144 = 225, so c = 15. This is the 3-4-5 triple multiplied by 3. Adding the legs instead gives 21."
+        },
+        {
+          "q": "In a 30-60-90 triangle, the shorter leg has length 5. What is the length of the hypotenuse?",
+          "options": [
+            "5√2",
+            "5√3",
+            "10",
+            "10√3"
+          ],
+          "answer": 2,
+          "explanation": "The sides of a 30-60-90 triangle are in the ratio x : x√3 : 2x, with the shorter leg opposite the 30° angle. With x = 5 the hypotenuse is 2 × 5 = 10, and the longer leg is 5√3."
+        },
+        {
+          "q": "If sin x° = 0.8, what is the value of cos(90 − x)°?",
+          "options": [
+            "0.2",
+            "0.36",
+            "0.6",
+            "0.8"
+          ],
+          "answer": 3,
+          "explanation": "The sine of an angle equals the cosine of its complement, so cos(90 − x)° = sin x° = 0.8. The value 0.6 is cos x°, which answers a different question."
+        }
+      ],
+      "flashcards": [
+        [
+          "SOH CAH TOA",
+          "sin = opposite/hypotenuse, cos = adjacent/hypotenuse, tan = opposite/adjacent"
+        ],
+        [
+          "Side ratios of a 45-45-90 triangle",
+          "x : x : x√2, so the hypotenuse is a leg times √2."
+        ],
+        [
+          "Hypotenuse of a right triangle with legs 5 and 12",
+          "13, from the 5-12-13 triple."
+        ],
+        [
+          "Why does sin 40° = cos 50°?",
+          "The two angles are complementary, and sin θ = cos(90° − θ)."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A wheelchair ramp rises 1.5 m over a horizontal distance of 8 m. Calculate the angle the ramp makes with the ground to 1 decimal place, and the length of the ramp surface to 3 significant figures.",
+          "marks": 3,
+          "commandTerm": "Calculate",
+          "markScheme": [
+            {
+              "point": "Uses tan θ = 1.5 / 8",
+              "keywords": [
+                "tan",
+                "1.5/8",
+                "1.5 / 8",
+                "0.1875"
+              ]
+            },
+            {
+              "point": "Finds the angle as about 10.6°",
+              "keywords": [
+                "10.6",
+                "10.62"
+              ]
+            },
+            {
+              "point": "Finds the ramp length as about 8.14 m",
+              "keywords": [
+                "8.14",
+                "√66.25",
+                "66.25",
+                "8.139"
+              ]
+            }
+          ],
+          "modelAnswer": "The rise is opposite the angle and the horizontal run is adjacent, so tan θ = 1.5 / 8 = 0.1875 and θ = 10.6° to 1 decimal place. The ramp itself is the hypotenuse, so its length is √(1.5² + 8²) = √66.25 = 8.14 m to 3 significant figures. The ramp is only slightly longer than the 8 m run, which fits such a shallow angle."
+        },
+        {
+          "q": "A 45-45-90 right triangle has a hypotenuse of 12 cm. Find the exact length of each leg.",
+          "marks": 3,
+          "commandTerm": "Find",
+          "markScheme": [
+            {
+              "point": "States the side ratio x : x : x√2 for a 45-45-90 triangle",
+              "keywords": [
+                "x√2",
+                "x root 2",
+                "√2",
+                "ratio"
+              ]
+            },
+            {
+              "point": "Sets up x√2 = 12",
+              "keywords": [
+                "x√2 = 12",
+                "12/√2",
+                "12 / √2",
+                "x = 12"
+              ]
+            },
+            {
+              "point": "States each leg as 6√2 cm",
+              "keywords": [
+                "6√2",
+                "6 √2",
+                "6root2",
+                "6sqrt2",
+                "8.49"
+              ]
+            }
+          ],
+          "modelAnswer": "In a 45-45-90 triangle the two legs are equal and the hypotenuse is a leg times √2, so x√2 = 12 and x = 12/√2. Rationalising gives x = 12√2 / 2 = 6√2 cm, which is about 8.49 cm. Checking with the Pythagorean theorem, (6√2)² + (6√2)² = 72 + 72 = 144 = 12²."
+        }
+      ]
+    },
+    {
+      "name": "Circles",
+      "summary": "The equation of a circle in the xy-plane, arc length and sector area, central and inscribed angles, and converting between degrees and radians.",
+      "notes": [
+        "The equation (x − h)² + (y − k)² = r² has centre (h, k) and radius r, so remember to flip the signs inside the brackets and take the square root of the right-hand side.",
+        "When a circle equation is given in expanded form, complete the square in x and in y to get it back into centre-radius form.",
+        "An arc or sector is a fraction of the whole circle, and that fraction is the central angle divided by 360° in degrees or by 2π in radians.",
+        "An inscribed angle is half the central angle standing on the same arc, so an inscribed angle in a semicircle is always 90°.",
+        "Convert between units with 180° = π radians, so multiply degrees by π/180 to get radians and by 180/π to go back.",
+        "Set the built-in calculator to the right angle mode before working with radians, since a wrong mode is a silent error that gives a plausible but wrong number."
+      ],
+      "definitions": [
+        [
+          "Central angle",
+          "An angle whose vertex is the centre of the circle, equal in measure to the arc it cuts off."
+        ],
+        [
+          "Inscribed angle",
+          "An angle whose vertex is on the circle, equal to half the central angle standing on the same arc."
+        ],
+        [
+          "Radian",
+          "The angle subtended at the centre by an arc equal in length to the radius, so a full turn is 2π radians."
+        ]
+      ],
+      "formulas": [
+        "Circle: (x − h)² + (y − k)² = r², centre (h, k), radius r",
+        "C = 2πr,  A = πr²",
+        "Arc length = (θ/360) × 2πr in degrees, or s = rθ in radians",
+        "Sector area = (θ/360) × πr² in degrees, or \\(A = \\frac{1}{2}r^2\\theta\\) in radians",
+        "180° = π radians, so 360° = 2π radians",
+        "Inscribed angle = ½ × central angle on the same arc"
+      ],
+      "mcq": [
+        {
+          "q": "A circle has the equation (x − 3)² + (y + 2)² = 25. What are its centre and radius?",
+          "options": [
+            "Centre (3, −2), radius 5",
+            "Centre (−3, 2), radius 5",
+            "Centre (3, −2), radius 25",
+            "Centre (−3, 2), radius 25"
+          ],
+          "answer": 0,
+          "explanation": "Comparing with (x − h)² + (y − k)² = r² gives h = 3 and k = −2, since (y + 2) is (y − (−2)). The right-hand side is r², so r = √25 = 5."
+        },
+        {
+          "q": "A sector of a circle of radius 9 cm has a central angle of 40°. What is the length of its arc?",
+          "options": [
+            "π cm",
+            "2π cm",
+            "4π cm",
+            "9π cm"
+          ],
+          "answer": 1,
+          "explanation": "The sector is 40/360 = 1/9 of the circle, and the full circumference is 2π × 9 = 18π cm. So the arc is 18π ÷ 9 = 2π cm, which is about 6.28 cm."
+        },
+        {
+          "q": "An angle of 135° is equal to how many radians?",
+          "options": [
+            "\\(\\frac{\\pi}{4}\\)",
+            "\\(\\frac{2\\pi}{3}\\)",
+            "\\(\\frac{3\\pi}{4}\\)",
+            "\\(\\frac{5\\pi}{6}\\)"
+          ],
+          "answer": 2,
+          "explanation": "Multiply by π/180: 135 × π/180 = 135π/180 = 3π/4. As a check, 135° is three quarters of 180°, and 180° is π radians."
+        },
+        {
+          "q": "In a circle, an inscribed angle and a central angle both stand on the same arc. The inscribed angle measures 35°. What does the central angle measure?",
+          "options": [
+            "17.5°",
+            "35°",
+            "55°",
+            "70°"
+          ],
+          "answer": 3,
+          "explanation": "An inscribed angle is half the central angle on the same arc, so the central angle is 2 × 35° = 70°. The value 17.5° comes from halving when you should double."
+        }
+      ],
+      "flashcards": [
+        [
+          "Centre and radius of (x + 5)² + (y − 1)² = 49",
+          "Centre (−5, 1) and radius 7."
+        ],
+        [
+          "Fraction of a circle taken up by a 45° sector",
+          "45/360 = 1/8 of the circle."
+        ],
+        [
+          "Convert 210° to radians",
+          "210 × π/180 = 7π/6"
+        ],
+        [
+          "Angle inscribed in a semicircle",
+          "Always 90°, since the central angle is 180°."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A circle has the equation x² + y² − 6x + 8y = 0. Find its centre and radius.",
+          "marks": 3,
+          "commandTerm": "Find",
+          "markScheme": [
+            {
+              "point": "Completes the square in x to get (x − 3)² − 9",
+              "keywords": [
+                "(x − 3)²",
+                "(x - 3)^2",
+                "(x-3)²",
+                "(x-3)^2"
+              ]
+            },
+            {
+              "point": "Completes the square in y to get (y + 4)² − 16",
+              "keywords": [
+                "(y + 4)²",
+                "(y + 4)^2",
+                "(y+4)²",
+                "(y+4)^2"
+              ]
+            },
+            {
+              "point": "States centre (3, −4) and radius 5",
+              "keywords": [
+                "(3, −4)",
+                "(3, -4)",
+                "(3,-4)",
+                "radius 5",
+                "radius is 5",
+                "r = 5"
+              ]
+            }
+          ],
+          "modelAnswer": "Grouping terms gives (x² − 6x) + (y² + 8y) = 0. Completing the square, x² − 6x = (x − 3)² − 9 and y² + 8y = (y + 4)² − 16, so (x − 3)² + (y + 4)² − 25 = 0. That rearranges to (x − 3)² + (y + 4)² = 25, so the centre is (3, −4) and the radius is 5."
+        },
+        {
+          "q": "A sector of a circle of radius 10 cm has a central angle of 72°. Calculate the arc length and the area of the sector, each to 3 significant figures.",
+          "marks": 3,
+          "commandTerm": "Calculate",
+          "markScheme": [
+            {
+              "point": "Identifies the sector as 72/360 = 1/5 of the circle",
+              "keywords": [
+                "1/5",
+                "72/360",
+                "0.2",
+                "one fifth"
+              ]
+            },
+            {
+              "point": "Finds the arc length as about 12.6 cm",
+              "keywords": [
+                "12.6",
+                "4π",
+                "12.57"
+              ]
+            },
+            {
+              "point": "Finds the sector area as about 62.8 cm²",
+              "keywords": [
+                "62.8",
+                "20π",
+                "62.83"
+              ]
+            }
+          ],
+          "modelAnswer": "The sector is 72/360 = 1/5 of the whole circle. The circumference is 2π × 10 = 20π cm, so the arc length is 20π ÷ 5 = 4π = 12.6 cm to 3 significant figures. The area of the circle is π × 100 = 100π cm², so the sector area is 100π ÷ 5 = 20π = 62.8 cm²."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1508 @@
+{
+ "also": [],
+ "questions": [
+  {
+   "topic": "B2 Chemical messengers",
+   "title": "Hormones and behaviour",
+   "parts": [
+    {
+     "q": "Distinguish between a hormone and a neurotransmitter.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Hormone: made by glands and carried in the blood, slower and longer lasting",
+      "Neurotransmitter: released by neurons and crosses the synapse, very fast"
+     ],
+     "modelAnswer": "Hormones are released by glands into the blood and act on distant organs. Neurotransmitters cross the small gap between neurons and act within milliseconds."
+    },
+    {
+     "q": "Explain how one hormone can influence behaviour.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "A named hormone and where it is made, such as cortisol from the adrenal glands",
+      "It is released in a certain situation, such as stress",
+      "It acts on receptors, for example in the hippocampus",
+      "This changes behaviour, for example memory gets worse with high levels over time"
+     ],
+     "modelAnswer": "Cortisol is released by the adrenal glands during stress. It reaches the hippocampus, which has many receptors for it. A short rise can help us to remember an important event, but high levels over days can make it harder to recall what we have learnt."
+    },
+    {
+     "q": "A study finds that people with more oxytocin trust others more. Discuss what can be concluded.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "Only a link has been shown, unless oxytocin was changed in an experiment",
+      "Trusting contact may itself raise oxytocin",
+      "Other factors, such as culture or past experience, also shape trust"
+     ],
+     "modelAnswer": "If oxytocin was only measured, the study shows a correlation. Good relations might raise oxytocin, and not the other way round. An experiment with a nasal spray and a placebo would tell more, though results of such studies have been mixed."
+    }
+   ]
+  },
+  {
+   "topic": "B3 Localization and neuroplasticity",
+   "title": "A brain that changes",
+   "parts": [
+    {
+     "q": "Outline what localization of function means, with an example.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Certain areas of the brain have certain jobs",
+      "Such as the hippocampus for new memories, or Broca's area for speech"
+     ],
+     "modelAnswer": "Localization means that a function is linked to a certain area. Damage to Broca's area, for example, makes it hard to speak fluently."
+    },
+    {
+     "q": "Explain how neuroplasticity lets a person learn to juggle.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Practice activates the same neurons again and again",
+      "Connections between them get stronger, or new ones grow",
+      "Connections that aren't used get weaker (pruning)"
+     ],
+     "modelAnswer": "Each practice session activates the same networks for seeing and moving. Their synapses become stronger and new branches grow. If the person stops, some of the change is lost again."
+    },
+    {
+     "q": "Outline the aim, method and result of one study on neuroplasticity, such as Maguire et al. (2000).",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Aim: to see whether the brains of London taxi drivers differ from those of others",
+      "Method: MRI scans of drivers were compared with those of people who don't drive taxis",
+      "Result: the back part of the hippocampus was larger in drivers, and larger with more years of work"
+     ],
+     "modelAnswer": "Maguire and colleagues compared MRI scans of London taxi drivers with those of controls. The posterior hippocampus was larger in the drivers, and its size was related to the time spent driving a taxi."
+    },
+    {
+     "q": "Suggest one limit of this study.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "It is correlational, as drivers weren't followed from the start",
+      "Perhaps people with a larger hippocampus choose this job, or the sample was only male"
+     ],
+     "modelAnswer": "The scans were made at one time, so people with better spatial memory may simply become taxi drivers."
+    }
+   ]
+  },
+  {
+   "topic": "B4 Brain imaging techniques",
+   "title": "Looking inside the brain",
+   "parts": [
+    {
+     "q": "Compare MRI, fMRI, PET and EEG by saying what each one shows or measures.",
+     "marks": 4,
+     "commandTerm": "Compare",
+     "points": [
+      "MRI: the structure of the brain in detail",
+      "fMRI: activity, through changes of oxygen in the blood",
+      "PET: activity or chemicals, with a radioactive tracer",
+      "EEG: electrical activity on the scalp, with very exact timing but poor detail of place"
+     ],
+     "modelAnswer": "MRI shows structure. fMRI shows which areas use more oxygen during a task. PET follows a radioactive tracer. EEG records electrical signals and shows exactly when something happens, but not exactly where."
+    },
+    {
+     "q": "Suggest a suitable technique for each question: is the hippocampus smaller in people with depression, and how fast does the brain react to a sound?",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "MRI",
+      "EEG"
+     ],
+     "modelAnswer": "MRI, because it shows the size of a structure. EEG, because it measures changes within milliseconds."
+    },
+    {
+     "q": "Explain why an area that lights up on an fMRI scan doesn't prove that this area causes the behaviour.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The scan shows a link in time only",
+      "An area can have many functions",
+      "Lying in a noisy scanner isn't natural, and blood flow is an indirect measure"
+     ],
+     "modelAnswer": "The area is active during the task, but it may only accompany it. Most areas take part in many tasks. The method measures blood oxygen, not the neurons themselves, and the setting is artificial."
+    }
+   ]
+  },
+  {
+   "topic": "B5 Genes and the diathesis-stress model",
+   "title": "Genes and stress",
+   "parts": [
+    {
+     "q": "Explain the diathesis-stress model, using depression.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Diathesis: a vulnerability, for example from genes",
+      "Stress: difficult events, such as a loss",
+      "The disorder appears when both come together, so a gene alone isn't enough"
+     ],
+     "modelAnswer": "Some people inherit a higher vulnerability. If they also face strong stress, such as the death of a parent, depression becomes more likely. Without the stress the same person may never become ill."
+    },
+    {
+     "q": "In twin studies the concordance rate for major depression is about 45% in identical and about 20% in fraternal twins. Explain what these numbers suggest.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Identical twins share all their genes, and fraternal twins about half",
+      "The higher rate suggests that genes play a part",
+      "It is far below 100%, so the environment matters too"
+     ],
+     "modelAnswer": "The rate is higher in identical twins, who share all their genes, so genes play a role. But if genes were all, the rate would be close to 100%, so the environment is important as well."
+    },
+    {
+     "q": "Suggest one problem with twin studies.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Identical twins may be treated more alike than fraternal twins",
+      "So part of the difference may come from the environment"
+     ],
+     "modelAnswer": "Parents and friends may treat identical twins more alike, so the study may overestimate the role of genes."
+    }
+   ]
+  },
+  {
+   "topic": "B6 Animal research and reductionism",
+   "title": "Learning from animals",
+   "parts": [
+    {
+     "q": "Explain three reasons why researchers use animals to study human behaviour.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Brains and genes of mammals are similar to ours",
+      "Conditions can be controlled closely",
+      "They have short lives, so several generations can be studied",
+      "Some experiments wouldn't be allowed with people"
+     ],
+     "modelAnswer": "Mice have similar brain structures and genes. Their food, light and contacts can be controlled. They reproduce fast, so effects over generations can be seen."
+    },
+    {
+     "q": "Discuss whether animal research on behaviour is acceptable.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "It has led to treatments and knowledge that help many people",
+      "Animals can't consent and can suffer",
+      "Results may not apply to humans, who have language and culture",
+      "Rules ask researchers to replace, reduce and refine (the three Rs)"
+     ],
+     "modelAnswer": "It has helped to develop medicines and to understand stress and learning. But animals suffer and can't agree, and results don't always apply to humans. Many researchers accept it only if there is no other way, with as few animals and as little pain as possible."
+    },
+    {
+     "q": "Outline what is meant by reductionism, with one weakness.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Explaining a complex behaviour by its simplest parts, such as a gene or a chemical",
+      "It leaves out other factors, such as culture and thinking"
+     ],
+     "modelAnswer": "Reductionism explains behaviour by single, basic parts, for example depression by serotonin. This makes research easier but ignores social and cognitive causes."
+    }
+   ]
+  },
+  {
+   "topic": "C1 Classical and operant conditioning",
+   "title": "Dogs, rats and phones",
+   "parts": [
+    {
+     "q": "A dog hears a bell before each meal and later starts to drool when it hears the bell alone. Identify the unconditioned stimulus, the conditioned stimulus and the conditioned response.",
+     "marks": 3,
+     "commandTerm": "Identify",
+     "points": [
+      "Unconditioned stimulus: food",
+      "Conditioned stimulus: the bell",
+      "Conditioned response: drooling at the bell"
+     ],
+     "modelAnswer": "Food is the unconditioned stimulus, the bell the conditioned stimulus, and drooling at the bell the conditioned response."
+    },
+    {
+     "q": "Distinguish between positive reinforcement, negative reinforcement and punishment, with examples.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Positive reinforcement: something pleasant is added, such as praise",
+      "Negative reinforcement: something unpleasant is taken away, such as an alarm that stops",
+      "Punishment: makes a behaviour less likely, such as a fine"
+     ],
+     "modelAnswer": "Praise after homework makes it more likely (positive reinforcement). Fastening a seat belt stops the beeping (negative reinforcement). A fine makes speeding less likely (punishment)."
+    },
+    {
+     "q": "Explain with operant conditioning why people keep checking their phones.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "A message or a like is a reward",
+      "Rewards come at unpredictable times (variable schedule)",
+      "Such schedules make a behaviour hard to stop"
+     ],
+     "modelAnswer": "Sometimes there is a nice message and sometimes nothing. A reward that comes at unpredictable times keeps behaviour going very strongly, as with slot machines."
+    }
+   ]
+  },
+  {
+   "topic": "C4 Cognitive load theory",
+   "title": "Too much on the slide",
+   "parts": [
+    {
+     "q": "Distinguish between intrinsic, extraneous and germane cognitive load.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Intrinsic: how hard the material itself is",
+      "Extraneous: extra load from bad presentation",
+      "Germane: effort that goes into building understanding (schemas)"
+     ],
+     "modelAnswer": "Intrinsic load comes from the difficulty of the topic. Extraneous load comes from poor teaching material, such as a crowded slide. Germane load is the useful effort of building schemas."
+    },
+    {
+     "q": "A teacher reads out long sentences that are also on the slide, next to moving pictures. Use the theory to suggest two changes and explain each.",
+     "marks": 4,
+     "commandTerm": "Suggest",
+     "points": [
+      "Take away the moving pictures",
+      "They use attention but don't help understanding",
+      "Show a diagram with few words and explain it by speaking",
+      "So the visual and the verbal channel of working memory share the work"
+     ],
+     "modelAnswer": "The moving pictures should go, as they take up working memory without helping. The long sentences should be replaced by a labelled diagram that the teacher explains, so that students see and hear different things that belong together."
+    },
+    {
+     "q": "Explain why experts can deal with more information than beginners in their field.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "They have schemas in long-term memory",
+      "A whole pattern counts as one item in working memory"
+     ],
+     "modelAnswer": "An expert sees a chess position or a formula as one familiar pattern. A beginner has to hold each piece separately in working memory."
+    }
+   ]
+  },
+  {
+   "topic": "C5 Dual processing and cognitive biases",
+   "title": "Fast and slow thinking",
+   "parts": [
+    {
+     "q": "Outline the differences between System 1 and System 2 thinking.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "System 1: fast, automatic, with little effort",
+      "System 2: slow, conscious, with effort",
+      "System 1 uses heuristics, which often work but can lead to errors"
+     ],
+     "modelAnswer": "System 1 is fast and works without effort, for example when we read a face. System 2 is slow and needs attention, for example for 17 × 24. System 1 uses short cuts that can lead to mistakes."
+    },
+    {
+     "q": "Explain anchoring bias, with an example.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The first number influences the judgement",
+      "Even when it has nothing to do with the question",
+      "Example: people who see a high number first estimate higher"
+     ],
+     "modelAnswer": "People rely too much on the first number they see. If a jacket is marked down from €200 to €90, it seems cheap, although nobody would have paid €200."
+    },
+    {
+     "q": "Outline a simple experiment that could test anchoring in class.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Two groups get a different first number, such as \"is the river longer or shorter than 500 km or 5000 km?\"",
+      "Both then estimate the length",
+      "The mean estimates are compared"
+     ],
+     "modelAnswer": "Students are randomly put into two groups. One is asked whether a river is longer than 500 km and the other whether it is longer than 5000 km. Then all estimate the length. If there is anchoring, the second group gives a higher mean."
+    }
+   ]
+  },
+  {
+   "topic": "S2 Social learning theory",
+   "title": "Learning by watching",
+   "parts": [
+    {
+     "q": "Outline the four conditions for learning from a model in Bandura's theory.",
+     "marks": 4,
+     "commandTerm": "Outline",
+     "points": [
+      "Attention: the person notices the model",
+      "Retention: the behaviour is remembered",
+      "Reproduction: the person is able to do it",
+      "Motivation: there is a reason to do it, such as a reward seen"
+     ],
+     "modelAnswer": "The learner must pay attention to the model, remember what was done, be able to do it, and want to do it, for example because the model was rewarded."
+    },
+    {
+     "q": "Describe one study of social learning, such as Bandura, Ross and Ross (1961).",
+     "marks": 4,
+     "commandTerm": "Describe",
+     "points": [
+      "Aim: to see whether children copy aggression that they see in adults",
+      "Children saw an adult who was aggressive or calm towards a Bobo doll, or saw no model",
+      "They were then observed in a room with toys and the doll",
+      "Those who had seen the aggressive model showed more aggression"
+     ],
+     "modelAnswer": "Bandura and colleagues let young children watch an adult who hit and shouted at a Bobo doll, a calm adult, or no adult. Later the children were watched in a room with the doll. The group with the aggressive model copied many of its acts."
+    },
+    {
+     "q": "Evaluate this study with one strength and one limitation.",
+     "marks": 2,
+     "commandTerm": "Evaluate",
+     "points": [
+      "Strength: controlled conditions with different groups, so cause and effect can be suggested",
+      "Limitation: a doll in a laboratory isn't like violence between people, or the children were made to see aggression (ethics)"
+     ],
+     "modelAnswer": "The controlled conditions make it likely that the model caused the difference. But hitting a doll that is made to be hit says little about real violence."
+    }
+   ]
+  },
+  {
+   "topic": "S3 Conformity and compliance",
+   "title": "Going along with the group",
+   "parts": [
+    {
+     "q": "Distinguish between conformity and compliance.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Conformity: changing behaviour to fit in with a group, without being asked",
+      "Compliance: doing what someone directly asks"
+     ],
+     "modelAnswer": "Conformity is adapting to a group, for example in clothes. Compliance is agreeing to a direct request, for example to sign a petition."
+    },
+    {
+     "q": "Distinguish between normative and informational social influence.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Normative: to be liked or accepted",
+      "Informational: because others seem to know better"
+     ],
+     "modelAnswer": "With normative influence people follow the group to be accepted. With informational influence they think that the group is right."
+    },
+    {
+     "q": "Explain how two techniques of compliance could help a charity to get donations.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Foot in the door: first a small request, such as a signature",
+      "Then a larger one, as people want to be consistent",
+      "Reciprocity: a small gift first, such as a card",
+      "People feel that they should give something back"
+     ],
+     "modelAnswer": "The charity can first ask people to sign a petition and later ask for money, since people like to act in the same way as before. It can also send a small card, so that people want to return the favour."
+    }
+   ]
+  },
+  {
+   "topic": "S4 Cultural dimensions, emic and etic",
+   "title": "Culture in numbers",
+   "parts": [
+    {
+     "q": "Explain the cultural dimension of individualism and collectivism, with an example of its effect on behaviour.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Individualism: the self and personal goals come first",
+      "Collectivism: the group and harmony come first",
+      "Example: people in collectivist cultures conformed more in studies like Asch's, on average"
+     ],
+     "modelAnswer": "In individualist cultures people see themselves as independent and follow their own goals. In collectivist cultures the family or group comes first. A review by Bond and Smith (1996) found more conformity in collectivist countries."
+    },
+    {
+     "q": "Distinguish between an emic and an etic approach.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Emic: studies a culture from the inside, in its own terms",
+      "Etic: compares cultures with the same measures"
+     ],
+     "modelAnswer": "An emic study describes one culture from the inside. An etic study uses the same test in many cultures to find what is universal."
+    },
+    {
+     "q": "Explain why it is wrong to describe a single person by the score of their country.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The score is an average for a group",
+      "People in one country differ a lot",
+      "Applying it to one person is the ecological fallacy and leads to stereotypes"
+     ],
+     "modelAnswer": "Scores describe averages of large groups. A person from a collectivist country can be very independent. Taking the average for each person is called the ecological fallacy."
+    }
+   ]
+  },
+  {
+   "topic": "S5 Enculturation and acculturation",
+   "title": "Growing up in a culture and moving to another",
+   "parts": [
+    {
+     "q": "Distinguish between enculturation and acculturation.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Enculturation: learning the norms of one's own culture",
+      "Acculturation: changes when a person comes into contact with another culture"
+     ],
+     "modelAnswer": "Enculturation is how a child learns the rules of its own culture. Acculturation is the change that happens when people live with a second culture."
+    },
+    {
+     "q": "Outline Berry's four strategies of acculturation.",
+     "marks": 4,
+     "commandTerm": "Outline",
+     "points": [
+      "Integration: keeping the old culture and taking part in the new one",
+      "Assimilation: giving up the old and taking on the new",
+      "Separation: keeping the old and avoiding the new",
+      "Marginalization: neither"
+     ],
+     "modelAnswer": "Integration keeps the old culture and joins the new one. Assimilation leaves the old one behind. Separation keeps the old one and avoids the new one. Marginalization means contact with neither."
+    },
+    {
+     "q": "Suggest why integration is often linked with less stress.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "People keep the support of their own group",
+      "And gain friends, language and chances in the new society"
+     ],
+     "modelAnswer": "They have support from two groups and don't have to give up a part of who they are."
+    }
+   ]
+  },
+  {
+   "topic": "S6 Cognitive dissonance",
+   "title": "Thoughts that don't fit",
+   "parts": [
+    {
+     "q": "Define cognitive dissonance.",
+     "marks": 2,
+     "commandTerm": "Define",
+     "points": [
+      "An uncomfortable feeling",
+      "When beliefs and behaviour, or two beliefs, don't fit together"
+     ],
+     "modelAnswer": "It is the discomfort a person feels when their beliefs and behaviour contradict each other."
+    },
+    {
+     "q": "Explain three ways in which a smoker who knows that smoking is dangerous can lower the dissonance.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Change the behaviour: stop smoking",
+      "Change the belief: \"the studies aren't sure\"",
+      "Add a new thought: \"it helps me to relax\" or \"my grandfather smoked and lived long\""
+     ],
+     "modelAnswer": "The smoker can stop, can doubt the evidence, or can add a reason, such as \"it keeps me calm\"."
+    },
+    {
+     "q": "Describe the study by Festinger and Carlsmith (1959) and its result.",
+     "marks": 4,
+     "commandTerm": "Describe",
+     "points": [
+      "Participants did a very boring task",
+      "They were paid $1 or $20 to tell the next person that it was fun",
+      "They then rated the task",
+      "The $1 group rated it as more enjoyable, as they had no good reason for the lie"
+     ],
+     "modelAnswer": "Students did a dull task and then told someone else that it was interesting, for $1 or $20. Afterwards the $1 group liked the task more. They had no good outside reason for lying, so they changed their opinion."
+    }
+   ]
+  },
+  {
+   "topic": "R2 Observations, interviews, surveys and case studies",
+   "title": "Choosing a method",
+   "parts": [
+    {
+     "q": "Suggest a suitable method for each question and give a reason: how do children share toys, and what does it feel like to live with a rare illness?",
+     "marks": 4,
+     "commandTerm": "Suggest",
+     "points": [
+      "Observation of children in a playgroup",
+      "As natural behaviour can be seen and young children can't fill in forms",
+      "Semi-structured interview, or a case study",
+      "As it gives deep answers about personal experience"
+     ],
+     "modelAnswer": "Children can be observed in a playgroup, because their real behaviour can be seen. For the illness, a semi-structured interview lets people explain their experience in detail."
+    },
+    {
+     "q": "Distinguish between a structured, a semi-structured and a focus group interview.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Structured: fixed questions in a fixed order",
+      "Semi-structured: a list of topics, but the interviewer can ask further",
+      "Focus group: several people discuss together"
+     ],
+     "modelAnswer": "A structured interview uses the same questions for all. A semi-structured one has a guide but leaves room to follow interesting answers. In a focus group several people talk with each other."
+    },
+    {
+     "q": "Outline one strength and one weakness of a survey.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Many people can be asked quickly and cheaply",
+      "People may not answer honestly, or answers are short"
+     ],
+     "modelAnswer": "It reaches many people at low cost. But answers may be untrue, because people want to look good (social desirability)."
+    },
+    {
+     "q": "Outline what a covert observation is, and one ethical problem of it.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "People don't know that they are observed",
+      "They haven't given informed consent"
+     ],
+     "modelAnswer": "In a covert observation the participants aren't told. This breaks the rule of informed consent, unless it is in public and justified."
+    }
+   ]
+  },
+  {
+   "topic": "R3 Sampling techniques",
+   "title": "Who takes part?",
+   "parts": [
+    {
+     "q": "Outline four ways to choose a sample: random, opportunity, volunteer and snowball.",
+     "marks": 4,
+     "commandTerm": "Outline",
+     "points": [
+      "Random: every member of the target population has the same chance",
+      "Opportunity: people who are easy to reach",
+      "Volunteer: people answer an advertisement",
+      "Snowball: participants bring further participants"
+     ],
+     "modelAnswer": "In random sampling each person has the same chance. Opportunity sampling takes people who are nearby. Volunteers sign up by themselves. In snowball sampling participants name others."
+    },
+    {
+     "q": "A researcher at a university studies sleep with 40 psychology students and wants to talk about all adults. Explain the problem.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "It is an opportunity sample, and students are alike in age and education",
+      "Their sleep differs from that of older or working people",
+      "So the results can't be generalized to all adults"
+     ],
+     "modelAnswer": "The students are young, often from similar homes, and keep different hours from other adults. The sample doesn't represent the target population, so the results shouldn't be generalized."
+    },
+    {
+     "q": "Suggest when a snowball sample is a sensible choice.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "When the group is hard to find or hidden",
+      "Such as people without papers or with a rare illness"
+     ],
+     "modelAnswer": "When people are hard to reach, for example former members of a gang, because each knows others."
+    }
+   ]
+  },
+  {
+   "topic": "R4 Validity, reliability and credibility",
+   "title": "Can we trust the results?",
+   "parts": [
+    {
+     "q": "Distinguish between validity and reliability.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Validity: the study measures what it claims to measure",
+      "Reliability: the same method gives the same results again"
+     ],
+     "modelAnswer": "A study is valid if it measures what it should. It is reliable if a repeat gives similar results."
+    },
+    {
+     "q": "Distinguish between internal and external validity.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Internal: the effect really comes from the independent variable",
+      "External: the results also hold outside the study"
+     ],
+     "modelAnswer": "Internal validity is high when no other variable can explain the result. External validity is high when the result holds for other people and places."
+    },
+    {
+     "q": "Explain how triangulation can make qualitative research more credible.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Several methods, researchers, data sources or theories are used",
+      "If they lead to the same result, it is less likely to be due to one of them",
+      "Differences show what has to be studied further"
+     ],
+     "modelAnswer": "The researcher combines, for example, interviews with observation, or lets two people analyse the same text. If the results agree, they are more believable."
+    },
+    {
+     "q": "Explain what a double-blind design prevents.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Neither participants nor the researchers who meet them know who is in which group",
+      "So expectations don't influence behaviour or ratings"
+     ],
+     "modelAnswer": "As neither the participants nor the experimenter knows the groups, expectations can't influence the results."
+    }
+   ]
+  },
+  {
+   "topic": "R6 Data analysis and interpretation",
+   "title": "Reading the data",
+   "parts": [
+    {
+     "q": "Calculate the mean of each group and the median of the music group.",
+     "marks": 3,
+     "commandTerm": "Calculate",
+     "points": [
+      "Silence: mean 13",
+      "Music: mean 11",
+      "Music: median 10"
+     ],
+     "modelAnswer": "Silence: 104 ÷ 8 = 13. Music: 88 ÷ 8 = 11. In order the music scores are 8, 9, 9, 10, 10, 11, 12, 19, so the median is 10."
+    },
+    {
+     "q": "Explain why the median describes the music group better than the mean.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "One score, 19, is an outlier",
+      "It pulls the mean up but hardly changes the median"
+     ],
+     "modelAnswer": "One student remembered 19 words, far more than the others. This raises the mean to 11, although five of the eight students scored 10 or less."
+    },
+    {
+     "q": "A test gives p = 0.03. Explain what this means.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "If there were no real difference, a result like this would happen by chance in only 3% of cases",
+      "This is below 0.05, so the result is called significant"
+     ],
+     "modelAnswer": "If music really had no effect, a difference this large or larger would come up by chance in only 3 of 100 studies. As 0.03 is smaller than 0.05, the difference is significant."
+    }
+   ],
+   "context": "Two groups of eight students learned a list of 20 words, one with music and one in silence. The table shows how many words they remembered.",
+   "table": {
+    "head": [
+     "Group",
+     "Scores"
+    ],
+    "rows": [
+     [
+      "Silence",
+      "12, 14, 11, 15, 13, 16, 12, 11"
+     ],
+     [
+      "Music",
+      "9, 11, 10, 8, 12, 10, 19, 9"
+     ]
+    ]
+   }
+  },
+  {
+   "topic": "R7 Thematic analysis and the research proposal",
+   "title": "Themes in interviews",
+   "parts": [
+    {
+     "q": "Outline the steps of a thematic analysis of interview texts.",
+     "marks": 4,
+     "commandTerm": "Outline",
+     "points": [
+      "Write out the interviews and read them several times",
+      "Mark (code) important parts",
+      "Group codes into themes",
+      "Check the themes against the texts and describe them with quotations"
+     ],
+     "modelAnswer": "The interviews are transcribed and read several times. Interesting parts get codes. Similar codes are joined into themes. The themes are checked against the texts and reported with quotations."
+    },
+    {
+     "q": "Outline what reflexivity means for a qualitative researcher.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Thinking about how one's own views and role influence the research",
+      "And stating this openly"
+     ],
+     "modelAnswer": "Researchers think about how their background may shape what they see, and describe this openly in the report."
+    },
+    {
+     "q": "Design a short research proposal on how new students make friends. Give the research question, method, sample and one ethical point.",
+     "marks": 4,
+     "commandTerm": "Design",
+     "points": [
+      "A clear question, such as \"How do students who are new at a school describe making friends?\"",
+      "A suitable method with a reason, such as semi-structured interviews",
+      "A sample and how it is chosen, such as eight new students who volunteer",
+      "An ethical point, such as consent from parents and changed names"
+     ],
+     "modelAnswer": "Question: how do new students describe the way they made friends? Method: semi-structured interviews, because personal experience matters. Sample: eight volunteers aged 16 to 18 who joined this year. Ethics: students and parents give consent, names are changed, and anyone can stop at any time."
+    }
+   ]
+  },
+  {
+   "topic": "H1 Explaining mental health disorders",
+   "title": "Why does depression start?",
+   "parts": [
+    {
+     "q": "Outline one biological and one cognitive explanation of major depressive disorder.",
+     "marks": 4,
+     "commandTerm": "Outline",
+     "points": [
+      "Biological: genes that raise vulnerability, or changes in neurotransmitters or hormones",
+      "With some detail, such as higher rates in identical twins",
+      "Cognitive: negative automatic thoughts, as in Beck's theory",
+      "With some detail, such as the negative view of self, world and future"
+     ],
+     "modelAnswer": "Biological: twin studies suggest that genes raise the risk, perhaps by changing how the brain reacts to stress. Cognitive: Beck says that people with depression have negative schemas and think badly about themselves, the world and the future, which keeps the mood low."
+    },
+    {
+     "q": "Explain why most psychologists prefer an explanation that combines several factors.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "No single factor explains all cases",
+      "Factors influence each other, for example genes change how stress is felt",
+      "So treatment can also work at several points"
+     ],
+     "modelAnswer": "Not everyone with a certain gene or with negative thoughts gets depression. Genes, thoughts and life events act together (biopsychosocial model). This also explains why medicine and therapy can both help."
+    },
+    {
+     "q": "Outline one problem in the diagnosis of mental disorders.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "There is no blood test, so it depends on what people report and on judgement",
+      "Culture or bias can influence it"
+     ],
+     "modelAnswer": "Doctors rely on what patients tell them, and people from different cultures describe distress differently, so mistakes are possible."
+    }
+   ]
+  },
+  {
+   "topic": "H2 Environment and culture in mental health",
+   "title": "Life circumstances and mental health",
+   "parts": [
+    {
+     "q": "Explain how two social factors can raise the risk of depression.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Poverty causes constant stress",
+      "And gives less access to help",
+      "Loneliness means a lack of support",
+      "So difficult events are harder to deal with"
+     ],
+     "modelAnswer": "People in poverty face constant worries about rent and food and often can't pay for help. People who are lonely have no one to share problems with, so a loss hits them harder."
+    },
+    {
+     "q": "Explain how culture can influence the way in which people show and talk about a disorder.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "In some cultures people speak mostly of physical signs, such as headaches",
+      "Stigma can stop people from looking for help",
+      "So the numbers in statistics may be too low in some places"
+     ],
+     "modelAnswer": "In some cultures people with depression mainly report tiredness or pain. Where mental illness is seen as shameful, people hide it. So statistics may not show the real number."
+    },
+    {
+     "q": "Suggest one protective factor and explain it.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Such as close friends or family, sport or a sense of belonging",
+      "It lowers stress or helps to cope with it"
+     ],
+     "modelAnswer": "Good friends protect, because they listen and help with problems, so stress has less effect."
+    }
+   ]
+  },
+  {
+   "topic": "H3 Explaining health problems",
+   "title": "Why people get ill",
+   "parts": [
+    {
+     "q": "Choose one health problem, such as obesity or addiction, and explain it with one biological and one social or cognitive factor.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "A biological factor, such as genes that influence appetite",
+      "How it works, for example feeling full later",
+      "A social or cognitive factor, such as cheap fast food nearby or habits in the family",
+      "How it works, for example that children learn to eat large portions"
+     ],
+     "modelAnswer": "Obesity: genes can influence how hungry people feel and how the body stores fat. At the same time unhealthy food is cheap and advertised everywhere, and children learn habits from their family. The two work together."
+    },
+    {
+     "q": "Explain how long-term stress can harm physical health.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The body keeps releasing stress hormones such as cortisol",
+      "This weakens the immune system or raises blood pressure",
+      "People under stress also sleep, eat and move less well"
+     ],
+     "modelAnswer": "Under constant stress cortisol stays high. Over time this can weaken the immune system and raise blood pressure. Stress also leads to poor sleep and less exercise."
+    },
+    {
+     "q": "Outline what the health belief model says about why people do or don't act.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "They act if they see the danger as serious and likely for themselves",
+      "And if the benefits seem larger than the barriers"
+     ],
+     "modelAnswer": "People take action, such as a vaccination, when they think they could get ill, that it would be serious, and that the benefit is larger than the cost or effort."
+    }
+   ]
+  },
+  {
+   "topic": "H5 Preventing and treating health problems",
+   "title": "A campaign against vaping",
+   "parts": [
+    {
+     "q": "Distinguish between primary, secondary and tertiary prevention.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Primary: stops a problem before it starts",
+      "Secondary: finds and treats it early",
+      "Tertiary: limits the harm in people who already have it"
+     ],
+     "modelAnswer": "Primary prevention stops the problem from starting, such as lessons at school. Secondary prevention finds it early, such as a short check at the doctor. Tertiary prevention helps those who are already ill."
+    },
+    {
+     "q": "Suggest two measures for this campaign and explain each with psychology.",
+     "marks": 4,
+     "commandTerm": "Suggest",
+     "points": [
+      "Young people as models in short videos",
+      "Social learning: they are similar to the audience, so others copy them",
+      "Showing how few teenagers really vape",
+      "This corrects the false idea of a norm, so there is less pressure to join in"
+     ],
+     "modelAnswer": "The city can show videos in which popular students say no, because we copy people who are like us. It can also publish that most teenagers don't vape, because many overestimate this and want to fit in."
+    },
+    {
+     "q": "Outline how the city could find out whether the campaign works.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Measure vaping before and after",
+      "Compare with a similar city without a campaign",
+      "Use anonymous surveys, and measure again after a year"
+     ],
+     "modelAnswer": "It can ask students anonymously before and a year after the campaign and compare the change with that in a similar city without one."
+    }
+   ],
+   "context": "A city wants fewer teenagers to start vaping."
+  },
+  {
+   "topic": "D1 Brain development and critical periods",
+   "title": "Sensitive times",
+   "parts": [
+    {
+     "q": "Outline how the brain develops from birth to the teenage years.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Many new connections form in the first years",
+      "Those that aren't used are removed (pruning), and others are covered with myelin",
+      "The prefrontal cortex matures last, into the twenties"
+     ],
+     "modelAnswer": "In the first years a very large number of synapses forms. Later, unused ones are removed and nerve fibres get a myelin cover, so signals travel faster. The prefrontal cortex, which plans and controls impulses, matures last."
+    },
+    {
+     "q": "Distinguish between a critical and a sensitive period.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Critical: an ability must develop then, or it hardly develops later",
+      "Sensitive: learning is easiest then, but still possible later"
+     ],
+     "modelAnswer": "In a critical period the experience is necessary, as for some parts of vision. In a sensitive period learning is easier, but it can happen later, as with a second language."
+    },
+    {
+     "q": "Explain with brain development why teenagers sometimes take more risks when friends are present.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The reward system is very active in the teenage years",
+      "The prefrontal cortex, which controls impulses, isn't fully mature",
+      "Approval by friends is a strong reward"
+     ],
+     "modelAnswer": "The parts of the brain that respond to reward are very active, while the control system is still growing. The approval of friends makes the reward even stronger, so risks seem worth it."
+    }
+   ]
+  },
+  {
+   "topic": "D2 Stage theories and continuous models",
+   "title": "Piaget and Vygotsky",
+   "parts": [
+    {
+     "q": "Outline Piaget's four stages with one feature of each.",
+     "marks": 4,
+     "commandTerm": "Outline",
+     "points": [
+      "Sensorimotor (0 to 2): learns by senses and movement, object permanence",
+      "Pre-operational (2 to 7): uses symbols, is egocentric",
+      "Concrete operational (7 to 11): logical with real things, conservation",
+      "Formal operational (from about 11): abstract thinking"
+     ],
+     "modelAnswer": "From birth to 2, babies learn with their senses and discover that hidden things still exist. From 2 to 7, children use language but see things from their own side. From 7 to 11, they think logically about real things. From about 11, they can think about abstract ideas."
+    },
+    {
+     "q": "Explain Vygotsky's zone of proximal development, with an example from school.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "It lies between what a child can do alone and what it can do with help",
+      "A more skilled person gives support (scaffolding)",
+      "Help is taken away as the child gets better, for example with hints in a maths task"
+     ],
+     "modelAnswer": "It is the area of tasks that a child can't do alone but can do with help. A teacher gives hints for a maths problem and gives fewer and fewer until the child manages alone."
+    },
+    {
+     "q": "Evaluate Piaget's theory.",
+     "marks": 3,
+     "commandTerm": "Evaluate",
+     "points": [
+      "It changed how schools teach and led to much research",
+      "Later studies showed that children can do some things earlier",
+      "He paid little attention to culture and social contact, or his samples were small"
+     ],
+     "modelAnswer": "His theory had a great influence on teaching. But when tasks are easier to understand, younger children do better than he thought. He also said little about the role of culture, which Vygotsky stressed."
+    }
+   ]
+  },
+  {
+   "topic": "D3 Theory of mind",
+   "title": "Knowing what others think",
+   "parts": [
+    {
+     "q": "Define theory of mind.",
+     "marks": 2,
+     "commandTerm": "Define",
+     "points": [
+      "The ability to understand that others have their own thoughts, beliefs and feelings",
+      "Which can differ from one's own and from reality"
+     ],
+     "modelAnswer": "It is the ability to understand that other people have beliefs and wishes that can differ from our own."
+    },
+    {
+     "q": "Describe the Sally-Anne task and what a correct answer shows.",
+     "marks": 3,
+     "commandTerm": "Describe",
+     "points": [
+      "Sally puts a marble in a basket and leaves, and Anne moves it to a box",
+      "The child is asked where Sally will look",
+      "\"In the basket\" shows that the child understands that Sally has a false belief"
+     ],
+     "modelAnswer": "Sally puts her marble in a basket and goes out. Anne moves it to a box. The child is asked where Sally will look for it. A child who says \"in the basket\" understands that Sally believes something that isn't true."
+    },
+    {
+     "q": "Most children pass this task at about the age of four. Discuss whether younger children have no theory of mind.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "The task needs language and memory, so a wrong answer may have other causes",
+      "In studies that measure where they look, even babies seem to expect others to act on false beliefs",
+      "These results are debated, so the ability may develop step by step"
+     ],
+     "modelAnswer": "Not necessarily. Younger children may not understand the question. In studies of eye movements even babies seem to notice false beliefs, although not all of these studies could be repeated. The ability probably grows in steps."
+    }
+   ]
+  },
+  {
+   "topic": "D5 Peers, social norms and the self",
+   "title": "Friends and the self",
+   "parts": [
+    {
+     "q": "Explain three ways in which play with peers helps children to develop.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "They learn to share, take turns and solve conflicts",
+      "They practise language and see things from another side",
+      "They try out roles and rules"
+     ],
+     "modelAnswer": "Children learn to take turns and settle arguments. They practise speaking and understanding others. In pretend play they try out roles such as doctor or parent."
+    },
+    {
+     "q": "Outline how social comparison can influence the self-esteem of teenagers.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "People judge themselves by comparing with others",
+      "Upward comparison can lower self-esteem",
+      "On social media others show mostly their best side, so the comparison isn't fair"
+     ],
+     "modelAnswer": "Teenagers often compare themselves with friends. Comparing with someone who seems better can make them feel worse. On social media this is stronger, as most people show only their best moments."
+    },
+    {
+     "q": "Suggest one ethical problem in research on children, and how to deal with it.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Children can't fully give informed consent, or may not dare to say no",
+      "Parents must agree, and the child must also be allowed to stop at any time"
+     ],
+     "modelAnswer": "A child may not understand what a study means. Parents have to give consent, and researchers stop as soon as the child seems unhappy."
+    }
+   ]
+  },
+  {
+   "topic": "G1 Group behaviour",
+   "title": "Why nobody helped",
+   "parts": [
+    {
+     "q": "Explain three reasons why people in a crowd may not help someone who has collapsed.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Diffusion of responsibility: each thinks that someone else will help",
+      "Pluralistic ignorance: others stay calm, so it seems no emergency",
+      "Fear of making a mistake in public (evaluation apprehension)"
+     ],
+     "modelAnswer": "Each person feels less responsible because others are there. Everyone sees that others do nothing and thinks that it can't be serious. Some are afraid of looking silly."
+    },
+    {
+     "q": "Suggest what the victim or a witness can do to get help, and explain why it works.",
+     "marks": 3,
+     "commandTerm": "Suggest",
+     "points": [
+      "Speak to one person directly",
+      "Give a clear task, such as \"you in the blue jacket, call an ambulance\"",
+      "This person feels responsible, and the situation is clearly an emergency"
+     ],
+     "modelAnswer": "Point at one person and say \"you in the blue jacket, please call an ambulance\". Now it is clear that it is an emergency and who should act."
+    },
+    {
+     "q": "Outline one theory of why groups come into conflict.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Realistic conflict theory: groups compete for limited resources",
+      "This leads to hostility",
+      "Shared goals can lower it, as in Sherif's study at a summer camp"
+     ],
+     "modelAnswer": "Realistic conflict theory says that competition for scarce resources creates hostility. In Sherif's Robbers Cave study boys in two camp groups became enemies when they competed, and friendlier when they had to work together."
+    }
+   ]
+  },
+  {
+   "topic": "G2 Acculturation and changing groups",
+   "title": "Moving to a new country",
+   "parts": [
+    {
+     "q": "Explain what acculturative stress is, and two things that can cause it.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Stress from adapting to a new culture",
+      "A new language or different rules",
+      "Discrimination, or the loss of family and friends"
+     ],
+     "modelAnswer": "It is stress that comes from living in a new culture. It can be caused by language problems and by discrimination."
+    },
+    {
+     "q": "Suggest how a school could help new students from abroad, using two ideas from psychology.",
+     "marks": 4,
+     "commandTerm": "Suggest",
+     "points": [
+      "A \"buddy\" from the class",
+      "Social support lowers stress",
+      "Mixed teams with a shared goal",
+      "Contact on equal terms lowers prejudice (contact hypothesis)"
+     ],
+     "modelAnswer": "Each new student gets a buddy, since support lowers stress. In class, mixed groups work on a common project, because contact between equals with a shared goal reduces prejudice."
+    },
+    {
+     "q": "Outline how the group that people move to can influence their adaptation.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "If it is open and accepts different cultures, integration is easier",
+      "If it rejects them, people may withdraw into their own group"
+     ],
+     "modelAnswer": "When the new society accepts other cultures, people can keep their own and join in. When they are rejected, they often stay among themselves."
+    }
+   ]
+  },
+  {
+   "topic": "G3 Biology and thinking in relationships",
+   "title": "Why we like each other",
+   "parts": [
+    {
+     "q": "Outline one biological and one cognitive explanation of attraction.",
+     "marks": 4,
+     "commandTerm": "Outline",
+     "points": [
+      "Biological: hormones and neurotransmitters, such as dopamine in the reward system",
+      "With some detail, such as brain scans of people in love",
+      "Cognitive: we like people who are similar to us",
+      "As they confirm our views and seem to like us"
+     ],
+     "modelAnswer": "Biological: in brain scans, people who had just fallen in love showed activity in dopamine-rich reward areas when they saw a picture of their partner. Cognitive: we like people who share our attitudes, because they confirm that we are right."
+    },
+    {
+     "q": "Discuss whether attraction can be explained by biology alone.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "Hormones play a part in the feelings",
+      "Culture decides what counts as attractive and who meets whom",
+      "Personal experience and thinking matter too, so several levels are needed"
+     ],
+     "modelAnswer": "Biology explains part of the strong feelings at the start. But culture shapes ideals and chances to meet, and shared values matter in the long run. A biological explanation alone is too narrow."
+    },
+    {
+     "q": "Outline the effect of proximity (being near) on friendship.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "People who meet often are more likely to become friends",
+      "As familiarity makes us like someone more (mere exposure)"
+     ],
+     "modelAnswer": "We often become friends with people who live or sit near us, because we see them often and get used to them."
+    }
+   ]
+  },
+  {
+   "topic": "G4 Communication and improving relationships",
+   "title": "Talking it through",
+   "parts": [
+    {
+     "q": "Outline three ways of communicating that harm a relationship, according to Gottman or other research.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Contempt, such as mocking",
+      "Attacking the person instead of the problem (criticism)",
+      "Being defensive or refusing to talk (stonewalling)"
+     ],
+     "modelAnswer": "Mocking the partner, attacking the person instead of the behaviour, and refusing to talk are all linked with relationships that fail."
+    },
+    {
+     "q": "Two friends argue because one is always late. Suggest two ways to improve their communication and explain each.",
+     "marks": 4,
+     "commandTerm": "Suggest",
+     "points": [
+      "Use \"I\" messages, such as \"I feel unimportant when I wait\"",
+      "These are less of an attack, so the other can listen",
+      "Listen actively and repeat what the other said",
+      "This shows understanding and avoids mistakes"
+     ],
+     "modelAnswer": "The one who waits could say \"I feel unimportant when I have to wait\" instead of \"you are always late\", because this sounds less like an attack. Both can repeat in their own words what the other said, so that they really understand each other."
+    },
+    {
+     "q": "Explain how social exchange theory describes why people stay in a relationship.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "They compare benefits, such as support, with costs, such as conflict",
+      "And with what they could have elsewhere"
+     ],
+     "modelAnswer": "People weigh what they get, for example support, against what it costs them, and compare this with other choices."
+    }
+   ]
+  },
+  {
+   "topic": "L1 Using learning theories to change behaviour",
+   "title": "Changing a habit",
+   "parts": [
+    {
+     "q": "Use operant conditioning to design a plan for this student.",
+     "marks": 4,
+     "commandTerm": "Suggest",
+     "points": [
+      "A clear target behaviour, such as 30 minutes at five o'clock",
+      "A reward straight after it, such as a favourite show",
+      "A reward each time at first, and later only sometimes",
+      "A record, such as marks on a calendar"
+     ],
+     "modelAnswer": "The student studies at five o'clock each day. Straight after, there is a reward, such as an episode of a favourite show. In the first weeks each session is rewarded, later only some. A calendar shows the days that were done."
+    },
+    {
+     "q": "Explain how classical conditioning could also help.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The same place, music or tea is used each time",
+      "It becomes linked with studying",
+      "After a while it helps the student to get started"
+     ],
+     "modelAnswer": "If the student always sits at the same desk with the same tea, these signals become linked to concentration. After some weeks sitting down there helps to start."
+    },
+    {
+     "q": "Outline one danger of giving rewards for something the student already enjoys.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Intrinsic motivation can fall (overjustification effect)",
+      "When the reward stops, so may the behaviour"
+     ],
+     "modelAnswer": "The student may begin to study only for the reward. When it stops, the interest may be lower than before."
+    }
+   ],
+   "context": "A student wants to study for 30 minutes every day but often forgets."
+  },
+  {
+   "topic": "L2 Biology, environment and cognition",
+   "title": "Sleep, food and memory",
+   "parts": [
+    {
+     "q": "Explain how sleep helps learning.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Memories are made stable during sleep (consolidation)",
+      "The hippocampus replays what was learnt",
+      "Without sleep, attention and new learning get worse"
+     ],
+     "modelAnswer": "During sleep the brain replays what was learnt and stores it in the cortex. People who don't sleep also pay less attention the next day."
+    },
+    {
+     "q": "Explain how growing up in a poor environment can influence thinking skills.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Fewer books, talks and chances to learn",
+      "Stress or poor food can affect brain development",
+      "The effect can be reduced by good early education"
+     ],
+     "modelAnswer": "Children may hear fewer words and have fewer things to explore. Constant stress and poor food can affect the brain. Good preschools can make up for a part of this."
+    },
+    {
+     "q": "Suggest why it is hard to separate the effects of genes and environment on thinking.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Parents pass on genes and also shape the environment",
+      "Both influence each other all the time"
+     ],
+     "modelAnswer": "Parents who like to read may pass on genes and also fill the house with books, so the two effects are mixed."
+    }
+   ]
+  },
+  {
+   "topic": "L3 Culture and cognition",
+   "title": "Memory across cultures",
+   "parts": [
+    {
+     "q": "Describe one study on culture and cognition, such as Cole and Scribner's work with Kpelle children in Liberia.",
+     "marks": 4,
+     "commandTerm": "Describe",
+     "points": [
+      "Children in Liberia and in the USA learned lists of words",
+      "Children without schooling remembered fewer words and didn't group them into categories",
+      "When the words were part of a story, they remembered much better",
+      "So people use the strategies that they learn in their culture and at school"
+     ],
+     "modelAnswer": "Cole and Scribner asked children in Liberia and the USA to learn lists of words. Children without schooling improved little with practice and didn't sort the words into groups. When the same things were part of a story, they remembered them well. Schooling teaches certain memory strategies."
+    },
+    {
+     "q": "Explain why researchers must be careful when they use a test from one culture in another.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Tasks and words may be unknown or have another meaning",
+      "So the test measures familiarity and not ability",
+      "It can lead to unfair conclusions about a group"
+     ],
+     "modelAnswer": "If people have never done a list-learning test, a low score shows only that the task is new. The test may then make a group look less able than it is."
+    }
+   ]
+  },
+  {
+   "topic": "L4 Improving a cognitive process",
+   "title": "Learning that lasts",
+   "parts": [
+    {
+     "q": "Compare rereading notes with testing yourself as ways to learn.",
+     "marks": 4,
+     "commandTerm": "Compare",
+     "points": [
+      "Rereading feels easy, so people think they know the material",
+      "Testing makes the brain recall it, which strengthens memory",
+      "Studies such as Roediger and Karpicke (2006) found better results after a week with testing",
+      "Rereading was slightly better after only five minutes"
+     ],
+     "modelAnswer": "Rereading feels good, but this is mostly familiarity. Recalling the material makes the memory stronger. In a study by Roediger and Karpicke rereading was better after five minutes, but testing was clearly better after a week."
+    },
+    {
+     "q": "Explain why spacing study over several days works better than one long evening.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Some forgetting between sessions makes recall harder",
+      "This effort strengthens the memory",
+      "Sleep between sessions helps to store it"
+     ],
+     "modelAnswer": "After a day some of it is forgotten, so recalling takes effort, and this effort makes the memory last. The nights in between also help the brain to store it."
+    },
+    {
+     "q": "Suggest how you could test in class whether self-testing works.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Two random groups learn the same text, one by rereading and one by testing, for the same time",
+      "Both take the same test a week later"
+     ],
+     "modelAnswer": "Half of the class rereads a text and the other half tests itself, for the same time. A week later all take the same test, and the means are compared."
+    }
+   ]
+  },
+  {
+   "topic": "X1 Culture and behaviour (HL)",
+   "title": "Culture in the exam (HL)",
+   "parts": [
+    {
+     "q": "Explain how culture can influence one behaviour, with a study as evidence.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "A clear behaviour, such as conformity or memory",
+      "A cultural factor, such as collectivism",
+      "A study with its result, such as Bond and Smith (1996)",
+      "The link: how the factor leads to the behaviour"
+     ],
+     "modelAnswer": "People in collectivist cultures learn early that harmony matters. This makes them more likely to follow the group. Bond and Smith compared 133 studies of the Asch type from 17 countries and found more conformity in collectivist ones."
+    },
+    {
+     "q": "Discuss whether \"culture\" is a good explanation for a difference between two countries.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "Countries also differ in wealth, schooling and age",
+      "One country holds many cultures",
+      "It is better to measure the cultural value itself, and to compare within countries as well"
+     ],
+     "modelAnswer": "The difference could also come from wealth or schooling, and no country has only one culture. The explanation is stronger if the value, such as collectivism, is measured in each person."
+    },
+    {
+     "q": "Outline how globalization may change such results over time.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "People meet several cultures through media and migration",
+      "So differences between countries can get smaller, or people take on mixed identities"
+     ],
+     "modelAnswer": "Young people grow up with global media and may feel at home in two cultures, so older differences between countries may shrink."
+    }
+   ]
+  },
+  {
+   "topic": "X2 Motivation and behaviour (HL)",
+   "title": "What drives us (HL)",
+   "parts": [
+    {
+     "q": "Explain motivation from a biological and a cognitive point of view, using the example of eating.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Biological: hormones such as ghrelin signal hunger, and leptin signals fullness",
+      "The reward system makes tasty food attractive",
+      "Cognitive: goals and beliefs, such as wanting to be healthy",
+      "They can stop or start eating even without hunger"
+     ],
+     "modelAnswer": "Ghrelin rises before meals and signals hunger, while dopamine makes tasty food rewarding. At the same time people have goals, such as being healthy, and can decide not to eat cake although they want it."
+    },
+    {
+     "q": "Discuss whether rewards are a good way to motivate students.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "They can help to start a boring task",
+      "They can lower interest in tasks that students already like",
+      "Praise for effort and a feeling of progress support motivation from inside"
+     ],
+     "modelAnswer": "Rewards help to begin with something unpleasant. But studies show that expected rewards can lower interest in things people enjoy. Useful feedback and some choice work better in the long run."
+    }
+   ]
+  },
+  {
+   "topic": "X3 Technology and behaviour (HL)",
+   "title": "Phones and minds (HL)",
+   "parts": [
+    {
+     "q": "Discuss the claim that social media harms the mental health of teenagers.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "Some studies find a link between heavy use and lower well-being",
+      "Most show correlations, and unhappy teenagers may use it more",
+      "The effect depends on use, such as talking with friends or comparing with strangers",
+      "It can also give support to young people who feel alone"
+     ],
+     "modelAnswer": "Several large studies find a link, but it is often small, and unhappy teenagers may spend more time online. What people do matters: chatting with friends can help, while endless comparison can harm. For some it is a place to find support. A simple yes or no isn't justified."
+    },
+    {
+     "q": "Outline how a researcher could test the effect of a week without social media.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Random groups: one stops and one goes on as usual",
+      "Well-being is measured before and after with the same questionnaire",
+      "The changes in both groups are compared"
+     ],
+     "modelAnswer": "Volunteers are randomly put into two groups. One stops using social media for a week. All fill in a questionnaire on well-being before and after, and the changes are compared."
+    },
+    {
+     "q": "Suggest one problem with this experiment.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Participants know which group they are in, so expectations matter",
+      "Or a week is short, or it is hard to check whether they really stopped"
+     ],
+     "modelAnswer": "Those who stop know what the study is about and may expect to feel better."
+    }
+   ]
+  },
+  {
+   "topic": "K1 Using the six concepts",
+   "title": "Bias, causality and the other concepts",
+   "parts": [
+    {
+     "q": "Explain how two of the course concepts (such as bias, causality, change, measurement, perspective and responsibility) can be used to judge a study on memory.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Causality: was it an experiment, so that one variable changed the other?",
+      "Without this, only a link is shown",
+      "Bias: did the sample or the researcher's expectations influence the result?",
+      "For example, only students took part"
+     ],
+     "modelAnswer": "Causality: only if the groups differ in one variable can we say that sleep caused better memory. Bias: if only students took part, or the researcher knew the groups, the result may be distorted."
+    },
+    {
+     "q": "Explain what the concept of responsibility means for a researcher after the study is over.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Tell the participants the aim and check that they are well (debriefing)",
+      "Keep data safe and report results honestly"
+     ],
+     "modelAnswer": "The researcher explains the study, helps anyone who is upset, protects the data and reports results truthfully, even if they don't fit the hypothesis."
+    },
+    {
+     "q": "Explain why measurement is a special problem in psychology.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Things such as happiness or intelligence can't be seen directly",
+      "They have to be turned into something that can be measured (operationalized)",
+      "Different measures can lead to different results"
+     ],
+     "modelAnswer": "Nobody can see happiness. Researchers must decide how to measure it, for example by a questionnaire or by counting smiles. The two may give different results, so the measure must always be explained."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,580 @@
+{
+ "also": [],
+ "questions": [
+  {
+   "topic": "S1.1 The particulate nature of matter",
+   "title": "Separating a mixture of sand and salt",
+   "parts": [
+    {
+     "q": "Describe how you would get dry salt and dry sand from a mixture of both.",
+     "marks": 3,
+     "commandTerm": "Describe",
+     "points": [
+      "Add water and stir, so the salt dissolves",
+      "Filter to collect the sand, and rinse and dry it",
+      "Evaporate the water from the filtrate to get the salt"
+     ],
+     "modelAnswer": "Stir the mixture in warm water until the salt dissolves. Filter it: the sand stays in the paper, and is rinsed and dried. Heat the filtrate until the water has evaporated and the salt is left."
+    },
+    {
+     "q": "Distinguish between a compound and a mixture.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "In a compound the elements are chemically bonded in a fixed ratio",
+      "In a mixture the parts aren't bonded, can be in any ratio and can be separated by physical methods"
+     ],
+     "modelAnswer": "A compound contains elements bonded in a fixed ratio. The parts of a mixture aren't bonded, can be present in any ratio and can be separated physically."
+    },
+    {
+     "q": "Explain what happens to the particles and to the temperature of ice as it is heated from −10 °C to 10 °C.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Up to 0 °C the particles vibrate more and the temperature rises",
+      "At 0 °C the temperature stays the same while the ice melts, as the energy overcomes forces between the molecules",
+      "Above 0 °C the average kinetic energy, and so the temperature, rises again"
+     ],
+     "modelAnswer": "Below 0 °C the heat raises the average kinetic energy, so the temperature rises. At 0 °C the energy is used to overcome the forces between molecules, so the temperature stays constant. When all the ice has melted the temperature rises again."
+    }
+   ]
+  },
+  {
+   "topic": "S1.2 The nuclear atom",
+   "title": "Isotopes of copper",
+   "parts": [
+    {
+     "q": "State the number of protons, neutrons and electrons in a ⁶⁵Cu²⁺ ion. The atomic number of copper is 29.",
+     "marks": 2,
+     "commandTerm": "State",
+     "points": [
+      "29 protons and 36 neutrons",
+      "27 electrons"
+     ],
+     "modelAnswer": "29 protons, 65 − 29 = 36 neutrons and 29 − 2 = 27 electrons."
+    },
+    {
+     "q": "Calculate the relative atomic mass of copper to two decimal places, using the mass numbers.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "(63 × 69.17 + 65 × 30.83) ÷ 100",
+      "63.62"
+     ],
+     "modelAnswer": "(63 × 69.17 + 65 × 30.83) ÷ 100 = 63.62."
+    },
+    {
+     "q": "Explain why the two isotopes have the same chemical properties but slightly different physical properties.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "They have the same number and arrangement of electrons",
+      "Their masses are different, which affects properties such as density or the rate of diffusion"
+     ],
+     "modelAnswer": "Chemical reactions depend on the electrons, which are the same. The masses are different, so properties such as density differ a little."
+    }
+   ],
+   "context": "Copper has two isotopes. ⁶³Cu has an abundance of 69.17% and ⁶⁵Cu one of 30.83%."
+  },
+  {
+   "topic": "S1.3 Electron configurations",
+   "title": "Electrons in iron",
+   "parts": [
+    {
+     "q": "Deduce the full electron configurations of an iron atom (Z = 26) and of the Fe³⁺ ion.",
+     "marks": 2,
+     "commandTerm": "Deduce",
+     "points": [
+      "Fe: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶",
+      "Fe³⁺: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵"
+     ],
+     "modelAnswer": "Fe is 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶. The two 4s electrons and one 3d electron are lost, so Fe³⁺ is 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵."
+    },
+    {
+     "q": "Explain how the emission spectrum of hydrogen is evidence for energy levels.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Excited electrons fall back to lower levels and give out light",
+      "The energy of the photon equals the difference between two levels",
+      "The spectrum has separate lines, not all colours, so only certain energies are allowed"
+     ],
+     "modelAnswer": "When an excited electron falls to a lower level, it emits a photon with exactly the energy difference. Only certain lines appear, so the electrons can only have certain energies."
+    },
+    {
+     "q": "Explain why the lines of the spectrum get closer together at high energy.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The energy levels get closer together further from the nucleus",
+      "They come together (converge) at the point of ionization"
+     ],
+     "modelAnswer": "The higher levels lie closer and closer together, so the differences between them, and the lines, do too. They converge at the energy needed to remove the electron."
+    }
+   ]
+  },
+  {
+   "topic": "S1.4 Counting particles by mass: the mole",
+   "title": "The formula of an unknown acid",
+   "parts": [
+    {
+     "q": "Determine its empirical formula.",
+     "marks": 3,
+     "commandTerm": "Determine",
+     "points": [
+      "Divides each percentage by the relative atomic mass: 3.33, 6.63, 3.33",
+      "Divides by the smallest: 1 : 2 : 1",
+      "CH₂O"
+     ],
+     "modelAnswer": "C 40.0 ÷ 12.01 = 3.33, H 6.7 ÷ 1.01 = 6.63, O 53.3 ÷ 16.00 = 3.33. The ratio is 1 : 2 : 1, so CH₂O."
+    },
+    {
+     "q": "Determine its molecular formula.",
+     "marks": 1,
+     "commandTerm": "Determine",
+     "points": [
+      "C₂H₄O₂"
+     ],
+     "modelAnswer": "The mass of CH₂O is 30.03, and 60.06 ÷ 30.03 = 2, so C₂H₄O₂."
+    },
+    {
+     "q": "3.00 g of the compound is dissolved in water to make 250 cm³ of solution. Calculate the amount in moles and the concentration.",
+     "marks": 3,
+     "commandTerm": "Calculate",
+     "points": [
+      "3.00 ÷ 60.06 = 0.0500 mol",
+      "Uses 0.250 dm³",
+      "0.200 mol dm⁻³"
+     ],
+     "modelAnswer": "n = 3.00 ÷ 60.06 = 0.0500 mol. c = 0.0500 ÷ 0.250 = 0.200 mol dm⁻³."
+    },
+    {
+     "q": "Calculate the number of molecules in 3.00 g. Use 6.02 × 10²³ mol⁻¹.",
+     "marks": 1,
+     "commandTerm": "Calculate",
+     "points": [
+      "3.01 × 10²²"
+     ],
+     "modelAnswer": "0.0500 × 6.02 × 10²³ = 3.01 × 10²² molecules."
+    }
+   ],
+   "context": "A compound contains 40.0% carbon, 6.7% hydrogen and 53.3% oxygen by mass. Its molar mass is 60.06 g mol⁻¹. Use C = 12.01, H = 1.01, O = 16.00."
+  },
+  {
+   "topic": "S1.5 Ideal gases",
+   "title": "Gas in a syringe",
+   "parts": [
+    {
+     "q": "Calculate the amount of gas, in moles.",
+     "marks": 3,
+     "commandTerm": "Calculate",
+     "points": [
+      "Converts to 1.80 × 10⁻⁴ m³, 1.00 × 10⁵ Pa and 300 K",
+      "n = PV ÷ RT",
+      "7.22 × 10⁻³ mol"
+     ],
+     "modelAnswer": "n = (1.00 × 10⁵ × 1.80 × 10⁻⁴) ÷ (8.31 × 300) = 7.22 × 10⁻³ mol."
+    },
+    {
+     "q": "Determine the molar mass, and suggest which of N₂, O₂, CO₂ and SO₂ the gas could be.",
+     "marks": 2,
+     "commandTerm": "Determine",
+     "points": [
+      "0.320 ÷ 7.22 × 10⁻³ = 44.3 g mol⁻¹",
+      "CO₂"
+     ],
+     "modelAnswer": "M = 0.320 ÷ 0.00722 = 44.3 g mol⁻¹, so it is probably CO₂ (44.01)."
+    },
+    {
+     "q": "Explain why real gases are less like an ideal gas at high pressure and low temperature.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The molecules are close together, so their own volume is no longer negligible",
+      "They move slowly, so the forces between them matter"
+     ],
+     "modelAnswer": "At high pressure the volume of the molecules is a larger part of the space. At low temperature they move more slowly, so attractive forces between them have an effect."
+    }
+   ],
+   "context": "A gas syringe holds 0.320 g of an unknown gas. Its volume is 180 cm³ at 100 kPa and 27 °C. R = 8.31 J K⁻¹ mol⁻¹."
+  },
+  {
+   "topic": "S2.1 The ionic model",
+   "title": "Magnesium oxide and sodium chloride",
+   "parts": [
+    {
+     "q": "Describe the bonding in magnesium oxide.",
+     "marks": 2,
+     "commandTerm": "Describe",
+     "points": [
+      "Magnesium loses two electrons and oxygen gains two, to form Mg²⁺ and O²⁻",
+      "Electrostatic attraction between oppositely charged ions in a lattice"
+     ],
+     "modelAnswer": "Each magnesium atom gives two electrons to an oxygen atom. The Mg²⁺ and O²⁻ ions are held in a lattice by strong electrostatic attraction."
+    },
+    {
+     "q": "Explain why the melting point of magnesium oxide is much higher than that of sodium chloride.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Mg²⁺ and O²⁻ have higher charges than Na⁺ and Cl⁻",
+      "The ions are smaller, so they are closer together",
+      "So the attraction (lattice enthalpy) is stronger and more energy is needed"
+     ],
+     "modelAnswer": "The ions in MgO have charges of 2+ and 2−, and they are smaller, so the attraction is much stronger. More energy is needed to separate them."
+    },
+    {
+     "q": "Explain why solid sodium chloride doesn't conduct electricity, but molten sodium chloride does.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "In the solid the ions are fixed in the lattice",
+      "In the liquid the ions can move and carry charge"
+     ],
+     "modelAnswer": "In the solid the ions can't move. When it melts the ions are free to move and carry the current."
+    },
+    {
+     "q": "Deduce the formulas of aluminium sulfate and ammonium carbonate.",
+     "marks": 2,
+     "commandTerm": "Deduce",
+     "points": [
+      "Al₂(SO₄)₃",
+      "(NH₄)₂CO₃"
+     ],
+     "modelAnswer": "Al³⁺ and SO₄²⁻ give Al₂(SO₄)₃. NH₄⁺ and CO₃²⁻ give (NH₄)₂CO₃."
+    }
+   ]
+  },
+  {
+   "topic": "S2.3 The metallic model",
+   "title": "Metals in a cable",
+   "parts": [
+    {
+     "q": "Describe the structure of a metal.",
+     "marks": 2,
+     "commandTerm": "Describe",
+     "points": [
+      "A lattice of positive ions (cations)",
+      "Attracted to a sea of delocalized electrons"
+     ],
+     "modelAnswer": "A lattice of cations held together by their attraction to delocalized electrons."
+    },
+    {
+     "q": "Explain why copper conducts electricity and can be drawn into wires.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The delocalized electrons can move through it",
+      "Layers of ions can slide over each other while the bonding stays the same in all directions"
+     ],
+     "modelAnswer": "Delocalized electrons move when a voltage is applied. The layers of ions can slide without breaking the metallic bonding, as the electrons still hold them together."
+    },
+    {
+     "q": "Explain why the melting point rises from sodium to magnesium to aluminium.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The charge of the ions rises from 1+ to 3+",
+      "There are more delocalized electrons per atom",
+      "The ions get smaller, so the attraction is stronger"
+     ],
+     "modelAnswer": "Sodium forms Na⁺, magnesium Mg²⁺ and aluminium Al³⁺. The number of delocalized electrons rises and the ions get smaller, so the attraction between them gets stronger and more energy is needed to melt the metal."
+    }
+   ]
+  },
+  {
+   "topic": "S2.4 From models to materials",
+   "title": "Alloys and polymers",
+   "parts": [
+    {
+     "q": "Explain why bronze is harder than pure copper.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "It contains atoms of a different size",
+      "They disturb the regular layers, so the layers can't slide as easily"
+     ],
+     "modelAnswer": "Tin atoms are larger than copper atoms, so they break up the regular layers. The layers can't slide over each other so easily, and the alloy is harder."
+    },
+    {
+     "q": "The bonding triangle shows how ionic, covalent and metallic bonding are related. Explain what the two axes show.",
+     "marks": 2,
+     "commandTerm": "Use",
+     "points": [
+      "The average electronegativity of the elements",
+      "The difference in electronegativity between them"
+     ],
+     "modelAnswer": "One axis is the average electronegativity of the two elements, and the other is the difference between their electronegativities. A large difference means more ionic character."
+    },
+    {
+     "q": "Describe the repeating unit of the polymer made from propene, CH₂=CHCH₃.",
+     "marks": 2,
+     "commandTerm": "Draw",
+     "points": [
+      "–CH₂–CH(CH₃)–, with bonds that go on at both ends",
+      "The double bond has become a single bond"
+     ],
+     "modelAnswer": "–[CH₂–CH(CH₃)]–. The C=C bond opens and joins the unit to its neighbours."
+    },
+    {
+     "q": "Discuss one advantage and two disadvantages of using addition polymers for packaging.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "They are light, cheap, waterproof or don't react with food",
+      "They don't break down naturally, so they stay in the environment",
+      "They are made from oil, or give harmful gases when burnt"
+     ],
+     "modelAnswer": "Poly(ethene) is light and doesn't react with food. However, its strong C–C chains aren't broken down by microorganisms, so it stays in the environment for a long time, and it is made from crude oil, which isn't renewable."
+    }
+   ]
+  },
+  {
+   "topic": "S3.1 The periodic table",
+   "title": "Trends across period 3",
+   "parts": [
+    {
+     "q": "Explain why the atomic radius falls from sodium to chlorine.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The number of protons rises",
+      "The electrons are added to the same main energy level, so shielding is about the same",
+      "The outer electrons are pulled closer to the nucleus"
+     ],
+     "modelAnswer": "Across the period the nuclear charge rises, while the outer electrons are in the same level with similar shielding. They are attracted more strongly, so the atoms get smaller."
+    },
+    {
+     "q": "Explain why the first ionization energy of potassium is lower than that of sodium.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The outer electron of potassium is in a higher level, further from the nucleus",
+      "There is more shielding by inner electrons, so the attraction is weaker"
+     ],
+     "modelAnswer": "In potassium the outer electron is further from the nucleus and shielded by one more level, so less energy is needed to remove it."
+    },
+    {
+     "q": "Describe how the oxides of period 3 change from sodium to sulfur when they react with water. Give an equation for sodium oxide.",
+     "marks": 3,
+     "commandTerm": "Describe",
+     "points": [
+      "Sodium oxide and magnesium oxide are basic, aluminium oxide is amphoteric",
+      "Oxides of phosphorus and sulfur are acidic",
+      "Na₂O + H₂O → 2NaOH"
+     ],
+     "modelAnswer": "The oxides change from basic (Na₂O, MgO) through amphoteric (Al₂O₃, which doesn't dissolve) to acidic (P₄O₁₀, SO₃). Na₂O + H₂O → 2NaOH."
+    }
+   ]
+  },
+  {
+   "topic": "S3.2 Functional groups",
+   "title": "Isomers of C₄H₁₀O",
+   "parts": [
+    {
+     "q": "Deduce the names of two alcohols with the formula C₄H₁₀O.",
+     "marks": 2,
+     "commandTerm": "Deduce",
+     "points": [
+      "Butan-1-ol",
+      "Butan-2-ol",
+      "2-methylpropan-1-ol or 2-methylpropan-2-ol"
+     ],
+     "modelAnswer": "Butan-1-ol and butan-2-ol."
+    },
+    {
+     "q": "Explain why butan-1-ol has a higher boiling point than ethoxyethane, although both have the formula C₄H₁₀O.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Butan-1-ol has an –OH group, so its molecules form hydrogen bonds",
+      "Ethoxyethane has only dipole-dipole and London forces",
+      "Hydrogen bonds are stronger, so more energy is needed"
+     ],
+     "modelAnswer": "The –OH group lets butan-1-ol form hydrogen bonds. Ethoxyethane is an ether and has only weaker dipole-dipole and London forces, so it boils at a much lower temperature."
+    },
+    {
+     "q": "Outline how infrared and mass spectrometry could help to identify butan-1-ol.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "A broad infrared absorption at about 3200 to 3600 cm⁻¹ shows an O–H group",
+      "The molecular ion in the mass spectrum gives the molar mass, 74",
+      "Fragments show parts of the molecule, for example 31 for CH₂OH⁺"
+     ],
+     "modelAnswer": "Infrared: a broad band at 3200 to 3600 cm⁻¹ shows the O–H bond of an alcohol. Mass spectrum: the molecular ion is at m/z 74, and a peak at 31 comes from CH₂OH⁺."
+    }
+   ]
+  },
+  {
+   "topic": "R1.3 Energy from fuels",
+   "title": "Comparing fuels",
+   "parts": [
+    {
+     "q": "Calculate the energy released per gram of each fuel, and say which is better by this measure.",
+     "marks": 3,
+     "commandTerm": "Calculate",
+     "points": [
+      "Ethanol 29.7 kJ g⁻¹",
+      "Octane 47.9 kJ g⁻¹",
+      "Octane, as it gives more energy per gram"
+     ],
+     "modelAnswer": "Ethanol: 1367 ÷ 46.08 = 29.7 kJ g⁻¹. Octane: 5470 ÷ 114.26 = 47.9 kJ g⁻¹. Octane has the higher specific energy."
+    },
+    {
+     "q": "Write an equation for the incomplete combustion of octane, C₈H₁₈, in which carbon monoxide and water are the only products.",
+     "marks": 2,
+     "commandTerm": "Write",
+     "points": [
+      "Correct formulas",
+      "2C₈H₁₈ + 17O₂ → 16CO + 18H₂O"
+     ],
+     "modelAnswer": "2C₈H₁₈ + 17O₂ → 16CO + 18H₂O."
+    },
+    {
+     "q": "Explain why ethanol made from plants is sometimes called carbon neutral, and why this isn't quite true.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The plants took in the carbon dioxide that is released on burning",
+      "Growing, distilling and transporting it also uses fossil fuels"
+     ],
+     "modelAnswer": "The carbon dioxide released was taken from the air by the plants as they grew. But fertilizer, machines, distillation and transport release more carbon dioxide."
+    },
+    {
+     "q": "Outline how a hydrogen-oxygen fuel cell gives electrical energy, and name its only product.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Hydrogen is oxidized at the anode and oxygen reduced at the cathode, so electrons flow through the circuit",
+      "Water"
+     ],
+     "modelAnswer": "Hydrogen loses electrons at the anode, and they flow through the outer circuit to the cathode, where oxygen gains them. Only water is made."
+    }
+   ],
+   "context": "The enthalpy of combustion of ethanol is −1367 kJ mol⁻¹ (M = 46.08 g mol⁻¹), and that of octane is −5470 kJ mol⁻¹ (M = 114.26 g mol⁻¹)."
+  },
+  {
+   "topic": "R1.4 Entropy and spontaneity (HL)",
+   "title": "Will it happen by itself? (HL)",
+   "parts": [
+    {
+     "q": "Explain why ΔS is positive.",
+     "marks": 1,
+     "commandTerm": "Explain",
+     "points": [
+      "A gas is formed from a solid, so there is more disorder"
+     ],
+     "modelAnswer": "One mole of gas is made from a solid, and the particles of a gas are much more spread out."
+    },
+    {
+     "q": "Calculate ΔG at 298 K and say whether the reaction is spontaneous.",
+     "marks": 3,
+     "commandTerm": "Calculate",
+     "points": [
+      "ΔG = ΔH − TΔS, with ΔS in kJ",
+      "+130 kJ mol⁻¹",
+      "Not spontaneous, as ΔG is positive"
+     ],
+     "modelAnswer": "ΔG = 178 − 298 × 0.161 = +130 kJ mol⁻¹. It is positive, so the reaction isn't spontaneous at 298 K."
+    },
+    {
+     "q": "Determine the lowest temperature at which it becomes spontaneous.",
+     "marks": 2,
+     "commandTerm": "Determine",
+     "points": [
+      "ΔG = 0, so T = ΔH ÷ ΔS",
+      "1.11 × 10³ K (1106 K)"
+     ],
+     "modelAnswer": "T = 178 ÷ 0.161 = 1106 K."
+    },
+    {
+     "q": "Outline the link between ΔG° and the equilibrium constant K.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "ΔG° = −RT ln K",
+      "A negative ΔG° means K > 1, so products are favoured"
+     ],
+     "modelAnswer": "ΔG° = −RT ln K. If ΔG° is negative, K is greater than 1 and the equilibrium lies on the side of the products."
+    }
+   ],
+   "context": "For the decomposition CaCO₃(s) → CaO(s) + CO₂(g), ΔH = +178 kJ mol⁻¹ and ΔS = +161 J K⁻¹ mol⁻¹."
+  },
+  {
+   "topic": "R3.3 Electron sharing reactions",
+   "title": "A radical chain",
+   "parts": [
+    {
+     "q": "State what is meant by a radical.",
+     "marks": 1,
+     "commandTerm": "State",
+     "points": [
+      "A species with an unpaired electron"
+     ],
+     "modelAnswer": "An atom, molecule or ion with an unpaired electron."
+    },
+    {
+     "q": "Explain the mechanism that gives chloromethane, with equations for each stage.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Initiation: Cl₂ → 2Cl• in UV light (homolytic fission)",
+      "Propagation: CH₄ + Cl• → •CH₃ + HCl",
+      "Propagation: •CH₃ + Cl₂ → CH₃Cl + Cl•",
+      "Termination: two radicals join, such as •CH₃ + Cl• → CH₃Cl"
+     ],
+     "modelAnswer": "Initiation: Cl₂ → 2Cl• in ultraviolet light. Propagation: CH₄ + Cl• → •CH₃ + HCl, then •CH₃ + Cl₂ → CH₃Cl + Cl•. Termination: •CH₃ + Cl• → CH₃Cl, or 2•CH₃ → C₂H₆."
+    },
+    {
+     "q": "Explain why the product also contains dichloromethane and a little ethane.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Chloromethane can react further with chlorine radicals",
+      "Two methyl radicals can join in termination"
+     ],
+     "modelAnswer": "CH₃Cl can lose another hydrogen to a Cl• and form CH₂Cl₂. Ethane forms when two •CH₃ radicals meet."
+    }
+   ],
+   "context": "Methane reacts with chlorine in ultraviolet light."
+  },
+  {
+   "topic": "R3.4 Electron-pair sharing reactions",
+   "title": "Nucleophiles and electrophiles",
+   "parts": [
+    {
+     "q": "Distinguish between a nucleophile and an electrophile, with an example of each.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "A nucleophile donates a pair of electrons, such as OH⁻ or NH₃",
+      "An electrophile accepts a pair of electrons, such as H⁺ or Br₂ near a double bond"
+     ],
+     "modelAnswer": "A nucleophile donates an electron pair to form a bond, such as OH⁻. An electrophile accepts an electron pair, such as H⁺."
+    },
+    {
+     "q": "State the type of reaction between bromoethane and warm aqueous sodium hydroxide, and write the equation.",
+     "marks": 2,
+     "commandTerm": "State",
+     "points": [
+      "Nucleophilic substitution",
+      "C₂H₅Br + OH⁻ → C₂H₅OH + Br⁻"
+     ],
+     "modelAnswer": "It is nucleophilic substitution: C₂H₅Br + OH⁻ → C₂H₅OH + Br⁻."
+    },
+    {
+     "q": "Outline a test that shows the difference between hexane and hex-1-ene, and name the type of reaction.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Add bromine water and shake",
+      "It loses its orange colour with hex-1-ene but not with hexane",
+      "Electrophilic addition"
+     ],
+     "modelAnswer": "Shake each with bromine water. Hex-1-ene turns it from orange to colourless, as bromine adds to the double bond in an electrophilic addition. With hexane the colour stays, unless there is ultraviolet light."
+    }
+   ]
+  }
+ ]
+}

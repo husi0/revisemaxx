@@ -1,0 +1,205 @@
+{
+  "slug": "sat-reading-and-writing-expression-of-ideas",
+  "name": "SAT Reading and Writing: Expression of Ideas",
+  "description": "The Digital SAT Reading and Writing domain that tests whether you can link ideas with the right transition and combine a set of research notes into a sentence that meets a stated goal. It makes up about 20% of the Reading and Writing questions.",
+  "level": "SAT",
+  "officialUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test",
+  "topics": [
+    {
+      "name": "Transitions",
+      "summary": "Choosing the word or phrase that correctly names the relationship between two sentences, such as contrast, result, example or addition.",
+      "notes": [
+        "Cover the four choices, read the sentences on both sides of the blank, and decide the relationship in your own words before you look at any option.",
+        "Sort transitions into families first: contrast (however, by contrast, nevertheless), result (therefore, as a result, consequently), addition (moreover, in addition, also), example (for example, for instance) and sequence (first, meanwhile, later).",
+        "Only the sentences next to the blank matter, so do not choose a transition because it suits the general drift of the passage.",
+        "Watch for a second idea that reverses the first: if the second sentence gives a drawback, a cost or an exception, you need a contrast word even when both sentences are factual.",
+        "A result transition needs the first sentence to cause the second, which is stronger than the two simply being related, so check the direction before choosing therefore or consequently.",
+        "If two choices come from the same family, one of them is almost always wrong for another reason, such as naming a conclusion that the passage does not reach."
+      ],
+      "definitions": [
+        ["Transition", "A word or phrase that names the logical relationship between one sentence or clause and the next."],
+        ["Contrast transition", "A transition such as however, by contrast or nevertheless, used when the second idea pushes against the first."],
+        ["Result transition", "A transition such as therefore, consequently or as a result, used when the first idea causes the second."]
+      ],
+      "formulas": [
+        "Predict the relationship, then pick the family: contrast / result / addition / example / sequence / concession",
+        "Direction test: does sentence 2 agree with sentence 1, oppose it, follow from it, or illustrate it?",
+        "Only the neighbouring sentences decide the answer"
+      ],
+      "mcq": [
+        {
+          "q": "A wind turbine produces no fuel emissions once it is turning. ______, building one calls for steel, concrete and copper, all of which take a great deal of energy to produce.\n\nWhich choice completes the text with the most logical transition?",
+          "options": [
+            "Therefore",
+            "However",
+            "For example",
+            "Similarly"
+          ],
+          "answer": 1,
+          "explanation": "The second sentence sets an energy cost against the clean operation described in the first, which is a contrast. The manufacturing cost is not a result of clean running, not an example of it, and not a similar point."
+        },
+        {
+          "q": "The library's oldest ledgers record every loan by borrower's name and by date. ______, researchers can reconstruct exactly which books a particular reader borrowed in a given year.\n\nWhich choice completes the text with the most logical transition?",
+          "options": [
+            "Nevertheless",
+            "In contrast",
+            "As a result",
+            "Instead"
+          ],
+          "answer": 2,
+          "explanation": "The detail in the ledgers is what makes the reconstruction possible, so the second sentence is a consequence of the first. The other three all signal that the second idea opposes or replaces the first."
+        },
+        {
+          "q": "Certain fungi can break down materials that almost no other organism will touch. ______, one species isolated from a landfill site digests polyurethane, a plastic used in foam insulation.\n\nWhich choice completes the text with the most logical transition?",
+          "options": [
+            "For example",
+            "Nonetheless",
+            "Therefore",
+            "Previously"
+          ],
+          "answer": 0,
+          "explanation": "The landfill fungus is one instance of the general claim in the first sentence, so an example transition is needed. Nothing is being contrasted, nothing is caused by the general claim, and no sequence of events is described."
+        },
+        {
+          "q": "The first printing of the dictionary sold out within a month of publication. The second printing, ______, sat in warehouses for years, because a rival publisher had copied the entries and undercut the price.\n\nWhich choice completes the text with the most logical transition?",
+          "options": [
+            "likewise",
+            "in addition",
+            "for instance",
+            "by contrast"
+          ],
+          "answer": 3,
+          "explanation": "Selling out in a month and sitting unsold for years are opposite outcomes, so the sentence needs a contrast. Likewise and in addition would signal that the second printing did the same, and the second printing is not an example of the first."
+        }
+      ],
+      "flashcards": [
+        ["What is the first step on a transition question?", "Cover the choices and describe the relationship between the two sentences in your own words."],
+        ["Name the main transition families.", "Contrast, result, addition, example, sequence and concession."],
+        ["How much of the passage decides a transition answer?", "Only the sentences on either side of the blank."],
+        ["When is therefore wrong even though the sentences are related?", "When the first sentence does not actually cause the second; related is not the same as causal."]
+      ],
+      "free": [
+        {
+          "q": "Explain why grouping transitions into families is more useful than learning each transition word separately.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "States that transitions in the same family do the same logical job", "keywords": ["same job", "same relationship", "same function", "same meaning", "group", "famil", "categor"] },
+            { "point": "Explains that deciding the relationship first lets you eliminate whole families at once", "keywords": ["eliminat", "rule out", "cross out", "narrow", "at once", "several", "whole famil", "quick"] },
+            { "point": "Notes that where two choices share a family, the decision rests on another feature of the passage", "keywords": ["two choices", "same famil", "both contrast", "another", "second check", "further", "then look"] }
+          ],
+          "modelAnswer": "Transitions in one family do the same job, so however, by contrast and nevertheless are interchangeable for the purpose of a contrast relationship. Once you have decided from the two sentences that the relationship is a contrast, every choice from the result, addition and example families can be eliminated in one move, which is much faster than weighing four words one at a time. If two choices turn out to belong to the same family, the answer then depends on something else in the passage, such as whether the passage actually reaches a conclusion."
+        },
+        {
+          "q": "Identify the relationship signalled by each of these transitions and give one more transition of the same type: however, consequently, for instance.",
+          "marks": 3,
+          "commandTerm": "Identify",
+          "markScheme": [
+            { "point": "Identifies however as a contrast and gives another contrast transition", "keywords": ["contrast", "nevertheless", "by contrast", "on the other hand", "oppos", "but", "yet"] },
+            { "point": "Identifies consequently as a result and gives another result transition", "keywords": ["result", "therefore", "as a result", "thus", "hence", "cause", "so that", "effect"] },
+            { "point": "Identifies for instance as an example and gives another example transition", "keywords": ["example", "for example", "such as", "illustrat", "namely", "to illustrate"] }
+          ],
+          "modelAnswer": "However signals a contrast, where the second idea pushes against the first; nevertheless does the same job. Consequently signals a result, where the first idea causes the second; therefore belongs to the same family. For instance introduces an example of a general statement, and for example works identically."
+        }
+      ]
+    },
+    {
+      "name": "Rhetorical synthesis",
+      "summary": "Combining information from a set of bullet-point research notes into one sentence that achieves a stated goal, such as introducing a subject, emphasising a finding or drawing a comparison.",
+      "notes": [
+        "Read the stated goal before you read the notes, because the goal, not the subject, decides which notes belong in the answer.",
+        "Underline the key words in the goal, such as emphasise, compare, introduce to an audience unfamiliar with, or present the researchers' conclusion, and treat them as the marking criteria.",
+        "Every choice is usually accurate about the notes, so accuracy is not what separates them; only the fit with the goal is.",
+        "If the goal names a contrast or a difference, the answer must mention both sides of it, which rules out any choice describing only one.",
+        "A goal that asks you to introduce something to an unfamiliar audience usually needs a plain definition or identification, not a detail that assumes background knowledge.",
+        "If the goal asks for a finding or conclusion, keep the wording as cautious as the notes are, since choices that turn a single result into a general rule are common traps."
+      ],
+      "definitions": [
+        ["Rhetorical synthesis", "A question that supplies bullet-point notes and a writing goal, and asks which sentence uses the notes most effectively to meet that goal."],
+        ["Rhetorical goal", "The stated job the sentence has to do, for example to emphasise a similarity, introduce a subject or present a study's result."],
+        ["Overgeneralisation", "Stating a single finding as a universal rule, which goes beyond what the notes support."]
+      ],
+      "formulas": [
+        "Goal first → underline its key verb → select only the notes that serve it → match a choice",
+        "Comparison goal = both sides must appear; emphasis goal = the emphasised element must be the focus of the sentence"
+      ],
+      "mcq": [
+        {
+          "q": "While researching a topic, a student has taken the following notes:\n- The axolotl is a salamander that keeps its gills and stays in the water as an adult.\n- Most salamanders lose their gills and move onto land.\n- Axolotls can regrow lost limbs, parts of the jaw and parts of the heart.\n- Wild axolotls now survive in only a few canals near Mexico City.\n\nThe student wants to emphasise the axolotl's regenerative abilities for an audience unfamiliar with the animal. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+          "options": [
+            "The axolotl, a salamander that never leaves the water, survives in the wild in only a few canals near Mexico City.",
+            "Unlike most salamanders, which lose their gills and move onto land, the axolotl keeps its gills as an adult.",
+            "The axolotl, an aquatic salamander, can regrow lost limbs and even parts of its jaw and heart.",
+            "Most salamanders lose their gills and move onto land, although a few species do not."
+          ],
+          "answer": 2,
+          "explanation": "Only this choice puts the regrowing of limbs, jaw and heart at the centre of the sentence, and it identifies the animal for a reader who does not know it. The others are accurate but emphasise habitat, gills or other salamanders."
+        },
+        {
+          "q": "While researching a topic, a student has taken the following notes:\n- A sourdough starter is a mixture of flour and water that hosts wild yeast and bacteria.\n- The bacteria produce acids that give sourdough bread its sour taste.\n- Commercial baker's yeast raises dough faster but contributes little flavour.\n- A starter has to be fed with fresh flour regularly or it dies.\n\nThe student wants to explain the main difference between a sourdough starter and commercial yeast. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+          "options": [
+            "A sourdough starter has to be fed with fresh flour regularly or it will die.",
+            "A sourdough starter hosts bacteria whose acids give bread a sour taste, whereas commercial yeast raises dough faster but adds little flavour.",
+            "A sourdough starter is simply a mixture of flour and water left to stand.",
+            "Bread made with commercial baker's yeast rises more quickly than sourdough does."
+          ],
+          "answer": 1,
+          "explanation": "A difference needs both sides, and only this choice sets flavour from bacteria against speed without flavour. The other three describe one of the two things on its own."
+        },
+        {
+          "q": "While researching a topic, a student has taken the following notes:\n- A team compared the reading scores of two groups of eight-year-olds over one school term.\n- Group A read aloud to an adult for 20 minutes each evening.\n- Group B read silently for 20 minutes each evening.\n- After the term, Group A scored higher on reading accuracy; comprehension scores were similar in both groups.\n\nThe student wants to present the study's findings precisely. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+          "options": [
+            "Reading aloud to an adult improves a child's reading more than reading silently does.",
+            "Children should read aloud to an adult for twenty minutes every evening.",
+            "Two groups of eight-year-olds each read for twenty minutes every evening for one school term.",
+            "After one term, the children who read aloud to an adult scored higher on accuracy than those who read silently, while the two groups' comprehension scores were similar."
+          ],
+          "answer": 3,
+          "explanation": "Precision means reporting both halves of the result, including the comprehension scores that did not differ. The first choice overstates the finding, the second turns it into advice, and the third gives only the method."
+        },
+        {
+          "q": "While researching a topic, a student has taken the following notes:\n- Laki is a volcanic fissure in southern Iceland.\n- It erupted for eight months beginning in June 1783.\n- The eruption released a haze of sulphur gases that spread across much of Europe.\n- Crop failures and unusually cold weather followed in 1784.\n\nThe student wants to introduce Laki to an audience unfamiliar with it. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+          "options": [
+            "Laki, a volcanic fissure in southern Iceland, erupted for eight months from June 1783.",
+            "The sulphur haze spread across much of Europe, and crop failures followed in 1784.",
+            "Eight months is an unusually long time for an eruption to continue.",
+            "Unusually cold weather was recorded across Europe during 1784."
+          ],
+          "answer": 0,
+          "explanation": "A reader who has never heard of Laki first needs to know what and where it is and when it erupted, which is exactly what this choice supplies. The other three discuss effects or duration without ever identifying Laki."
+        }
+      ],
+      "flashcards": [
+        ["What do you read first on a rhetorical synthesis question?", "The stated goal, before the notes and before the choices."],
+        ["Why is accuracy rarely enough to pick the answer?", "Most choices report the notes correctly; only one of them serves the stated goal."],
+        ["What does a comparison or contrast goal require?", "Both sides of the comparison must appear in the sentence."],
+        ["What does a goal aimed at an unfamiliar audience usually need?", "A plain identification or definition of the subject rather than a specialised detail."]
+      ],
+      "free": [
+        {
+          "q": "Explain why the stated goal, rather than the accuracy of the information, decides the answer to a rhetorical synthesis question.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "States that most or all choices report the notes accurately", "keywords": ["all", "most", "every choice", "accurate", "true", "correct", "faithful"] },
+            { "point": "Explains that the goal sets the criterion the sentence has to meet", "keywords": ["goal", "criteri", "purpose", "requirement", "what it must do", "task"] },
+            { "point": "Notes that choices using the wrong notes or the wrong emphasis fail even though they are true", "keywords": ["wrong note", "emphas", "focus", "irrelevant", "true but", "different note", "off goal"] }
+          ],
+          "modelAnswer": "On these questions the choices are usually all drawn correctly from the notes, so you cannot eliminate anything by checking the facts. The goal is the real criterion: it tells you what the sentence has to achieve, whether that is emphasising one quality, comparing two things or introducing a subject. A choice can be perfectly accurate and still fail because it uses the wrong notes or puts the emphasis in the wrong place, so matching the goal is the only thing that separates the four."
+        },
+        {
+          "q": "Describe how your approach would differ between a question whose goal is to compare two things and one whose goal is to emphasise a single quality.",
+          "marks": 4,
+          "commandTerm": "Describe",
+          "markScheme": [
+            { "point": "For a comparison goal, requires both sides of the comparison to appear in the sentence", "keywords": ["both", "two sides", "each", "compar", "whereas", "while", "contrast"] },
+            { "point": "Eliminates choices describing only one of the two things in a comparison goal", "keywords": ["only one", "just one", "single", "eliminat", "rule out", "one side"] },
+            { "point": "For an emphasis goal, requires the named quality to be the focus of the sentence", "keywords": ["focus", "emphas", "centre", "center", "main", "foreground", "highlight"] },
+            { "point": "Eliminates choices that bury the named quality or replace it with another detail", "keywords": ["bur", "other detail", "different", "irrelevant", "eliminat", "rule out", "background"] }
+          ],
+          "modelAnswer": "With a comparison goal I check that the sentence actually names both things and states how they differ or match, so any choice that only describes one of them is eliminated immediately, however accurate it is. With an emphasis goal I check which quality the question names and then look for the choice that makes that quality the subject of the sentence. Choices that mention it in passing, or that swap it for a different detail from the notes, fail even though nothing in them is untrue. In both cases I select the notes that serve the goal before reading the choices, so I have a prediction to compare them against."
+        }
+      ]
+    }
+  ]
+}

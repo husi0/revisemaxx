@@ -1,0 +1,1442 @@
+{
+ "also": [],
+ "questions": [
+  {
+   "topic": "1.1 What is a business?",
+   "title": "A bakery gets started",
+   "parts": [
+    {
+     "q": "Outline what adding value means for this bakery.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "The price is higher than the cost of the materials",
+      "Because flour becomes fresh bread, with service such as delivery"
+     ],
+     "modelAnswer": "Farah buys flour and butter and sells bread for more than they cost. The baking, the taste and the delivery make customers willing to pay more."
+    },
+    {
+     "q": "Identify the sector of the economy for each: a wheat farm, a flour mill, the shop where bread is sold.",
+     "marks": 3,
+     "commandTerm": "Identify",
+     "points": [
+      "Farm: primary",
+      "Mill: secondary",
+      "Shop: tertiary"
+     ],
+     "modelAnswer": "The farm is in the primary sector, the mill in the secondary and the shop in the tertiary sector."
+    },
+    {
+     "q": "Explain two challenges and two opportunities for Farah as a new business owner.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Challenge: little money, and banks may not lend to a new business",
+      "Challenge: no known name, so customers have to be found",
+      "Opportunity: delivery fills a gap in the market",
+      "Opportunity: independence, or growth if the idea works"
+     ],
+     "modelAnswer": "She may lack money for ovens and may find it hard to get a loan. Nobody knows her bakery yet. On the other hand, no one else delivers fresh bread, and she can make her own decisions and grow."
+    }
+   ],
+   "context": "Farah wants to open a bakery that also delivers bread by bicycle."
+  },
+  {
+   "topic": "1.2 Types of business entities",
+   "title": "Choosing a legal form",
+   "parts": [
+    {
+     "q": "Outline what limited liability means.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Owners can lose only the money they put in",
+      "Their private property is safe if the company can't pay its debts"
+     ],
+     "modelAnswer": "If the company fails, the shareholders lose only what they invested. Their houses and savings can't be taken for its debts."
+    },
+    {
+     "q": "Explain two advantages and two disadvantages of this change for the friends.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Advantage: limited liability",
+      "Advantage: money can be raised by selling shares to people they choose",
+      "Disadvantage: more costs and paperwork",
+      "Disadvantage: they may have to share control or publish some accounts"
+     ],
+     "modelAnswer": "They would no longer risk their private savings, and they could bring in new shareholders. But setting up a company costs money and time, and new shareholders want a say."
+    },
+    {
+     "q": "Distinguish between a for-profit social enterprise and a non-governmental organization (NGO).",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "A social enterprise sells goods or services and earns a profit",
+      "It uses its business to reach a social or environmental aim",
+      "An NGO is non-profit, and lives mostly on donations or grants for a cause"
+     ],
+     "modelAnswer": "A for-profit social enterprise earns money like other firms but wants to solve a social problem. An NGO doesn't aim for profit and is paid mostly by donations and grants."
+    }
+   ],
+   "context": "Two friends run a repair shop for phones as a partnership. They think about turning it into a private limited company."
+  },
+  {
+   "topic": "1.3 Business objectives",
+   "title": "Vision, mission and objectives",
+   "parts": [
+    {
+     "q": "Distinguish between a vision statement and a mission statement.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Vision: what the business wants to be in the long term",
+      "Mission: its purpose, what it does and for whom"
+     ],
+     "modelAnswer": "The vision describes the future the business hopes for. The mission says what it does now, for whom and why."
+    },
+    {
+     "q": "Distinguish between strategic and tactical objectives, with an example of each.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Strategic: long term for the whole business, such as leading the market in five years",
+      "Tactical: short or medium term for a part of the business, such as raising sales by 5% this quarter"
+     ],
+     "modelAnswer": "\"Enter two new countries within five years\" is strategic. \"Raise online sales by 5% in the next three months\" is tactical."
+    },
+    {
+     "q": "Discuss whether a clothing company should spend more on corporate social responsibility, such as better pay in its suppliers' factories.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "It can attract customers and workers and protect the brand",
+      "It is the right thing to do for the workers",
+      "Costs rise, so prices rise or profits fall",
+      "Customers may not believe it if it is only advertising"
+     ],
+     "modelAnswer": "Better pay improves lives and lowers the risk of a scandal, and some customers will choose the brand for it. But costs go up, and buyers who look only at price may leave. The company gains most if the change is real and can be checked."
+    }
+   ]
+  },
+  {
+   "topic": "1.4 Stakeholders",
+   "title": "A new airport runway",
+   "parts": [
+    {
+     "q": "Distinguish between internal and external stakeholders, with an example of each for an airport.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Internal: inside the business, such as employees or managers",
+      "External: outside, such as people who live nearby, airlines or the government"
+     ],
+     "modelAnswer": "Employees are internal stakeholders. Local residents are external stakeholders."
+    },
+    {
+     "q": "The airport wants to build another runway. Explain how the interests of two stakeholder groups are in conflict.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Shareholders want more flights and profit",
+      "Residents want quiet, clean air and stable house prices",
+      "More flights bring more noise and pollution",
+      "So a gain for one group is a loss for the other"
+     ],
+     "modelAnswer": "Shareholders hope for more flights and higher profit. Residents fear noise and dirty air. Each extra flight helps the first group and harms the second."
+    },
+    {
+     "q": "Suggest one way to reduce this conflict.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "A compromise, such as no flights at night",
+      "Or paying for soundproof windows, or giving residents a part in the planning"
+     ],
+     "modelAnswer": "The airport could stop flights at night and pay for soundproof windows in the houses nearby."
+    }
+   ]
+  },
+  {
+   "topic": "1.6 Multinational companies (MNCs)",
+   "title": "A car maker moves in",
+   "parts": [
+    {
+     "q": "Explain two positive and two negative effects for the host country.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Jobs and training",
+      "Tax income, or orders for local suppliers",
+      "Local firms may lose customers or workers",
+      "Profits may leave the country, or the firm may put pressure on the government"
+     ],
+     "modelAnswer": "The factory creates jobs and buys from local suppliers, and the state gets taxes. But small local firms may not survive the competition, and much of the profit goes abroad."
+    },
+    {
+     "q": "Suggest two reasons why the company chose this country.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Lower wages or enough workers",
+      "Closeness to a market, avoiding tariffs, or support from the government"
+     ],
+     "modelAnswer": "Wages are lower than at home, and cars made there can be sold without tariffs in that region."
+    },
+    {
+     "q": "Discuss whether the government should offer the company ten years without tax.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "It may bring the factory and thousands of jobs",
+      "The state loses income that other firms have to pay",
+      "The company may leave when the ten years are over"
+     ],
+     "modelAnswer": "The offer may decide where the factory goes, and workers will pay income tax. But it is unfair to local firms, and the company might move away after ten years. A shorter tax break with conditions, such as a number of jobs, is safer."
+    }
+   ],
+   "context": "A multinational car maker opens a factory in a country with high unemployment."
+  },
+  {
+   "topic": "2.1 Introduction to human resource management",
+   "title": "Planning the staff",
+   "parts": [
+    {
+     "q": "Calculate the labour turnover.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "20 ÷ 80 × 100",
+      "25%"
+     ],
+     "modelAnswer": "20 ÷ 80 × 100 = 25%."
+    },
+    {
+     "q": "Suggest three reasons why so many people leave a hotel.",
+     "marks": 3,
+     "commandTerm": "Suggest",
+     "points": [
+      "Low pay",
+      "Work in the evening and at weekends",
+      "Few chances of promotion, seasonal work or bad management"
+     ],
+     "modelAnswer": "Pay is often low, the hours are unsocial, and there are few chances to move up."
+    },
+    {
+     "q": "Explain how a high labour turnover harms the hotel, and one way in which it can help.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "It costs money to find and train new people",
+      "Service gets worse while they learn",
+      "New people can bring new ideas"
+     ],
+     "modelAnswer": "The hotel has to pay for advertisements and training, and guests notice when staff are new. On the other hand, new employees may bring fresh ideas from other hotels."
+    },
+    {
+     "q": "Outline two reasons why employees may resist change.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Fear of losing a job, pay or status",
+      "Lack of information, or comfort with old habits"
+     ],
+     "modelAnswer": "They fear for their jobs or their position, or nobody has explained why the change is needed."
+    }
+   ],
+   "context": "A hotel has 80 employees. Last year 20 of them left."
+  },
+  {
+   "topic": "2.2 Organizational structure",
+   "title": "Flat or tall",
+   "parts": [
+    {
+     "q": "Define span of control, chain of command and delayering.",
+     "marks": 3,
+     "commandTerm": "Define",
+     "points": [
+      "Span of control: the number of people who report directly to a manager",
+      "Chain of command: the line along which orders pass from top to bottom",
+      "Delayering: taking out one or more levels of management"
+     ],
+     "modelAnswer": "The span of control is the number of people directly under a manager. The chain of command is the path of orders from top to bottom. Delayering removes levels of the hierarchy."
+    },
+    {
+     "q": "Explain two advantages and two disadvantages of a flat structure for a software company with 60 people.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Decisions and messages travel fast",
+      "Employees have more responsibility, which can motivate them",
+      "Managers have a wide span of control and little time for each person",
+      "There are few chances of promotion, or roles may be unclear"
+     ],
+     "modelAnswer": "Messages reach everyone quickly and programmers can decide a lot themselves. But each manager leads many people and may not support them enough, and there are few higher posts to aim for."
+    },
+    {
+     "q": "Outline how a matrix structure works.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Employees belong to a department and also to a project team",
+      "So they have two managers"
+     ],
+     "modelAnswer": "A programmer reports to the head of programming and also to the leader of a project, so experts from several departments work together."
+    }
+   ]
+  },
+  {
+   "topic": "2.3 Leadership and management",
+   "title": "Which leader for which team?",
+   "parts": [
+    {
+     "q": "Distinguish between autocratic, democratic and laissez-faire leadership.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Autocratic: the leader decides alone",
+      "Democratic: the leader asks employees and lets them take part",
+      "Laissez-faire: employees decide a lot themselves, with little control"
+     ],
+     "modelAnswer": "An autocratic leader decides alone and gives orders. A democratic leader decides together with the team. A laissez-faire leader gives the team great freedom."
+    },
+    {
+     "q": "Suggest a suitable style for the crew during a fire on a ship and for a team of experienced designers. Give reasons.",
+     "marks": 4,
+     "commandTerm": "Suggest",
+     "points": [
+      "Fire: autocratic",
+      "There is no time to discuss, and orders must be clear",
+      "Designers: laissez-faire or democratic",
+      "They are skilled and creative and need freedom"
+     ],
+     "modelAnswer": "In a fire an autocratic style is needed, since seconds count. Experienced designers know their work better than their boss does, so freedom brings more ideas."
+    },
+    {
+     "q": "Distinguish between management and leadership.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Management: planning, organizing and controlling so that aims are reached",
+      "Leadership: inspiring people and giving them a direction"
+     ],
+     "modelAnswer": "A manager plans, organizes and checks. A leader inspires people to follow a vision."
+    }
+   ]
+  },
+  {
+   "topic": "2.5 Organizational (corporate) culture (HL)",
+   "title": "When two cultures meet",
+   "parts": [
+    {
+     "q": "Define organizational culture.",
+     "marks": 2,
+     "commandTerm": "Define",
+     "points": [
+      "The shared values, beliefs and habits",
+      "That shape how people in an organization behave"
+     ],
+     "modelAnswer": "It is the set of values, beliefs and habits that people in an organization share, often described as \"how we do things here\"."
+    },
+    {
+     "q": "Use Handy's types to identify the likely culture of each firm.",
+     "marks": 2,
+     "commandTerm": "Identify",
+     "points": [
+      "Technology firm: task culture",
+      "Bank: role culture"
+     ],
+     "modelAnswer": "The technology firm probably has a task culture, with teams built around projects. The bank has a role culture, with fixed jobs and rules."
+    },
+    {
+     "q": "Explain why the merger may lead to a culture clash.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The groups have different ideas about rules, speed and risk",
+      "Bank employees may feel insecure without clear rules, while others feel slowed down",
+      "So motivation falls and good people may leave"
+     ],
+     "modelAnswer": "The technology people want quick decisions, while the bank's employees are used to rules and approval. Each side finds the other annoying, trust falls and some people leave."
+    },
+    {
+     "q": "Suggest two steps to bring the cultures together.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Mixed teams and shared training",
+      "Clear and honest information, with people from both sides taking part in new rules"
+     ],
+     "modelAnswer": "Put people from both firms into mixed teams, and let both sides help to write the new rules."
+    }
+   ],
+   "context": "A young technology firm with open offices and first names buys an old bank with strict rules and a clear hierarchy."
+  },
+  {
+   "topic": "2.6 Communication",
+   "title": "Messages that arrive",
+   "parts": [
+    {
+     "q": "Suggest a suitable channel for each message and give a reason: news about job cuts, new opening hours for staff, a safety instruction for a machine.",
+     "marks": 3,
+     "commandTerm": "Suggest",
+     "points": [
+      "Job cuts: face to face, as it is personal and leads to questions",
+      "Opening hours: email or notice, as it is a simple fact for many people",
+      "Safety: training with a written guide at the machine, as it must be understood and looked up"
+     ],
+     "modelAnswer": "Job cuts should be told in person. New opening hours fit in an email. A safety instruction needs a demonstration and a written sign beside the machine."
+    },
+    {
+     "q": "Explain three barriers to communication in an international company.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Different languages or technical words",
+      "Time zones and distance",
+      "Cultural differences, such as how directly people say no",
+      "Too many messages, so important ones get lost"
+     ],
+     "modelAnswer": "People may not share a language, live in different time zones, and read politeness or silence in different ways."
+    },
+    {
+     "q": "Outline why informal communication can both help and harm a business.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "It is fast and builds good relations",
+      "It can spread rumours and wrong information"
+     ],
+     "modelAnswer": "Talks at the coffee machine spread ideas quickly and bring people closer. They also spread rumours that nobody has checked."
+    }
+   ]
+  },
+  {
+   "topic": "2.7 Industrial/employee relations (HL)",
+   "title": "A strike at the bus company",
+   "parts": [
+    {
+     "q": "Outline what collective bargaining is.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "A trade union negotiates for all its members",
+      "With the employer, about pay and conditions"
+     ],
+     "modelAnswer": "Representatives of a union talk with the employer about pay and working conditions for all members together."
+    },
+    {
+     "q": "Explain two methods that the drivers and two that the company could use to put pressure on the other side.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Drivers: strike",
+      "Drivers: go-slow, work-to-rule or a ban on overtime",
+      "Company: lock-out or the threat of job losses",
+      "Company: changing contracts, closing a route or using public relations"
+     ],
+     "modelAnswer": "The drivers can strike or refuse to work overtime. The company can lock the drivers out or warn that jobs will be lost."
+    },
+    {
+     "q": "Explain the difference between conciliation and arbitration, and which one ends the dispute for certain.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "In conciliation a third person helps both sides to talk and find a solution",
+      "In arbitration a third person listens and decides",
+      "Arbitration ends it if both have agreed to accept the decision (binding)"
+     ],
+     "modelAnswer": "A conciliator helps both sides to reach their own agreement, which can fail. An arbitrator makes a decision. If it is binding, the dispute is over."
+    }
+   ],
+   "context": "Bus drivers ask for a pay rise of 8%. The company offers 2%."
+  },
+  {
+   "topic": "3.1 Introduction to finance",
+   "title": "What the money is for",
+   "parts": [
+    {
+     "q": "Distinguish between capital expenditure and revenue expenditure.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Capital: on fixed (non-current) assets that are used for more than a year",
+      "Revenue: on daily running costs"
+     ],
+     "modelAnswer": "Capital expenditure buys assets that last, such as an oven. Revenue expenditure pays for daily costs, such as flour and wages."
+    },
+    {
+     "q": "Identify the type of expenditure for a restaurant in each case: a new fridge, the electricity bill, the wages of the cook.",
+     "marks": 3,
+     "commandTerm": "Identify",
+     "points": [
+      "Fridge: capital",
+      "Electricity: revenue",
+      "Wages: revenue"
+     ],
+     "modelAnswer": "The fridge is capital expenditure. The electricity and the wages are revenue expenditure."
+    },
+    {
+     "q": "Explain why it is dangerous to pay for a new building with an overdraft.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "An overdraft is short term, and the bank can ask for the money back",
+      "Its interest rate is high",
+      "A building earns money only over many years, so a long-term source, such as a mortgage, fits better"
+     ],
+     "modelAnswer": "The building brings money in slowly over many years, but the bank can call back the overdraft at any time, and its interest is high. A long-term loan or mortgage fits the life of the building."
+    }
+   ]
+  },
+  {
+   "topic": "3.2 Sources of finance",
+   "title": "Paying for a food truck",
+   "parts": [
+    {
+     "q": "Identify one internal and one external source of finance that she can use.",
+     "marks": 2,
+     "commandTerm": "Identify",
+     "points": [
+      "Internal: her own savings (personal funds)",
+      "External: a bank loan, leasing, crowdfunding or a business angel"
+     ],
+     "modelAnswer": "Her own savings are internal. A bank loan is external."
+    },
+    {
+     "q": "Compare a bank loan with money from a business angel for Leyla.",
+     "marks": 4,
+     "commandTerm": "Compare",
+     "points": [
+      "She must pay back a loan with interest, even in bad months",
+      "With a loan she keeps full control",
+      "The angel shares the risk and may give advice",
+      "The angel gets a part of the business and of its profits"
+     ],
+     "modelAnswer": "A loan costs interest and has to be paid back on fixed dates, but she stays the only owner. The angel's money doesn't have to be paid back in the same way, and the angel may help with experience, but Leyla gives up part of the ownership and profit."
+    },
+    {
+     "q": "Explain how leasing the truck would change what she needs.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "She pays a monthly amount and needs little money at the start",
+      "But over the years it costs more, and she doesn't own the truck"
+     ],
+     "modelAnswer": "She would need only the monthly rate and not €40 000 at once. In the long run she pays more, and the truck isn't hers."
+    }
+   ],
+   "context": "Leyla needs €40 000 for a food truck. She has savings of €15 000."
+  },
+  {
+   "topic": "3.3 Costs and revenues",
+   "title": "Costs of a T-shirt printer",
+   "parts": [
+    {
+     "q": "Calculate the total cost and the total revenue for 500 T-shirts in a month.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Total cost 3700 + 500 × 4 = €5700",
+      "Total revenue 500 × 14 = €7000"
+     ],
+     "modelAnswer": "Fixed costs are 1200 + 2500 = €3700. Total cost is 3700 + 2000 = €5700, and revenue is €7000."
+    },
+    {
+     "q": "Calculate the profit.",
+     "marks": 1,
+     "commandTerm": "Calculate",
+     "points": [
+      "€1300"
+     ],
+     "modelAnswer": "7000 − 5700 = €1300."
+    },
+    {
+     "q": "Distinguish between direct and indirect costs, with an example for this printer.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Direct: can be linked to one product, such as the blank shirt",
+      "Indirect: can't be linked to one product, such as rent"
+     ],
+     "modelAnswer": "The blank shirt is a direct cost, as it belongs to one product. Rent is an indirect cost, as it is shared by all products."
+    },
+    {
+     "q": "Outline two other revenue streams the printer could add.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Design service, or workshops",
+      "Advertising, rent for part of the room, or online sales of its own designs"
+     ],
+     "modelAnswer": "The printer could charge for designing logos and run weekend courses."
+    }
+   ],
+   "context": "A printer pays €1200 rent a month and €2500 for salaries that don't depend on output. Each T-shirt costs €4 for material and ink. Each is sold for €14."
+  },
+  {
+   "topic": "3.4 Final accounts",
+   "title": "A shop's profit and loss account",
+   "parts": [
+    {
+     "q": "Calculate the gross profit, the profit before interest and tax, the profit for the period and the retained profit.",
+     "marks": 4,
+     "commandTerm": "Calculate",
+     "points": [
+      "Gross profit 160",
+      "Profit before interest and tax 70",
+      "Profit for the period 45",
+      "Retained profit 25"
+     ],
+     "modelAnswer": "400 − 240 = 160. 160 − 90 = 70. 70 − 10 − 15 = 45. 45 − 20 = 25 (all in thousands of euros)."
+    },
+    {
+     "q": "Calculate the yearly depreciation by the straight-line method for a van that costs €30 000, lasts 5 years and has a residual value of €5000.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "(30 000 − 5000) ÷ 5",
+      "€5000 per year"
+     ],
+     "modelAnswer": "(30 000 − 5000) ÷ 5 = €5000 a year."
+    },
+    {
+     "q": "Identify where each item belongs in the statement of financial position: stock, a loan for ten years.",
+     "marks": 2,
+     "commandTerm": "Identify",
+     "points": [
+      "Stock: current asset",
+      "Loan: non-current (long-term) liability"
+     ],
+     "modelAnswer": "Stock is a current asset. A ten-year loan is a non-current liability."
+    },
+    {
+     "q": "Explain why a shop can make a profit and still run out of cash.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Customers may pay later, or cash is spent on stock and equipment",
+      "Profit counts sales when they are made, not when money arrives"
+     ],
+     "modelAnswer": "A sale counts as revenue at once, even if the customer pays in 60 days. Meanwhile the shop has to pay wages and suppliers in cash."
+    }
+   ],
+   "context": "A shop has these figures for one year, in thousands of euros: sales revenue 400, cost of sales 240, expenses 90, interest 10, tax 15, dividends 20."
+  },
+  {
+   "topic": "3.6 Efficiency ratio analysis (HL)",
+   "title": "How well is the money used?",
+   "parts": [
+    {
+     "q": "Calculate the stock turnover in days, the debtor days and the creditor days. Use 365 days.",
+     "marks": 3,
+     "commandTerm": "Calculate",
+     "points": [
+      "100 000 ÷ 600 000 × 365 = 61 days",
+      "80 000 ÷ 1 000 000 × 365 = 29 days",
+      "50 000 ÷ 500 000 × 365 = 36.5 days"
+     ],
+     "modelAnswer": "Stock: 61 days. Debtors: 29 days. Creditors: 36.5 days."
+    },
+    {
+     "q": "Explain why it is good for the shop that creditor days are longer than debtor days.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "It gets money from customers before it has to pay suppliers",
+      "This helps its cash flow"
+     ],
+     "modelAnswer": "Customers pay after 29 days and suppliers are paid after 36.5 days, so the shop has the money for about a week before it must pay."
+    },
+    {
+     "q": "Suggest two ways to lower the stock turnover in days.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Sell slow products at a discount, or stop ordering them",
+      "Order smaller amounts more often (just-in-time)"
+     ],
+     "modelAnswer": "The shop can sell old models at a discount and order smaller amounts more often."
+    },
+    {
+     "q": "The shop has equity of €300 000 and non-current liabilities of €200 000. Calculate the gearing ratio and say what it shows.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "200 000 ÷ 500 000 × 100 = 40%",
+      "40% of its capital is long-term debt, so it isn't highly geared (below 50%)"
+     ],
+     "modelAnswer": "Gearing = 200 000 ÷ (300 000 + 200 000) × 100 = 40%. It is below 50%, so the shop doesn't depend mainly on loans."
+    }
+   ],
+   "context": "A furniture shop has these figures: cost of sales €600 000, average stock €100 000, sales revenue €1 000 000 (all on credit), debtors €80 000, purchases on credit €500 000, creditors €50 000."
+  },
+  {
+   "topic": "3.9 Budgets (HL)",
+   "title": "Budget and reality",
+   "parts": [
+    {
+     "q": "Calculate the variance for sales revenue, food costs and wages, and say whether each is favourable or adverse.",
+     "marks": 3,
+     "commandTerm": "Calculate",
+     "points": [
+      "Revenue: 1500 adverse",
+      "Food costs: 600 favourable",
+      "Wages: 600 adverse"
+     ],
+     "modelAnswer": "Revenue is €1500 lower than planned, which is adverse. Food costs are €600 lower, which is favourable. Wages are €600 higher, which is adverse."
+    },
+    {
+     "q": "Calculate the budgeted and the actual profit.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Budget 4500",
+      "Actual 3000"
+     ],
+     "modelAnswer": "Budget: 20 000 − 15 500 = €4500. Actual: 18 500 − 15 500 = €3000."
+    },
+    {
+     "q": "Explain why a favourable variance in food costs isn't always good news.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Fewer guests need less food",
+      "Sales fell by 7.5% and food costs by 10%",
+      "Or the café bought cheaper food, which could harm quality"
+     ],
+     "modelAnswer": "Food costs may be lower only because there were fewer guests. They also fell more than sales did, so the café may have used cheaper food, which could drive guests away."
+    },
+    {
+     "q": "Outline the difference between a cost centre and a profit centre.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Cost centre: a part of the business whose costs are recorded",
+      "Profit centre: costs and revenues are recorded, so its profit is known"
+     ],
+     "modelAnswer": "A cost centre, such as the kitchen, has only costs. A profit centre, such as a branch, has costs and revenue."
+    }
+   ],
+   "context": "The table shows one month of a café, in euros.",
+   "table": {
+    "head": [
+     "Item",
+     "Budget",
+     "Actual"
+    ],
+    "rows": [
+     [
+      "Sales revenue",
+      "20 000",
+      "18 500"
+     ],
+     [
+      "Food costs",
+      "6 000",
+      "5 400"
+     ],
+     [
+      "Wages",
+      "7 000",
+      "7 600"
+     ],
+     [
+      "Rent",
+      "2 500",
+      "2 500"
+     ]
+    ]
+   }
+  },
+  {
+   "topic": "4.1 Introduction to marketing",
+   "title": "Market share and orientation",
+   "parts": [
+    {
+     "q": "Calculate its market share in both years.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "15%",
+      "12%"
+     ],
+     "modelAnswer": "6 ÷ 40 = 15% and 6.6 ÷ 55 = 12%."
+    },
+    {
+     "q": "Calculate the growth of the firm's sales and of the market.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Firm 10%",
+      "Market 37.5%"
+     ],
+     "modelAnswer": "0.6 ÷ 6 = 10%. 15 ÷ 40 = 37.5%."
+    },
+    {
+     "q": "Explain why the managers should be worried although sales went up.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The market grows much faster than the firm",
+      "Competitors win most of the new customers"
+     ],
+     "modelAnswer": "Sales grew by 10%, but the market by 37.5%. Others get most of the new customers, so the firm is falling behind."
+    },
+    {
+     "q": "Distinguish between market orientation and product orientation.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Market: starts from what customers want",
+      "Product: starts from what the firm can make well"
+     ],
+     "modelAnswer": "A market-oriented firm asks customers first and then develops a product. A product-oriented firm makes what it is good at and then looks for buyers."
+    }
+   ],
+   "context": "A maker of oat drinks sold drinks worth €6 million last year in a market of €40 million. This year it sold €6.6 million in a market of €55 million."
+  },
+  {
+   "topic": "4.2 Marketing planning",
+   "title": "Finding the right customers",
+   "parts": [
+    {
+     "q": "Identify one way to segment the market by each: demographic, geographic and psychographic factors.",
+     "marks": 3,
+     "commandTerm": "Identify",
+     "points": [
+      "Demographic: such as parents with young children, or income",
+      "Geographic: such as people in cities with bicycle lanes",
+      "Psychographic: such as people who care about the climate"
+     ],
+     "modelAnswer": "Demographic: families with small children. Geographic: people who live in flat cities. Psychographic: people who want to protect the climate."
+    },
+    {
+     "q": "Define a unique selling point and suggest one for the bike.",
+     "marks": 2,
+     "commandTerm": "Define",
+     "points": [
+      "A feature that makes it different from its rivals",
+      "Such as folding to fit through a normal door"
+     ],
+     "modelAnswer": "It is something that rivals don't offer. For example, the bike could fold up and fit into a normal hallway."
+    },
+    {
+     "q": "Explain how a product position map can help the firm.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "It places products on two axes, such as price and quality, as customers see them",
+      "It shows where rivals are",
+      "It can show a gap in the market"
+     ],
+     "modelAnswer": "The map shows how customers see all brands, for example by price and load. If there is no brand with a middle price and a large load, the firm may have found a gap."
+    }
+   ],
+   "context": "A bicycle maker plans an electric cargo bike for cities."
+  },
+  {
+   "topic": "4.3 Sales forecasting (HL)",
+   "title": "Forecasting ice cream sales",
+   "parts": [
+    {
+     "q": "Calculate the average quarterly sales (the four-quarter moving average).",
+     "marks": 1,
+     "commandTerm": "Calculate",
+     "points": [
+      "50"
+     ],
+     "modelAnswer": "(20 + 60 + 90 + 30) ÷ 4 = 50."
+    },
+    {
+     "q": "Explain what seasonal variation means, using quarter 3.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "A pattern that comes back each year at the same time",
+      "Quarter 3 is 40 above the average, as people buy more in summer"
+     ],
+     "modelAnswer": "It is a change that repeats every year. In quarter 3 sales are €40 000 above the average because of the summer heat."
+    },
+    {
+     "q": "Outline one benefit of sales forecasting for the firm.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "It can plan production, staff and stock",
+      "So it doesn't run out of ice cream in summer or pay for unused workers in winter"
+     ],
+     "modelAnswer": "The firm can hire extra people for the summer and buy enough milk in time."
+    },
+    {
+     "q": "Explain why the forecast could be wrong.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "It is based on the past",
+      "Weather, new rivals or a crisis can change sales"
+     ],
+     "modelAnswer": "The method assumes that the past repeats itself. A cold summer or a new rival would make the forecast too high."
+    }
+   ],
+   "context": "The table shows the quarterly sales of an ice cream maker, in thousands of euros.",
+   "table": {
+    "head": [
+     "Quarter",
+     "Sales"
+    ],
+    "rows": [
+     [
+      "1",
+      "20"
+     ],
+     [
+      "2",
+      "60"
+     ],
+     [
+      "3",
+      "90"
+     ],
+     [
+      "4",
+      "30"
+     ]
+    ]
+   }
+  },
+  {
+   "topic": "4.4 Market research",
+   "title": "Asking the market",
+   "parts": [
+    {
+     "q": "Distinguish between primary and secondary market research.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Primary: new data collected for this purpose, such as a survey",
+      "Secondary: data that exists already, such as government statistics"
+     ],
+     "modelAnswer": "Primary research collects new data, for example in interviews. Secondary research uses data that others have already collected."
+    },
+    {
+     "q": "Explain which methods a small gym with little money should use before it opens in a new district.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Start with secondary data, such as numbers on age and income, which is cheap and quick",
+      "Then a short online survey of people in the district",
+      "Or visits to rival gyms, or a small focus group for deeper answers"
+     ],
+     "modelAnswer": "First it can use free statistics about the age and income of residents. Then a short online survey can ask what people would pay. A visit to rival gyms shows what is missing."
+    },
+    {
+     "q": "Distinguish between random, stratified (or quota) and convenience sampling.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Random: everyone has the same chance of being chosen",
+      "Quota or stratified: groups are included in set numbers, such as by age",
+      "Convenience: whoever is easy to reach is asked"
+     ],
+     "modelAnswer": "In random sampling every person has the same chance. In stratified and quota sampling set numbers are taken from groups, such as age groups. Convenience sampling asks people who are easy to reach."
+    }
+   ]
+  },
+  {
+   "topic": "4.6 International marketing (HL)",
+   "title": "Selling abroad",
+   "parts": [
+    {
+     "q": "Explain two opportunities and two threats of this step.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "A large new market, so sales can grow",
+      "Risk is spread over several countries",
+      "Tastes, language and habits are different",
+      "Laws, exchange rates and strong local brands"
+     ],
+     "modelAnswer": "It can win many new customers, and a weak year in Europe would hurt less. But Japanese buyers may like other flavours, and there are strong local brands and special rules for labels."
+    },
+    {
+     "q": "Suggest two changes to the marketing mix for Japan.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Flavours that fit local taste, or smaller packs",
+      "Labels and advertising in Japanese, or sales in convenience stores"
+     ],
+     "modelAnswer": "The company could offer a seaweed flavour in small packs and sell them in convenience stores."
+    },
+    {
+     "q": "Distinguish between franchising and a joint venture as a way to enter a market.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Franchising: a local firm pays to use the brand and the business model",
+      "Joint venture: two firms set up and own a new business together"
+     ],
+     "modelAnswer": "In franchising a local business pays a fee to use the brand. In a joint venture both firms invest in a new business and share profit and risk."
+    }
+   ],
+   "context": "A European snack company wants to sell its crisps in Japan."
+  },
+  {
+   "topic": "5.1 Introduction to operations management",
+   "title": "Operations and sustainability",
+   "parts": [
+    {
+     "q": "Outline the role of operations management.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "It turns inputs, such as materials, work and machines, into goods or services",
+      "In the right quality and quantity, at the right time and cost"
+     ],
+     "modelAnswer": "Operations management plans and controls how materials, workers and machines are turned into products, at the right quality, time and cost."
+    },
+    {
+     "q": "Outline how a print shop could become more sustainable in ecological, social and economic terms.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Ecological: recycled paper and less waste",
+      "Social: safe work and fair pay",
+      "Economic: use of resources so that the business earns enough in the long run"
+     ],
+     "modelAnswer": "Ecological: it uses recycled paper and collects old ink. Social: it protects workers from chemicals and pays fairly. Economic: it saves energy, so costs fall and the shop survives."
+    },
+    {
+     "q": "Explain how operations and marketing depend on each other.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Marketing says what and how much customers want",
+      "Operations decide what can be made, and promises must match this"
+     ],
+     "modelAnswer": "Marketing finds out what customers want and how much. Operations must be able to make it in time, or the promises in the advertisements are empty."
+    }
+   ]
+  },
+  {
+   "topic": "5.2 Operations methods",
+   "title": "How to make furniture",
+   "parts": [
+    {
+     "q": "Identify a suitable production method for each case, with a reason: a staircase for one house, 200 school desks, millions of screws.",
+     "marks": 3,
+     "commandTerm": "Identify",
+     "points": [
+      "Staircase: job production, as it is a single product for one client",
+      "Desks: batch production, as a group of equal products is made",
+      "Screws: mass or flow production, as very many equal products are needed"
+     ],
+     "modelAnswer": "Staircase: job production, because it is made to measure. Desks: batch production. Screws: mass production, because millions of equal parts are needed."
+    },
+    {
+     "q": "Compare job production with mass production.",
+     "marks": 4,
+     "commandTerm": "Compare",
+     "points": [
+      "Job production gives unique products of high quality, at a high cost per unit",
+      "It needs skilled workers, who are often motivated",
+      "Mass production has a low cost per unit because of economies of scale",
+      "It needs much capital and is not very flexible, and the work can be boring"
+     ],
+     "modelAnswer": "Job production gives unique goods and varied work, but each unit is expensive. Mass production makes each unit very cheap, but needs expensive machines, is hard to change and often means boring work."
+    }
+   ]
+  },
+  {
+   "topic": "5.3 Lean production and quality management (HL)",
+   "title": "Less waste, better quality",
+   "parts": [
+    {
+     "q": "Outline three kinds of waste that lean production tries to remove.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Too much stock",
+      "Waiting time",
+      "Defects, too much transport or making more than is sold"
+     ],
+     "modelAnswer": "Lean production tries to avoid large stocks, waiting between two steps, and faulty products that must be thrown away."
+    },
+    {
+     "q": "Distinguish between quality control and quality assurance.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Control checks finished products and takes out faulty ones",
+      "Assurance builds quality into each step to prevent faults",
+      "In assurance all workers are responsible, not only inspectors"
+     ],
+     "modelAnswer": "Quality control finds faulty products at the end. Quality assurance checks every step, so faults don't happen, and each worker is responsible."
+    },
+    {
+     "q": "Explain how kaizen works in a factory.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Many small improvements all the time",
+      "Ideas come from all employees"
+     ],
+     "modelAnswer": "Workers suggest small changes every day, such as moving a tool closer. Together these small steps save much time."
+    },
+    {
+     "q": "Suggest one reason why a hospital may value a quality certificate such as ISO 9001.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "It shows patients and partners that processes are checked",
+      "This builds trust and may lower mistakes"
+     ],
+     "modelAnswer": "It shows that an outside body has checked the hospital's processes, which builds trust."
+    }
+   ]
+  },
+  {
+   "topic": "5.6 Production planning (HL)",
+   "title": "Just in time or just in case?",
+   "parts": [
+    {
+     "q": "Calculate the reorder level.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "300 × 6 + 900",
+      "2700"
+     ],
+     "modelAnswer": "300 × 6 = 1800, plus the buffer of 900, makes 2700 heating elements."
+    },
+    {
+     "q": "Compare just-in-time with just-in-case stock control.",
+     "marks": 3,
+     "commandTerm": "Compare",
+     "points": [
+      "Just-in-time: parts arrive when needed, so little money and space is tied up",
+      "It depends on reliable suppliers",
+      "Just-in-case: a buffer protects from delays and sudden demand, but costs storage"
+     ],
+     "modelAnswer": "Just-in-time saves storage and money, but a late lorry stops the factory. Just-in-case keeps a reserve, which costs money but keeps production going."
+    },
+    {
+     "q": "The factory can make 5000 toasters a week and makes 4200. Calculate the capacity utilization.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "4200 ÷ 5000 × 100",
+      "84%"
+     ],
+     "modelAnswer": "4200 ÷ 5000 × 100 = 84%."
+    },
+    {
+     "q": "A firm could buy the timers for €3.00 each. To make them itself it would pay fixed costs of €12 000 and €1.80 per timer. Calculate the cost of each option for 8000 timers and say which is cheaper.",
+     "marks": 3,
+     "commandTerm": "Calculate",
+     "points": [
+      "Buy: €24 000",
+      "Make: 12 000 + 14 400 = €26 400",
+      "Buying is cheaper by €2400"
+     ],
+     "modelAnswer": "Buying costs 8000 × 3.00 = €24 000. Making costs 12 000 + 8000 × 1.80 = €26 400. Buying is cheaper by €2400."
+    }
+   ],
+   "context": "A toaster factory uses 300 heating elements a day. A new delivery takes 6 days. The factory wants to keep a buffer stock of 900."
+  },
+  {
+   "topic": "5.7 Crisis management and contingency planning (HL)",
+   "title": "A recall of baby food",
+   "parts": [
+    {
+     "q": "Distinguish between contingency planning and crisis management.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Contingency planning: getting ready before something goes wrong",
+      "Crisis management: acting when it has happened"
+     ],
+     "modelAnswer": "Contingency planning prepares for possible problems before they happen. Crisis management is the reaction to a real event."
+    },
+    {
+     "q": "Explain how four things decide whether the company handles this crisis well: transparency, communication, speed and control.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Transparency: it says openly what happened",
+      "Communication: parents, shops and media get clear information",
+      "Speed: jars are taken off the shelves at once",
+      "Control: leaders have a clear plan and keep the situation from getting worse"
+     ],
+     "modelAnswer": "The company should admit the fault, tell parents clearly which jars are affected, act within hours and have one team that leads. Then the harm and the loss of trust stay small."
+    },
+    {
+     "q": "Discuss whether a small company should pay for a contingency plan.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "It costs time and money, and the event may never happen",
+      "It can save lives, money and the good name",
+      "Small firms have few reserves, so one crisis can close them, and a simple plan may be enough"
+     ],
+     "modelAnswer": "A plan takes time that small firms lack, and it may never be used. But a single crisis can ruin a small firm. A short plan for the most likely risks gives most of the benefit at a low price."
+    }
+   ],
+   "context": "A maker of baby food finds pieces of plastic in some jars."
+  },
+  {
+   "topic": "5.8 Research and development (HL)",
+   "title": "Paying for new ideas",
+   "parts": [
+    {
+     "q": "Outline the difference between a patent and a trademark.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Patent: protects an invention for a limited time",
+      "Trademark: protects a name or logo of a brand"
+     ],
+     "modelAnswer": "A patent stops others from copying an invention, usually for 20 years. A trademark protects a name or logo."
+    },
+    {
+     "q": "Distinguish between incremental and disruptive innovation, with an example of each.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Incremental: small improvements, such as a better camera in a phone",
+      "Disruptive: changes a whole market, such as streaming and video shops"
+     ],
+     "modelAnswer": "A phone with a slightly better camera is an incremental innovation. Streaming was disruptive, as it pushed video shops out of the market."
+    },
+    {
+     "q": "Discuss whether a medicine company should spend more on research and development when its profit falls.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "New products bring future income, as patents on old ones run out",
+      "It can keep the company ahead of rivals",
+      "Research is expensive and often fails",
+      "When cash is short, spending more can endanger the company"
+     ],
+     "modelAnswer": "Without research the company will have nothing to sell when its patents end. But most projects fail, and spending needs cash now. A balance is to keep the most promising projects and look for a partner who shares the cost."
+    }
+   ]
+  },
+  {
+   "topic": "5.9 Management information systems (HL)",
+   "title": "Data in a supermarket",
+   "parts": [
+    {
+     "q": "Outline how a supermarket could use data analytics, a customer loyalty programme and artificial intelligence.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Analytics: finds patterns, such as which goods sell on which day",
+      "Loyalty programme: links purchases to customers and brings them back",
+      "AI: predicts demand or plans orders by itself"
+     ],
+     "modelAnswer": "Data analytics shows what sells on rainy days. The loyalty card shows what each customer buys, and gives points so that they return. AI predicts how much bread is needed tomorrow."
+    },
+    {
+     "q": "Discuss the ethical questions that come up when it collects data about customers.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "Customers may not know what is collected",
+      "Data can show private things, such as health or pregnancy",
+      "It can be stolen or sold",
+      "Customers also get benefits, such as better offers, so clear consent matters"
+     ],
+     "modelAnswer": "Shopping data can show very private facts, and customers often don't read the terms. Data can also be stolen. On the other hand, people get discounts and better service. The supermarket should ask clearly, collect only what it needs and protect it."
+    },
+    {
+     "q": "Outline one benefit and one risk of using cloud computing for this data.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Benefit: no servers of its own, and the space grows as needed",
+      "Risk: it depends on the provider and the internet, or data may be attacked"
+     ],
+     "modelAnswer": "The supermarket saves money on its own servers. But if the provider has a fault, the tills may stop working."
+    }
+   ]
+  },
+  {
+   "topic": "T1 Toolkit: SWOT, STEEPLE, Ansoff, BCG and the business plan",
+   "title": "A smoothie bar looks for growth",
+   "parts": [
+    {
+     "q": "Construct a SWOT analysis with one point for each part.",
+     "marks": 4,
+     "commandTerm": "Construct",
+     "points": [
+      "Strength: loyal customers or good location",
+      "Weakness: high prices or only one branch",
+      "Opportunity: more demand for healthy food",
+      "Threat: the juice chain nearby"
+     ],
+     "modelAnswer": "Strength: loyal customers. Weakness: high prices. Opportunity: more people want healthy food. Threat: a new juice chain opens nearby."
+    },
+    {
+     "q": "Identify the strategy in the Ansoff matrix for each idea: a loyalty card, a second branch in another city, soups for the same customers, a gym in another city.",
+     "marks": 4,
+     "commandTerm": "Identify",
+     "points": [
+      "Loyalty card: market penetration",
+      "Second branch: market development",
+      "Soups: product development",
+      "Gym: diversification"
+     ],
+     "modelAnswer": "Loyalty card: market penetration. Branch in another city: market development. Soups: product development. Gym: diversification."
+    },
+    {
+     "q": "Explain which of these ideas has the highest risk.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The gym (diversification)",
+      "Both the product and the market are new, so the owner has no experience"
+     ],
+     "modelAnswer": "The gym, because the bar knows neither the product nor the new market."
+    }
+   ],
+   "context": "A smoothie bar has loyal customers and a good location. Its prices are high, it has only one branch, and a juice chain is opening nearby. More people want healthy food."
+  },
+  {
+   "topic": "T2 Toolkit: decision trees, statistics and circular business models",
+   "title": "A decision tree for a game studio",
+   "parts": [
+    {
+     "q": "Calculate the expected value of the new game, after its cost.",
+     "marks": 3,
+     "commandTerm": "Calculate",
+     "points": [
+      "0.6 × 600 000 = 360 000 and 0.4 × 50 000 = 20 000",
+      "Sum €380 000",
+      "380 000 − 200 000 = €180 000"
+     ],
+     "modelAnswer": "0.6 × 600 000 + 0.4 × 50 000 = €380 000. Minus €200 000 this gives €180 000."
+    },
+    {
+     "q": "Determine which option the decision tree recommends.",
+     "marks": 2,
+     "commandTerm": "Determine",
+     "points": [
+      "Improving the old game gives 210 000 − 60 000 = €150 000",
+      "The new game, as its expected value is €30 000 higher"
+     ],
+     "modelAnswer": "The old game brings €150 000. The new game has the higher expected value, €180 000."
+    },
+    {
+     "q": "Explain why the studio may still choose the other option.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The chances are only estimates",
+      "With a failure it would lose €150 000",
+      "If the studio has little cash, one failure could end it"
+     ],
+     "modelAnswer": "The percentages are guesses. There is a 40% chance of losing 200 000 − 50 000 = €150 000, which a small studio might not survive. The certain €150 000 is safer."
+    }
+   ],
+   "context": "A studio can develop a new game for €200 000. There is a 60% chance of success with income of €600 000, and a 40% chance of failure with income of €50 000. It could instead improve an old game for €60 000, with a certain income of €210 000."
+  },
+  {
+   "topic": "T3 Toolkit: force field, Porter, Hofstede, Gantt and critical path (HL)",
+   "title": "Planning an event",
+   "parts": [
+    {
+     "q": "Determine the shortest total time and the critical path.",
+     "marks": 2,
+     "commandTerm": "Determine",
+     "points": [
+      "12 days",
+      "A, B, D"
+     ],
+     "modelAnswer": "A, B and D take 3 + 5 + 4 = 12 days. A, C and D take only 9. So the critical path is A, B, D and the event needs 12 days."
+    },
+    {
+     "q": "Calculate the float of activity C and explain what it means.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "3 days",
+      "C can be up to 3 days late without delaying the event"
+     ],
+     "modelAnswer": "C can start after day 3 and must be finished by day 8. It takes 2 days, so it has 3 days of float."
+    },
+    {
+     "q": "Explain what happens if B takes two days longer.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "B is on the critical path",
+      "The event is ready two days later, after 14 days"
+     ],
+     "modelAnswer": "B is critical, so each day of delay moves the end. The event needs 14 days."
+    },
+    {
+     "q": "Outline how a force field analysis could help before the company changes its office to open-plan.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "It lists driving forces for the change, such as lower costs",
+      "It lists restraining forces, such as noise or fear",
+      "Each force gets a weight, so managers see whether to go on and which force to reduce"
+     ],
+     "modelAnswer": "Managers write down the forces for the change (lower rent, more teamwork) and against it (noise, resistance), and give each a number. The sums show how strong the resistance is and where to act first, for example with quiet rooms."
+    }
+   ],
+   "context": "A company plans an event with these activities. A takes 3 days. B takes 5 days and can start only after A. C takes 2 days and can start only after A. D takes 4 days and needs both B and C to be finished."
+  },
+  {
+   "topic": "T4 Toolkit: contribution and simple linear regression (HL)",
+   "title": "Which product earns its place?",
+   "parts": [
+    {
+     "q": "Calculate the contribution per unit of each cake.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Carrot €8",
+      "Chocolate €10"
+     ],
+     "modelAnswer": "18 − 10 = €8 and 25 − 15 = €10."
+    },
+    {
+     "q": "Calculate the total contribution and the profit.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "300 × 8 + 200 × 10 = €4400",
+      "4400 − 3000 = €1400"
+     ],
+     "modelAnswer": "The total contribution is 2400 + 2000 = €4400. The profit is €1400."
+    },
+    {
+     "q": "The owner shares the fixed costs equally, so the carrot cake seems to earn only €900 and the chocolate cake €500. Explain why the owner shouldn't stop making the chocolate cake just because it earns less.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "It still gives a contribution of €2000 to the fixed costs",
+      "The fixed costs of €3000 stay the same",
+      "Without it the bakery would lose €600 a month"
+     ],
+     "modelAnswer": "The chocolate cake pays €2000 towards the fixed costs. If it is dropped, the fixed costs stay, and the result is 2400 − 3000 = −€600."
+    },
+    {
+     "q": "The bakery finds a strong positive correlation (r = 0.92) between advertising and sales. Explain what this shows and what it doesn't show.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Months with more advertising mostly had higher sales",
+      "It doesn't prove that advertising causes the sales, as another factor may explain both"
+     ],
+     "modelAnswer": "High spending on advertising goes with high sales. It isn't proof of a cause: for example, the bakery may advertise more in December, when people buy more cakes anyway."
+    }
+   ],
+   "context": "A bakery makes two cakes. A carrot cake sells for €18 and has variable costs of €10. A chocolate cake sells for €25 and has variable costs of €15. In a month it sells 300 carrot cakes and 200 chocolate cakes. Fixed costs are €3000."
+  }
+ ]
+}

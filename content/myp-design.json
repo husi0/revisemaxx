@@ -1,0 +1,3112 @@
+{
+  "slug": "myp-design",
+  "name": "MYP Design",
+  "description": "MYP design from MYP 1 to MYP 5: product design and digital design taught through the four stages of the design cycle, with the key concepts communication, communities, development and systems. It also covers the four assessment criteria and what each achievement band looks like.",
+  "level": "MYP",
+  "officialUrl": "https://www.ibo.org/programmes/middle-years-programme/curriculum/design/",
+  "topics": [
+    {
+      "name": "MYP 1: Unit overview",
+      "summary": "A typical MYP 1 design year (age 11 to 12) introduces the four stages of the design cycle through one short making task and one short digital task; schools write their own units, so this is a typical example.",
+      "notes": [
+        "The design cycle is learnt as a loop: inquiring and analysing, developing ideas, creating the solution, then evaluating, with what you learn fed back into the next task.",
+        "Routines come first: workshop safety rules, putting tools back, logging in and saving work in named folders, and keeping every sketch, note and test in a design folder because the folder is what gets assessed.",
+        "Making skills: measuring in millimetres with a steel rule, marking out, cutting and sanding softwood, card or acrylic, and joining with glue, nails or simple fixings.",
+        "Digital skills: making a poster, logo or short slideshow for a real audience, choosing readable fonts and colours, and giving credit for any image you did not make.",
+        "Research at this level means asking the client a few questions, running a short survey of classmates, and comparing two or three products that already exist.",
+        "A typical unit might be 'Design a desk tidy for a new MYP 1 student', with key concept communication, related concepts form and function, and global context personal and cultural expression; the four design key concepts are communication, communities, development and systems."
+      ],
+      "definitions": [
+        [
+          "Design cycle",
+          "The four stage process used in MYP design: inquiring and analysing, developing ideas, creating the solution, and evaluating."
+        ],
+        [
+          "Client",
+          "The person or group the solution is being made for, whose needs decide whether the solution works."
+        ],
+        [
+          "Design brief",
+          "A short statement of the problem, who the solution is for, and what it has to do."
+        ]
+      ],
+      "formulas": [
+        "Scale 1:2 means 1 mm on the drawing stands for 2 mm on the real product",
+        "Material cost = cost per metre × length used, in the local currency",
+        "Area of a rectangular sheet = length × width, in mm²"
+      ],
+      "mcq": [
+        {
+          "q": "Which stage of the design cycle comes straight after inquiring and analysing?",
+          "options": [
+            "Evaluating",
+            "Developing ideas",
+            "Creating the solution",
+            "Researching the client"
+          ],
+          "answer": 1,
+          "explanation": "The order is inquiring and analysing, developing ideas, creating the solution, evaluating."
+        },
+        {
+          "q": "In a design task, who is the client?",
+          "options": [
+            "The teacher who marks the work",
+            "The shop that sells the materials",
+            "The person or group the solution is made for",
+            "Anyone who answered the survey"
+          ],
+          "answer": 2,
+          "explanation": "The client is the user whose needs the solution has to meet, and the brief and testing are written around them."
+        },
+        {
+          "q": "Which of these belongs in a design brief?",
+          "options": [
+            "A short statement of the problem, the client and what the solution must do",
+            "A list of every tool in the workshop",
+            "A photograph of the finished product",
+            "The mark the teacher gave"
+          ],
+          "answer": 0,
+          "explanation": "A brief sets out the problem, the user and the purpose. Photographs and marks come later and tool lists belong in the making plan."
+        },
+        {
+          "q": "Before sawing a piece of wood by hand, what should you do first?",
+          "options": [
+            "Take the guard off the machine",
+            "Cut as fast as you can",
+            "Hold the wood with your spare hand",
+            "Clamp the wood in a vice or hold it against a bench hook"
+          ],
+          "answer": 3,
+          "explanation": "Holding the work securely keeps your hands away from the blade and gives a straighter cut."
+        }
+      ],
+      "flashcards": [
+        [
+          "What are the four stages of the design cycle?",
+          "Inquiring and analysing, developing ideas, creating the solution, and evaluating."
+        ],
+        [
+          "What are the four MYP design key concepts?",
+          "Communication, communities, development and systems."
+        ],
+        [
+          "Why keep a design folder?",
+          "Every stage is assessed, so sketches, research, plans, photographs and test results are the evidence for criteria A to D."
+        ],
+        [
+          "What does a 1:2 scale drawing mean?",
+          "The drawing is half size: 100 mm on paper stands for 200 mm on the real product."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe two things a design brief for a desk tidy should include, and state why a brief is useful later in the cycle.",
+          "marks": 3,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Identifies the problem or need the product solves",
+              "keywords": [
+                "problem",
+                "need"
+              ]
+            },
+            {
+              "point": "Identifies the client, user or target audience",
+              "keywords": [
+                "client",
+                "user",
+                "audience",
+                "who the product is for"
+              ]
+            },
+            {
+              "point": "States that the brief guides the specification and later testing",
+              "keywords": [
+                "specification",
+                "success criteria",
+                "test",
+                "judge",
+                "guide"
+              ]
+            }
+          ],
+          "modelAnswer": "The brief should say what the problem is, for example that pens and rulers get lost on a small desk, and who the product is for, in this case a new MYP 1 student with limited desk space. It should also say roughly what the product has to do, such as hold several pens upright. The brief is useful because the specification and the tests at the end are both written from it, so you can check whether the finished desk tidy really solved the problem you started with."
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: The design cycle",
+      "summary": "The four stages that take you from a problem to a tested solution.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "The MYP design cycle has four stages: inquiring and analysing, developing ideas, creating the solution, and evaluating.",
+        "Inquiring and analysing: explain the problem, find out who needs a solution, and research it.",
+        "Developing ideas: write a specification, draw several ideas, choose one and plan it in detail.",
+        "Creating the solution: make a plan of steps, follow it, show skill and record changes.",
+        "Evaluating: test the solution against the specification, and explain how to improve it.",
+        "It is a cycle, so you can go back to an earlier stage at any time."
+      ],
+      "definitions": [
+        [
+          "Design cycle",
+          "A process for solving problems: inquire, develop, create and evaluate."
+        ],
+        [
+          "Target audience",
+          "The people that a solution is designed for."
+        ],
+        [
+          "Prototype",
+          "An early model made to test an idea."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which stage includes research into the problem?",
+          "options": [
+            "Creating the solution",
+            "Evaluating",
+            "Developing ideas",
+            "Inquiring and analysing"
+          ],
+          "answer": 3,
+          "explanation": "You need to understand the problem first."
+        },
+        {
+          "q": "In which stage do you test your product against the specification?",
+          "options": [
+            "Inquiring and analysing",
+            "Developing ideas",
+            "Evaluating",
+            "Creating the solution"
+          ],
+          "answer": 2,
+          "explanation": "You check how far it succeeds."
+        },
+        {
+          "q": "Why is it called a cycle?",
+          "options": [
+            "It is always round",
+            "You can go back and improve at any stage",
+            "It is only for bicycles",
+            "It ends after one try"
+          ],
+          "answer": 1,
+          "explanation": "Testing often leads to new ideas."
+        },
+        {
+          "q": "What should you do before you choose a final design?",
+          "options": [
+            "Develop several ideas",
+            "Make the product",
+            "Write the evaluation",
+            "Paint it"
+          ],
+          "answer": 0,
+          "explanation": "Comparing ideas helps you to pick the best."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name the four stages of the MYP design cycle.",
+          "Inquiring and analysing, developing ideas, creating the solution, evaluating"
+        ],
+        [
+          "Which criterion letter goes with developing ideas?",
+          "Criterion B"
+        ],
+        [
+          "What is a client?",
+          "The person who asks for a design."
+        ],
+        [
+          "What is a design problem?",
+          "A need or situation that a designer tries to solve."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline how you would use the four stages to design a pencil holder for a younger student.",
+          "marks": 4,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Inquire",
+              "keywords": [
+                "ask",
+                "research"
+              ]
+            },
+            {
+              "point": "Develop",
+              "keywords": [
+                "draw",
+                "sketch"
+              ]
+            },
+            {
+              "point": "Create",
+              "keywords": [
+                "make"
+              ]
+            },
+            {
+              "point": "Evaluate",
+              "keywords": [
+                "test"
+              ]
+            }
+          ],
+          "modelAnswer": "First I would ask the student what they need to store and research other holders. Then I would sketch three ideas and choose one with reasons. Next I would plan the steps and make it from card or wood. Finally I would test it for a week, ask the student for feedback and suggest improvements."
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: Safe making and accurate measuring",
+      "summary": "Working safely, choosing tools and marking out before you cut.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Wear eye protection for cutting, drilling and sanding. Tie back long hair and tuck in loose clothes.",
+        "Ask before you use a machine, and use one only after you have been trained. Know where the emergency stop is.",
+        "Carry tools with the point down, and tidy up as you go.",
+        "Measure in millimetres for accuracy: 1 cm = 10 mm.",
+        "Measure twice and cut once. Use a try square for right angles and clamp your work.",
+        "Cut just outside the line, then file or sand to the line."
+      ],
+      "definitions": [
+        [
+          "Risk assessment",
+          "Finding possible dangers and deciding how to reduce them."
+        ],
+        [
+          "Marking out",
+          "Drawing accurate lines on material before you cut."
+        ],
+        [
+          "Tolerance",
+          "How far a measurement may differ from the exact size."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is 7.5 cm in millimetres?",
+          "options": [
+            "7.5 mm",
+            "750 mm",
+            "0.75 mm",
+            "75 mm"
+          ],
+          "answer": 3,
+          "explanation": "Multiply by 10."
+        },
+        {
+          "q": "Which tool checks a right angle?",
+          "options": [
+            "Try square",
+            "Hammer",
+            "File",
+            "Clamp"
+          ],
+          "answer": 0,
+          "explanation": "It is made for marking and checking 90 degrees."
+        },
+        {
+          "q": "A part should be 50 mm with a tolerance of plus or minus 1 mm. Which size is acceptable?",
+          "options": [
+            "48.5 mm",
+            "51.8 mm",
+            "52 mm",
+            "50.6 mm"
+          ],
+          "answer": 3,
+          "explanation": "It lies between 49 and 51 mm."
+        },
+        {
+          "q": "What should you do before you drill a piece of wood?",
+          "options": [
+            "Hold it in one hand",
+            "Take off your apron",
+            "Clamp it and put on eye protection",
+            "Blow the dust away"
+          ],
+          "answer": 2,
+          "explanation": "Clamped work cannot spin."
+        }
+      ],
+      "flashcards": [
+        [
+          "How many millimetres are in one metre?",
+          "1000"
+        ],
+        [
+          "Why clamp your work?",
+          "To stop it from moving and to keep your hands safe."
+        ],
+        [
+          "What is a template?",
+          "A shape that you draw round to make identical parts."
+        ],
+        [
+          "What should you do if a tool is broken?",
+          "Stop using it and tell the teacher."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Identify three risks when you cut and sand a wooden box, and give a way to reduce each.",
+          "marks": 3,
+          "commandTerm": "Identify",
+          "markScheme": [
+            {
+              "point": "Cuts, with control",
+              "keywords": [
+                "saw",
+                "clamp"
+              ]
+            },
+            {
+              "point": "Dust, with control",
+              "keywords": [
+                "dust",
+                "mask"
+              ]
+            },
+            {
+              "point": "Eyes, with control",
+              "keywords": [
+                "goggles",
+                "eye protection"
+              ]
+            }
+          ],
+          "modelAnswer": "The saw could slip and cut a hand, so I would clamp the wood and keep my fingers behind the blade. Sanding makes dust that is bad for the lungs, so I would use a mask and the extractor. Small pieces could fly up, so I would wear goggles."
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: Posters and graphics",
+      "summary": "Using type, colour, layout and images to give a clear message.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Decide on one main message and put it in the largest text.",
+        "Use hierarchy: title first, then key facts, then small details.",
+        "Use strong contrast between text and background so that it can be read from a distance.",
+        "Limit yourself to two fonts and about three colours.",
+        "Leave empty space round important parts, and line things up.",
+        "Use your own pictures or ones you may legally use, and credit the source."
+      ],
+      "definitions": [
+        [
+          "Visual hierarchy",
+          "Arranging parts so that people see the most important one first."
+        ],
+        [
+          "Contrast",
+          "A clear difference, for example between light and dark."
+        ],
+        [
+          "Typography",
+          "The style and arrangement of text."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which combination is easiest to read?",
+          "options": [
+            "Dark blue text on white",
+            "Yellow text on white",
+            "Red text on green",
+            "Grey text on grey"
+          ],
+          "answer": 0,
+          "explanation": "The contrast is strong."
+        },
+        {
+          "q": "What should be the largest text on a poster for an event?",
+          "options": [
+            "The designer's name",
+            "The website address",
+            "The date of printing",
+            "The name of the event"
+          ],
+          "answer": 3,
+          "explanation": "People should understand the topic at once."
+        },
+        {
+          "q": "What does empty space do in a design?",
+          "options": [
+            "Wastes paper",
+            "Hides the message",
+            "Helps important parts to stand out",
+            "Makes the text smaller"
+          ],
+          "answer": 2,
+          "explanation": "The eye goes to things that have room round them."
+        },
+        {
+          "q": "What should you check before you use a picture from the internet?",
+          "options": [
+            "Whether it is square",
+            "Whether you have permission to use it",
+            "Whether it is popular",
+            "Whether it is large"
+          ],
+          "answer": 1,
+          "explanation": "Copyright protects most images."
+        }
+      ],
+      "flashcards": [
+        [
+          "How many fonts are usually enough?",
+          "Two"
+        ],
+        [
+          "What does alignment mean?",
+          "Lining things up along an edge or centre."
+        ],
+        [
+          "What is a serif font?",
+          "A font with small strokes at the ends of the letters."
+        ],
+        [
+          "What is a logo?",
+          "A symbol or design that stands for an organisation."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A poster has six fonts, a busy photo behind the text and no date. Suggest three improvements, with reasons.",
+          "marks": 3,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Fewer fonts",
+              "keywords": [
+                "fonts"
+              ]
+            },
+            {
+              "point": "Plain background or contrast",
+              "keywords": [
+                "contrast",
+                "background"
+              ]
+            },
+            {
+              "point": "Add date",
+              "keywords": [
+                "date"
+              ]
+            }
+          ],
+          "modelAnswer": "I would use only two fonts, so that the poster looks organised. I would put the text on a plain background, because strong contrast makes it easier to read. I would add the date near the title, because people cannot come if they do not know when it is."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Unit overview",
+      "summary": "A typical MYP 2 design year (age 12 to 13) adds proper sketching, user research and a written specification, with one digital product and one made product; schools write their own units, so this is a typical example.",
+      "notes": [
+        "Drawing becomes a tool rather than decoration: isometric and one point perspective sketches, orthographic views with dimensions, and annotation that says what a feature does and why.",
+        "Research is gathered on purpose: short interviews with the client, a survey of users, and analysis of existing products under headings such as function, materials, cost, size and safety.",
+        "The specification appears for the first time as a list of success criteria that can be checked later, for example 'holds at least six pens' rather than 'looks nice'.",
+        "Making skills grow: cutting and shaping sheet material, simple joints, finishing surfaces, and working to a marked out dimension within a stated tolerance.",
+        "Digital work might be a club website page, a vector logo, a short animation or a simple block coded game, planned with a storyboard or wireframe before anything is built.",
+        "A typical unit might be 'Design a web page for a school club', with key concept communication, related concepts collaboration and perspective, and global context identities and relationships."
+      ],
+      "definitions": [
+        [
+          "Success criterion",
+          "A single statement in the specification that can be tested or measured once the solution exists."
+        ],
+        [
+          "Annotation",
+          "Short notes written beside a sketch that explain a feature, a material choice or a size."
+        ],
+        [
+          "Prototype",
+          "An early model or draft version made so that an idea can be tested before the final solution is built."
+        ]
+      ],
+      "formulas": [
+        "Scale 1:5 means 1 mm on the drawing stands for 5 mm on the product",
+        "Percentage who preferred an idea = (number who chose it ÷ number asked) × 100",
+        "Total build time = sum of the times for each step of the plan, in minutes"
+      ],
+      "mcq": [
+        {
+          "q": "What makes a success criterion useful?",
+          "options": [
+            "It says how the designer feels about the idea",
+            "It lists the tools needed",
+            "It can be tested or measured once the solution is made",
+            "It describes the client's hobbies"
+          ],
+          "answer": 2,
+          "explanation": "Criteria are written so the solution can be judged against them later, so they need to be measurable or testable."
+        },
+        {
+          "q": "Which sketch shows the top and two sides of an object on lines drawn at 30° to the horizontal?",
+          "options": [
+            "Isometric sketch",
+            "Orthographic front view",
+            "Flow chart",
+            "Mood board"
+          ],
+          "answer": 0,
+          "explanation": "Isometric drawing uses 30° construction lines to show three faces at once. Orthographic views show one face each."
+        },
+        {
+          "q": "A survey of 25 classmates finds 15 prefer idea B. What percentage prefer idea B?",
+          "options": [
+            "15%",
+            "40%",
+            "50%",
+            "60%"
+          ],
+          "answer": 3,
+          "explanation": "15 ÷ 25 = 0.6, and 0.6 × 100 = 60%."
+        },
+        {
+          "q": "What is a prototype?",
+          "options": [
+            "The final product given to the client",
+            "An early model made so an idea can be tested",
+            "A photograph of a similar product",
+            "A list of materials and costs"
+          ],
+          "answer": 1,
+          "explanation": "A prototype is built to find faults early, while changing the design is still cheap and quick."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is the difference between a brief and a specification?",
+          "The brief states the problem and the client; the specification lists the testable success criteria the solution must meet."
+        ],
+        [
+          "Why annotate a sketch?",
+          "So a reader can tell what each feature does, what it is made from and how big it is, without you explaining it."
+        ],
+        [
+          "What is a wireframe?",
+          "A simple plan of a screen or page showing where content and buttons go, drawn before any design work."
+        ],
+        [
+          "Name three headings for analysing an existing product.",
+          "Function, materials and cost are common ones; size, safety and customer are also used."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain why a designer tests a prototype with the client before making the final solution.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States that testing shows faults or weaknesses while they are still cheap to fix",
+              "keywords": [
+                "fault",
+                "problem",
+                "weakness",
+                "mistake",
+                "fix"
+              ]
+            },
+            {
+              "point": "States that client feedback shows whether the solution meets the user's needs",
+              "keywords": [
+                "client",
+                "user",
+                "feedback",
+                "needs"
+              ]
+            },
+            {
+              "point": "Links testing to the success criteria in the specification",
+              "keywords": [
+                "specification",
+                "success criteria",
+                "criteria"
+              ]
+            }
+          ],
+          "modelAnswer": "A prototype is cheap and quick to change, so testing it early shows faults such as a shelf being too shallow while there is still time to alter the design. Asking the client to use it also shows whether the idea actually suits them, because a designer can be wrong about what a user wants. The feedback is checked against the success criteria in the specification, so the final solution can be judged against evidence rather than opinion."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Drawing for design",
+      "summary": "Sketches, isometric drawings, orthographic views and exploded diagrams.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Quick sketches with notes are the fastest way to test ideas.",
+        "An isometric drawing shows three sides of an object. The horizontal edges are drawn at 30 degrees.",
+        "An orthographic drawing shows separate flat views: front, side and plan (from above).",
+        "An exploded drawing pulls the parts away from each other to show how they fit.",
+        "Add dimensions in millimetres. A scale of 1:2 means that the drawing is half the real size.",
+        "Notes should explain materials, joints, sizes and why you made each choice."
+      ],
+      "definitions": [
+        [
+          "Isometric drawing",
+          "A 3D style of drawing in which horizontal edges are drawn at 30 degrees."
+        ],
+        [
+          "Orthographic drawing",
+          "A set of accurate 2D views of an object."
+        ],
+        [
+          "Exploded drawing",
+          "A drawing that shows the parts separated but in line."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "At what angle are the horizontal edges in an isometric drawing?",
+          "options": [
+            "30 degrees",
+            "45 degrees",
+            "60 degrees",
+            "90 degrees"
+          ],
+          "answer": 0,
+          "explanation": "It is measured from the horizontal."
+        },
+        {
+          "q": "A shelf is 600 mm long. How long is it on a 1:5 drawing?",
+          "options": [
+            "120 mm",
+            "3000 mm",
+            "60 mm",
+            "300 mm"
+          ],
+          "answer": 0,
+          "explanation": "600 ÷ 5 = 120."
+        },
+        {
+          "q": "Which drawing best shows how to put a product together?",
+          "options": [
+            "Plan view",
+            "Colour sketch",
+            "Exploded",
+            "Mood board"
+          ],
+          "answer": 2,
+          "explanation": "You can see each part and where it goes."
+        },
+        {
+          "q": "What does a plan view show?",
+          "options": [
+            "The object from the front",
+            "The object from above",
+            "The inside only",
+            "The cost"
+          ],
+          "answer": 1,
+          "explanation": "It is one of the orthographic views."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name three orthographic views.",
+          "Front, side, plan"
+        ],
+        [
+          "What does 1:1 scale mean?",
+          "The drawing is the same size as the object."
+        ],
+        [
+          "What unit is used on most product drawings?",
+          "Millimetres"
+        ],
+        [
+          "Why add notes to a sketch?",
+          "To explain materials, sizes and choices."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain which types of drawing you would use when you design a small stool, and why.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Sketches for ideas",
+              "keywords": [
+                "sketch"
+              ]
+            },
+            {
+              "point": "Isometric for appearance",
+              "keywords": [
+                "isometric"
+              ]
+            },
+            {
+              "point": "Orthographic for making",
+              "keywords": [
+                "orthographic"
+              ]
+            }
+          ],
+          "modelAnswer": "I would begin with quick sketches to try different shapes. An isometric drawing would show the client what the finished stool looks like. Then I would make an orthographic drawing with exact dimensions, so that somebody could make each part correctly."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Research and design specifications",
+      "summary": "Finding out what is needed and turning it into clear requirements.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Primary research is information you collect yourself, such as interviews, surveys and measuring. Secondary research uses information that already exists.",
+        "Look at existing products and ask what works well and what does not.",
+        "A specification lists what the solution must do. Each point should be possible to test.",
+        "'It must be light' is weak. 'It must weigh less than 500 g' can be tested.",
+        "Useful headings are function, user, size, materials, appearance, cost, safety and environment.",
+        "Give a reason for each point, based on your research."
+      ],
+      "definitions": [
+        [
+          "Design specification",
+          "A list of requirements that a solution must meet."
+        ],
+        [
+          "Primary research",
+          "Information that you collect yourself."
+        ],
+        [
+          "Existing product analysis",
+          "Studying products already made to learn from them."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which specification point can be tested best?",
+          "options": [
+            "It must be strong",
+            "It must look nice",
+            "It must hold 2 kg without bending",
+            "It should be good"
+          ],
+          "answer": 2,
+          "explanation": "You can measure it."
+        },
+        {
+          "q": "Which of these is primary research?",
+          "options": [
+            "Reading a website",
+            "Watching a documentary",
+            "Using a textbook",
+            "Interviewing five users"
+          ],
+          "answer": 3,
+          "explanation": "You collect the information yourself."
+        },
+        {
+          "q": "Why should you study existing products?",
+          "options": [
+            "To copy them exactly",
+            "To make them illegal",
+            "To learn from what works and what fails",
+            "To avoid having to draw"
+          ],
+          "answer": 2,
+          "explanation": "It gives you ideas and warns you of problems."
+        },
+        {
+          "q": "Which heading does 'must cost less than $8 to make' belong to?",
+          "options": [
+            "Cost",
+            "Safety",
+            "Appearance",
+            "User"
+          ],
+          "answer": 0,
+          "explanation": "It sets a limit on money."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is a closed question?",
+          "A question with a fixed set of answers."
+        ],
+        [
+          "What is secondary research?",
+          "Using information that others have collected."
+        ],
+        [
+          "Name four headings for a specification.",
+          "Function, size, materials, cost"
+        ],
+        [
+          "Why give reasons in a specification?",
+          "To show that each point comes from research."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write three specification points that can be tested for a lunch box for a six-year-old, with reasons.",
+          "marks": 4,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Measurable size or strength",
+              "keywords": [
+                "cm",
+                "mm",
+                "1 m"
+              ]
+            },
+            {
+              "point": "Safety",
+              "keywords": [
+                "safe",
+                "sharp"
+              ]
+            },
+            {
+              "point": "Use by a child",
+              "keywords": [
+                "open"
+              ]
+            },
+            {
+              "point": "Reasons",
+              "keywords": [
+                "because"
+              ]
+            }
+          ],
+          "modelAnswer": "It must be no larger than 20 cm by 15 cm by 8 cm, because it has to fit in a small backpack. A six-year-old must be able to open it without help in under ten seconds, because children eat without their parents at school. It must have no sharp edges and use food-safe plastic, because it will be handled every day."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Wireframes and websites",
+      "summary": "Planning pages, writing simple HTML and CSS, and making sites that everyone can use.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A wireframe is a simple plan of a page that shows where things go, without colour or detail.",
+        "A site map shows how pages are linked.",
+        "HTML gives a page its structure: <h1> for a heading, <p> for a paragraph, <a> for a link. CSS controls colour, size and layout.",
+        "Good navigation is clear and is in the same place on each page.",
+        "Accessible sites have alt text on images, strong contrast, clear link text and work with a keyboard.",
+        "Test on a phone as well as a computer, and watch a real user try a task."
+      ],
+      "definitions": [
+        [
+          "Wireframe",
+          "A simple layout plan of a web page or app screen."
+        ],
+        [
+          "Accessibility",
+          "Making something usable by as many people as possible, including people with disabilities."
+        ],
+        [
+          "Alt text",
+          "A written description of an image for people who cannot see it."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What does CSS control?",
+          "options": [
+            "Where a site is stored",
+            "The speed of the internet",
+            "How a page looks",
+            "Who may visit"
+          ],
+          "answer": 2,
+          "explanation": "HTML gives the structure and CSS gives the style."
+        },
+        {
+          "q": "Which link text is the most helpful?",
+          "options": [
+            "Click here",
+            "Download the timetable",
+            "More",
+            "Link"
+          ],
+          "answer": 1,
+          "explanation": "It makes sense on its own, for example when read by a screen reader."
+        },
+        {
+          "q": "What does a wireframe leave out?",
+          "options": [
+            "Colours and final images",
+            "The position of the menu",
+            "Headings",
+            "Buttons"
+          ],
+          "answer": 0,
+          "explanation": "It is about layout only."
+        },
+        {
+          "q": "Which is a good user test?",
+          "options": [
+            "Ask if they like you",
+            "Tell them where to click",
+            "Test it only by yourself",
+            "Ask someone to find the opening times and watch"
+          ],
+          "answer": 3,
+          "explanation": "You see where people get stuck."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does HTML stand for?",
+          "HyperText Markup Language"
+        ],
+        [
+          "Which tag makes the main heading?",
+          "<h1>"
+        ],
+        [
+          "What is a site map?",
+          "A diagram of the pages and how they are linked."
+        ],
+        [
+          "What is responsive design?",
+          "A layout that adapts to different screen sizes."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe a wireframe for the home page of a school library site, and explain two accessibility features.",
+          "marks": 3,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Layout",
+              "keywords": [
+                "top",
+                "menu"
+              ]
+            },
+            {
+              "point": "Main content",
+              "keywords": [
+                "search",
+                "opening"
+              ]
+            },
+            {
+              "point": "Accessibility",
+              "keywords": [
+                "alt text",
+                "contrast",
+                "keyboard"
+              ]
+            }
+          ],
+          "modelAnswer": "The name of the library and a menu are at the top. Below them is a large search box, then the opening times and three new books. All book covers have alt text, so that people who use a screen reader know what they show. The text has strong contrast, which helps people with low vision."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Unit overview",
+      "summary": "A typical MYP 3 design year (age 13 to 14) treats products as systems, adds computer aided design, electronics or programming, and asks for research that is planned rather than collected at random; schools write their own units, so this is a typical example.",
+      "notes": [
+        "Research is now planned: you say what you need to find out, whether it is primary or secondary, who you will get it from, and why it matters to the design.",
+        "Products are analysed in detail rather than described, so each existing product is compared with the others and you state what it suggests for your own solution.",
+        "Computer aided design is used to produce accurate drawings and parts, often sent to a laser cutter or a 3D printer, which forces you to work in real dimensions.",
+        "Electronics or programming work is modelled as a system with an input, a process and an output, for example a sensor, a microcontroller and a buzzer or a screen.",
+        "Sustainability is weighed up using ideas such as rethink, refuse, reduce, reuse, repair and recycle, and by asking where a material comes from and what happens to it after use.",
+        "A typical unit might be 'Design a product or app that cuts waste in the school canteen', with key concept systems, related concepts sustainability and innovation, and global context globalization and sustainability."
+      ],
+      "definitions": [
+        [
+          "Primary research",
+          "Information you gather yourself, such as an interview with the client, a survey, or measurements you take."
+        ],
+        [
+          "Secondary research",
+          "Information gathered by someone else that you find and use, such as an article, a data table or a manufacturer's specification."
+        ],
+        [
+          "System",
+          "A set of parts working together, usually described as an input, a process that acts on it, and an output."
+        ]
+      ],
+      "formulas": [
+        "Volume of a rectangular block = length × width × height, in mm³",
+        "Cost of a 3D print = mass of material used (g) × cost per gram",
+        "Percentage waste = (mass of offcuts ÷ mass of sheet used) × 100"
+      ],
+      "mcq": [
+        {
+          "q": "Which of these is primary research?",
+          "options": [
+            "Reading a review of a similar product",
+            "Watching a video about recycling plastics",
+            "Copying statistics from a government report",
+            "Interviewing the client about what they need"
+          ],
+          "answer": 3,
+          "explanation": "Primary research is collected by you. The other three are all information someone else produced, so they are secondary."
+        },
+        {
+          "q": "In a system, what does the process stage do?",
+          "options": [
+            "Collects the signal from the user or the surroundings",
+            "Changes the input into something useful",
+            "Shows the result to the user",
+            "Supplies the power"
+          ],
+          "answer": 1,
+          "explanation": "Input, process, output: the process acts on the input, for example code deciding that a reading is too high."
+        },
+        {
+          "q": "Cutting parts from a 500 g acrylic sheet leaves 100 g of offcuts. What percentage of the sheet is waste?",
+          "options": [
+            "10%",
+            "15%",
+            "20%",
+            "25%"
+          ],
+          "answer": 2,
+          "explanation": "100 ÷ 500 = 0.2, so 20% of the sheet becomes waste. Nesting parts closer together would lower this."
+        },
+        {
+          "q": "Which of the six Rs means designing so that less material is needed in the first place?",
+          "options": [
+            "Reduce",
+            "Recycle",
+            "Repair",
+            "Refuse"
+          ],
+          "answer": 0,
+          "explanation": "Reduce is about using less material or energy. Recycling and repair deal with the product after it is made."
+        }
+      ],
+      "flashcards": [
+        [
+          "What belongs in a research plan?",
+          "What you need to find out, whether it is primary or secondary, the source, and why the design needs it."
+        ],
+        [
+          "What are the three parts of a system?",
+          "Input, process and output, for example sensor, microcontroller, buzzer."
+        ],
+        [
+          "Why is CAD useful before making?",
+          "It gives accurate dimensions, lets you test fit before cutting, and can send files straight to a laser cutter or 3D printer."
+        ],
+        [
+          "Name the six Rs of sustainable design.",
+          "Rethink, refuse, reduce, reuse, repair and recycle."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain two changes a designer could make to a plastic lunch box so that it has less impact on the environment.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Suggests using less material or a thinner section, reducing resources used",
+              "keywords": [
+                "less material",
+                "reduce",
+                "thinner",
+                "lighter"
+              ]
+            },
+            {
+              "point": "Suggests a recycled, recyclable or renewable material, or a single material so it can be recycled",
+              "keywords": [
+                "recycl",
+                "renewable",
+                "biodegrad",
+                "single material"
+              ]
+            },
+            {
+              "point": "Suggests making it repairable, refillable or longer lasting so it is replaced less often",
+              "keywords": [
+                "repair",
+                "reuse",
+                "refill",
+                "durable",
+                "last longer"
+              ]
+            }
+          ],
+          "modelAnswer": "The box could be redesigned with thinner walls and no unnecessary extra parts, which reduces the amount of plastic used for every unit made. It could also be moulded from a single recyclable polymer rather than two bonded plastics, because mixed materials usually cannot be separated at a recycling plant. Finally, a replaceable seal would let the user repair the box instead of buying a new one, so the product lasts longer and fewer are made."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: CAD and digital making",
+      "summary": "Drawing on a computer, 3D printing and laser cutting.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "CAD (computer-aided design) lets you draw accurately, change parts quickly and view a model from any side. CAM (computer-aided manufacture) uses machines controlled by a computer to make it.",
+        "A 3D printer adds material in layers. A laser cutter removes material by cutting or engraving sheets.",
+        "3D models are often made by extruding a 2D shape, and by joining or subtracting solids.",
+        "A slicer program turns a 3D model into layers and instructions for the printer.",
+        "When you design for 3D printing, think about overhangs, wall thickness and which way up to print.",
+        "Never cut PVC with a laser cutter, because it gives off poisonous gas."
+      ],
+      "definitions": [
+        [
+          "CAD",
+          "Using computer software to design objects."
+        ],
+        [
+          "CAM",
+          "Using computers to control the machines that make parts."
+        ],
+        [
+          "Additive manufacturing",
+          "Making an object by adding layers of material, as in 3D printing."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which process adds material in layers?",
+          "options": [
+            "Laser cutting",
+            "Sawing",
+            "Drilling",
+            "3D printing"
+          ],
+          "answer": 3,
+          "explanation": "The others remove material."
+        },
+        {
+          "q": "What does 'extrude' do in CAD?",
+          "options": [
+            "Deletes the model",
+            "Prints the drawing",
+            "Pulls a 2D shape into 3D",
+            "Changes the colour"
+          ],
+          "answer": 2,
+          "explanation": "A circle becomes a cylinder."
+        },
+        {
+          "q": "Why are steep overhangs a problem in 3D printing?",
+          "options": [
+            "Layers have nothing below to support them",
+            "They use no material",
+            "They are too cold",
+            "They cannot be drawn"
+          ],
+          "answer": 0,
+          "explanation": "The printer may need extra supports."
+        },
+        {
+          "q": "What is one advantage of CAD over drawing by hand?",
+          "options": [
+            "Changes can be made quickly",
+            "It needs no skill",
+            "It always gives good ideas",
+            "It costs nothing"
+          ],
+          "answer": 0,
+          "explanation": "You can edit one size and keep the rest."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does CAM stand for?",
+          "Computer-aided manufacture"
+        ],
+        [
+          "What does a slicer do?",
+          "Turns a 3D model into layers and printer instructions."
+        ],
+        [
+          "Name a material often used in 3D printing.",
+          "PLA"
+        ],
+        [
+          "Name a material that you must not laser cut.",
+          "PVC"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Compare 3D printing and laser cutting for making a small phone stand.",
+          "marks": 4,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "3D printing feature",
+              "keywords": [
+                "layers",
+                "complex"
+              ]
+            },
+            {
+              "point": "Laser cutting feature",
+              "keywords": [
+                "flat",
+                "sheet"
+              ]
+            },
+            {
+              "point": "Difference such as time",
+              "keywords": [
+                "faster",
+                "slower"
+              ]
+            },
+            {
+              "point": "Choice",
+              "keywords": [
+                "choose"
+              ]
+            }
+          ],
+          "modelAnswer": "3D printing builds the stand in layers, so it can have curved and complex shapes, but it may take several hours. Laser cutting is much faster, but it makes flat parts from a sheet that must be joined. I would choose laser cutting for 30 stands, and 3D printing for one stand with a special shape."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Systems: input, process and output",
+      "summary": "Sensors, microcontrollers, flowcharts and feedback.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A system takes an input, processes it and gives an output.",
+        "Sensors such as light, temperature and touch sensors are inputs. Lights, buzzers and motors are outputs.",
+        "A microcontroller, such as a micro:bit or Arduino, runs the program that makes the decisions.",
+        "In a flowchart, an oval is start or end, a parallelogram is input or output, a rectangle is a process, and a diamond is a decision.",
+        "Feedback means that the output affects the input. A thermostat turns heating off when a room is warm enough.",
+        "Test small parts one at a time. It is easier to find mistakes that way."
+      ],
+      "definitions": [
+        [
+          "Input",
+          "Information or a signal that goes into a system."
+        ],
+        [
+          "Microcontroller",
+          "A small computer on one chip that controls a device."
+        ],
+        [
+          "Feedback loop",
+          "When the output of a system is measured and used to control it."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which of these is an input?",
+          "options": [
+            "light sensor",
+            "buzzer",
+            "motor",
+            "lamp"
+          ],
+          "answer": 0,
+          "explanation": "It sends information to the system."
+        },
+        {
+          "q": "Which flowchart shape shows a decision?",
+          "options": [
+            "Oval",
+            "Rectangle",
+            "Circle",
+            "Diamond"
+          ],
+          "answer": 3,
+          "explanation": "It has a yes and a no path."
+        },
+        {
+          "q": "A lamp turns on when it is dark. What is the process?",
+          "options": [
+            "Comparing the light level with a set value",
+            "The light level",
+            "The lamp shining",
+            "The battery"
+          ],
+          "answer": 0,
+          "explanation": "The program decides what to do."
+        },
+        {
+          "q": "Which system uses feedback?",
+          "options": [
+            "A torch with a switch",
+            "An oven that keeps to 180 °C",
+            "A printed poster",
+            "A wall clock without an alarm"
+          ],
+          "answer": 1,
+          "explanation": "It measures the temperature and adjusts the heat."
+        }
+      ],
+      "flashcards": [
+        [
+          "Give two examples of an output.",
+          "A buzzer and a motor"
+        ],
+        [
+          "What does an oval mean in a flowchart?",
+          "Start or end"
+        ],
+        [
+          "What is debugging?",
+          "Finding and fixing mistakes in a program."
+        ],
+        [
+          "What is an algorithm?",
+          "A set of steps for solving a problem."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Design a system that waters a plant automatically. Give the input, process, output and feedback.",
+          "marks": 4,
+          "commandTerm": "Design",
+          "markScheme": [
+            {
+              "point": "Input",
+              "keywords": [
+                "sensor"
+              ]
+            },
+            {
+              "point": "Process",
+              "keywords": [
+                "compare",
+                "below"
+              ]
+            },
+            {
+              "point": "Output",
+              "keywords": [
+                "pump"
+              ]
+            },
+            {
+              "point": "Feedback",
+              "keywords": [
+                "again",
+                "stops"
+              ]
+            }
+          ],
+          "modelAnswer": "The input is a sensor that measures how wet the soil is. The microcontroller checks whether the reading is below a set value. If it is, the output is a pump that runs for three seconds. Then the sensor measures again, so the pump stops when the soil is wet enough."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Sustainable design and the 6 Rs",
+      "summary": "Materials, product life cycles and reducing harm to the environment.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "The 6 Rs are rethink, refuse, reduce, reuse, repair and recycle.",
+        "A life cycle has several stages: raw materials, making, transport, use and end of life. Each one uses energy and creates waste.",
+        "Life cycle assessment (LCA) measures the effect on the environment across all stages.",
+        "Design choices that help: fewer materials, parts that can be replaced, screws and not glue, and recycled or renewable materials.",
+        "Planned obsolescence means designing a product to be replaced soon.",
+        "In a circular economy, products and materials stay in use for as long as possible."
+      ],
+      "definitions": [
+        [
+          "Life cycle assessment",
+          "Studying the environmental effects of a product from raw material to disposal."
+        ],
+        [
+          "Planned obsolescence",
+          "Designing a product to have a short life so that people buy a new one."
+        ],
+        [
+          "Circular economy",
+          "A system in which materials are kept in use and waste is avoided."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which design choice makes a product easier to repair?",
+          "options": [
+            "Sealing the case for good",
+            "Mixing many plastics",
+            "Hiding the battery",
+            "Using screws and not glue"
+          ],
+          "answer": 3,
+          "explanation": "It can be opened without breaking."
+        },
+        {
+          "q": "Which R means not accepting something you do not need?",
+          "options": [
+            "Recycle",
+            "Repair",
+            "Reuse",
+            "Refuse"
+          ],
+          "answer": 3,
+          "explanation": "For example, saying no to a plastic bag."
+        },
+        {
+          "q": "Which stage is likely to use the most energy for a kettle?",
+          "options": [
+            "Packaging",
+            "Shop display",
+            "Use",
+            "Advertising"
+          ],
+          "answer": 2,
+          "explanation": "It heats water many times over several years."
+        },
+        {
+          "q": "Which is an example of reuse?",
+          "options": [
+            "Using a jam jar as a pencil pot",
+            "Melting glass to make new bottles",
+            "Buying two jars",
+            "Throwing a jar away"
+          ],
+          "answer": 0,
+          "explanation": "The object is used again without being broken down."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name the 6 Rs.",
+          "Rethink, refuse, reduce, reuse, repair, recycle"
+        ],
+        [
+          "Name the stages of a product's life cycle.",
+          "Raw materials, making, transport, use, end of life"
+        ],
+        [
+          "Give an example of a renewable material.",
+          "Bamboo, wood from managed forests or cotton"
+        ],
+        [
+          "Why is mixed material hard to recycle?",
+          "The parts must be separated first."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Suggest three changes that would make a plastic toothbrush more sustainable, and explain each.",
+          "marks": 3,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Replaceable head",
+              "keywords": [
+                "head"
+              ]
+            },
+            {
+              "point": "Material change",
+              "keywords": [
+                "bamboo",
+                "recycled"
+              ]
+            },
+            {
+              "point": "Packaging or end of life",
+              "keywords": [
+                "packag",
+                "return"
+              ]
+            }
+          ],
+          "modelAnswer": "The head could be replaceable, so that the handle is kept for years. The handle could be made from bamboo or recycled plastic, so that fewer new raw materials are needed. The packaging could be a small card box, which uses less material and is easy to recycle."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Unit overview",
+      "summary": "A typical MYP 4 design year (age 14 to 15) runs the whole design cycle for a real client, with a prioritized research plan, a measurable specification, a range of ideas and testing that produces data; schools write their own units, so this is a typical example.",
+      "notes": [
+        "Units are longer and you own more of the decisions: you find or are given a client, define the problem yourself and justify why a solution is needed.",
+        "Research is prioritized, so you say which questions matter most and why, and the design brief summarises what the research actually told you rather than listing sources.",
+        "The specification is written from the research, with each criterion traceable to a finding, and it is the yardstick used again in criterion D.",
+        "You generate a range of feasible ideas, not one, present them clearly enough for someone else to interpret, then justify the chosen design against the specification.",
+        "Making is planned properly: a step by step plan with times, tools, materials and safety notes, plus a record of any change made during making and the reason for it.",
+        "A typical unit might be 'Design a solution with a local community partner', with key concept development, related concepts markets and trends and ergonomics, and global context fairness and development."
+      ],
+      "definitions": [
+        [
+          "Feasible design idea",
+          "An idea that could actually be made with the time, skills, tools and materials available."
+        ],
+        [
+          "Planning drawing",
+          "An accurate dimensioned drawing, with materials and construction notes, that someone else could build from."
+        ],
+        [
+          "Design specification",
+          "The list of measurable success criteria the solution must meet, written from the analysed research."
+        ]
+      ],
+      "formulas": [
+        "Mean user rating out of 5 = sum of all ratings ÷ number of users",
+        "Total material cost = Σ (quantity × unit cost) for every part",
+        "Scale factor = length on the drawing ÷ length on the real product"
+      ],
+      "mcq": [
+        {
+          "q": "What makes a design idea feasible?",
+          "options": [
+            "It is the most unusual of the ideas",
+            "It can be made with the time, skills and materials available",
+            "It is drawn in colour and neatly",
+            "The client has seen something like it before"
+          ],
+          "answer": 1,
+          "explanation": "Feasible means buildable in your situation. Novelty and presentation are judged separately."
+        },
+        {
+          "q": "Five users rate a prototype 3, 4, 4, 5 and 4 out of 5. What is the mean rating?",
+          "options": [
+            "3.8",
+            "4.4",
+            "4.2",
+            "4.0"
+          ],
+          "answer": 3,
+          "explanation": "The ratings total 20, and 20 ÷ 5 = 4.0."
+        },
+        {
+          "q": "Which of these belongs in a logical making plan?",
+          "options": [
+            "The order of steps with the time and resources each one needs",
+            "The client's contact details",
+            "A mood board of colours",
+            "A list of every idea you rejected"
+          ],
+          "answer": 0,
+          "explanation": "The plan has to be good enough for a classmate to follow, so it needs sequence, timing and resources."
+        },
+        {
+          "q": "Why does a designer justify the chosen design idea?",
+          "options": [
+            "To fill space in the design folder",
+            "To show which drawing is neatest",
+            "To show it meets the specification better than the other ideas",
+            "To avoid having to test it later"
+          ],
+          "answer": 2,
+          "explanation": "Justification means giving reasons tied to the specification and the client, not simply naming a preference."
+        }
+      ],
+      "flashcards": [
+        [
+          "Where should every success criterion come from?",
+          "A finding in the research, so the specification can be defended and used for testing later."
+        ],
+        [
+          "How many ideas does criterion B expect?",
+          "A range of feasible ideas presented clearly enough for others to interpret, with one chosen and justified."
+        ],
+        [
+          "What should a making plan contain?",
+          "Steps in order, with time, tools, materials and safety notes, detailed enough for a peer to follow."
+        ],
+        [
+          "What do you do if you change the design while making?",
+          "Record the change with a photograph or note and explain why, because criterion C credits justified changes."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A student has written the success criterion 'the product should look modern'. Explain why this criterion is weak and describe how to rewrite it.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States that the criterion cannot be measured or tested objectively",
+              "keywords": [
+                "measur",
+                "test",
+                "objective",
+                "subjective",
+                "opinion"
+              ]
+            },
+            {
+              "point": "States that it is not linked to evidence from the research or the client",
+              "keywords": [
+                "research",
+                "client",
+                "evidence",
+                "finding"
+              ]
+            },
+            {
+              "point": "Rewrites it so it can be checked, for example naming a style, material, finish or a user rating target",
+              "keywords": [
+                "rating",
+                "survey",
+                "material",
+                "finish",
+                "colour",
+                "specific"
+              ]
+            }
+          ],
+          "modelAnswer": "The criterion is weak because 'modern' means different things to different people, so nobody could test fairly whether the finished product met it. It also comes from the student rather than from the research, so there is no evidence behind it. A better version would be measurable and traceable, for example 'at least eight out of ten target users rate the appearance 4 or 5 out of 5 for fitting a modern kitchen', which can be checked with a short user trial in criterion D."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Clients and the design brief",
+      "summary": "Finding a real need and agreeing what a project should achieve.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A client asks for the design. The user is the person who will use it. They may be different people.",
+        "Good interviews use open questions, such as 'Tell me about the last time you...', and follow up with 'why?'",
+        "A design brief is a short statement of the problem, the user, the context and the limits. It should not say what the solution is.",
+        "'Design a chair' is narrow. 'Help visitors to rest while they wait' leaves room for ideas.",
+        "Limits, or constraints, include time, budget, materials, size and rules.",
+        "Empathy means seeing the problem from the user's side. Watching people often shows needs that they do not mention."
+      ],
+      "definitions": [
+        [
+          "Design brief",
+          "A short statement of the problem to be solved, for whom, and within what limits."
+        ],
+        [
+          "Constraint",
+          "A limit that a design must work within."
+        ],
+        [
+          "Empathy",
+          "Understanding a situation from another person's point of view."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which interview question is open?",
+          "options": [
+            "Do you own a bag?",
+            "Is your bag blue?",
+            "Have you got ten books?",
+            "How do you carry your books?"
+          ],
+          "answer": 3,
+          "explanation": "It invites a full answer."
+        },
+        {
+          "q": "A charity asks for a toy for children in hospital. Who are the users?",
+          "options": [
+            "The charity",
+            "The designer",
+            "The children",
+            "The shop"
+          ],
+          "answer": 2,
+          "explanation": "The charity is the client."
+        },
+        {
+          "q": "Which brief leaves the most room for ideas?",
+          "options": [
+            "Make a red jar opener",
+            "Help older people to open jars more easily",
+            "Make a 10 cm metal tool",
+            "Copy this opener"
+          ],
+          "answer": 1,
+          "explanation": "It states a need and not a solution."
+        },
+        {
+          "q": "Which of these is a constraint?",
+          "options": [
+            "It must be finished in six weeks",
+            "It could be fun",
+            "People like music",
+            "Ideas are welcome"
+          ],
+          "answer": 0,
+          "explanation": "It limits the project."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is the difference between client and user?",
+          "The client asks for the design. The user uses it."
+        ],
+        [
+          "What should a brief not include?",
+          "The solution"
+        ],
+        [
+          "Why observe users as well as asking them?",
+          "They may not notice or mention some problems."
+        ],
+        [
+          "What are stakeholders?",
+          "Everyone who is affected by the design."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a design brief for this problem: students leave wet umbrellas on the floor by the school entrance.",
+          "marks": 4,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Problem",
+              "keywords": [
+                "wet",
+                "slip"
+              ]
+            },
+            {
+              "point": "Users",
+              "keywords": [
+                "students"
+              ]
+            },
+            {
+              "point": "Constraints",
+              "keywords": [
+                "must"
+              ]
+            },
+            {
+              "point": "No fixed solution",
+              "keywords": [
+                "way"
+              ]
+            }
+          ],
+          "modelAnswer": "On rainy days, students leave wet umbrellas on the floor by the entrance, and people could slip. The school needs a way to store about 60 wet umbrellas safely, so that each student can find their own quickly. It must fit in a space of 2 m by 0.5 m, cost less than $100 and be ready in eight weeks."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Ergonomics and anthropometrics",
+      "summary": "Designing for real bodies, and using percentiles to choose sizes.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Ergonomics is about making products comfortable, safe and easy to use. Anthropometrics is data about body sizes.",
+        "A percentile shows the share of people at or below a measurement. The 95th percentile height is a height that 95% of people do not exceed.",
+        "For clearance, such as a doorway, design for large people (95th percentile or above).",
+        "For reach, such as a shelf or switch, design for people with a short reach (5th percentile).",
+        "Where people differ a lot, make the product adjustable, usually from the 5th to the 95th percentile.",
+        "The 'average person' is a poor target. A design for the 50th percentile may suit few people well."
+      ],
+      "definitions": [
+        [
+          "Ergonomics",
+          "Designing products and spaces to fit the people who use them."
+        ],
+        [
+          "Anthropometrics",
+          "Data on the measurements of the human body."
+        ],
+        [
+          "Percentile",
+          "A value at or below which a given percentage of people fall."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which percentile should guide the height of an emergency button?",
+          "options": [
+            "95th percentile reach",
+            "5th percentile reach",
+            "50th percentile height",
+            "99th percentile weight"
+          ],
+          "answer": 1,
+          "explanation": "If people with the shortest reach can press it, almost everyone can."
+        },
+        {
+          "q": "Why make a desk chair adjustable?",
+          "options": [
+            "To raise the price",
+            "To fit a wide range of body sizes",
+            "To use more parts",
+            "To suit only tall people"
+          ],
+          "answer": 1,
+          "explanation": "One fixed height would suit only some people."
+        },
+        {
+          "q": "A door is designed for the 95th percentile height. About what share of people are taller?",
+          "options": [
+            "5%",
+            "95%",
+            "50%",
+            "45%"
+          ],
+          "answer": 0,
+          "explanation": "95% are at or below that height."
+        },
+        {
+          "q": "Which is an ergonomic feature of a pair of scissors?",
+          "options": [
+            "A bright price label",
+            "A long name",
+            "Soft handles shaped for the hand",
+            "A shiny box"
+          ],
+          "answer": 2,
+          "explanation": "It makes them more comfortable to use."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does the 50th percentile mean?",
+          "Half of people are at or below it."
+        ],
+        [
+          "Which percentile range is often used for adjustable products?",
+          "5th to 95th"
+        ],
+        [
+          "Give an example of clearance.",
+          "The height of a doorway or the space for legs under a desk."
+        ],
+        [
+          "What is inclusive design?",
+          "Design that as many people as possible can use."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how you would use anthropometric data to design a table for students aged 12 to 16.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Relevant measurement",
+              "keywords": [
+                "knee",
+                "elbow"
+              ]
+            },
+            {
+              "point": "Percentile for clearance",
+              "keywords": [
+                "95th"
+              ]
+            },
+            {
+              "point": "Adjustable or range",
+              "keywords": [
+                "adjust"
+              ]
+            },
+            {
+              "point": "Data for right group",
+              "keywords": [
+                "age"
+              ]
+            }
+          ],
+          "modelAnswer": "I would find data for the 12 to 16 age group and not for adults. The space under the table must clear the 95th percentile knee height, so that tall students can sit comfortably. The table top should be near elbow height, which varies a lot, so I would make the legs adjustable to suit smaller students as well."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Planning and managing the making",
+      "summary": "Step plans, Gantt charts, quality control and recording changes.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A good plan lists the steps in order with time, tools, materials, safety and quality checks.",
+        "Another person should be able to follow your plan and make the product.",
+        "A Gantt chart shows tasks as bars on a timeline, so that you can see which overlap.",
+        "Some tasks depend on others: paint must dry before you assemble.",
+        "Quality control means checking parts during making, for example measuring each leg.",
+        "Record every change with a reason. Changes are normal, and they show your thinking."
+      ],
+      "definitions": [
+        [
+          "Gantt chart",
+          "A bar chart that shows tasks against time."
+        ],
+        [
+          "Quality control",
+          "Checking parts during making to be sure they meet the standard."
+        ],
+        [
+          "Dependency",
+          "When one task cannot start until another is finished."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What does a Gantt chart show best?",
+          "options": [
+            "The cost of materials",
+            "How a product looks",
+            "The user's opinion",
+            "When tasks happen and which overlap"
+          ],
+          "answer": 3,
+          "explanation": "Time runs along one side."
+        },
+        {
+          "q": "Which is a quality check?",
+          "options": [
+            "Paint the shelf",
+            "Buy the wood",
+            "Measure each shelf to within 1 mm",
+            "Sweep the floor"
+          ],
+          "answer": 2,
+          "explanation": "It compares the part with a standard."
+        },
+        {
+          "q": "Glue takes 24 hours to dry before sanding. What is this?",
+          "options": [
+            "A constraint on size",
+            "A dependency",
+            "A percentile",
+            "A user need"
+          ],
+          "answer": 1,
+          "explanation": "Sanding has to wait for the glue."
+        },
+        {
+          "q": "What should you do if you change your plan?",
+          "options": [
+            "Record the change and the reason",
+            "Hide it",
+            "Start the project again",
+            "Rewrite the plan as if nothing happened"
+          ],
+          "answer": 0,
+          "explanation": "Explaining changes is part of making."
+        }
+      ],
+      "flashcards": [
+        [
+          "What should each step in a plan include?",
+          "Time, tools, materials, safety and a check"
+        ],
+        [
+          "How can you test whether a plan is clear?",
+          "Ask someone else to follow it."
+        ],
+        [
+          "What is batch production?",
+          "Making a set number of the same product together."
+        ],
+        [
+          "What is a jig?",
+          "A device that holds work in place so that parts come out the same."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a five-step plan for making a simple picture frame, with one safety point and two quality checks.",
+          "marks": 4,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Mark and cut",
+              "keywords": [
+                "cut"
+              ]
+            },
+            {
+              "point": "Safety",
+              "keywords": [
+                "goggles",
+                "clamp"
+              ]
+            },
+            {
+              "point": "Quality check",
+              "keywords": [
+                "check",
+                "measure"
+              ]
+            },
+            {
+              "point": "Join and finish",
+              "keywords": [
+                "glue",
+                "sand"
+              ]
+            }
+          ],
+          "modelAnswer": "1. Mark out four pieces and measure each one again as a check (10 minutes). 2. Clamp the wood, put on goggles and cut the corners at 45 degrees (20 minutes). 3. Put the pieces together without glue and check that the corners are square. 4. Glue the joints and clamp them until the next day. 5. Sand and varnish the frame (30 minutes and drying time)."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Unit overview",
+      "summary": "A typical MYP 5 design year (age 15 to 16) is one or two long independent projects in which you run the full cycle for a named client and defend every decision with evidence; schools write their own units, so this is a typical example.",
+      "notes": [
+        "You take charge of the whole cycle: finding the client, defining and justifying the need, planning the research, writing the brief and specification, making, testing and evaluating.",
+        "Schools that enter students for MYP certification submit design work as an eportfolio marked against the same four criteria, so the quality of the folder evidence matters as much as the product itself.",
+        "Research is detailed and prioritized, and several existing products are analysed in depth so that each one feeds a specific point into the specification.",
+        "Success criteria are written so they generate data when tested, for example a load in grams, a time in seconds or a user rating, which makes the criterion D evaluation evidence based.",
+        "Technical skill is judged on the finished solution, so practice pieces, careful marking out and a recorded reason for every change made during making are all worth the time.",
+        "A typical unit might be 'Design and make a product or digital solution that helps a named client live more sustainably', with key concept development, related concepts sustainability and evaluation, and global context globalization and sustainability."
+      ],
+      "definitions": [
+        [
+          "Research plan",
+          "A table or list setting out what you will find out, from which primary or secondary source, in what order of importance, and why the design needs it."
+        ],
+        [
+          "Justification",
+          "A reason that links a decision to evidence, usually the research, the specification or the client's needs."
+        ],
+        [
+          "Critical evaluation",
+          "Judging the solution against each success criterion using test data, saying where it succeeded, where it fell short and why."
+        ]
+      ],
+      "formulas": [
+        "Percentage of success criteria met = (criteria met ÷ total criteria) × 100",
+        "Mean of repeated test measurements = sum of readings ÷ number of readings",
+        "Project cost = cost of materials + consumables + any outsourced work"
+      ],
+      "mcq": [
+        {
+          "q": "What makes a testing method strong in criterion D?",
+          "options": [
+            "It asks the client whether they like the product",
+            "It is carried out after the project deadline",
+            "It produces data that can be compared with the success criteria",
+            "It repeats the research already done in criterion A"
+          ],
+          "answer": 2,
+          "explanation": "Detailed and relevant testing generates data, so each criterion can be judged with evidence rather than opinion."
+        },
+        {
+          "q": "Why should changes made during making be recorded and justified?",
+          "options": [
+            "Criterion C gives credit for changes that are fully justified",
+            "Changes always lose marks",
+            "The plan may never be altered once written",
+            "The client has to approve every cut"
+          ],
+          "answer": 0,
+          "explanation": "Criterion C expects you to follow a plan and to explain and justify any departure from it."
+        },
+        {
+          "q": "A solution meets 9 of its 12 success criteria. What percentage is that?",
+          "options": [
+            "66%",
+            "70%",
+            "80%",
+            "75%"
+          ],
+          "answer": 3,
+          "explanation": "9 ÷ 12 = 0.75, so 75% of the criteria were met."
+        },
+        {
+          "q": "Which best describes a detailed design brief?",
+          "options": [
+            "A sketch of the final product",
+            "A short summary of the analysed research, the problem, the client and what the solution must achieve",
+            "A list of the tools you will use",
+            "A timetable for the making stage"
+          ],
+          "answer": 1,
+          "explanation": "The brief closes criterion A by summarising what the research showed and what the solution therefore has to do."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is the design folder or eportfolio for?",
+          "It is the evidence for criteria A, B and D and for the planning in C, so stages that are not documented cannot be credited."
+        ],
+        [
+          "How should success criteria be worded in MYP 5?",
+          "So that testing produces data, for example a mass held, a time taken or a user rating, not an opinion."
+        ],
+        [
+          "What does 'critically evaluate' ask for?",
+          "A judgment against each success criterion using test data, including where the solution fell short and why."
+        ],
+        [
+          "Name two things criterion D asks about beyond the product working.",
+          "How the solution could be improved, and the impact of the solution on the client or target audience."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe how a student could test whether a made storage unit meets the criterion 'holds at least 5 kg without bending more than 2 mm', and explain why this test is better than asking the client for an opinion.",
+          "marks": 4,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Describes loading the unit with a known mass, for example weights totalling 5 kg",
+              "keywords": [
+                "5 kg",
+                "weight",
+                "mass",
+                "load"
+              ]
+            },
+            {
+              "point": "Describes measuring the deflection with a rule or gauge before and after loading",
+              "keywords": [
+                "measure",
+                "rule",
+                "gauge",
+                "deflect",
+                "bend",
+                "mm"
+              ]
+            },
+            {
+              "point": "States that repeats or several loading points make the result reliable",
+              "keywords": [
+                "repeat",
+                "again",
+                "reliab",
+                "average",
+                "mean"
+              ]
+            },
+            {
+              "point": "States that the test gives data that can be compared directly with the criterion",
+              "keywords": [
+                "data",
+                "compare",
+                "criteri",
+                "evidence",
+                "objective"
+              ]
+            }
+          ],
+          "modelAnswer": "Place known weights on the shelf until they total 5 kg, spreading them along the shelf as a user would. Measure the height of the shelf centre above the bench with a steel rule or a dial gauge before loading and again under load, and work out the difference. Repeat the test two or three times and take the mean so a single odd reading does not decide the result. This is better than asking the client because it produces a number in millimetres that can be compared straight against the 2 mm limit in the specification, while an opinion cannot show whether the criterion was met."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Product analysis",
+      "summary": "Studying a product in depth to understand why it is made the way it is.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "ACCESS FM is a checklist for analysis: aesthetics, cost, customer, environment, size, safety, function, materials.",
+        "For each heading, say what you notice, and then why the designer may have chosen it.",
+        "Taking a product apart (with permission, and unplugged) shows how it is made and joined.",
+        "Compare two or three products by using the same criteria. A table with scores helps, but explain the scores.",
+        "Weighting means giving the most important criteria a bigger effect on the total.",
+        "Finish with what you will use in your own design and what you will avoid."
+      ],
+      "definitions": [
+        [
+          "ACCESS FM",
+          "A checklist: aesthetics, cost, customer, environment, size, safety, function, materials."
+        ],
+        [
+          "Aesthetics",
+          "How a product looks and feels."
+        ],
+        [
+          "Weighted matrix",
+          "A table that compares options by criteria, with more important ones counting for more."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What does the F in ACCESS FM stand for?",
+          "options": [
+            "Finish",
+            "Factory",
+            "Fashion",
+            "Function"
+          ],
+          "answer": 3,
+          "explanation": "It asks what the product does and how well."
+        },
+        {
+          "q": "Which comment is the strongest analysis?",
+          "options": [
+            "It has a base",
+            "It is black",
+            "The rubber base stops it from slipping on wet surfaces",
+            "I like it"
+          ],
+          "answer": 2,
+          "explanation": "It links a feature to its purpose."
+        },
+        {
+          "q": "Criterion A has weight 3 and criterion B has weight 1. A product scores 4 for A and 2 for B. What is its total?",
+          "options": [
+            "6",
+            "14",
+            "10",
+            "24"
+          ],
+          "answer": 1,
+          "explanation": "3 × 4 + 1 × 2 = 14."
+        },
+        {
+          "q": "What should you do last in a product analysis?",
+          "options": [
+            "Say what it means for your own design",
+            "Count the words",
+            "Throw the product away",
+            "Change the scores"
+          ],
+          "answer": 0,
+          "explanation": "The analysis should help you to decide."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does aesthetics mean?",
+          "How a product looks and feels."
+        ],
+        [
+          "Why use the same criteria for every product?",
+          "So that the comparison is fair."
+        ],
+        [
+          "What is reverse engineering?",
+          "Taking a product apart to learn how it works or is made."
+        ],
+        [
+          "Give a question about the customer.",
+          "Who would buy this, and why?"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Analyse a reusable water bottle under three ACCESS FM headings, and state one lesson for your own design.",
+          "marks": 4,
+          "commandTerm": "Analyse",
+          "markScheme": [
+            {
+              "point": "First heading",
+              "keywords": [
+                "material",
+                "function"
+              ]
+            },
+            {
+              "point": "Second heading",
+              "keywords": [
+                "size",
+                "safety",
+                "cost"
+              ]
+            },
+            {
+              "point": "Third heading",
+              "keywords": [
+                "environment",
+                "customer",
+                "aesthetic"
+              ]
+            },
+            {
+              "point": "Lesson",
+              "keywords": [
+                "my design",
+                "my own"
+              ]
+            }
+          ],
+          "modelAnswer": "Materials: it is made of stainless steel, which does not rust easily and keeps no taste. Size: it is 7 cm wide, so it fits in most bag pockets and bike holders. Environment: it replaces many single-use bottles, and steel can be recycled. In my own design I would copy the narrow width, but I would make the opening wider so that it is easier to clean."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Prototyping and iteration",
+      "summary": "Building quick models, learning from them and improving step by step.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A prototype answers a question. Decide on the question before you build.",
+        "Low-fidelity prototypes, such as paper or card, are quick and cheap. High-fidelity ones look and work like the final product.",
+        "Iteration means repeating a cycle of making, testing and changing.",
+        "Change one thing at a time, so that you know what caused the difference.",
+        "Early failure is useful, because changes are cheap at the start and expensive at the end.",
+        "Keep each version, with photos, dates, test results and reasons."
+      ],
+      "definitions": [
+        [
+          "Iteration",
+          "Repeating a process to improve a design step by step."
+        ],
+        [
+          "Low-fidelity prototype",
+          "A quick, simple model used to test an idea early."
+        ],
+        [
+          "Proof of concept",
+          "A model that shows that an idea can work."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "You want to know whether an app menu makes sense. What should you build first?",
+          "options": [
+            "The finished app",
+            "A metal model",
+            "A paper version",
+            "An advert"
+          ],
+          "answer": 2,
+          "explanation": "It is quick, and easy to change."
+        },
+        {
+          "q": "Why change only one feature between two tests?",
+          "options": [
+            "To save paper",
+            "To know what caused the difference",
+            "To finish later",
+            "To confuse users"
+          ],
+          "answer": 1,
+          "explanation": "If you change two, you cannot tell which one helped."
+        },
+        {
+          "q": "When is it cheapest to change a design?",
+          "options": [
+            "After it is sold",
+            "At the start",
+            "During mass production",
+            "When packaging is printed"
+          ],
+          "answer": 1,
+          "explanation": "Little time and money has been spent."
+        },
+        {
+          "q": "What is a high-fidelity prototype good for?",
+          "options": [
+            "Testing how the final product works and feels",
+            "Collecting a first set of wild ideas",
+            "Writing the brief",
+            "Choosing a client"
+          ],
+          "answer": 0,
+          "explanation": "It is close to the real thing."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does 'iterate' mean?",
+          "To repeat and improve."
+        ],
+        [
+          "What should you decide before building a prototype?",
+          "What question it should answer."
+        ],
+        [
+          "Give two materials for a quick model.",
+          "Card and foam"
+        ],
+        [
+          "What should you record for each version?",
+          "What changed, why, and the test results."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe two iterations of a cardboard laptop stand. Give the test, result and change for each.",
+          "marks": 4,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "First test and result",
+              "keywords": [
+                "bent",
+                "slipped",
+                "collapsed"
+              ]
+            },
+            {
+              "point": "First change",
+              "keywords": [
+                "added",
+                "changed"
+              ]
+            },
+            {
+              "point": "Second test",
+              "keywords": [
+                "second",
+                "again"
+              ]
+            },
+            {
+              "point": "Second result or change",
+              "keywords": [
+                "angle",
+                "held"
+              ]
+            }
+          ],
+          "modelAnswer": "In the first version I put a 2 kg laptop on the stand and the front bent. I added a second layer with the lines in the card running the other way. In the second test it held 2 kg for an hour, but the user said that the screen was too low. I changed the angle from 15 to 25 degrees, and the user could then sit up straight."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Testing and evaluating a solution",
+      "summary": "Planning fair tests, using the results and judging the impact.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Write a test for every point in the specification. Say what you will measure, how, and what counts as success.",
+        "Use different kinds of test: performance tests, user trials, expert opinion and comparison with other products.",
+        "Collect numbers and comments. Test with real users from your target audience.",
+        "Say clearly which points were met, partly met or not met, with evidence.",
+        "Suggest precise improvements that come from the results.",
+        "Explain the impact on the client and users, and any effect on society or the environment."
+      ],
+      "definitions": [
+        [
+          "User trial",
+          "A test in which people from the target audience use the product."
+        ],
+        [
+          "Success criteria",
+          "The standards used to decide whether a solution works."
+        ],
+        [
+          "Impact",
+          "The difference that a solution makes to its users and others."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which test suits 'must hold 5 kg'?",
+          "options": [
+            "Ask if it looks strong",
+            "Weigh the product",
+            "Add weights up to 5 kg and record any bending",
+            "Take a photo"
+          ],
+          "answer": 2,
+          "explanation": "It measures the exact requirement."
+        },
+        {
+          "q": "Who should take part in a user trial?",
+          "options": [
+            "People from the target audience",
+            "Only your best friends",
+            "Only the designer",
+            "Nobody"
+          ],
+          "answer": 0,
+          "explanation": "They have the needs that the product is meant for."
+        },
+        {
+          "q": "Which statement is the best evaluation?",
+          "options": [
+            "Everyone loved it",
+            "8 of 10 users opened it in under 5 seconds, so this point was met",
+            "It works",
+            "I am pleased with it"
+          ],
+          "answer": 1,
+          "explanation": "It gives data and a judgement."
+        },
+        {
+          "q": "Which improvement is the most precise?",
+          "options": [
+            "Make it better",
+            "Change the design",
+            "Use another colour some day",
+            "Make the handle 10 mm wider, because 4 users said it dug into the hand"
+          ],
+          "answer": 3,
+          "explanation": "It says what, how much and why."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name three types of test.",
+          "Performance test, user trial, expert opinion"
+        ],
+        [
+          "What should each test be linked to?",
+          "A point in the specification."
+        ],
+        [
+          "Why use both numbers and comments?",
+          "Numbers show how much, and comments explain why."
+        ],
+        [
+          "What does 'partly met' need?",
+          "Evidence of what worked and what did not."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A school bench must seat 4 students, cost under $60 and last outdoors. It seats 4, cost $72 and shows no damage after two months outside. Evaluate it.",
+          "marks": 4,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Met: seats 4",
+              "keywords": [
+                "seats 4",
+                "seats four"
+              ]
+            },
+            {
+              "point": "Not met: cost",
+              "keywords": [
+                "72",
+                "not met"
+              ]
+            },
+            {
+              "point": "Partly met or limited evidence",
+              "keywords": [
+                "two months",
+                "winter"
+              ]
+            },
+            {
+              "point": "Improvement",
+              "keywords": [
+                "cheaper",
+                "reduce"
+              ]
+            }
+          ],
+          "modelAnswer": "The bench seats 4 students, so that point was met. The cost of $72 is $12 over the limit, so that point was not met. There was no damage after two months, which is a good sign, but this is too short to prove that it will last through a winter. I would use cheaper wood for the parts that nobody sees, to reduce the cost, and check the bench again after a year."
+        }
+      ]
+    },
+    {
+      "name": "Criterion A",
+      "summary": "Criterion A, Inquiring and analysing, assesses how well you explain and justify the need for a solution, plan and prioritize your research, analyse existing products, and summarise all of it in a design brief.",
+      "notes": [
+        "The four strands in MYP year 5 are: explain and justify the need for a solution for a client or target audience; identify and prioritize the primary and secondary research needed; analyse a range of existing products that could inspire the solution; and develop a detailed design brief that summarises the analysis of the research.",
+        "Band 1 to 2: you state the need, state some of the research needed with help, state the main features of one existing product, and produce a brief that just states findings.",
+        "Band 3 to 4: you outline the need, outline relevant research, describe the main features of a few existing products, and write a brief that outlines the analysis.",
+        "Band 5 to 6: you explain the need, build a research plan that identifies and prioritizes primary and secondary research, analyse a range of existing products, and write a brief that summarises the analysis.",
+        "Band 7 to 8: you explain and justify the need, build a detailed and prioritized research plan, analyse a range of existing products in detail, and write a detailed brief that pulls the whole analysis together.",
+        "To score highly, interview or survey a real client rather than guessing, say why each piece of research matters before you do it, and finish every product analysis with a sentence on what it means for your own design."
+      ],
+      "definitions": [
+        [
+          "Need",
+          "The reason a solution is required, explained from the client's situation rather than assumed."
+        ],
+        [
+          "Prioritized research",
+          "Research ordered by how much the design depends on it, so the most important questions are answered first."
+        ],
+        [
+          "Product analysis",
+          "Breaking an existing product down by function, materials, cost, size, safety and user, and drawing conclusions for your own design."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the title of criterion A in MYP design?",
+          "options": [
+            "Inquiring and analysing",
+            "Knowing and understanding",
+            "Developing ideas",
+            "Evaluating"
+          ],
+          "answer": 0,
+          "explanation": "A is Inquiring and analysing. B is Developing ideas, C is Creating the solution and D is Evaluating."
+        },
+        {
+          "q": "Which of these matches the top band of the first strand of criterion A?",
+          "options": [
+            "Stating that a solution is needed",
+            "Listing the websites you read",
+            "Explaining and justifying the need for a solution for a named client",
+            "Making a prototype to show the client"
+          ],
+          "answer": 2,
+          "explanation": "The verbs rise from state to outline to explain to explain and justify, so the top band needs reasons and evidence for the need."
+        },
+        {
+          "q": "A student describes three existing products but never compares them or says what each one suggests for their own design. Which band fits best?",
+          "options": [
+            "1 to 2",
+            "3 to 4",
+            "5 to 6",
+            "7 to 8"
+          ],
+          "answer": 1,
+          "explanation": "Describing the main features of a few products is band 3 to 4. Analysis, which means comparing and drawing conclusions, is needed for 5 to 6 and above."
+        },
+        {
+          "q": "What should a research plan do?",
+          "options": [
+            "List every website you visited",
+            "Show the final chosen design",
+            "Record the steps taken while making",
+            "Identify and prioritize the primary and secondary research the design needs"
+          ],
+          "answer": 3,
+          "explanation": "The plan is written before the research and shows what you will find out, from where, and in what order of importance."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name the four strands of criterion A.",
+          "Explain and justify the need; identify and prioritize primary and secondary research; analyse a range of existing products; develop a detailed design brief."
+        ],
+        [
+          "What separates 'describe' from 'analyse' in a product study?",
+          "Describing lists features; analysing compares products and says what each feature means for your own solution."
+        ],
+        [
+          "What does the design brief do at the end of criterion A?",
+          "It summarises the analysed research into the problem, the client and what the solution must achieve."
+        ],
+        [
+          "Give two primary research methods for criterion A.",
+          "A client interview and a user survey; measuring or testing an existing product also counts."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A student collected plenty of research but reached only band 3 to 4 in criterion A. Explain three changes that would move the work towards band 7 to 8.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States that the need must be explained and justified with evidence from the client, not simply outlined",
+              "keywords": [
+                "justif",
+                "explain the need",
+                "reason",
+                "evidence",
+                "client"
+              ]
+            },
+            {
+              "point": "States that research must be planned and prioritized rather than collected at random",
+              "keywords": [
+                "plan",
+                "prioriti",
+                "order",
+                "most important"
+              ]
+            },
+            {
+              "point": "States that existing products must be analysed in detail, with conclusions drawn for the student's own design",
+              "keywords": [
+                "analys",
+                "compare",
+                "conclusion",
+                "detail"
+              ]
+            }
+          ],
+          "modelAnswer": "First, the need has to be justified, not just stated: quote what the client said or show the measurements that prove the current situation does not work. Second, the research should be planned before it is gathered, with the primary and secondary questions listed in order of how much the design depends on them. Third, the existing products need genuine analysis: compare them against each other and end each study by saying what you will borrow, avoid or improve in your own solution, then carry those points into a detailed brief."
+        }
+      ]
+    },
+    {
+      "name": "Criterion B",
+      "summary": "Criterion B, Developing ideas, assesses the design specification you write, the range of feasible ideas you generate, the justification for the design you choose, and the accuracy and detail of your planning drawings.",
+      "notes": [
+        "The four strands in MYP year 5 are: develop a design specification that clearly states the success criteria; develop a range of feasible design ideas that others can interpret correctly; present the final chosen design and justify its selection; and develop accurate, detailed planning drawings or diagrams with the requirements for making the solution.",
+        "Band 1 to 2: you list a few basic success criteria, present one idea, and produce incomplete planning drawings.",
+        "Band 3 to 4: you list some appropriate criteria, present a few feasible ideas that others can interpret, outline the main reason for your choice, and produce planning drawings or a list of requirements.",
+        "Band 5 to 6: you develop a specification that outlines the criteria, present a range of feasible ideas using suitable media and labels, outline the reasons for the chosen design, and produce accurate planning drawings with the requirements outlined.",
+        "Band 7 to 8: your specification clearly states the criteria, your range of ideas is feasible and correctly interpretable by others, your chosen design is fully justified, and your planning drawings are accurate and detailed.",
+        "To score highly, make the ideas clearly different from each other rather than four versions of one, annotate every sketch with sizes and materials, and justify the final choice criterion by criterion instead of saying you liked it best."
+      ],
+      "definitions": [
+        [
+          "Design specification",
+          "The list of success criteria the solution must meet, written so each one can be tested later."
+        ],
+        [
+          "Range of ideas",
+          "Several clearly different workable solutions, not small variations on a single idea."
+        ],
+        [
+          "Planning drawing",
+          "A dimensioned working drawing, often with an exploded or orthographic view, that someone else could make the product from."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which strand belongs to criterion B?",
+          "options": [
+            "Analysing existing products",
+            "Developing a design specification that states the success criteria",
+            "Demonstrating technical skills while making",
+            "Designing testing methods for the finished solution"
+          ],
+          "answer": 1,
+          "explanation": "The specification sits in criterion B. Product analysis is A, technical skill is C and testing is D."
+        },
+        {
+          "q": "A student presents four sketches that are all small variations of the same shelf. What is the main weakness against criterion B?",
+          "options": [
+            "The sketches are not coloured",
+            "There is no range of clearly different ideas",
+            "The sketches were drawn by hand",
+            "The client has not seen them"
+          ],
+          "answer": 1,
+          "explanation": "The strand asks for a range of feasible ideas, which means different approaches to the problem, not restyled versions of one."
+        },
+        {
+          "q": "What does 'justify the selection' of the final design mean?",
+          "options": [
+            "Name the idea you liked most",
+            "Say which idea was quickest to draw",
+            "Give reasons linked to the specification and the client's needs",
+            "Explain how long the making will take"
+          ],
+          "answer": 2,
+          "explanation": "A justification ties the choice to evidence, normally criterion by criterion against the specification."
+        },
+        {
+          "q": "Which feature makes a planning drawing detailed enough for the top band?",
+          "options": [
+            "Accurate dimensions, materials and construction notes that another person could build from",
+            "A colour rendering of the product in use",
+            "A photograph of a similar product",
+            "A list of the research sources used"
+          ],
+          "answer": 0,
+          "explanation": "The test is whether someone else could make the solution from your drawings and stated requirements."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name the four strands of criterion B.",
+          "Develop a specification stating success criteria; develop a range of feasible ideas; present and justify the chosen design; develop accurate detailed planning drawings and requirements."
+        ],
+        [
+          "How is a specification criterion best written?",
+          "As a measurable statement, for example 'holds 5 kg' or 'fits a 300 mm shelf', so it can be tested in criterion D."
+        ],
+        [
+          "What does 'feasible' mean in criterion B?",
+          "The idea could really be made with the time, tools, skills and materials you have."
+        ],
+        [
+          "What should the planning drawings show?",
+          "Dimensions, materials, construction details and the requirements for making, clearly enough for a peer to follow."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how a student should choose between three feasible design ideas so that criterion B is met at the top band.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States that each idea is checked against the success criteria in the specification",
+              "keywords": [
+                "specification",
+                "success criteria",
+                "criteri"
+              ]
+            },
+            {
+              "point": "States that the client or user feedback is used as evidence in the decision",
+              "keywords": [
+                "client",
+                "user",
+                "feedback",
+                "target audience"
+              ]
+            },
+            {
+              "point": "States that the chosen design is presented with reasons given for rejecting the others",
+              "keywords": [
+                "justif",
+                "reason",
+                "reject",
+                "why"
+              ]
+            }
+          ],
+          "modelAnswer": "The student should set the three ideas against the specification one criterion at a time, for example capacity, cost, size and the skills needed to make it, and note where each idea passes or fails. Client feedback should be gathered on the sketches, because the solution is for the client rather than for the designer, and that feedback becomes evidence for the decision. The final design is then presented with a justification that states why it fits the specification best and why each rejected idea fell short, which is what full justification means in the top band."
+        }
+      ]
+    },
+    {
+      "name": "Criterion C",
+      "summary": "Criterion C, Creating the solution, assesses the making plan, the technical skill shown, whether the finished solution works as intended, how you justify changes made along the way, and how the solution is presented.",
+      "notes": [
+        "The five strands in MYP year 5 are: construct a logical plan describing efficient use of time and resources that peers could follow; demonstrate excellent technical skills; follow the plan to create a solution that functions as intended; fully justify any changes made to the design or plan; and present the solution, in electronic form or through photographs from different angles showing detail.",
+        "Band 1 to 2: the plan has a few production details but is hard to follow, technical skills are minimal, and the solution functions poorly and is presented incompletely.",
+        "Band 3 to 4: the plan contains some production details, technical skills are satisfactory, the solution partly functions and is adequately presented, and changes are listed.",
+        "Band 5 to 6: the plan is logical and describes efficient use of time and resources, technical skills are competent, the solution functions as intended and is presented appropriately, and changes are outlined.",
+        "Band 7 to 8: the plan is logical and efficient enough for peers to follow, technical skills are excellent, the solution functions as intended and is well presented, and every change is fully justified.",
+        "To score highly, write the plan before you start and date each session, keep photographs of the work in progress, practise a difficult skill on scrap first, and write down why you changed anything as soon as you change it."
+      ],
+      "definitions": [
+        [
+          "Logical plan",
+          "A sequence of making steps with times, tools and materials, clear enough for a classmate to follow without asking questions."
+        ],
+        [
+          "Technical skill",
+          "How accurately and safely you use tools, machines or software, judged from the quality of the finished solution."
+        ],
+        [
+          "Functions as intended",
+          "The solution does the job set out in the brief and specification when the client or user tries it."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which of these is assessed under criterion C?",
+          "options": [
+            "The design brief",
+            "The range of design ideas",
+            "The plan for making and the technical skill shown",
+            "The testing methods used on the finished product"
+          ],
+          "answer": 2,
+          "explanation": "Criterion C covers planning the making, the skills shown, the working solution, justified changes and presentation."
+        },
+        {
+          "q": "A student's plan lists the materials but gives no order of work or timings. Which band does the planning strand fit best?",
+          "options": [
+            "7 to 8",
+            "5 to 6",
+            "1 to 2 or 3 to 4",
+            "It is not assessed"
+          ],
+          "answer": 2,
+          "explanation": "Without a usable sequence and timings, peers could not follow the plan, which places it in the lower bands."
+        },
+        {
+          "q": "During making, a student swaps 6 mm plywood for 9 mm because the shelf flexed. What should they do for criterion C?",
+          "options": [
+            "Leave it out of the folder so the plan still matches",
+            "Record the change and fully justify it with the reason and its effect",
+            "Start the whole design again",
+            "Ask the client to approve it in writing"
+          ],
+          "answer": 1,
+          "explanation": "The top band asks for changes to be fully justified, so a recorded reason and its effect on the solution gain marks rather than losing them."
+        },
+        {
+          "q": "How should the finished solution be presented for criterion C?",
+          "options": [
+            "Photographs from several angles showing detail, or the solution in electronic form",
+            "A single photograph on the last page",
+            "A sketch of what it should have looked like",
+            "A written description with no images"
+          ],
+          "answer": 0,
+          "explanation": "The presentation strand asks for the whole solution to be shown clearly, from different angles or electronically for a digital product."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name the five strands of criterion C.",
+          "Logical plan; technical skills; following the plan to make a working solution; justifying changes; presenting the solution."
+        ],
+        [
+          "Who is the making plan written for?",
+          "Your peers: the test is whether a classmate could follow it to create the solution."
+        ],
+        [
+          "Why photograph work in progress?",
+          "It evidences the making and the technical skill, and supports any change you later justify."
+        ],
+        [
+          "What does 'fully justify a change' mean?",
+          "Saying what you changed, why the original would not work, and what effect the change had on the solution."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe what a making plan should contain for criterion C, and explain why the plan is written before making starts.",
+          "marks": 4,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "States that the steps are listed in a sensible order",
+              "keywords": [
+                "order",
+                "sequence",
+                "step",
+                "stage"
+              ]
+            },
+            {
+              "point": "States that each step has a time, so the project fits the deadline",
+              "keywords": [
+                "time",
+                "how long",
+                "deadline",
+                "schedule",
+                "minutes"
+              ]
+            },
+            {
+              "point": "States that tools, materials or resources and safety are included",
+              "keywords": [
+                "tool",
+                "material",
+                "resource",
+                "equipment",
+                "safety"
+              ]
+            },
+            {
+              "point": "States that a peer must be able to follow the plan, which is why it is written in advance",
+              "keywords": [
+                "peer",
+                "classmate",
+                "follow",
+                "someone else",
+                "before"
+              ]
+            }
+          ],
+          "modelAnswer": "The plan should break the making into steps in the order they will actually happen, from marking out to finishing. Each step needs an estimated time, so the whole job can be checked against the lessons available, and it needs the tools, materials and any safety precautions that step requires. Writing it before making starts means mistakes in the order, such as drilling after assembly, are spotted on paper rather than in the workshop. The marker's test is whether a classmate could create the solution from the plan alone, which is only possible if it was planned rather than written up afterwards."
+        }
+      ]
+    },
+    {
+      "name": "Criterion D",
+      "summary": "Criterion D, Evaluating, assesses the testing methods you design, how critically you judge the solution against the specification, the improvements you suggest, and the impact the solution has on the client or target audience.",
+      "notes": [
+        "The four strands in MYP year 5 are: design detailed and relevant testing methods that generate data to measure the success of the solution; critically evaluate the success of the solution against the design specification; explain how the solution could be improved; and explain the impact of the solution on the client or target audience.",
+        "Band 1 to 2: you design one basic test, state whether the solution was a success, list one improvement and list one impact.",
+        "Band 3 to 4: you design a relevant test, outline the success of the solution, outline one improvement and outline the impact.",
+        "Band 5 to 6: you design relevant tests that generate data, explain the success against the specification using that data, describe improvements and describe the impact on the client.",
+        "Band 7 to 8: your testing methods are detailed and relevant and generate data, you critically evaluate the solution against the specification, and you explain both the improvements and the impact on the client or target audience.",
+        "To score highly, write one test for each success criterion, repeat measurements, include the client using the solution in a real setting, and be honest about criteria the solution missed and why."
+      ],
+      "definitions": [
+        [
+          "Testing method",
+          "A described procedure, with what is measured and how, that produces evidence about one success criterion."
+        ],
+        [
+          "Data",
+          "Measurements or counts produced by testing, such as a mass in grams, a time in seconds or a rating out of five."
+        ],
+        [
+          "Impact",
+          "The difference the solution makes to the client or target audience, including any effect they did not expect."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the title of criterion D in MYP design?",
+          "options": [
+            "Reflecting and improving",
+            "Evaluating",
+            "Creating the solution",
+            "Processing and evaluating"
+          ],
+          "answer": 1,
+          "explanation": "In design, D is Evaluating. Reflecting and improving performance belongs to physical and health education, and processing and evaluating to sciences."
+        },
+        {
+          "q": "Which testing method best suits the criterion 'the app loads in under 3 seconds on a school tablet'?",
+          "options": [
+            "Asking five users whether the app feels fast",
+            "Timing the load with a stopwatch on three school tablets and taking the mean",
+            "Reading reviews of similar apps",
+            "Showing the app to the teacher"
+          ],
+          "answer": 1,
+          "explanation": "The criterion is numerical, so the test must produce a time in seconds that can be compared directly with the 3 second limit."
+        },
+        {
+          "q": "A student writes that the product 'worked well and the client liked it'. Which band does this evaluation fit?",
+          "options": [
+            "7 to 8",
+            "5 to 6",
+            "3 to 4",
+            "1 to 2"
+          ],
+          "answer": 3,
+          "explanation": "Stating the success without data or reference to the specification is the lowest band. A critical evaluation goes criterion by criterion using test results."
+        },
+        {
+          "q": "Which answer explains an impact on the target audience rather than describing the product?",
+          "options": [
+            "The box is made from 6 mm plywood with a brushed finish",
+            "The lid opens on brass hinges",
+            "The unit measures 400 mm by 300 mm",
+            "The client now finds equipment in seconds, so club sessions start on time"
+          ],
+          "answer": 3,
+          "explanation": "Impact is about the difference made to the user, not the features of the solution."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name the four strands of criterion D.",
+          "Design detailed testing methods that generate data; critically evaluate against the specification; explain improvements; explain the impact on the client."
+        ],
+        [
+          "How many tests should you plan?",
+          "At least one for each success criterion, so every criterion can be judged with evidence."
+        ],
+        [
+          "What does 'critically evaluate' require?",
+          "A judgment on each criterion using data, including where the solution fell short and the reason why."
+        ],
+        [
+          "Why mention impact on the client?",
+          "It is a separate strand: the solution is judged by the difference it makes to the user, not only by whether it works."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A student tested their product only by asking the client 'do you like it?'. Explain three ways to improve the testing so criterion D reaches the top band.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States that each success criterion needs its own test",
+              "keywords": [
+                "each criterion",
+                "success criteria",
+                "specification",
+                "every criterion"
+              ]
+            },
+            {
+              "point": "States that tests should produce data, such as measurements, times or ratings",
+              "keywords": [
+                "data",
+                "measur",
+                "time",
+                "rating",
+                "number"
+              ]
+            },
+            {
+              "point": "States that the client should use the solution in a real setting, with repeats or several users for reliability",
+              "keywords": [
+                "client",
+                "user",
+                "real",
+                "repeat",
+                "trial",
+                "reliab"
+              ]
+            }
+          ],
+          "modelAnswer": "First, write a separate test for each success criterion, so the capacity, the size and the durability are each checked rather than the product being judged as a whole. Second, design the tests so they produce data: weigh the load it holds, time how long a task takes with it, or record ratings out of five, because numbers can be compared with the specification. Third, let the client use the solution in the place it is meant for, and repeat the test or use several users, so the evidence is reliable and the evaluation can explain both the successes and the criteria that were missed."
+        }
+      ]
+    }
+  ]
+}

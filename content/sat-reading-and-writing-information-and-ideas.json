@@ -1,0 +1,304 @@
+{
+  "slug": "sat-reading-and-writing-information-and-ideas",
+  "name": "SAT Reading and Writing: Information and Ideas",
+  "description": "The Digital SAT Reading and Writing domain that tests whether you can find a central idea, use textual and quantitative evidence, and draw conclusions that the passage really supports. It is the largest of the four domains, about 26% of the Reading and Writing questions.",
+  "level": "SAT",
+  "officialUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test",
+  "topics": [
+    {
+      "name": "Central ideas",
+      "summary": "Identifying the single point a short passage is built to make, and the specific details that support it, without being pulled towards claims the text never makes.",
+      "notes": [
+        "Reading and Writing gives you one short passage per question, so read the whole passage first and say in your own words what point it makes before you look at the choices.",
+        "A central idea answer has to hold for the whole passage, so a choice that is true of only one sentence is wrong however accurate it sounds.",
+        "Be suspicious of choices that go further than the text, especially ones using all, never, only, proves or most, because a short passage usually supports a narrower claim.",
+        "When a passage turns on a contrast signalled by but, however, yet or although, the central idea is almost always on the side of the contrast that comes after the signal.",
+        "The section runs 54 questions in 64 minutes across two modules, roughly 71 seconds a question, so settle the easy ones quickly and flag the slow ones for review.",
+        "Nothing is subtracted for a wrong answer, so never leave a question blank, even on a pure guess."
+      ],
+      "definitions": [
+        ["Central idea", "The single point the passage as a whole is built to make, which every sentence in it supports or develops."],
+        ["Supporting detail", "A fact, example, quotation or figure that backs up the central idea rather than stating it."],
+        ["Distractor", "A wrong choice that is true of only one sentence, claims more than the text does, or sounds plausible but is never stated."]
+      ],
+      "formulas": [
+        "Central idea = the topic + the claim the passage makes about that topic",
+        "Trap check: is this choice too narrow, too broad, or simply not in the text?",
+        "Pacing: two modules of 27 questions in 32 minutes, about 71 seconds a question"
+      ],
+      "mcq": [
+        {
+          "q": "Lichens are not single organisms but partnerships. A fungus provides a sheltering structure, while an alga or a cyanobacterium living inside it makes food by photosynthesis. Neither partner can hold bare rock on its own, yet together they settle surfaces that nothing else can use.\n\nWhich choice best states the main idea of the text?",
+          "options": [
+            "Lichens grow more slowly than the fungi that help form them.",
+            "A lichen is a partnership whose combined abilities let it live where neither partner could survive alone.",
+            "The photosynthetic partner matters more to a lichen than the fungus does.",
+            "Most bare rock surfaces are eventually covered by lichens."
+          ],
+          "answer": 1,
+          "explanation": "Every sentence builds the same point: two organisms combine abilities and so occupy ground neither could hold alone. The text never compares growth rates, never ranks the partners and never says how much rock lichens cover."
+        },
+        {
+          "q": "When the composer Florence Price entered her First Symphony in a Chicago competition in 1932, orchestras seldom programmed music by Black women. The prize led to a premiere by a major orchestra the following year. Most of her other scores, however, stayed in manuscript, and a number of them were found in an abandoned house decades after her death.\n\nWhich choice best describes the main idea of the text?",
+          "options": [
+            "Major orchestras regularly performed works by Black women composers in the 1930s.",
+            "Price wrote her First Symphony mainly in order to win a competition prize.",
+            "Price won recognition for one symphony, but much of her other music went unperformed and was almost lost.",
+            "Price's manuscripts were destroyed when the house holding them was abandoned."
+          ],
+          "answer": 2,
+          "explanation": "The passage pairs one success with a much larger silence, which is exactly what this choice says. The first choice contradicts the text, the second invents a motive, and the fourth is wrong because the scores were found, not destroyed."
+        },
+        {
+          "q": "Researchers fitted 40 urban foxes with tracking collars and followed them for a year. The collared animals travelled shorter distances each night than rural foxes typically do, but they moved through a wider range of habitat types, from railway banks to garden sheds and car parks.\n\nAccording to the text, how did the urban foxes differ from rural foxes?",
+          "options": [
+            "They covered shorter distances each night but used more types of habitat.",
+            "They covered longer distances each night and used fewer types of habitat.",
+            "They avoided gardens and stayed close to railway lines.",
+            "They were tracked for a shorter period than rural foxes were."
+          ],
+          "answer": 0,
+          "explanation": "The text states both halves of this comparison directly. Garden sheds are listed among the habitats used, and the passage says nothing about how long rural foxes were tracked."
+        },
+        {
+          "q": "Early readers of Mary Shelley's Frankenstein often treated the novel as a warning about scientific curiosity. Recent critics have pointed out that the scientist's real failure in the book is not discovery but abandonment: he brings a living creature into the world and then refuses to take any responsibility for it.\n\nWhich choice best states the main idea of the text?",
+          "options": [
+            "Early readers of Frankenstein misunderstood the novel's plot.",
+            "Shelley wrote the novel as a straightforward warning against scientific research.",
+            "Critics now agree that Frankenstein has little to say about science.",
+            "Recent critics locate the novel's central failure in the scientist's neglect of his creature rather than in his research."
+          ],
+          "answer": 3,
+          "explanation": "The passage contrasts an older reading with a newer one and ends on the newer claim, which this choice states. The text says earlier readers emphasised a different theme, not that they misread the plot, and it does not say science drops out of the novel altogether."
+        }
+      ],
+      "flashcards": [
+        ["How long is the Reading and Writing section, and how is it arranged?", "54 questions in 64 minutes, split into two modules of 27 questions and 32 minutes each; the second module's difficulty depends on how you did in the first."],
+        ["Where must a central idea answer be true?", "Across the whole passage, rather than in one sentence of it."],
+        ["What should you do before reading the answer choices?", "State the passage's point in your own words, then look for the choice closest to it."],
+        ["Why should you never leave a question blank?", "A wrong answer costs nothing on the Digital SAT, so guessing can only help your score."]
+      ],
+      "free": [
+        {
+          "q": "Explain how a correct central idea choice differs from a choice that is merely true of one sentence in the passage, and give one check you can use to tell them apart.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "States that the central idea must be supported by the whole passage", "keywords": ["whole", "entire", "all of", "every sentence", "every part", "overall", "as a whole"] },
+            { "point": "Notes that a true but narrow choice covers only one sentence or a single detail", "keywords": ["one sentence", "single sentence", "detail", "narrow", "too specific", "only part", "one part"] },
+            { "point": "Gives a workable check, such as paraphrasing the point first or testing each choice against each sentence", "keywords": ["paraphras", "own words", "predict", "test each", "check each", "cover the", "summar"] }
+          ],
+          "modelAnswer": "A central idea choice has to account for the whole passage, so every sentence should fit under it. A narrow distractor is accurate but only reflects one sentence or one detail, which leaves the rest of the passage unexplained. The quickest check is to paraphrase the passage's point in your own words before reading the choices, then test the two you are left with by asking whether each sentence of the passage supports it."
+        },
+        {
+          "q": "Outline how the Digital SAT Reading and Writing section is organised and what that means for how you manage your time.",
+          "marks": 4,
+          "commandTerm": "Outline",
+          "markScheme": [
+            { "point": "Two modules of 27 questions, 32 minutes each, giving 54 questions in 64 minutes", "keywords": ["two module", "2 module", "27", "54", "64", "32"] },
+            { "point": "The test is adaptive: the second module's difficulty depends on performance in the first", "keywords": ["adapt", "harder", "easier", "difficulty", "second module", "performance"] },
+            { "point": "Each question has its own short passage, so pacing works out at roughly 70 seconds a question", "keywords": ["own passage", "short passage", "one question", "second", "minute", "pace", "71", "70"] },
+            { "point": "Guessing is free, so answer everything and use the review tool for questions you skip", "keywords": ["guess", "no penalty", "blank", "flag", "mark for review", "review"] }
+          ],
+          "modelAnswer": "The section is two modules of 27 questions with 32 minutes each, so 54 questions in 64 minutes in total. The test is adaptive: how you do in the first module decides whether the second module is the easier or the harder version. Each question comes with its own short passage, so you have about 70 seconds per question and cannot afford to reread a passage repeatedly. Because a wrong answer costs nothing, mark something on every question and flag anything slow for review before the module ends."
+        }
+      ]
+    },
+    {
+      "name": "Inferences",
+      "summary": "Drawing the conclusion a passage logically forces, usually by completing a text whose final sentence has been left unfinished, without adding assumptions of your own.",
+      "notes": [
+        "Most inference questions ask which choice most logically completes the text, so read to the blank and predict what has to come next before looking at the options.",
+        "The word just before the blank tells you what kind of idea is missing: because signals a reason, however or although signals a contrast, and therefore or so signals a result.",
+        "A correct inference has to follow from the passage alone, so reject any choice that needs an extra fact you brought from outside the text.",
+        "Distinguish must be true from could be true: the SAT rewards the conclusion the evidence forces, not the most interesting possibility.",
+        "If a passage reports an experiment with two conditions, the inference usually turns on what was held the same and what was allowed to vary.",
+        "Check that the choice you pick keeps the passage's level of certainty, since a hedged passage will not support a flat, absolute claim."
+      ],
+      "definitions": [
+        ["Inference", "A conclusion that must be true given what the passage states, rather than a guess about what is probably true."],
+        ["Logical completion", "The answer to a question asking which choice most logically completes the text, which has to follow from the sentences before the blank."],
+        ["Assumption", "An unstated idea an argument depends on; a choice that smuggles in a new assumption is not a valid inference."]
+      ],
+      "formulas": [
+        "because → the blank supplies a reason; however / although → the blank supplies a contrast; therefore / so → the blank supplies a result",
+        "Validity test: does this follow from the text alone, with nothing added?"
+      ],
+      "mcq": [
+        {
+          "q": "Honeybees can be trained to link a scent with a sugar reward. In one experiment, bees trained in a quiet room learned the link within three trials, while bees trained beside a running fan needed nine. The researchers concluded that the vibration, rather than anything about the scent, slowed the learning, since ______\n\nWhich choice most logically completes the text?",
+          "options": [
+            "the bees trained beside the fan did eventually learn the association.",
+            "the same scent and the same reward were used in both rooms, and only the vibration differed.",
+            "bees rely more on scent than on sight when they are foraging.",
+            "the bees trained in the quiet room were younger than those trained beside the fan."
+          ],
+          "answer": 1,
+          "explanation": "The conclusion blames the vibration, which only holds if everything else was kept the same. The first choice does not separate the two causes, the third is irrelevant, and the fourth would supply a rival explanation rather than support the conclusion."
+        },
+        {
+          "q": "A town replaced the sodium streetlights on one road with narrow-beam LEDs and left a similar road nearby unchanged. Over the next two years, moth counts fell by about the same amount on the unchanged road as on the relit road. These results suggest that ______\n\nWhich choice most logically completes the text?",
+          "options": [
+            "the new LED lights caused the fall in moth numbers on both roads.",
+            "narrow-beam LEDs attract more moths than sodium lights do.",
+            "something besides the change in lighting was also reducing moth numbers in the area.",
+            "moths avoid any road that carries artificial light of any kind."
+          ],
+          "answer": 2,
+          "explanation": "A decline on the road where nothing changed points to a cause the lighting swap cannot explain. The first choice cannot account for the unchanged road, and the other two make claims the counts do not test."
+        },
+        {
+          "q": "Medieval scribes often scraped the ink from old parchment and wrote over it, because parchment was expensive and animal skin took weeks to prepare. Under ultraviolet light, traces of the erased writing can sometimes be read again. Historians therefore prize these reused manuscripts because ______\n\nWhich choice most logically completes the text?",
+          "options": [
+            "they can preserve traces of texts of which no complete copy survives.",
+            "the later text written on them is usually more valuable than the earlier one.",
+            "ultraviolet light makes the newer layer of writing easier to read.",
+            "scribes normally recorded the date on which they reused each sheet."
+          ],
+          "answer": 0,
+          "explanation": "The passage pairs erased writing with a way of recovering it, so the value lies in reaching texts that would otherwise be gone. The second choice reverses the point, and the last two state things the passage does not."
+        },
+        {
+          "q": "The playwright set her first drama in a village where a chorus comments on the action as it unfolds. She took the device from the storytelling she grew up hearing rather than from the Greek plays she studied at university, and she said she wanted her audiences to hear a familiar voice guiding them through the play.\n\nWhich choice best describes what can be inferred about the playwright's use of a chorus?",
+          "options": [
+            "She considered Greek drama unsuitable for performance.",
+            "She expected audiences to find the chorus confusing at first.",
+            "She wrote the chorus scenes only after finishing the rest of the play.",
+            "She used the chorus to connect the play to a storytelling tradition her audience already knew."
+          ],
+          "answer": 3,
+          "explanation": "The passage names an oral source for the device and a wish for a familiar guiding voice, which together support this reading. Studying Greek drama is not a judgement against it, and nothing in the text concerns audience confusion or the order of composition."
+        }
+      ],
+      "flashcards": [
+        ["What does \"because\" immediately before a blank tell you?", "The missing sentence has to give the reason for the claim that comes before it."],
+        ["Must be true or could be true?", "An SAT inference must be forced by the text; a choice that is merely possible is wrong."],
+        ["What makes a choice fail an inference question even when it sounds sensible?", "It needs a fact or assumption the passage never supplies."],
+        ["In an experiment passage, where does the inference usually come from?", "What the researchers kept the same and what they allowed to differ between conditions."]
+      ],
+      "free": [
+        {
+          "q": "Explain why a choice that is likely to be true can still be the wrong answer to an SAT inference question.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "States that the correct answer must follow from the information in the passage", "keywords": ["follow", "supported", "must be true", "forced", "based on the text", "from the text", "stated"] },
+            { "point": "Explains that a likely choice may rest on outside knowledge or an added assumption", "keywords": ["outside", "assum", "own knowledge", "prior knowledge", "extra", "not in the text", "beyond"] },
+            { "point": "Notes that the test asks for the conclusion the evidence supports, not the most plausible guess", "keywords": ["guess", "plausible", "probab", "possible", "likely", "evidence"] }
+          ],
+          "modelAnswer": "An SAT inference has to be supported by the passage itself, so the test is whether the words on the screen force the conclusion. A choice can be true in the real world and still fail, because reaching it means adding a fact or an assumption the passage never gives you. The question asks for the conclusion the stated evidence supports, not the possibility that seems most plausible."
+        },
+        {
+          "q": "Describe how you would use the words immediately before a blank to predict the missing idea, using two different signal words as examples.",
+          "marks": 3,
+          "commandTerm": "Describe",
+          "markScheme": [
+            { "point": "Explains that the signal word shows the logical relationship the missing idea must have", "keywords": ["relationship", "logic", "signal", "direction", "connect", "tells you"] },
+            { "point": "Gives a correct example of a cause or result signal such as because, since, therefore or so", "keywords": ["because", "since", "therefore", "so that", "result", "reason", "cause"] },
+            { "point": "Gives a correct example of a contrast signal such as however, although, but or yet", "keywords": ["however", "although", "but", "yet", "contrast", "despite", "whereas"] }
+          ],
+          "modelAnswer": "The word in front of the blank tells you what job the missing sentence has to do, so you can predict the idea before reading any choice. If the passage ends with because or since, the blank must give the reason for the claim just made, so I look for the choice that explains why it holds. If it ends with however or although, the blank has to push against what came before, so a choice that simply repeats or confirms the earlier idea can be eliminated at once."
+        }
+      ]
+    },
+    {
+      "name": "Command of evidence",
+      "summary": "Picking the quotation, finding or data point that most directly supports, illustrates or weakens a stated claim, in both text-based and graph or table based questions.",
+      "notes": [
+        "Read the claim before you read the evidence, and underline exactly what has to be supported, because a choice can be accurate and still fail to address the claim.",
+        "Textual evidence questions ask which quotation or finding would most strongly support, illustrate or weaken a claim, so the right choice has to be both relevant and strong, not merely consistent.",
+        "On quantitative questions, check the axis labels, units and any note under the table first, since many wrong choices misread what is being measured.",
+        "A data answer must be accurate to the figures and relevant to the claim; choices that fail either half are common, so test both.",
+        "Reject any choice that extends the data beyond the range measured, such as predicting a value outside the years or conditions tested.",
+        "Bring no outside knowledge of the subject, because the question is about what this text or this table shows."
+      ],
+      "definitions": [
+        ["Textual command of evidence", "Choosing the quotation, detail or finding that most directly supports, illustrates or undermines a claim stated in the passage."],
+        ["Quantitative command of evidence", "Using a graph or table to find the value or comparison that supports or completes a claim made in the text."],
+        ["Extrapolation", "Extending data past the range that was actually measured, which a data question will never support."]
+      ],
+      "formulas": [
+        "Support check: accurate to the evidence + relevant to the claim = correct",
+        "Weaken check: look for the choice that supplies a rival explanation or an exception",
+        "Read order for data items: claim → axis labels and units → the comparison the claim needs"
+      ],
+      "mcq": [
+        {
+          "q": "A student grew three batches of duckweed under lights of different colours, keeping the light intensity and water temperature the same, and counted the new fronds after ten days. White light: 31 new fronds. Blue light: 24 new fronds. Green light: 9 new fronds. The student claimed that duckweed growth depends on the colour of light, not simply on how much light there is.\n\nWhich choice best uses data from the student's record to support the claim?",
+          "options": [
+            "All three batches produced at least some new fronds during the ten days.",
+            "At the same intensity, the green-light batch produced 9 new fronds while the white-light batch produced 31.",
+            "The fronds in every batch were counted on the same day.",
+            "Duckweed is known to grow faster in warm water than in cold water."
+          ],
+          "answer": 1,
+          "explanation": "With intensity held constant, a gap between 9 and 31 fronds can only be put down to colour, which is exactly the claim. The first and third choices describe the set-up without comparing colours, and the fourth brings in outside information the record does not test."
+        },
+        {
+          "q": "An archaeologist argues that Roman marching camps were laid out to a standard plan so that soldiers arriving at an unfamiliar camp could find the gates and their own tent lines in the dark.\n\nWhich finding, if true, would most strongly support the archaeologist's claim?",
+          "options": [
+            "Camps excavated hundreds of kilometres apart share the same gate positions and street layout.",
+            "Roman camps were often abandoned after a single night's use.",
+            "Roman soldiers carried their own tools for digging ditches and banks.",
+            "Some camps were built on sloping ground where ditches were difficult to cut."
+          ],
+          "answer": 0,
+          "explanation": "The claim is about a repeated standard plan, so matching layouts across distant sites is direct support. Short occupations, personal tools and awkward ground say nothing about whether the plan was the same everywhere."
+        },
+        {
+          "q": "The following is from a short story. Tomas has come back to the farm he left at eighteen.\n\nHe had rehearsed the greeting for two hundred miles. At the gate he said only, 'The fence is down on the south field,' and went to fetch the wire.\n\nWhich quotation from the text most directly shows that Tomas does not say what he had planned to say?",
+          "options": [
+            "\"He had rehearsed the greeting for two hundred miles\"",
+            "\"he left at eighteen\"",
+            "\"and went to fetch the wire\"",
+            "\"At the gate he said only, 'The fence is down on the south field'\""
+          ],
+          "answer": 3,
+          "explanation": "The word only, attached to a purely practical remark, shows the rehearsed greeting never arrived. The first choice establishes that he had a plan but not that he abandoned it, and the other two carry no information about what he said."
+        },
+        {
+          "q": "A seed bank tested how storage temperature affects viability, storing seeds of one species for five years and then recording the percentage that germinated. 4 °C: 88% germinated. 15 °C: 71% germinated. 25 °C: 43% germinated. The bank concluded that cooler storage preserves viability better.\n\nWhich statement about the results is best supported by the data?",
+          "options": [
+            "Seeds stored at 25 °C failed to germinate at all.",
+            "Germination rates were about the same at 4 °C and 15 °C.",
+            "Germination fell as storage temperature rose, from 88% at 4 °C to 43% at 25 °C.",
+            "Storing the seeds below 4 °C would raise germination above 95%."
+          ],
+          "answer": 2,
+          "explanation": "The three figures fall steadily as temperature rises, which is what this choice reports. The first misreads 43%, the second ignores a 17 point gap, and the last predicts a temperature that was never tested."
+        }
+      ],
+      "flashcards": [
+        ["What two conditions must a command of evidence answer meet?", "It has to be accurate to the text or data and relevant to the specific claim being made."],
+        ["What do you read first on a graph or table question?", "The claim, then the axis labels, units and any note, before comparing the values."],
+        ["Why are extrapolated choices always wrong?", "They describe conditions or values outside the range the study actually measured."],
+        ["What makes a quotation the best illustration of a claim?", "It shows the behaviour or quality in question directly, rather than merely being consistent with it."]
+      ],
+      "free": [
+        {
+          "q": "Explain the two checks a correct answer must pass on a quantitative command of evidence question, and give one example of a choice that passes one check but fails the other.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "States that the choice must report the data accurately", "keywords": ["accurate", "correct", "matches the data", "true of the", "reads the", "values", "figures"] },
+            { "point": "States that the choice must be relevant to the specific claim in the text", "keywords": ["relevant", "the claim", "supports the", "addresses", "on point", "related to the claim"] },
+            { "point": "Gives an example of a true but irrelevant choice, or a relevant but inaccurate one", "keywords": ["true but", "accurate but", "irrelevant", "for example", "for instance", "such as", "misread", "perfectly accurate", "still fail"] }
+          ],
+          "modelAnswer": "First, the choice has to describe the graph or table correctly, so the figures and the direction of the trend must match what is shown. Second, it has to speak to the claim the text actually makes, not to some other feature of the data. A choice saying that every group produced some growth may be perfectly accurate and still fail, because it does not compare the conditions the claim is about."
+        },
+        {
+          "q": "Identify two features of a wrong answer that commonly appear in textual command of evidence questions, and explain why each fails.",
+          "marks": 4,
+          "commandTerm": "Identify",
+          "markScheme": [
+            { "point": "Identifies a choice that is true of the passage but does not bear on the claim", "keywords": ["irrelevant", "does not support", "nothing to do", "true but", "off topic", "unrelated"] },
+            { "point": "Explains that support requires a direct connection to the specific claim", "keywords": ["direct", "specific", "connect", "link", "address", "bear on"] },
+            { "point": "Identifies a choice that only weakly fits, or that supports the opposite of the claim", "keywords": ["weak", "opposite", "undermin", "contradict", "reverse", "against"] },
+            { "point": "Explains that the question asks for the strongest support, so a weak or contrary fit is eliminated", "keywords": ["strongest", "most strongly", "best support", "stronger", "weaker"] }
+          ],
+          "modelAnswer": "One common wrong answer is accurate about the passage but unrelated to the claim, for example a detail about how an excavation was funded when the claim concerns the layout of a site. It fails because support means a direct link to the particular claim, not simply being true. A second type fits only weakly, or quietly supports the opposite, such as a finding that supplies a rival explanation. Since the question asks which choice would most strongly support the claim, anything weak or contrary is eliminated even if it is not flatly false."
+        }
+      ]
+    }
+  ]
+}

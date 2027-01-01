@@ -1,0 +1,672 @@
+{
+ "also": [],
+ "questions": [
+  {
+   "topic": "A.4 Rigid body mechanics (HL)",
+   "title": "A spinning wheel (HL)",
+   "parts": [
+    {
+     "q": "Calculate the angular acceleration.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "α = τ ÷ I",
+      "3.0 rad s⁻²"
+     ],
+     "modelAnswer": "α = 2.4 ÷ 0.80 = 3.0 rad s⁻²."
+    },
+    {
+     "q": "Calculate the angular speed after 5.0 s, and the angle turned.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "15 rad s⁻¹",
+      "37.5 rad"
+     ],
+     "modelAnswer": "ω = αt = 15 rad s⁻¹. θ = ½αt² = ½ × 3.0 × 25 = 37.5 rad."
+    },
+    {
+     "q": "Calculate the rotational kinetic energy at that time.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "½Iω²",
+      "90 J"
+     ],
+     "modelAnswer": "½ × 0.80 × 15² = 90 J, which equals the work done, 2.4 × 37.5 J."
+    },
+    {
+     "q": "A second wheel at rest, with the same moment of inertia, is dropped onto the first and they turn together. Explain what happens to the angular speed and to the kinetic energy.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Angular momentum is conserved, as no external torque acts",
+      "The moment of inertia doubles, so the angular speed halves to 7.5 rad s⁻¹",
+      "The kinetic energy falls to 45 J, as friction turns some into thermal energy"
+     ],
+     "modelAnswer": "With no external torque, Iω stays the same. The moment of inertia doubles, so ω becomes 7.5 rad s⁻¹. The energy is ½ × 1.6 × 7.5² = 45 J. The other half is lost to heat through friction between the wheels."
+    }
+   ],
+   "context": "A wheel with a moment of inertia of 0.80 kg m² starts from rest. A constant torque of 2.4 N m acts on it for 5.0 s."
+  },
+  {
+   "topic": "A.5 Galilean and special relativity (HL)",
+   "title": "A muon's journey (HL)",
+   "parts": [
+    {
+     "q": "Calculate the Lorentz factor.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "γ = 1 ÷ √(1 − 0.98²)",
+      "5.03"
+     ],
+     "modelAnswer": "γ = 1 ÷ √(1 − 0.9604) = 5.03."
+    },
+    {
+     "q": "Calculate the average lifetime for an observer on Earth.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Uses t = γt₀",
+      "11 μs"
+     ],
+     "modelAnswer": "t = 5.03 × 2.2 μs = 11 μs."
+    },
+    {
+     "q": "Calculate how far a muon travels in this time, for the observer on Earth.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Speed × time",
+      "3.3 km (3.25 km)"
+     ],
+     "modelAnswer": "0.98 × 3.00 × 10⁸ × 1.106 × 10⁻⁵ = 3.25 × 10³ m."
+    },
+    {
+     "q": "Without relativity a muon would travel only about 650 m. Explain, from the frame of the muon, why so many reach the ground.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "In its own frame the muon lives only 2.2 μs",
+      "The Earth and its atmosphere move towards it at 0.98c",
+      "The thickness of the atmosphere is contracted by the factor γ, so the distance is short enough"
+     ],
+     "modelAnswer": "In its own frame the muon lives for 2.2 μs, but the atmosphere rushes towards it and is length contracted. Its thickness is 5 times smaller, so many muons reach the ground before they decay."
+    }
+   ],
+   "context": "Muons move towards the Earth at 0.98c. In their own frame they live for 2.2 μs on average."
+  },
+  {
+   "topic": "B.2 Greenhouse effect",
+   "title": "The temperature of a planet",
+   "parts": [
+    {
+     "q": "Show that the average absorbed intensity over the whole surface is 160 W m⁻².",
+     "marks": 2,
+     "commandTerm": "Show that",
+     "points": [
+      "Multiplies by 0.80, as 20% is reflected",
+      "Divides by 4, as a disc πr² catches the light but the surface is 4πr²"
+     ],
+     "modelAnswer": "800 × 0.80 ÷ 4 = 160 W m⁻²."
+    },
+    {
+     "q": "Calculate the average temperature of the planet as a black body.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "160 = σT⁴",
+      "230 K"
+     ],
+     "modelAnswer": "T = (160 ÷ 5.67 × 10⁻⁸)^(1/4) = 230 K."
+    },
+    {
+     "q": "Explain how an atmosphere with carbon dioxide would change this temperature.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The surface gives out infrared radiation",
+      "Carbon dioxide absorbs it at its resonance frequencies and re-emits it in all directions",
+      "Part of it returns to the surface, which becomes warmer"
+     ],
+     "modelAnswer": "The surface emits infrared radiation. Its frequencies match those of the vibrations of CO₂ molecules, which absorb it and emit it again in all directions. Some returns to the surface, so its temperature rises until the outgoing radiation balances the incoming."
+    }
+   ],
+   "context": "A planet with no atmosphere gets an average intensity of 800 W m⁻² at right angles to the light. Its albedo is 0.20. σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴."
+  },
+  {
+   "topic": "B.4 Thermodynamics (HL)",
+   "title": "A gas in an engine (HL)",
+   "parts": [
+    {
+     "q": "Calculate the work done in each cycle, and the efficiency.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "270 J",
+      "0.30"
+     ],
+     "modelAnswer": "W = 900 − 630 = 270 J. Efficiency = 270 ÷ 900 = 0.30."
+    },
+    {
+     "q": "The hot reservoir is at 600 K and the cold one at 300 K. Calculate the highest possible efficiency.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "1 − Tc ÷ Th",
+      "0.50"
+     ],
+     "modelAnswer": "1 − 300 ÷ 600 = 0.50."
+    },
+    {
+     "q": "Explain what happens to the temperature of a gas that expands without exchanging heat.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Q = 0 (adiabatic)",
+      "The gas does work, so its internal energy falls (ΔU = −W)",
+      "The temperature falls"
+     ],
+     "modelAnswer": "In an adiabatic expansion Q = 0, so the work is done with the internal energy of the gas. As ΔU = −W, the internal energy and so the temperature fall."
+    },
+    {
+     "q": "Calculate the total change in entropy of the two reservoirs in one cycle.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "−900 ÷ 600 + 630 ÷ 300",
+      "+0.60 J K⁻¹"
+     ],
+     "modelAnswer": "ΔS = −1.5 + 2.1 = +0.60 J K⁻¹. It is positive, as the second law requires."
+    }
+   ],
+   "context": "A gas takes in 900 J of heat at a high temperature in each cycle of an engine, and gives out 630 J at a low temperature."
+  },
+  {
+   "topic": "C.1 Simple harmonic motion",
+   "title": "A mass on a spring",
+   "parts": [
+    {
+     "q": "State the two conditions for simple harmonic motion.",
+     "marks": 2,
+     "commandTerm": "State",
+     "points": [
+      "The acceleration is proportional to the displacement from equilibrium",
+      "It is always directed towards the equilibrium position"
+     ],
+     "modelAnswer": "The acceleration is proportional to the displacement and in the opposite direction, a = −ω²x."
+    },
+    {
+     "q": "Calculate the period.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "T = 2π√(m ÷ k)",
+      "0.31 s"
+     ],
+     "modelAnswer": "T = 2π√(0.50 ÷ 200) = 0.31 s."
+    },
+    {
+     "q": "Calculate the largest acceleration of the mass.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "a = kx ÷ m (or ω²x)",
+      "16 m s⁻²"
+     ],
+     "modelAnswer": "a = 200 × 0.040 ÷ 0.50 = 16 m s⁻²."
+    },
+    {
+     "q": "Describe how the kinetic and the potential energy change during one period.",
+     "marks": 3,
+     "commandTerm": "Describe",
+     "points": [
+      "At the ends the kinetic energy is zero and the potential energy largest",
+      "In the middle the kinetic energy is largest and the potential energy smallest",
+      "The total stays constant, and each energy goes through two cycles in one period"
+     ],
+     "modelAnswer": "At the ends all the energy is potential, and at the centre all of it is kinetic. The total stays the same if there is no damping. Each reaches its maximum twice in one period."
+    }
+   ],
+   "context": "A 0.50 kg mass on a spring moves with simple harmonic motion. The spring constant is 200 N m⁻¹ and the amplitude is 4.0 cm."
+  },
+  {
+   "topic": "C.2 Wave model",
+   "title": "Waves on a rope and in the air",
+   "parts": [
+    {
+     "q": "Distinguish between a transverse and a longitudinal wave.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Transverse: the particles vibrate at right angles to the direction of energy transfer",
+      "Longitudinal: they vibrate parallel to it"
+     ],
+     "modelAnswer": "In a transverse wave the vibration is at right angles to the direction in which the energy travels. In a longitudinal wave it is parallel to it."
+    },
+    {
+     "q": "A sound with a frequency of 440 Hz travels at 340 m s⁻¹. Calculate its wavelength.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "λ = v ÷ f",
+      "0.77 m"
+     ],
+     "modelAnswer": "λ = 340 ÷ 440 = 0.77 m."
+    },
+    {
+     "q": "Describe an experiment to measure the speed of sound in air.",
+     "marks": 3,
+     "commandTerm": "Describe",
+     "points": [
+      "Two microphones a known distance apart, joined to a timer (or a computer)",
+      "A sharp sound is made in line with them, and the time between the two signals is measured",
+      "Divides distance by time, and repeats with other distances (gradient of a graph)"
+     ],
+     "modelAnswer": "Place two microphones 1.0 m apart and connect them to a fast timer. Clap in line with them, so that the first starts the timer and the second stops it. Speed = distance ÷ time. Repeat for different distances and use the gradient of a graph."
+    },
+    {
+     "q": "State two properties that all electromagnetic waves share.",
+     "marks": 2,
+     "commandTerm": "State",
+     "points": [
+      "They travel at the same speed in a vacuum, 3.00 × 10⁸ m s⁻¹",
+      "They are transverse, or need no medium"
+     ],
+     "modelAnswer": "They all travel at 3.00 × 10⁸ m s⁻¹ in a vacuum, and they don't need a medium."
+    }
+   ]
+  },
+  {
+   "topic": "C.4 Standing waves and resonance",
+   "title": "Music from a pipe",
+   "parts": [
+    {
+     "q": "Explain how a standing wave forms in the pipe.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "A wave is reflected at the end of the pipe",
+      "Two waves with the same frequency and similar amplitude travel in opposite directions",
+      "They superpose, which gives fixed nodes and antinodes"
+     ],
+     "modelAnswer": "Sound waves reflect at the ends. The waves going both ways have the same frequency and amplitude, and they superpose to give nodes and antinodes that stay in place."
+    },
+    {
+     "q": "Calculate the frequency of the first harmonic.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "λ = 2L = 1.70 m",
+      "200 Hz"
+     ],
+     "modelAnswer": "λ = 2 × 0.85 = 1.70 m, so f = 340 ÷ 1.70 = 200 Hz."
+    },
+    {
+     "q": "One end of the pipe is now closed. Deduce the new frequency of the first harmonic.",
+     "marks": 2,
+     "commandTerm": "Deduce",
+     "points": [
+      "λ = 4L = 3.40 m",
+      "100 Hz"
+     ],
+     "modelAnswer": "With one closed end λ = 4 × 0.85 = 3.40 m, so f = 100 Hz."
+    },
+    {
+     "q": "Outline what is meant by resonance, and give one example where it is harmful.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "The driving frequency equals the natural frequency, so the amplitude gets very large",
+      "A building in an earthquake or a bridge in the wind"
+     ],
+     "modelAnswer": "When a system is driven at its natural frequency its amplitude becomes very large. A building may collapse if its natural frequency matches that of an earthquake."
+    }
+   ],
+   "context": "An organ pipe is 0.85 m long and open at both ends. The speed of sound is 340 m s⁻¹."
+  },
+  {
+   "topic": "C.5 Doppler effect",
+   "title": "A passing ambulance",
+   "parts": [
+    {
+     "q": "Explain why the pitch of a siren drops as an ambulance passes you.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "As it comes closer the wavefronts in front of it are closer together, so the frequency is higher",
+      "As it moves away the wavefronts are further apart",
+      "So the frequency you hear drops from above to below the true one"
+     ],
+     "modelAnswer": "The ambulance follows the waves it sends forwards, so they are squashed and you hear a higher frequency. Behind it they are stretched, so the frequency is lower after it has passed."
+    },
+    {
+     "q": "A line in the spectrum of a galaxy has a wavelength of 656.3 nm in the laboratory and 669.4 nm in the light of the galaxy. Calculate the speed of the galaxy and state its direction.",
+     "marks": 3,
+     "commandTerm": "Calculate",
+     "points": [
+      "Δλ ÷ λ = 13.1 ÷ 656.3 = 0.0200",
+      "5.99 × 10⁶ m s⁻¹",
+      "Away from us, as the wavelength is longer (redshift)"
+     ],
+     "modelAnswer": "v = c × Δλ ÷ λ = 3.00 × 10⁸ × 13.1 ÷ 656.3 = 5.99 × 10⁶ m s⁻¹, away from us."
+    },
+    {
+     "q": "Outline one medical or everyday use of the Doppler effect.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Ultrasound or radar is reflected from something that moves",
+      "The change in frequency gives the speed of blood, or of a car"
+     ],
+     "modelAnswer": "Ultrasound is reflected from moving blood cells. The change in its frequency gives the speed of the blood, so narrow arteries can be found."
+    }
+   ]
+  },
+  {
+   "topic": "D.2 Electric and magnetic fields",
+   "title": "Charges and fields",
+   "parts": [
+    {
+     "q": "Calculate the force between them, and state whether they attract or repel.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "F = kq₁q₂ ÷ r²",
+      "3.7 × 10⁻⁵ N, attraction"
+     ],
+     "modelAnswer": "F = 8.99 × 10⁹ × 3.0 × 10⁻⁹ × 5.0 × 10⁻⁹ ÷ 0.060² = 3.7 × 10⁻⁵ N. They attract."
+    },
+    {
+     "q": "Determine the electric field strength at the point halfway between them.",
+     "marks": 3,
+     "commandTerm": "Determine",
+     "points": [
+      "Uses r = 0.030 m for each charge",
+      "3.0 × 10⁴ and 5.0 × 10⁴ N C⁻¹",
+      "Adds them, as they point the same way: 8.0 × 10⁴ N C⁻¹ towards the negative charge"
+     ],
+     "modelAnswer": "From +3.0 nC: 8.99 × 10⁹ × 3.0 × 10⁻⁹ ÷ 0.030² = 3.0 × 10⁴ N C⁻¹. From −5.0 nC: 5.0 × 10⁴ N C⁻¹. Both point towards the negative charge, so the total is 8.0 × 10⁴ N C⁻¹."
+    },
+    {
+     "q": "Describe the electric field between two parallel charged plates.",
+     "marks": 2,
+     "commandTerm": "Describe",
+     "points": [
+      "Uniform: the field lines are parallel and evenly spaced",
+      "From the positive to the negative plate, with curved lines at the edges"
+     ],
+     "modelAnswer": "The field is uniform, with parallel, equally spaced lines from the positive to the negative plate. At the edges the lines bulge outwards."
+    }
+   ],
+   "context": "Two small spheres with charges of +3.0 nC and −5.0 nC are 6.0 cm apart in air. k = 8.99 × 10⁹ N m² C⁻²."
+  },
+  {
+   "topic": "D.3 Motion in electromagnetic fields",
+   "title": "An electron in a magnetic field",
+   "parts": [
+    {
+     "q": "Calculate the magnetic force on the electron.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "F = qvB",
+      "1.3 × 10⁻¹⁵ N"
+     ],
+     "modelAnswer": "F = 1.60 × 10⁻¹⁹ × 4.0 × 10⁶ × 2.0 × 10⁻³ = 1.3 × 10⁻¹⁵ N."
+    },
+    {
+     "q": "Explain why the electron moves in a circle at constant speed.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The force is always at right angles to the velocity, so it acts as a centripetal force",
+      "It does no work, so the kinetic energy stays the same"
+     ],
+     "modelAnswer": "The force is always at right angles to the motion. It changes the direction but does no work, so the speed stays the same and the path is a circle."
+    },
+    {
+     "q": "Calculate the radius of the circle.",
+     "marks": 3,
+     "commandTerm": "Calculate",
+     "points": [
+      "qvB = mv² ÷ r",
+      "r = mv ÷ qB",
+      "1.1 × 10⁻² m"
+     ],
+     "modelAnswer": "r = 9.11 × 10⁻³¹ × 4.0 × 10⁶ ÷ (1.60 × 10⁻¹⁹ × 2.0 × 10⁻³) = 1.1 × 10⁻² m."
+    },
+    {
+     "q": "Two parallel wires carry currents in the same direction. Outline why they attract each other.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Each wire is in the magnetic field of the other",
+      "The force on each points towards the other wire"
+     ],
+     "modelAnswer": "Each current makes a magnetic field at the position of the other wire. By the right-hand (or left-hand) rule, the force on each wire points towards the other."
+    }
+   ],
+   "context": "An electron enters a uniform magnetic field of 2.0 mT at right angles, at 4.0 × 10⁶ m s⁻¹. The charge is 1.60 × 10⁻¹⁹ C and the mass 9.11 × 10⁻³¹ kg."
+  },
+  {
+   "topic": "D.4 Induction (HL)",
+   "title": "A coil and a magnet (HL)",
+   "parts": [
+    {
+     "q": "Calculate the change in magnetic flux through one turn.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Φ = BA",
+      "1.5 × 10⁻³ Wb"
+     ],
+     "modelAnswer": "ΔΦ = 0.30 × 5.0 × 10⁻³ = 1.5 × 10⁻³ Wb."
+    },
+    {
+     "q": "Calculate the average emf induced in the coil.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "ε = NΔΦ ÷ Δt",
+      "6.0 V"
+     ],
+     "modelAnswer": "ε = 200 × 1.5 × 10⁻³ ÷ 0.050 = 6.0 V."
+    },
+    {
+     "q": "Explain how Lenz's law follows from the conservation of energy, for a magnet pushed into a coil.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The induced current makes a field that opposes the motion of the magnet",
+      "So work must be done to push the magnet in, and it becomes electrical energy",
+      "If it helped the motion, the magnet would speed up and energy would come from nothing"
+     ],
+     "modelAnswer": "The coil repels the magnet, so work has to be done against this force, and this becomes electrical energy. If the current attracted the magnet instead, the magnet would accelerate and energy would be created from nothing."
+    }
+   ],
+   "context": "A coil with 200 turns and an area of 5.0 × 10⁻³ m² is at right angles to a magnetic field. The field falls steadily from 0.30 T to zero in 0.050 s."
+  },
+  {
+   "topic": "E.1 Structure of the atom",
+   "title": "Looking inside the atom",
+   "parts": [
+    {
+     "q": "Explain what the scattering of alpha particles by gold foil showed about the atom.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Most went straight through, so the atom is mostly empty space",
+      "A few were turned through large angles, so the positive charge is in a very small space",
+      "Almost all of the mass is there too (the nucleus)"
+     ],
+     "modelAnswer": "Most alpha particles passed straight through, so atoms are mostly empty. Very few bounced back, so there must be a tiny, dense, positive nucleus."
+    },
+    {
+     "q": "An electron in hydrogen falls from the level at −1.51 eV to the level at −3.40 eV. Calculate the wavelength of the photon. h = 6.63 × 10⁻³⁴ J s.",
+     "marks": 3,
+     "commandTerm": "Calculate",
+     "points": [
+      "1.89 eV = 3.02 × 10⁻¹⁹ J",
+      "λ = hc ÷ E",
+      "6.6 × 10⁻⁷ m"
+     ],
+     "modelAnswer": "E = 1.89 × 1.60 × 10⁻¹⁹ = 3.02 × 10⁻¹⁹ J. λ = 6.63 × 10⁻³⁴ × 3.00 × 10⁸ ÷ 3.02 × 10⁻¹⁹ = 6.6 × 10⁻⁷ m, which is red light."
+    },
+    {
+     "q": "Outline how an absorption spectrum shows which elements are in a star.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Atoms in the outer gas absorb photons with certain energies, which leaves dark lines",
+      "The pattern of lines is different for each element and is compared with laboratory spectra"
+     ],
+     "modelAnswer": "Gas in the outer layers absorbs only photons that match its energy levels, so dark lines appear. Each element has its own pattern, which can be compared with spectra measured on Earth."
+    }
+   ]
+  },
+  {
+   "topic": "E.2 Quantum physics (HL)",
+   "title": "Light that frees electrons (HL)",
+   "parts": [
+    {
+     "q": "Calculate the energy of a photon in eV.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "E = hc ÷ λ = 4.97 × 10⁻¹⁹ J",
+      "3.1 eV"
+     ],
+     "modelAnswer": "E = 6.63 × 10⁻³⁴ × 3.00 × 10⁸ ÷ 4.00 × 10⁻⁷ = 4.97 × 10⁻¹⁹ J = 3.1 eV."
+    },
+    {
+     "q": "Calculate the largest kinetic energy of the electrons in eV.",
+     "marks": 1,
+     "commandTerm": "Calculate",
+     "points": [
+      "0.9 eV"
+     ],
+     "modelAnswer": "3.1 − 2.2 = 0.9 eV."
+    },
+    {
+     "q": "Explain why the wave model of light can't explain the existence of a threshold frequency.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "In the wave model light of any frequency would free electrons if it were bright enough or shone for long enough",
+      "In fact there are none below the threshold frequency, however bright the light is",
+      "One photon gives its energy to one electron, and hf must be at least the work function"
+     ],
+     "modelAnswer": "In the wave model energy arrives continuously, so bright light of any frequency should free electrons in time. In experiments no electrons are freed below a certain frequency. This fits photons: one photon is absorbed by one electron, and its energy hf has to be at least the work function."
+    },
+    {
+     "q": "Calculate the de Broglie wavelength of an electron with a momentum of 3.0 × 10⁻²⁴ kg m s⁻¹.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "λ = h ÷ p",
+      "2.2 × 10⁻¹⁰ m"
+     ],
+     "modelAnswer": "λ = 6.63 × 10⁻³⁴ ÷ 3.0 × 10⁻²⁴ = 2.2 × 10⁻¹⁰ m."
+    }
+   ],
+   "context": "Light with a wavelength of 400 nm falls on a metal with a work function of 2.2 eV. h = 6.63 × 10⁻³⁴ J s."
+  },
+  {
+   "topic": "E.4 Fission",
+   "title": "Inside a nuclear reactor",
+   "parts": [
+    {
+     "q": "Describe what happens in the fission of uranium-235.",
+     "marks": 2,
+     "commandTerm": "Describe",
+     "points": [
+      "The nucleus absorbs a neutron and splits into two smaller nuclei",
+      "Two or three neutrons and energy are released"
+     ],
+     "modelAnswer": "A uranium-235 nucleus absorbs a slow neutron, becomes unstable and splits into two smaller nuclei, two or three neutrons and energy."
+    },
+    {
+     "q": "Outline the roles of the moderator, the control rods and the heat exchanger.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Moderator: slows the neutrons, so they are more likely to cause fission",
+      "Control rods: absorb neutrons, to control the rate of the chain reaction",
+      "Heat exchanger: passes thermal energy to water outside the core, so radioactive material stays inside"
+     ],
+     "modelAnswer": "The moderator slows down neutrons. The control rods absorb them, so that the reaction goes on at a steady rate. The heat exchanger passes the heat of the coolant to water that drives the turbines."
+    },
+    {
+     "q": "One fission releases about 200 MeV. Calculate the number of fissions per second for a thermal power of 1.0 GW.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "200 MeV = 3.2 × 10⁻¹¹ J",
+      "3.1 × 10¹⁹ per second"
+     ],
+     "modelAnswer": "200 × 10⁶ × 1.60 × 10⁻¹⁹ = 3.2 × 10⁻¹¹ J. 1.0 × 10⁹ ÷ 3.2 × 10⁻¹¹ = 3.1 × 10¹⁹ per second."
+    },
+    {
+     "q": "Discuss one advantage and one disadvantage of nuclear power.",
+     "marks": 2,
+     "commandTerm": "Discuss",
+     "points": [
+      "It releases almost no carbon dioxide while running, or gives much energy from little fuel",
+      "Its waste stays radioactive for a very long time, or accidents can be severe"
+     ],
+     "modelAnswer": "A nuclear power station emits almost no carbon dioxide while it runs. Its waste stays dangerous for thousands of years and must be stored safely."
+    }
+   ]
+  },
+  {
+   "topic": "E.5 Fusion and stars",
+   "title": "The life of a star",
+   "parts": [
+    {
+     "q": "Explain why fusion in the core of a star needs a very high temperature and density.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Nuclei are positive and repel each other",
+      "At a high temperature they have enough kinetic energy to get close enough for the strong force",
+      "A high density makes collisions frequent"
+     ],
+     "modelAnswer": "Hydrogen nuclei repel each other. Only at very high temperatures are they fast enough to come so close that the strong nuclear force can join them, and a high density makes such collisions frequent."
+    },
+    {
+     "q": "Explain what keeps a main sequence star at a constant size.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Gravity pulls inwards",
+      "Radiation and gas pressure from fusion push outwards, and the two balance"
+     ],
+     "modelAnswer": "The inward pull of gravity is balanced by the outward pressure of the radiation and the hot gas."
+    },
+    {
+     "q": "A star has a surface temperature of 6.0 × 10³ K and a luminosity of 4.6 × 10²⁶ W. Calculate its radius. σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴.",
+     "marks": 3,
+     "commandTerm": "Calculate",
+     "points": [
+      "L = 4πR²σT⁴",
+      "Rearranges for R",
+      "7.1 × 10⁸ m"
+     ],
+     "modelAnswer": "R = √(4.6 × 10²⁶ ÷ (4π × 5.67 × 10⁻⁸ × (6.0 × 10³)⁴)) = 7.1 × 10⁸ m."
+    },
+    {
+     "q": "Outline how the end of a very massive star differs from the end of a star like the Sun.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "The Sun becomes a red giant and then a white dwarf",
+      "A very massive star explodes as a supernova and leaves a neutron star or a black hole"
+     ],
+     "modelAnswer": "The Sun will become a red giant, lose its outer layers and end as a white dwarf. A very massive star explodes as a supernova and leaves a neutron star or a black hole."
+    }
+   ]
+  }
+ ]
+}

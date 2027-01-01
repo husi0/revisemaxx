@@ -1,0 +1,630 @@
+{
+  "slug": "pre-dp-design",
+  "name": "Design",
+  "description": "The units of the school's Pre-DP design course that have topics so far. The school plan also lists Mini Project, Unit 4: Introduction to Mechanical Systems, Unit 5: Ergonomics and Unit 6: B2 The design process. Those four aren't covered here yet.",
+  "level": "Pre-DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/sciences/design-technology/",
+  "topics": [
+    {
+      "name": "Unit 1: Beyond Usability",
+      "summary": "Why a product that works well can still leave people cold, and two models that explain how design creates feelings: the four pleasures and ACT.",
+      "syllabus": "School plan: Unit 1. Starts week 4 of August, 3 weeks.",
+      "notes": [
+        "Usability means that people can use a product easily and without mistakes. Designing beyond usability also asks how the product makes them feel.",
+        "The four-pleasure framework comes from the anthropologist Lionel Tiger, and Patrick Jordan later applied it to design. It sorts pleasure into physio, socio, psycho and ideo.",
+        "Physio-pleasure comes from the body and the senses: the weight of a pen, the smell of a new book, the soft grip of a handle.",
+        "Socio-pleasure comes from relationships and status: a coffee machine that brings people together, or a brand that shows you belong to a group.",
+        "Psycho-pleasure comes from the mind: the satisfaction of finishing a task easily, learning a skill or feeling in control. Ideo-pleasure comes from values: a bag made from recycled plastic appeals to people who care about waste.",
+        "The ACT model by Trevor van Gorp and Edie Adams stands for attract, converse, transact. It describes how a relationship with a product grows, a little like a relationship between people.",
+        "Attract is the first impression, made by looks and style. Converse is the two-way interaction, when the product is easy and responds clearly. Transact is the lasting stage, when the user trusts the product enough to buy, return or recommend it.",
+        "To analyse a product, name the feature, name the pleasure or stage, and explain the effect on a particular user."
+      ],
+      "definitions": [
+        [
+          "Four-pleasure framework",
+          "A model that sorts the pleasure people get from products into physio, socio, psycho and ideo."
+        ],
+        [
+          "ACT model",
+          "A model of emotional design with three stages: attract, converse and transact."
+        ],
+        [
+          "Ideo-pleasure",
+          "Pleasure from a product that matches a person's values, beliefs or tastes."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A phone case has a soft texture that feels good in the hand. Which pleasure is this?",
+          "options": [
+            "Physio-pleasure",
+            "Socio-pleasure",
+            "Psycho-pleasure",
+            "Ideo-pleasure"
+          ],
+          "answer": 0,
+          "explanation": "It comes from touch, which is one of the senses."
+        },
+        {
+          "q": "Someone buys shoes because the company pays its workers fairly. Which pleasure is this?",
+          "options": [
+            "Physio-pleasure",
+            "Psycho-pleasure",
+            "Socio-pleasure",
+            "Ideo-pleasure"
+          ],
+          "answer": 3,
+          "explanation": "The shoes match the buyer's values."
+        },
+        {
+          "q": "An app gives a clear message and a small animation when you finish a task. Which ACT stage is this mainly about?",
+          "options": [
+            "Attract",
+            "Transact",
+            "Converse",
+            "Discard"
+          ],
+          "answer": 2,
+          "explanation": "The product responds to what the user does, like a good conversation."
+        },
+        {
+          "q": "What is the correct order in the ACT model?",
+          "options": [
+            "Converse, attract, transact",
+            "Attract, converse, transact",
+            "Transact, attract, converse",
+            "Attract, transact, converse"
+          ],
+          "answer": 1,
+          "explanation": "First the product gets attention, then the user interacts with it, and then the user commits to it."
+        },
+        {
+          "q": "A board game is loved because it brings the family together. Which pleasure is this?",
+          "options": [
+            "Socio-pleasure",
+            "Ideo-pleasure",
+            "Physio-pleasure",
+            "Psycho-pleasure"
+          ],
+          "answer": 0,
+          "explanation": "The pleasure comes from time spent with other people."
+        },
+        {
+          "q": "Which question goes beyond usability?",
+          "options": [
+            "Can users find the power button?",
+            "How many errors do users make?",
+            "How long does the task take?",
+            "How do users feel about owning it?"
+          ],
+          "answer": 3,
+          "explanation": "The other three measure ease of use. Feelings about owning a product are part of emotional design."
+        }
+      ],
+      "flashcards": [
+        [
+          "What are the four pleasures?",
+          "Physio, socio, psycho and ideo."
+        ],
+        [
+          "What does ACT stand for?",
+          "Attract, converse, transact."
+        ],
+        [
+          "Who first described the four pleasures?",
+          "Lionel Tiger. Patrick Jordan applied them to product design."
+        ],
+        [
+          "Which pleasure comes from mastering a skill?",
+          "Psycho-pleasure"
+        ],
+        [
+          "Which ACT stage is about first impressions?",
+          "Attract"
+        ],
+        [
+          "Give an example of socio-pleasure.",
+          "A watch that shows status, or a game played with friends."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Choose a pair of headphones and explain how it could give two of the four pleasures.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Names a first pleasure",
+              "keywords": [
+                "physio",
+                "socio"
+              ]
+            },
+            {
+              "point": "Links it to a feature",
+              "keywords": [
+                "cushion",
+                "soft",
+                "comfort",
+                "brand"
+              ]
+            },
+            {
+              "point": "Names a second pleasure",
+              "keywords": [
+                "psycho",
+                "ideo"
+              ]
+            },
+            {
+              "point": "Links it to a feature",
+              "keywords": [
+                "easy",
+                "control",
+                "button",
+                "recycled"
+              ]
+            }
+          ],
+          "modelAnswer": "Soft ear cushions give physio-pleasure, because the headphones feel comfortable for hours. One simple button that controls the sound gives psycho-pleasure, because the user feels in control and gets the task done without effort."
+        },
+        {
+          "q": "Explain how an online shop could use the three stages of the ACT model.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Applies attract",
+              "keywords": [
+                "attract"
+              ]
+            },
+            {
+              "point": "Applies converse",
+              "keywords": [
+                "converse"
+              ]
+            },
+            {
+              "point": "Applies transact",
+              "keywords": [
+                "transact"
+              ]
+            },
+            {
+              "point": "Explains the effect on the customer",
+              "keywords": [
+                "trust",
+                "come back",
+                "return",
+                "recommend"
+              ]
+            }
+          ],
+          "modelAnswer": "To attract visitors, the shop uses strong photos and a clear style. To converse, it answers each action, for example by showing at once that an item is in the basket. To transact, it makes payment simple and safe and keeps its delivery promises, so customers trust it, come back and recommend it."
+        }
+      ]
+    },
+    {
+      "name": "Unit 2: B1.1 User-centred design",
+      "summary": "Putting the user at the centre of a design project: planning, research, personas, usability objectives and task analysis.",
+      "syllabus": "School plan: Unit 2.",
+      "notes": [
+        "User-centred design (UCD) involves users at every stage: research, ideas, testing and improvement. The process is iterative, which means you repeat steps as you learn.",
+        "A UCD plan says who the users are, what you need to find out, which methods you will use, when you will test and how you will use the results.",
+        "Field research and observation show what people really do in their own surroundings. People often say one thing and do another, so watching them is valuable.",
+        "Interviews give detailed reasons from a few people. Questionnaires reach many people quickly but give less depth. Focus groups let people react to each other, though one loud voice can take over.",
+        "A persona is an invented person based on real research. It gives the team a name, goals and frustrations to design for, instead of 'the average user'.",
+        "The five usability objectives are learnability (easy the first time), efficiency (quick once learned), memorability (easy to return to), errors (few, and easy to fix) and satisfaction (pleasant to use).",
+        "Task analysis breaks an activity into steps, in order, and notes the decisions, tools and problems at each one. It shows which steps to remove or make easier.",
+        "Turn usability objectives into tests with numbers, such as 'nine out of ten new users can set the timer within 30 seconds'."
+      ],
+      "definitions": [
+        [
+          "User-centred design",
+          "A design process that is based on the needs, tasks and surroundings of the user at every stage."
+        ],
+        [
+          "Persona",
+          "An invented but realistic user, built from research, who stands for a group of users."
+        ],
+        [
+          "Task analysis",
+          "Breaking an activity into its steps to understand how people do it and where they have problems."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A user comes back to an app after three months and still knows how it works. Which objective is met?",
+          "options": [
+            "Memorability",
+            "Learnability",
+            "Efficiency",
+            "Errors"
+          ],
+          "answer": 0,
+          "explanation": "Memorability is about returning after a break. Learnability is about the first time."
+        },
+        {
+          "q": "Which method is best for finding out what people really do in their own kitchen?",
+          "options": [
+            "An online questionnaire",
+            "A focus group in an office",
+            "Reading an advert",
+            "Observation in the home"
+          ],
+          "answer": 3,
+          "explanation": "Watching people in the real setting shows habits that they may not notice or mention."
+        },
+        {
+          "q": "Which is a strength of a questionnaire?",
+          "options": [
+            "It always gives deep reasons",
+            "It shows people's body language",
+            "It reaches many people quickly",
+            "It needs no planning"
+          ],
+          "answer": 2,
+          "explanation": "Questionnaires give broad data. Interviews are better for depth."
+        },
+        {
+          "q": "What is a persona based on?",
+          "options": [
+            "The designer's best friend",
+            "Research about real users",
+            "A famous person",
+            "The first idea in a meeting"
+          ],
+          "answer": 1,
+          "explanation": "A persona is invented, but its details come from evidence."
+        },
+        {
+          "q": "Which target can be measured?",
+          "options": [
+            "Eight out of ten users find the menu within 10 seconds",
+            "The menu should be nice",
+            "Users should like it",
+            "The design must be modern"
+          ],
+          "answer": 0,
+          "explanation": "It has a number of users and a time, so you can test whether it has been met."
+        },
+        {
+          "q": "Which is the best description of an iterative process?",
+          "options": [
+            "Design once and sell",
+            "Test only after the launch",
+            "Copy the last product",
+            "Design, test, improve and test again"
+          ],
+          "answer": 3,
+          "explanation": "Iterative means going round the cycle again, using what you learned."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name the five usability objectives.",
+          "Learnability, efficiency, memorability, errors and satisfaction."
+        ],
+        [
+          "Give one weakness of focus groups.",
+          "One strong voice can influence the others."
+        ],
+        [
+          "What does task analysis produce?",
+          "A list or diagram of the steps in an activity, with the problems at each one."
+        ],
+        [
+          "Interview or questionnaire: which gives more depth?",
+          "Interview"
+        ],
+        [
+          "Why observe users as well as asking them?",
+          "What people do is often different from what they say."
+        ],
+        [
+          "What should a persona include?",
+          "Name, age, goals, needs and frustrations, all based on research."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A team is designing a ticket machine for a metro station. Suggest two research methods and explain what each would show.",
+          "marks": 4,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Names a first suitable method",
+              "keywords": [
+                "observ",
+                "field research"
+              ]
+            },
+            {
+              "point": "Explains what it would show",
+              "keywords": [
+                "where people",
+                "queue",
+                "get stuck",
+                "hesitate"
+              ]
+            },
+            {
+              "point": "Names a second suitable method",
+              "keywords": [
+                "interview",
+                "questionnaire",
+                "focus group"
+              ]
+            },
+            {
+              "point": "Explains what it would show",
+              "keywords": [
+                "why",
+                "reasons",
+                "opinions",
+                "how many"
+              ]
+            }
+          ],
+          "modelAnswer": "The team could observe passengers in the station. This would show where people hesitate or get stuck and how long the queue takes. They could also interview a few passengers, including tourists and older people, to learn why certain steps confuse them."
+        },
+        {
+          "q": "Write a short task analysis for making a cup of tea and use it to suggest one improvement to a kettle.",
+          "marks": 4,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Lists steps in order, starting with filling the kettle",
+              "keywords": [
+                "fill"
+              ]
+            },
+            {
+              "point": "Includes boiling or switching on",
+              "keywords": [
+                "switch",
+                "boil"
+              ]
+            },
+            {
+              "point": "Includes pouring",
+              "keywords": [
+                "pour"
+              ]
+            },
+            {
+              "point": "Suggests an improvement linked to a step",
+              "keywords": [
+                "window",
+                "mark",
+                "handle",
+                "light",
+                "spout"
+              ]
+            }
+          ],
+          "modelAnswer": "1. Fill the kettle. 2. Switch it on. 3. Put a tea bag in the cup. 4. Wait for the water to boil. 5. Pour the water. 6. Remove the tea bag. At step 1 people often guess how much water they need, so a clear window with a mark for one, two and three cups would save water and energy."
+        }
+      ]
+    },
+    {
+      "name": "Unit 3: Responsibility Of the Designer",
+      "summary": "What designers owe to clients, communities and the environment, how they make products safe, and why products become obsolete.",
+      "syllabus": "School plan: Unit 3. Starts week 1 of November, 3 weeks.",
+      "notes": [
+        "A designer has a duty to the client (meet the brief honestly, on time and in budget), to users, to the wider community and to the environment. These duties can pull against each other.",
+        "Responsible designers think about who might be left out or harmed. Inclusive design aims to work for as many people as possible, including people with disabilities.",
+        "To reduce harm to the environment, choose low-impact materials, use less of them, design for repair and recycling, and think about the whole life cycle from raw material to disposal.",
+        "Safety starts with risk assessment: identify the hazards, judge how likely and how serious they are, then reduce them through design, guards or warnings. Removing the hazard is better than adding a warning label.",
+        "Safety standards and marks show that a product meets set rules. Designers also think about foreseeable misuse, such as a child putting a small part in their mouth.",
+        "A product is obsolete when it is no longer used, even if it still works. This can happen because of new technology (technical), a new style (fashion) or a part that wears out (functional).",
+        "Planned obsolescence means a product is designed to have a short life so that people buy again, for example a phone with a sealed battery. It can support sales and new ideas, but it creates waste and costs the user more.",
+        "Ways to fight obsolescence include modular parts, spare parts, repair guides, software updates and a style that lasts."
+      ],
+      "definitions": [
+        [
+          "Planned obsolescence",
+          "Designing a product to have a limited life, so that customers replace it sooner."
+        ],
+        [
+          "Risk assessment",
+          "Finding hazards, judging how likely and how serious they are, and deciding how to reduce them."
+        ],
+        [
+          "Life cycle",
+          "All the stages of a product: raw materials, making, transport, use and disposal."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is the best first step to make a toy safer?",
+          "options": [
+            "Print a long warning on the box",
+            "Lower the price",
+            "Remove small parts that a child could swallow",
+            "Change the colour"
+          ],
+          "answer": 2,
+          "explanation": "Removing a hazard works better than warning people about it."
+        },
+        {
+          "q": "A phone still works, but its maker stops sending security updates. Which kind of obsolescence is this?",
+          "options": [
+            "Fashion",
+            "Technical",
+            "Functional wear",
+            "None, because it still works"
+          ],
+          "answer": 1,
+          "explanation": "The product falls behind because the technology around it moves on, although nothing is broken."
+        },
+        {
+          "q": "Which feature is a sign of planned obsolescence?",
+          "options": [
+            "A battery sealed in so that it cannot be replaced",
+            "Free repair guides",
+            "Standard screws",
+            "Spare parts sold for ten years"
+          ],
+          "answer": 0,
+          "explanation": "When the battery fails the whole product must be replaced. The other features make products last longer."
+        },
+        {
+          "q": "What is foreseeable misuse?",
+          "options": [
+            "A use nobody could imagine",
+            "The normal use of a product",
+            "Damage in the factory",
+            "A wrong use that a designer could reasonably expect"
+          ],
+          "answer": 3,
+          "explanation": "For example, people stand on chairs, so a chair should be stable when someone does."
+        },
+        {
+          "q": "Which choice shows responsibility to the environment?",
+          "options": [
+            "Gluing different plastics together",
+            "Using thicker packaging than needed",
+            "Joining parts with screws so they can be taken apart and recycled",
+            "Ignoring what happens after use"
+          ],
+          "answer": 2,
+          "explanation": "Parts that come apart can be repaired, reused or recycled."
+        },
+        {
+          "q": "A client asks a designer to hide a known safety problem. What should the designer do?",
+          "options": [
+            "Agree, because the client pays",
+            "Refuse, and explain the risk to users",
+            "Say nothing to anyone",
+            "Put a small note inside the box"
+          ],
+          "answer": 1,
+          "explanation": "The duty to keep users safe comes before the client's wishes."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name three kinds of obsolescence.",
+          "Technical, fashion and functional."
+        ],
+        [
+          "What is inclusive design?",
+          "Design that works for as many people as possible."
+        ],
+        [
+          "What are the main steps of a risk assessment?",
+          "Find the hazards, judge the risk, reduce it, then check again."
+        ],
+        [
+          "Give one argument for planned obsolescence.",
+          "It can support sales, jobs and new technology."
+        ],
+        [
+          "Give one argument against planned obsolescence.",
+          "It creates waste and makes people pay again."
+        ],
+        [
+          "What does modular design allow?",
+          "Replacing one part instead of the whole product."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Discuss whether companies should be allowed to use planned obsolescence.",
+          "marks": 5,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Explains planned obsolescence",
+              "keywords": [
+                "short life",
+                "limited life",
+                "designed to"
+              ]
+            },
+            {
+              "point": "Gives an argument in favour",
+              "keywords": [
+                "sales",
+                "jobs",
+                "innovation",
+                "new technology"
+              ]
+            },
+            {
+              "point": "Gives an environmental argument against",
+              "keywords": [
+                "waste",
+                "resources",
+                "pollution"
+              ]
+            },
+            {
+              "point": "Gives a consumer argument against",
+              "keywords": [
+                "cost",
+                "pay again",
+                "money"
+              ]
+            },
+            {
+              "point": "Reaches a judgement",
+              "keywords": [
+                "overall",
+                "on balance",
+                "in conclusion"
+              ]
+            }
+          ],
+          "modelAnswer": "Planned obsolescence means that a product is designed to have a short life. It keeps sales and jobs going and gives companies money for new technology. But it creates waste, uses up resources and makes customers pay again. Overall, I think companies should at least have to supply spare parts and updates, so that people can choose to keep a product for longer."
+        },
+        {
+          "q": "Explain how a designer could reduce two risks of an electric hair dryer.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Identifies the risk of burns or overheating",
+              "keywords": [
+                "burn",
+                "overheat"
+              ]
+            },
+            {
+              "point": "Gives a design solution for it",
+              "keywords": [
+                "cut-out",
+                "cut out",
+                "thermostat",
+                "switches off",
+                "insulat"
+              ]
+            },
+            {
+              "point": "Identifies the risk of electric shock or hair being caught",
+              "keywords": [
+                "shock",
+                "caught"
+              ]
+            },
+            {
+              "point": "Gives a design solution for it",
+              "keywords": [
+                "grille",
+                "double insulation",
+                "plastic body",
+                "guard"
+              ]
+            }
+          ],
+          "modelAnswer": "The dryer could overheat and burn the user, so the designer can add a thermostat that switches off the heat if it gets too hot. Hair could be caught in the fan, so a fine grille over the air inlet keeps it out."
+        }
+      ]
+    }
+  ]
+}

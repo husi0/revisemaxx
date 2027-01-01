@@ -1,0 +1,1859 @@
+{
+ "also": [],
+ "questions": [
+  {
+   "topic": "A1 Drainage basins and river landforms",
+   "title": "How a river shapes its valley",
+   "parts": [
+    {
+     "q": "Outline three processes by which a river erodes.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Hydraulic action: the force of water breaks rock",
+      "Abrasion: stones scrape the bed and banks",
+      "Attrition: stones hit each other and get smaller and rounder",
+      "Solution: water dissolves rock such as limestone"
+     ],
+     "modelAnswer": "The force of water loosens rock (hydraulic action). Stones in the water scrape the bed (abrasion). The stones also hit each other and become smaller and rounder (attrition)."
+    },
+    {
+     "q": "Explain how a waterfall forms and moves upstream.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Hard rock lies on top of soft rock",
+      "The soft rock is eroded faster, so a step and a plunge pool form",
+      "The hard rock is undercut and hangs over",
+      "It collapses, and the waterfall moves back and leaves a gorge"
+     ],
+     "modelAnswer": "Where hard rock lies over soft rock, the river wears away the soft rock faster. A plunge pool forms and undercuts the hard layer. In the end the overhang falls, and the waterfall retreats and leaves a gorge."
+    },
+    {
+     "q": "Outline two inputs or outputs of a drainage basin.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Input: precipitation",
+      "Output: evaporation, transpiration or discharge into the sea"
+     ],
+     "modelAnswer": "Precipitation is the input. Evapotranspiration and the discharge of the river into the sea are outputs."
+    }
+   ]
+  },
+  {
+   "topic": "A2 Flooding and flood mitigation",
+   "title": "Reading a flood hydrograph",
+   "parts": [
+    {
+     "q": "Calculate the lag time of each river.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "A: 3 hours",
+      "B: 12 hours"
+     ],
+     "modelAnswer": "A: from 14:00 to 17:00 is 3 hours. B: from 14:00 to 02:00 is 12 hours."
+    },
+    {
+     "q": "Suggest three differences between the basins that could explain this.",
+     "marks": 3,
+     "commandTerm": "Suggest",
+     "points": [
+      "A has more buildings and roads, so less infiltration",
+      "A has steeper slopes",
+      "A has less forest, or rock that lets less water through"
+     ],
+     "modelAnswer": "A may have more concrete, steeper slopes and fewer trees. All three make water reach the river faster."
+    },
+    {
+     "q": "Evaluate levees (raised banks) as a way to protect a town from floods.",
+     "marks": 4,
+     "commandTerm": "Evaluate",
+     "points": [
+      "They keep moderate floods out and are proven",
+      "They let people build and farm on the flood plain",
+      "If they break, the damage is very large",
+      "They can send more water to places downstream, so natural methods are often added"
+     ],
+     "modelAnswer": "Levees protect the town from most floods. But they make people feel safe, so more is built behind them, and a break is a disaster. They also move the water faster to places downstream. Together with meadows that may flood and new forests they work better."
+    }
+   ],
+   "context": "After a storm, the peak rainfall is at 14:00. River A reaches its peak discharge of 90 m³ s⁻¹ at 17:00. River B, with a basin of the same size, reaches 40 m³ s⁻¹ at 02:00 the next day."
+  },
+  {
+   "topic": "A3 Water scarcity and water quality",
+   "title": "When there is too little water",
+   "parts": [
+    {
+     "q": "Distinguish between meteorological and hydrological drought.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Meteorological: much less rain than normal for a long time",
+      "Hydrological: low levels in rivers, lakes and groundwater"
+     ],
+     "modelAnswer": "A meteorological drought is a long time with much less rain than usual. A hydrological drought means that rivers, reservoirs and groundwater are low, which often comes later."
+    },
+    {
+     "q": "Explain how farming can lower the quality of water.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Fertilizer washes into rivers and lakes",
+      "Algae grow, die and are broken down, which uses up oxygen (eutrophication)",
+      "Pesticides poison living things, or irrigation leaves salt"
+     ],
+     "modelAnswer": "Rain washes nitrates and phosphates into lakes. Algae grow fast, and when they die bacteria use up the oxygen, so fish die. Pesticides also get into the water."
+    },
+    {
+     "q": "Suggest three ways in which a dry region can deal with water scarcity.",
+     "marks": 3,
+     "commandTerm": "Suggest",
+     "points": [
+      "Store water, for example in reservoirs or from roofs",
+      "Use less, for example with drip irrigation or by fixing leaks",
+      "Reuse treated waste water, or desalinate sea water"
+     ],
+     "modelAnswer": "It can collect rainwater, use drip irrigation, and clean waste water so that it can be used on fields."
+    }
+   ]
+  },
+  {
+   "topic": "A4 Water management futures",
+   "title": "One basin, many users",
+   "parts": [
+    {
+     "q": "Discuss the costs and benefits of a large dam for different groups of people.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "Benefits: electricity, irrigation and flood control",
+      "Cities and farmers downstream or industry gain",
+      "People in the valley lose homes and land",
+      "Sediment is held back, so farmland and deltas downstream lose fertile soil, and countries downstream may get less water"
+     ],
+     "modelAnswer": "Cities gain electricity, and farmers get water in the dry season. But people in the valley must move, fish can't migrate, and less sediment reaches the fields and the delta downstream. Who gains and who loses depends on where people live."
+    },
+    {
+     "q": "Outline what integrated drainage basin management (IDBM) means and one difficulty.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "All uses of water in the whole basin are planned together",
+      "With all groups of users, to balance people and nature",
+      "It is hard when a river crosses borders or users don't agree"
+     ],
+     "modelAnswer": "The whole basin is managed as one system, with farmers, cities and nature protection at one table. It is difficult when the river flows through several countries with different aims."
+    }
+   ]
+  },
+  {
+   "topic": "B1 Oceans and the atmosphere",
+   "title": "The ocean and the climate",
+   "parts": [
+    {
+     "q": "Explain how ocean currents influence the climate of coasts.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Warm currents carry heat towards the poles and warm the coast",
+      "Such as the North Atlantic Drift, which keeps western Europe mild",
+      "Cold currents cool the air and often lead to dry coasts, such as the Atacama"
+     ],
+     "modelAnswer": "Warm currents such as the North Atlantic Drift bring heat, so winters in western Europe are mild. Cold currents cool the air above them, so little rain falls, as on the coast of the Atacama Desert."
+    },
+    {
+     "q": "Describe what happens in the Pacific Ocean during an El Niño, and two effects.",
+     "marks": 4,
+     "commandTerm": "Describe",
+     "points": [
+      "The trade winds weaken, and warm water moves towards South America",
+      "Less cold, nutrient-rich water rises off Peru",
+      "Effect: heavy rain and floods in Peru, or fewer fish",
+      "Effect: drought and fires in Indonesia and Australia"
+     ],
+     "modelAnswer": "The trade winds get weaker, so warm water spreads to the east. Cold water no longer rises off Peru, so there are fewer fish and heavy rain falls there. Indonesia and Australia often have drought."
+    },
+    {
+     "q": "Explain why the ocean becomes more acidic.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "It absorbs part of the carbon dioxide that people release",
+      "This forms carbonic acid, which harms corals and shells"
+     ],
+     "modelAnswer": "Sea water takes in about a quarter of our carbon dioxide emissions, and carbonic acid forms. This makes it harder for corals and shellfish to build their skeletons."
+    }
+   ]
+  },
+  {
+   "topic": "B2 Coastal processes and landforms",
+   "title": "Shaping the coast",
+   "parts": [
+    {
+     "q": "Distinguish between constructive and destructive waves.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Constructive: strong swash, weak backwash, build up a beach",
+      "Destructive: weak swash, strong backwash, take material away"
+     ],
+     "modelAnswer": "Constructive waves have a strong swash and add sand. Destructive waves are steep and frequent, with a strong backwash that removes sand."
+    },
+    {
+     "q": "Explain how a headland can turn into an arch, a stack and a stump.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Waves attack weak points (cracks) in the headland",
+      "A cave forms and is cut through to make an arch",
+      "The roof of the arch falls in and leaves a stack",
+      "The stack is undercut and collapses to a stump"
+     ],
+     "modelAnswer": "Waves widen cracks into caves. When a cave breaks through, there is an arch. Its roof gets weak and falls, which leaves a stack. This is worn away at its foot and becomes a stump."
+    },
+    {
+     "q": "Explain how longshore drift can build a spit.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Waves reach the beach at an angle and carry sand along the coast",
+      "Where the coast changes direction, or at a river mouth, the sand is dropped",
+      "It grows into a long ridge, often with a hooked end and a salt marsh behind it"
+     ],
+     "modelAnswer": "Waves push sand up at an angle, and it slides straight back, so it moves along the beach. Where the coast turns, the sand goes on and is dropped in calmer water, so a spit grows. Wind and waves can bend its end."
+    }
+   ]
+  },
+  {
+   "topic": "B3 Managing coastal margins",
+   "title": "Protect or retreat?",
+   "parts": [
+    {
+     "q": "Compare hard and soft engineering on coasts, with an example of each.",
+     "marks": 3,
+     "commandTerm": "Compare",
+     "points": [
+      "Hard: structures that resist the sea, such as sea walls or groynes",
+      "Soft: works with nature, such as adding sand or protecting dunes",
+      "Hard is strong but expensive and can move erosion elsewhere, while soft looks natural but must be repeated"
+     ],
+     "modelAnswer": "Sea walls are hard engineering: strong, but expensive, and they may increase erosion next to them. Adding sand to a beach is soft engineering: it looks natural and is good for tourists, but it has to be done again every few years."
+    },
+    {
+     "q": "Discuss whether a village on an eroding coast should be protected or given up.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "People lose homes, jobs and memories",
+      "Protection may cost more than the houses are worth",
+      "Protecting one place can harm others down the coast",
+      "Rising sea level makes protection harder, so help for people to move may be fairer"
+     ],
+     "modelAnswer": "For the residents the loss is severe. But a sea wall may cost more than the whole village and take sand away from other beaches. As the sea level rises, it may only win time. If the state decides against protection, it should help people to move."
+    },
+    {
+     "q": "Outline why mangroves are valuable on tropical coasts.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "They weaken waves and storms and hold sediment",
+      "They store carbon and are nurseries for fish"
+     ],
+     "modelAnswer": "Mangroves slow down waves and protect villages from storms. They are also places where young fish grow up."
+    }
+   ]
+  },
+  {
+   "topic": "B4 Ocean management futures",
+   "title": "Who owns the ocean?",
+   "parts": [
+    {
+     "q": "Outline the rights of a country in its exclusive economic zone (EEZ).",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "It reaches 200 nautical miles from the coast",
+      "The country alone may use the resources, such as fish, oil and wind",
+      "Ships of other countries may still pass through"
+     ],
+     "modelAnswer": "Up to 200 nautical miles from its coast, a country has the sole right to resources such as fish and oil. Ships of other countries may sail through."
+    },
+    {
+     "q": "Explain why plastic in the oceans is hard to deal with.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "It comes from many countries, often by rivers",
+      "Much of the ocean belongs to nobody",
+      "It breaks into tiny pieces that can't be collected",
+      "So it must be stopped at the source, with waste collection and less packaging"
+     ],
+     "modelAnswer": "The plastic comes from many countries, and no state is responsible for the high seas. It breaks up into microplastics that can't be fished out. So the best way is to keep it out of rivers with better waste collection."
+    },
+    {
+     "q": "Suggest one reason for conflict over ocean resources.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Zones overlap, or the ownership of islands is unclear",
+      "Because of oil, gas or fish, as in the South China Sea"
+     ],
+     "modelAnswer": "In the South China Sea several states claim the same islands, because these bring rights to fish, oil and gas."
+    }
+   ]
+  },
+  {
+   "topic": "C1 The nature of extreme environments",
+   "title": "Too cold, too dry",
+   "parts": [
+    {
+     "q": "Outline three features that make hot deserts extreme environments for people.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Less than 250 mm of rain a year",
+      "Very high temperatures by day and large daily changes",
+      "Poor soils, long distances or few roads"
+     ],
+     "modelAnswer": "There is less than 250 mm of rain a year. Days are very hot and nights can be cold. Soils are thin, and places are far from each other."
+    },
+    {
+     "q": "Explain why the largest hot deserts lie near the tropics.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Air that rose at the equator sinks at about 30°",
+      "Sinking air gets warmer, so clouds don't form",
+      "Cold currents or a position far from the sea add to this"
+     ],
+     "modelAnswer": "In the Hadley cell air sinks at about 30° north and south. It warms up as it sinks, so clouds can't form and there is little rain. Cold currents off the coast and great distance from the sea make it even drier."
+    },
+    {
+     "q": "Outline two ways in which people have adapted to cold environments.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Houses on piles, so that heat doesn't melt the permafrost",
+      "Clothes, food or transport suited to the cold, such as herding reindeer"
+     ],
+     "modelAnswer": "Houses stand on piles so that the ground stays frozen. People such as the Sami keep reindeer, which find food in the snow."
+    }
+   ]
+  },
+  {
+   "topic": "C2 Processes and landscapes",
+   "title": "Ice, wind and rare rain",
+   "parts": [
+    {
+     "q": "Explain how a corrie (cirque) forms.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Snow collects in a hollow and turns to ice",
+      "The ice freezes to rock and pulls pieces away (plucking), and rubs the floor (abrasion)",
+      "It moves in a rotating way and deepens the hollow, leaving a steep back wall and a lip"
+     ],
+     "modelAnswer": "Snow gathers in a hollow and becomes ice. The ice plucks rock from the back wall and grinds the floor. As it turns, it makes the hollow deeper, and after melting a lake may stay behind the lip."
+    },
+    {
+     "q": "Explain why water shapes deserts although rain is rare.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Rain often comes as short, heavy storms",
+      "There are few plants and hard ground, so the water runs off",
+      "Flash floods cut wadis and carry much sediment, which forms alluvial fans"
+     ],
+     "modelAnswer": "When it rains, it often pours. The hard ground without plants can't absorb the water, so flash floods rush through wadis and drop their load as fans at the foot of the mountains."
+    },
+    {
+     "q": "Outline how permafrost melting damages buildings.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "The frozen ground becomes soft and sinks (thermokarst or subsidence)",
+      "So foundations, roads and pipes crack"
+     ],
+     "modelAnswer": "When frozen ground thaws, it turns soft and sinks unevenly, so houses and pipelines crack."
+    }
+   ]
+  },
+  {
+   "topic": "C3 Managing extreme environments",
+   "title": "Mining and tourism on the edge",
+   "parts": [
+    {
+     "q": "Discuss whether oil and minerals should be taken from Arctic regions.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "They bring jobs and income to regions with few other chances",
+      "The world needs some metals for clean technology",
+      "Spills and roads harm nature that recovers slowly",
+      "Indigenous peoples may lose land and culture, so they should decide too"
+     ],
+     "modelAnswer": "Mines bring income and jobs, and some metals are needed for batteries. But oil spills are hard to clean up in the cold, and nature recovers very slowly. Indigenous peoples should have a real say, because it is their land."
+    },
+    {
+     "q": "Suggest three problems for tourism in hot deserts.",
+     "marks": 3,
+     "commandTerm": "Suggest",
+     "points": [
+      "Too little water for hotels and pools",
+      "Damage by cars and litter",
+      "Heat, distance or political insecurity"
+     ],
+     "modelAnswer": "Hotels need water that is scarce. Off-road cars destroy the thin crust of the soil. Heat and insecurity keep visitors away in some seasons."
+    },
+    {
+     "q": "Explain how agriculture is possible in dry areas.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Irrigation, for example from rivers, aquifers or qanats",
+      "But evaporation can leave salt in the soil"
+     ],
+     "modelAnswer": "Water is led from rivers or underground, as at the Nile. If too much evaporates, salt stays in the soil."
+    }
+   ]
+  },
+  {
+   "topic": "C4 The future of extreme environments",
+   "title": "Deserts on the move",
+   "parts": [
+    {
+     "q": "Explain how climate and people together cause desertification.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Less or less regular rain dries the soil",
+      "Too many animals eat the plants",
+      "Trees are cut for firewood",
+      "Bare soil is carried away by wind and rain, so fewer plants grow"
+     ],
+     "modelAnswer": "In dry years plants grow slowly. If there are too many animals and trees are cut for fuel, the soil lies bare. Wind and heavy rain carry it away, and even in better years little grows."
+    },
+    {
+     "q": "Suggest three ways to slow it down.",
+     "marks": 3,
+     "commandTerm": "Suggest",
+     "points": [
+      "Planting trees and grass, as in the Great Green Wall in the Sahel",
+      "Stone lines that hold water and soil",
+      "Fewer animals or rotating pastures, or solar cookers instead of firewood"
+     ],
+     "modelAnswer": "People can plant trees, lay lines of stones along slopes that hold back water, and move their herds so that grass can recover."
+    },
+    {
+     "q": "Outline one opportunity that climate change may open in cold regions, and one risk.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "New shipping routes or a longer growing season",
+      "Melting permafrost, or loss of hunting on ice"
+     ],
+     "modelAnswer": "Ships may sail through the Arctic for more of the year. But the permafrost melts under houses and roads."
+    }
+   ]
+  },
+  {
+   "topic": "D1 Geophysical systems",
+   "title": "Plates and volcanoes",
+   "parts": [
+    {
+     "q": "Explain why volcanoes at subduction zones are often more explosive than those over hot spots such as Hawaii.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Water from the sinking plate makes the mantle melt",
+      "The magma has more silica, so it is thick, and it holds much gas",
+      "Pressure builds up, while the runny basalt of Hawaii lets gas escape"
+     ],
+     "modelAnswer": "At subduction zones magma is rich in silica and thick, so gas can't escape and pressure builds up. The basalt in Hawaii is thin and runny, so gas escapes easily and lava flows out quietly."
+    },
+    {
+     "q": "Identify the type of plate boundary: the Mid-Atlantic Ridge, the San Andreas Fault and the Himalayas.",
+     "marks": 3,
+     "commandTerm": "Identify",
+     "points": [
+      "Mid-Atlantic Ridge: divergent (constructive)",
+      "San Andreas Fault: transform (conservative)",
+      "Himalayas: convergent (collision)"
+     ],
+     "modelAnswer": "The Mid-Atlantic Ridge is a divergent boundary, the San Andreas Fault a transform boundary and the Himalayas a collision (convergent) boundary."
+    },
+    {
+     "q": "Outline two factors that make a slope likely to slide.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Heavy rain, which adds weight and lowers friction",
+      "Steep slopes, missing trees, weak rock or an earthquake"
+     ],
+     "modelAnswer": "Heavy rain makes the soil heavy and slippery. Cutting trees removes the roots that hold it."
+    }
+   ]
+  },
+  {
+   "topic": "D2 Geophysical hazard risk",
+   "title": "Same earthquake, different disaster",
+   "parts": [
+    {
+     "q": "Distinguish between a hazard and a disaster.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Hazard: an event that could harm people",
+      "Disaster: when it really harms many people who can't cope alone"
+     ],
+     "modelAnswer": "An earthquake is a hazard. It becomes a disaster when it hits people who are vulnerable and causes great damage."
+    },
+    {
+     "q": "Explain why an earthquake of the same magnitude can kill many more people in one place than in another.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Depth and distance from people, or soft ground",
+      "Quality of the buildings",
+      "Time of day, or the density of population",
+      "Preparation, rescue and hospitals"
+     ],
+     "modelAnswer": "A shallow earthquake under a city does more harm than a deep one far away. Weak houses fall down. At night people are asleep inside. Poor countries may have fewer rescue teams and hospitals."
+    },
+    {
+     "q": "On the moment magnitude scale the energy rises about 32 times for each whole number. Calculate how many times more energy a magnitude 8 earthquake releases than a magnitude 6.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "32 × 32",
+      "About 1000 times (1024)"
+     ],
+     "modelAnswer": "32 × 32 = 1024, so about 1000 times."
+    }
+   ]
+  },
+  {
+   "topic": "D3 Hazard case studies",
+   "title": "Comparing two earthquakes",
+   "parts": [
+    {
+     "q": "The number of deaths in Haiti (estimates go from about 100 000 to over 300 000) was much higher than in Japan (about 18 000 to 20 000 dead and missing), although the earthquake was weaker. Explain this.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "It was close to the capital Port-au-Prince and shallow",
+      "Many buildings were badly built, without rules for earthquakes",
+      "The state and rescue services were weak, while Japan has strict building codes and drills"
+     ],
+     "modelAnswer": "The centre lay near the crowded capital. Poverty meant that most houses had no protection against shaking. In Japan strict building codes saved many lives in the earthquake itself, and most victims died in the tsunami."
+    },
+    {
+     "q": "Suggest why estimates of the number of deaths in Haiti differ so much.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Many people weren't registered, and bodies were buried quickly",
+      "Government offices were destroyed, or numbers have a political meaning"
+     ],
+     "modelAnswer": "There was no complete register, many offices lay in ruins, and many victims were buried without being counted."
+    },
+    {
+     "q": "Suggest one way in which such a comparison can mislead.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "The hazards were different, as one brought a tsunami",
+      "One case can't stand for all poor or rich countries"
+     ],
+     "modelAnswer": "The two events weren't the same kind of hazard, so not all differences come from wealth."
+    }
+   ],
+   "context": "The table shows two real earthquakes of 2010 and 2011.",
+   "table": {
+    "head": [
+     "",
+     "Haiti 2010",
+     "Tōhoku, Japan 2011"
+    ],
+    "rows": [
+     [
+      "Magnitude",
+      "7.0",
+      "9.0 to 9.1"
+     ],
+     [
+      "Depth",
+      "About 13 km",
+      "About 29 km"
+     ],
+     [
+      "Main cause of death",
+      "Collapsed buildings",
+      "Tsunami"
+     ]
+    ]
+   }
+  },
+  {
+   "topic": "D4 Resilience and adaptation to hazards",
+   "title": "Getting ready",
+   "parts": [
+    {
+     "q": "Suggest four measures with which a city can prepare for earthquakes.",
+     "marks": 4,
+     "commandTerm": "Suggest",
+     "points": [
+      "Building codes, and stronger old buildings",
+      "Drills in schools and offices",
+      "Early warning systems and emergency plans",
+      "Stores of water, food and medicine, or no building on soft ground"
+     ],
+     "modelAnswer": "New buildings must follow strict codes and old ones are made stronger. Schools practise what to do. A warning system stops trains within seconds. Water and medicine are stored in each district."
+    },
+    {
+     "q": "Outline the stages of the hazard management cycle after a disaster.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Response: rescue, food and shelter",
+      "Recovery: rebuilding homes and services",
+      "Mitigation and preparedness: lowering the risk of the next one"
+     ],
+     "modelAnswer": "First come rescue and emergency help. Then houses, schools and jobs are rebuilt. After that the city learns from the event and prepares for the next one."
+    },
+    {
+     "q": "Explain why people go on living near active volcanoes.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Fertile soil, tourism or geothermal energy",
+      "They see the risk as low, or have no money or place to go"
+     ],
+     "modelAnswer": "The soil is fertile and tourists bring income. Eruptions are rare, so the risk seems small, and many can't afford to move."
+    }
+   ]
+  },
+  {
+   "topic": "E1 Changing leisure patterns",
+   "title": "More free time",
+   "parts": [
+    {
+     "q": "Explain three reasons why leisure and tourism have grown worldwide.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Higher incomes",
+      "Paid holidays and shorter working hours",
+      "Cheaper and faster transport, or booking on the internet"
+     ],
+     "modelAnswer": "More people earn enough to travel. They have paid holidays. Cheap flights and online booking make travel easy."
+    },
+    {
+     "q": "Explain how three factors influence which sports a person takes part in.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Income: golf or skiing cost much",
+      "Gender or culture: some sports are seen as male or female",
+      "Place: mountains, coast or facilities nearby",
+      "Age or health"
+     ],
+     "modelAnswer": "Skiing needs money and mountains nearby. In some societies girls are discouraged from football. Older people may choose walking or swimming."
+    },
+    {
+     "q": "Distinguish between leisure and recreation.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Leisure: free time in general",
+      "Recreation: an activity that people choose to do in that time"
+     ],
+     "modelAnswer": "Leisure is time without duties. Recreation is what people do in this time by choice, such as cycling."
+    }
+   ]
+  },
+  {
+   "topic": "E2 Local and national leisure",
+   "title": "A festival in a small town",
+   "parts": [
+    {
+     "q": "Explain two benefits and two costs for the town.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Income for shops, hotels and farmers",
+      "Fame and jobs, also in the long term",
+      "Noise, traffic and rubbish",
+      "Pressure on water, police and prices"
+     ],
+     "modelAnswer": "Hotels and shops earn a lot and the town becomes known. But for some days there is noise and rubbish, and roads and water supply are overloaded."
+    },
+    {
+     "q": "Suggest two ways to reduce the harm.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Shuttle buses or trains included in the ticket",
+      "A deposit on cups and tents, or limits on numbers and noise at night"
+     ],
+     "modelAnswer": "Visitors come by free buses from the station, and a deposit is paid on cups, so less rubbish is left."
+    },
+    {
+     "q": "Explain why a national league places its teams mostly in large cities.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Many people live nearby, so there are enough fans (threshold)",
+      "Good transport brings them from a wide area",
+      "Sponsors and media are there"
+     ],
+     "modelAnswer": "A large population fills the stadium. Trains and motorways bring fans from far away, and sponsors prefer big markets."
+    }
+   ],
+   "context": "A town of 8000 people holds a music festival with 60 000 visitors each summer."
+  },
+  {
+   "topic": "E3 International tourism and sport",
+   "title": "Tourism as a way to develop",
+   "parts": [
+    {
+     "q": "Discuss whether international tourism is a good strategy for a small island state.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "It brings jobs and foreign currency",
+      "It pays for airports, roads and water that locals use too",
+      "Much of the money leaks to foreign hotels and airlines",
+      "Dependence is risky, as shown by COVID-19, and nature can be damaged"
+     ],
+     "modelAnswer": "Tourism creates jobs quickly where there is little else to sell. But much of the money leaves the island through foreign firms, and a storm or a pandemic can stop it overnight. It helps most when locals own the businesses and the island has other income as well."
+    },
+    {
+     "q": "Outline three costs or benefits for a city that hosts the Olympic Games.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "New transport and sports facilities",
+      "Attention from the whole world",
+      "Very high costs, or stadiums that stand empty afterwards",
+      "People may be moved from their homes"
+     ],
+     "modelAnswer": "The city gets new railway lines and attention around the world. But costs are often much higher than planned, and some stadiums are hardly used later."
+    },
+    {
+     "q": "Outline what niche tourism is, with an example.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Tourism for a special interest",
+      "Such as film locations, birds, wine or medical treatment"
+     ],
+     "modelAnswer": "It is travel for a special interest, for example to places where a film was made."
+    }
+   ]
+  },
+  {
+   "topic": "E4 Managing tourism and sport",
+   "title": "How many visitors are too many?",
+   "parts": [
+    {
+     "q": "Distinguish between physical, environmental and perceptual carrying capacity.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Physical: the number of people for whom there is space",
+      "Environmental: the number before nature is damaged",
+      "Perceptual: the number before visitors feel that it is too crowded"
+     ],
+     "modelAnswer": "The physical capacity is the space there is. The environmental capacity is reached when nature begins to suffer. The perceptual capacity is reached when visitors no longer enjoy the place."
+    },
+    {
+     "q": "An old city charges day visitors an entry fee, as Venice began to do in 2024. Evaluate this measure.",
+     "marks": 4,
+     "commandTerm": "Evaluate",
+     "points": [
+      "It brings money for cleaning and repairs",
+      "It may move some visitors to quieter days",
+      "A small fee doesn't stop most people",
+      "It can be unfair to people with little money, or make the city feel like a museum, so limits on ships or flats for tourists may matter more"
+     ],
+     "modelAnswer": "The money can pay for repairs, and visitors may choose another day. But a few euros won't stop people who have travelled far. Limits on holiday flats and cruise ships probably have more effect."
+    },
+    {
+     "q": "Outline two features of ecotourism.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "It protects nature and has little impact",
+      "It supports and involves local people, and teaches visitors"
+     ],
+     "modelAnswer": "Groups are small and nature is protected, and the income goes to local people."
+    }
+   ]
+  },
+  {
+   "topic": "F1 Measuring food and health",
+   "title": "Measuring hunger and health",
+   "parts": [
+    {
+     "q": "Outline what the Global Hunger Index combines.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Undernourishment, child stunting, child wasting and child mortality",
+      "Into one score, where a higher score means more hunger"
+     ],
+     "modelAnswer": "It combines the share of undernourished people, stunting and wasting in children, and child mortality. The higher the score, the worse the hunger."
+    },
+    {
+     "q": "Explain what healthy life expectancy (HALE) shows that life expectancy doesn't.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "HALE counts the years lived in good health",
+      "Years with illness or disability are taken off",
+      "So it shows quality of life and not only length"
+     ],
+     "modelAnswer": "Life expectancy counts all years. HALE takes off years in poor health, so it shows how long people can live well."
+    },
+    {
+     "q": "Describe how the main causes of death change as a country becomes richer (epidemiological transition).",
+     "marks": 4,
+     "commandTerm": "Describe",
+     "points": [
+      "At first infectious diseases and hunger are the main causes",
+      "Clean water, vaccines and better food lower them",
+      "People live longer",
+      "Then heart disease, cancer and diabetes (degenerative diseases) are the main causes"
+     ],
+     "modelAnswer": "In poor societies many people, above all children, die of infections. With clean water, vaccines and enough food these deaths fall. People grow older and die mostly of heart disease and cancer."
+    }
+   ]
+  },
+  {
+   "topic": "F2 Food systems and disease spread",
+   "title": "How a disease travels",
+   "parts": [
+    {
+     "q": "Distinguish between expansion and relocation diffusion of a disease.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Expansion: it spreads outwards and stays in the place where it began",
+      "Relocation: it moves with people to a new place"
+     ],
+     "modelAnswer": "In expansion diffusion a disease spreads from its source to neighbouring areas and stays at the source. In relocation diffusion people carry it to a distant place, for example by plane."
+    },
+    {
+     "q": "Explain three factors that help malaria or another vector-borne disease to spread.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Warm temperatures suit the mosquitoes",
+      "Still water gives them places to breed",
+      "Poor housing without nets, or little money for health care",
+      "Migration of people who carry the parasite"
+     ],
+     "modelAnswer": "Mosquitoes need warmth and still water. Where houses have no nets and doctors are far away, more people are infected."
+    },
+    {
+     "q": "Compare the energy efficiency and the water use of beef and wheat production.",
+     "marks": 4,
+     "commandTerm": "Compare",
+     "points": [
+      "Wheat gives much more food energy for the energy put in",
+      "Because animals lose most of the energy of their feed",
+      "Beef needs far more water per kilogram, mostly to grow feed",
+      "But some grassland can only be used by animals"
+     ],
+     "modelAnswer": "Much less energy and water is needed for a kilogram of wheat than for a kilogram of beef, because cattle use most of their feed to live and move. Still, cattle can graze on land that is too dry or steep for wheat."
+    }
+   ]
+  },
+  {
+   "topic": "F3 Stakeholders in food and health",
+   "title": "Who has power over food?",
+   "parts": [
+    {
+     "q": "Explain how transnational food companies influence what people eat.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "They own seeds, processing or supermarkets, so they decide what is offered",
+      "Advertising creates demand for processed food",
+      "They can lower prices, which helps buyers but puts pressure on farmers"
+     ],
+     "modelAnswer": "A few companies decide which products are in the shops. Their advertising makes sweet drinks and snacks popular all over the world. Their low prices are good for buyers but hard for small farmers."
+    },
+    {
+     "q": "Explain how gender inequality can harm the health of a family.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Girls who leave school early know less about health",
+      "Women may eat last or have no money of their own",
+      "They may need permission to see a doctor, so mothers and children are treated late"
+     ],
+     "modelAnswer": "Mothers who went to school longer have healthier children. Where women have no money or must ask for permission, they and their children get to a doctor too late."
+    },
+    {
+     "q": "Evaluate food aid as an answer to a famine.",
+     "marks": 3,
+     "commandTerm": "Evaluate",
+     "points": [
+      "It saves lives quickly",
+      "It can arrive late, or be stolen or used as a weapon in war",
+      "Over a long time free food lowers prices and harms local farmers, so buying food nearby or giving cash can be better"
+     ],
+     "modelAnswer": "In an emergency food aid saves lives. But if it goes on for long, local farmers can't sell their crops. Cash or food bought in the region is often the better way, as long as markets work."
+    }
+   ]
+  },
+  {
+   "topic": "F4 Future food security and health",
+   "title": "Feeding ten billion",
+   "parts": [
+    {
+     "q": "Discuss whether genetically modified crops are a good way to feed more people.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "They can resist drought or pests and give higher harvests",
+      "Less pesticide may be needed for some crops",
+      "Farmers can come to depend on companies that sell the seed",
+      "Hunger is often a question of poverty and distribution, so more output alone isn't enough"
+     ],
+     "modelAnswer": "Some of these crops give more or survive drought. But farmers may have to buy seed every year from one company. As enough food is grown in the world today and people still go hungry, access and income matter as much as new seeds."
+    },
+    {
+     "q": "Suggest three ways to lower food waste between the field and the plate.",
+     "marks": 3,
+     "commandTerm": "Suggest",
+     "points": [
+      "Cool storage and better roads",
+      "Selling or processing fruit that isn't perfect",
+      "Smaller portions, clear dates or giving leftovers to food banks"
+     ],
+     "modelAnswer": "Cool stores near the fields keep vegetables fresh. Shops can sell crooked carrots at a lower price. Restaurants can offer smaller portions."
+    },
+    {
+     "q": "Outline one difference between preventing a disease and treating it, in terms of cost.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Prevention, such as vaccines or clean water, costs little per person",
+      "Treatment costs more but helps those who are already ill"
+     ],
+     "modelAnswer": "A vaccine costs little and protects many. Treatment is expensive but necessary for those who are already ill."
+    }
+   ]
+  },
+  {
+   "topic": "G1 The variety of urban environments",
+   "title": "What a city looks like",
+   "parts": [
+    {
+     "q": "Explain why land in the centre of a city usually costs most.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "It is the easiest place to reach for customers and workers",
+      "Shops and offices compete for little space (bid rent)",
+      "So buildings are tall and homes are rare"
+     ],
+     "modelAnswer": "The centre is the easiest place to reach, so shops and offices pay high rents. As space is limited, prices rise and people build upwards."
+    },
+    {
+     "q": "Outline three features of an informal settlement (slum).",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "No secure right to the land",
+      "Poor access to clean water, toilets or electricity",
+      "Crowded houses made of simple material",
+      "Often on risky land, such as steep slopes or river banks"
+     ],
+     "modelAnswer": "People have no legal right to the land. Water and toilets are missing or shared. Houses are small and simple and often stand on dangerous land."
+    },
+    {
+     "q": "Distinguish between a megacity and a world (global) city.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Megacity: more than 10 million people",
+      "World city: important for the world economy and politics, whatever its size"
+     ],
+     "modelAnswer": "A megacity has over 10 million inhabitants. A world city, such as London or New York, has great influence on the world economy."
+    }
+   ]
+  },
+  {
+   "topic": "G2 Changing urban systems",
+   "title": "Cities that change",
+   "parts": [
+    {
+     "q": "Explain how gentrification changes a district, and who gains and who loses.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Richer people move into a cheap old area and renovate houses",
+      "New cafés and shops open, and the area becomes safer or looks better",
+      "Owners and the city (taxes) gain",
+      "Rents rise, so poorer residents and old shops have to leave"
+     ],
+     "modelAnswer": "Richer people buy and renovate old houses, and new shops follow. House owners and the city gain. Tenants with little money can no longer pay the rent and lose their neighbourhood."
+    },
+    {
+     "q": "Distinguish between suburbanization and counter-urbanization.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Suburbanization: people move from the centre to the edge of the city",
+      "Counter-urbanization: people leave the city for small towns or the countryside"
+     ],
+     "modelAnswer": "In suburbanization people move to the outskirts and still belong to the city. In counter-urbanization they move to smaller places beyond it."
+    },
+    {
+     "q": "Explain what deindustrialization can do to a city.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Factories close or move to countries with lower costs",
+      "Unemployment rises, and young people leave",
+      "Taxes fall and buildings stand empty, unless new industries come"
+     ],
+     "modelAnswer": "When factories close, many lose their jobs and move away. The city earns less in taxes, and empty buildings make it less attractive. Some cities have recovered with services, universities or culture."
+    }
+   ]
+  },
+  {
+   "topic": "G3 Urban stresses",
+   "title": "Heat, traffic and conflict",
+   "parts": [
+    {
+     "q": "Explain four causes of this urban heat island.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Dark surfaces such as asphalt absorb heat and give it off at night",
+      "Few plants, so there is little cooling by evaporation",
+      "Cars, heating and air conditioning give off heat",
+      "High buildings trap heat and slow the wind"
+     ],
+     "modelAnswer": "Asphalt and concrete store the heat of the day and release it at night. There are few plants to cool the air by evaporation. Cars and air conditioners release heat, and tall buildings keep it between them."
+    },
+    {
+     "q": "Suggest two ways to cool the city.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Trees, parks and green roofs",
+      "Light-coloured roofs, or fewer cars"
+     ],
+     "modelAnswer": "Plant trees along the streets and paint roofs white."
+    },
+    {
+     "q": "Explain why traffic jams aren't always solved by building more roads.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "New roads attract more drivers (induced demand)",
+      "After some time they are full again",
+      "Better public transport or a charge for driving into the centre can lower the number of cars"
+     ],
+     "modelAnswer": "When a new road is built, driving gets easier, so more people drive until it is full again. Good trains and a charge for the centre work better in the long run."
+    }
+   ],
+   "context": "On a summer night it is 24 °C in the centre of a city and 18 °C in the countryside around it."
+  },
+  {
+   "topic": "G4 Sustainable urban futures",
+   "title": "A city for the future",
+   "parts": [
+    {
+     "q": "Evaluate a plan to make a city centre free of cars.",
+     "marks": 4,
+     "commandTerm": "Evaluate",
+     "points": [
+      "Cleaner air, less noise and fewer accidents",
+      "More space for people, and shops can gain customers",
+      "Older or disabled people and deliveries need exceptions",
+      "It works only with good public transport, or traffic moves to the edge"
+     ],
+     "modelAnswer": "Air, noise and safety improve, and squares become places to meet. But people who can't walk far and delivery vans need exceptions. Without good buses the cars only move to other districts."
+    },
+    {
+     "q": "Outline three features of a smart city.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Sensors measure traffic, air or energy use",
+      "Data controls lights, buses or water in real time",
+      "Residents use apps for services, although privacy has to be protected"
+     ],
+     "modelAnswer": "Sensors measure traffic and air. Traffic lights and buses react to the data. Residents pay and report problems with an app. The data has to be protected."
+    },
+    {
+     "q": "Explain what a resilient city is, with an example.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "It can absorb a shock, such as a flood, and recover fast",
+      "Example: squares in Rotterdam that hold water during heavy rain"
+     ],
+     "modelAnswer": "It keeps working or recovers quickly after a shock. Rotterdam has squares that become water stores during heavy rain."
+    }
+   ]
+  },
+  {
+   "topic": "1.1 Population and development patterns",
+   "title": "Rich, poor and unevenly spread",
+   "parts": [
+    {
+     "q": "Explain three physical factors that influence where people live.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Climate: few people live where it is very cold or dry",
+      "Relief: flat land is easier to farm and build on than mountains",
+      "Water and fertile soil: river valleys are densely populated"
+     ],
+     "modelAnswer": "Few people live in deserts or polar regions. Plains are easier to use than mountains. Fertile river valleys such as the Ganges are crowded."
+    },
+    {
+     "q": "Outline what a core-periphery pattern is, with an example.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "A rich, powerful core and a poorer periphery that depends on it",
+      "Example: south-east England and the rest of the UK, or São Paulo and the north-east of Brazil"
+     ],
+     "modelAnswer": "Wealth, jobs and power gather in a core region, while the periphery stays poorer. In Brazil the south-east is the core and the north-east part of the periphery."
+    },
+    {
+     "q": "Explain why people inside one country move from the periphery to the core, and one effect on each.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "More jobs and higher pay",
+      "Better schools, hospitals and services",
+      "The core gets workers but also crowding and high rents",
+      "The periphery loses young people but may get money sent home"
+     ],
+     "modelAnswer": "People move for jobs, pay and schools. The core gains workers, but housing gets scarce. The periphery loses its young people, although many send money home."
+    }
+   ]
+  },
+  {
+   "topic": "1.2 Population change, megacities and forced migration",
+   "title": "Population change",
+   "parts": [
+    {
+     "q": "Calculate the natural increase and the total population change, both in per cent.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Natural increase 2.4%",
+      "Total change 2.0%"
+     ],
+     "modelAnswer": "32 − 8 = 24 per 1000 = 2.4%. With migration it is 24 − 4 = 20 per 1000 = 2.0%."
+    },
+    {
+     "q": "Identify the stage of the demographic transition model that fits this country, with a reason.",
+     "marks": 2,
+     "commandTerm": "Identify",
+     "points": [
+      "Stage 2 or the beginning of stage 3",
+      "The birth rate is high while the death rate has already fallen"
+     ],
+     "modelAnswer": "Late stage 2 (or early stage 3), as the death rate is low but the birth rate is still high."
+    },
+    {
+     "q": "Explain two causes and two consequences of forced migration.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Cause: war or persecution",
+      "Cause: disaster, drought or land taken for a dam",
+      "Consequence for the people: loss of home, family and safety",
+      "Consequence for the places: pressure on water and services in the receiving area, or loss of workers in the area of origin"
+     ],
+     "modelAnswer": "People flee from war, or lose their homes to drought. They lose safety, schooling and contact with family. The place that takes them in needs more water, food and schools."
+    }
+   ],
+   "context": "In one year a country has a crude birth rate of 32 per 1000, a crude death rate of 8 per 1000 and a net migration rate of −4 per 1000."
+  },
+  {
+   "topic": "1.3 Population challenges and opportunities",
+   "title": "Too old or too young?",
+   "parts": [
+    {
+     "q": "Calculate the dependency ratio of each country.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "X: 42 ÷ 58 × 100 = 72",
+      "Y: 47 ÷ 53 × 100 = 89"
+     ],
+     "modelAnswer": "X: (14 + 28) ÷ (100 − 42) × 100 = 72. Y: (44 + 3) ÷ 53 × 100 = 89."
+    },
+    {
+     "q": "Explain two challenges for each country.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "X: pensions and care have to be paid by fewer workers",
+      "X: too few workers, or villages that empty",
+      "Y: many schools and jobs are needed",
+      "Y: pressure on food, water and housing"
+     ],
+     "modelAnswer": "In X few workers pay for many pensions, and carers are hard to find. Y needs new schools and millions of jobs, and its cities grow faster than its water supply."
+    },
+    {
+     "q": "Explain how country Y could gain a demographic dividend.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "When birth rates fall, the share of people of working age rises",
+      "There are fewer dependants for each worker, so more can be saved and invested",
+      "This works only with education and jobs"
+     ],
+     "modelAnswer": "If birth rates fall, today's children become a large group of workers with few dependants. The country can then save and invest more, if young people are trained and find jobs."
+    }
+   ],
+   "context": "In country X, 14% of the people are under 15 and 28% are 65 or older. In country Y these shares are 44% and 3%."
+  },
+  {
+   "topic": "2.1 Causes of global climate change",
+   "title": "Why the planet is warming",
+   "parts": [
+    {
+     "q": "Explain how the enhanced greenhouse effect differs from the natural one.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The natural effect keeps the Earth warm enough for life",
+      "People add carbon dioxide and methane",
+      "More heat is kept in, so the average temperature rises"
+     ],
+     "modelAnswer": "The natural greenhouse effect makes life possible. By burning fossil fuels, clearing forests and farming we add greenhouse gases, so more long-wave radiation is held back and the Earth gets warmer."
+    },
+    {
+     "q": "Outline how a volcanic eruption, a change in solar output and a loss of ice can each change the Earth's temperature.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Volcanic eruption: sulfur particles reflect sunlight and cool the Earth for a year or more",
+      "Solar output: more energy from the sun warms it a little",
+      "Loss of ice: a darker surface absorbs more heat (lower albedo)"
+     ],
+     "modelAnswer": "Large eruptions send particles high into the air, which reflect sunlight and cool the Earth for a short time. More solar radiation warms it slightly. When ice melts, the dark ground or sea absorbs more heat."
+    },
+    {
+     "q": "Explain why emissions differ so much between countries when they are counted in total, per person and over history.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Total: large populations and industry, such as China",
+      "Per person: rich or oil-producing countries are high",
+      "Over history: countries that industrialized early, such as the USA and the UK, are high"
+     ],
+     "modelAnswer": "China has the highest total today, because it is large and makes goods for the world. Per person, rich and oil-producing countries lead. Over history the USA has released most. So each measure gives a different answer about responsibility."
+    }
+   ]
+  },
+  {
+   "topic": "2.2 Consequences of global climate change",
+   "title": "A warmer world",
+   "parts": [
+    {
+     "q": "Explain two effects of climate change on nature and two on people.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Species move towards the poles or up mountains",
+      "Glaciers melt and sea level rises",
+      "Harvests fall in hot, dry regions",
+      "Diseases spread to new areas, or people have to leave their homes"
+     ],
+     "modelAnswer": "Animals and plants move to cooler places, and glaciers shrink. Harvests fall where it gets hotter and drier, and people on low coasts have to move."
+    },
+    {
+     "q": "Explain why two families in the same city can be affected very differently by a heatwave.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Income: one has air conditioning or a cool house and the other doesn't",
+      "Age and health: old or ill people are more at risk",
+      "Work: someone who works outside can't avoid the heat"
+     ],
+     "modelAnswer": "A rich family can cool its home, and a poor one may live under a hot roof. Older people are at greater risk, and builders have to work in the sun."
+    },
+    {
+     "q": "Explain why melting sea ice raises the sea level hardly at all, but melting land ice does.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Sea ice already floats and takes up the space of its melted water",
+      "Water from land ice is added to the sea"
+     ],
+     "modelAnswer": "Floating ice already pushes aside as much water as it becomes. Ice on Greenland or Antarctica adds new water to the sea."
+    }
+   ]
+  },
+  {
+   "topic": "2.3 Responding to climate change",
+   "title": "Acting on climate change",
+   "parts": [
+    {
+     "q": "Distinguish between mitigation and adaptation, with an example for a coastal city.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Mitigation: lower emissions, such as electric buses",
+      "Adaptation: deal with the effects, such as flood gates"
+     ],
+     "modelAnswer": "Electric buses cut emissions (mitigation). Flood gates protect the city from higher water (adaptation)."
+    },
+    {
+     "q": "Evaluate carbon trading as a way to lower emissions.",
+     "marks": 4,
+     "commandTerm": "Evaluate",
+     "points": [
+      "The total amount of emissions is limited by a cap",
+      "Firms cut emissions where it is cheapest",
+      "If too many permits are given out, the price is too low to change anything",
+      "Firms can move to countries without such rules"
+     ],
+     "modelAnswer": "If the cap is strict, emissions fall for certain, and firms cut them where it costs least. But at the start of the EU system there were too many permits, so the price was low. It works only with a tight cap and wide participation."
+    },
+    {
+     "q": "Discuss what single people can do compared with governments and companies.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "People can fly less, eat less meat or save energy",
+      "Many choices depend on what is offered, such as trains or clean power",
+      "Governments and large firms can change whole systems, and people influence them as voters and customers"
+     ],
+     "modelAnswer": "A person can travel and eat differently, and many such choices add up. But clean electricity and good trains need decisions by governments and firms. As voters and customers people can push for these."
+    }
+   ]
+  },
+  {
+   "topic": "3.1 Global trends in consumption",
+   "title": "A growing middle class",
+   "parts": [
+    {
+     "q": "Explain how the growth of the middle class changes the demand for food and energy.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "People eat more meat and dairy, so more land and water are needed",
+      "They buy cars, fridges and air conditioners, so energy use rises",
+      "They buy more packaged or imported goods"
+     ],
+     "modelAnswer": "With higher incomes people eat more meat, which needs more land and water. They buy cars and air conditioners, which use energy. They also buy more goods from far away."
+    },
+    {
+     "q": "Outline what an ecological footprint is.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "The area of land and water that a person or country needs",
+      "To produce what it uses and to take in its waste"
+     ],
+     "modelAnswer": "It is the area that is needed to supply a person's food, energy and goods and to absorb the waste."
+    },
+    {
+     "q": "Explain what virtual (embedded) water is, and why a dry country may import it.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "The water that was used to make a product",
+      "By importing wheat a country saves its own water",
+      "This water can be used for homes or industry, but the country depends on others"
+     ],
+     "modelAnswer": "Virtual water is the water used to produce a good. A dry country that imports wheat instead of growing it saves its own scarce water, but it then depends on world prices."
+    }
+   ]
+  },
+  {
+   "topic": "3.2 Impacts of resource use and the nexus",
+   "title": "Water, food and energy together",
+   "parts": [
+    {
+     "q": "Explain, with examples, how water, food and energy depend on each other (the nexus).",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Food needs water for irrigation",
+      "Food needs energy for fertilizer, machines and transport",
+      "Energy needs water, such as for hydropower or cooling",
+      "Getting and cleaning water needs energy, so a problem in one part spreads to the others"
+     ],
+     "modelAnswer": "Farms need water and fuel. Power stations need water for cooling, and dams use rivers. Pumping and cleaning water takes electricity. In a drought harvests fall and hydropower drops at the same time."
+    },
+    {
+     "q": "Discuss the effect of growing crops for biofuel on the nexus.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "It can replace oil and lower dependence on imports",
+      "It uses land and water that could grow food, so food prices can rise",
+      "It may lead to the clearing of forests, while waste as a source causes fewer problems"
+     ],
+     "modelAnswer": "Biofuel can replace some oil. But the crops need land and water, so there may be less food, and prices rise. Fuel from waste avoids most of these problems."
+    },
+    {
+     "q": "Outline one problem of sending electronic waste to poorer countries.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Workers and children breathe in toxic smoke or touch lead and mercury",
+      "Soil and water are poisoned, although people earn money by recycling"
+     ],
+     "modelAnswer": "People burn cables to get copper and breathe in toxic smoke, and heavy metals get into soil and water."
+    }
+   ]
+  },
+  {
+   "topic": "3.3 Resource stewardship",
+   "title": "Looking after resources",
+   "parts": [
+    {
+     "q": "Compare the views of Malthus and Boserup on population and resources.",
+     "marks": 3,
+     "commandTerm": "Compare",
+     "points": [
+      "Malthus: population grows faster than food, so there will be famine",
+      "Boserup: need leads to new ideas, so food production rises",
+      "So one is pessimistic and the other optimistic, and both may be right for different resources"
+     ],
+     "modelAnswer": "Malthus thought that population grows faster than food and that hunger would stop it. Boserup said that people invent better methods when they need to. So far farming has kept up in most places, but water or climate may set limits."
+    },
+    {
+     "q": "Outline three ideas of a circular economy for clothes.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Clothes that last and can be repaired",
+      "Second-hand sale, sharing or renting",
+      "Recycling fibres into new cloth"
+     ],
+     "modelAnswer": "Clothes are made to last and can be repaired. They are sold second hand or rented. At the end the fibres become new cloth."
+    },
+    {
+     "q": "Outline the role of the Sustainable Development Goals in managing resources.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "They set shared targets for 2030, such as clean water and responsible consumption",
+      "Countries report their progress, but nobody can force them"
+     ],
+     "modelAnswer": "They give all countries common targets, for example on water and energy, and let progress be compared. They aren't binding."
+    }
+   ]
+  },
+  {
+   "topic": "4.1 Global interactions and global power (HL)",
+   "title": "Power in a connected world",
+   "parts": [
+    {
+     "q": "Outline three ways in which rich countries can influence poorer ones.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Loans or aid with conditions",
+      "Votes in organizations such as the World Bank or the IMF",
+      "Military presence, trade rules, companies or culture"
+     ],
+     "modelAnswer": "They give loans with conditions, have more votes in the IMF and the World Bank, and spread their products and culture."
+    },
+    {
+     "q": "Explain what a globalization index such as the KOF index measures, and two limits of it.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "It combines economic, social and political data",
+      "Such as trade, tourism, internet use and membership in organizations",
+      "It hides differences inside a country",
+      "Small countries that trade a lot score high, and some flows, such as smuggling, aren't counted"
+     ],
+     "modelAnswer": "The KOF index combines data on trade, contacts and politics. But it gives one number for a whole country, although cities and villages differ, and small trading countries always score high."
+    },
+    {
+     "q": "Distinguish between hard and soft power, with an example of each.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Hard: force or money, such as sanctions",
+      "Soft: attraction, such as films or universities"
+     ],
+     "modelAnswer": "Sanctions are hard power. Popular music or good universities are soft power."
+    }
+   ]
+  },
+  {
+   "topic": "4.2 Global networks and flows (HL)",
+   "title": "Flows of money, goods and data",
+   "parts": [
+    {
+     "q": "Explain how money sent home by migrants (remittances) can help and harm a country.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Families can pay for food, schools and houses",
+      "In some countries they are larger than aid",
+      "But the country may depend on them, or lose skilled workers"
+     ],
+     "modelAnswer": "The money goes straight to families, who pay for school and health. But if many skilled people leave, the country lacks doctors, and it suffers when jobs abroad disappear."
+    },
+    {
+     "q": "Explain why a phone is made in many countries.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Parts are made where costs are lowest or skills highest",
+      "Containers and data networks make transport and control cheap",
+      "Trade agreements lower tariffs"
+     ],
+     "modelAnswer": "Design is done where skills are high, chips are made in special factories, and phones are put together where wages are low. Containers and the internet make this cheap to organize."
+    },
+    {
+     "q": "Explain one risk of such a global supply chain.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "One factory or route that stops can halt the rest",
+      "Such as in the COVID-19 pandemic or when a ship blocked the Suez Canal in 2021"
+     ],
+     "modelAnswer": "If one link fails, production stops everywhere. In 2021 one ship blocked the Suez Canal for six days and delayed goods worldwide."
+    }
+   ]
+  },
+  {
+   "topic": "4.3 Influences on global interactions (HL)",
+   "title": "Open or closed?",
+   "parts": [
+    {
+     "q": "Explain how governments can both help and slow down global interactions.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Trade agreements and trading blocs lower tariffs",
+      "Special economic zones attract foreign firms",
+      "Tariffs or quotas limit imports",
+      "Visas or internet censorship limit people and information"
+     ],
+     "modelAnswer": "Trade agreements and special economic zones help goods and firms to cross borders. Tariffs, strict visas and blocked websites slow them down."
+    },
+    {
+     "q": "Explain what the \"shrinking world\" means.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Transport and communication are faster and cheaper",
+      "So distance matters less (time-space convergence)",
+      "But not for everyone, as some regions have poor connections"
+     ],
+     "modelAnswer": "A journey that took weeks now takes hours, and messages take seconds. So places seem closer. Regions without good internet or airports are left behind."
+    },
+    {
+     "q": "Suggest why some places stay cut off from global networks.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Remote or without access to the sea, conflict or poverty",
+      "Few customers, so companies don't invest"
+     ],
+     "modelAnswer": "Remote mountain regions have few customers and difficult ground, so companies don't build networks there."
+    }
+   ]
+  },
+  {
+   "topic": "5.1 Development opportunities (HL)",
+   "title": "Businesses that try to do good",
+   "parts": [
+    {
+     "q": "Evaluate fair trade as a way to help farmers in poor countries.",
+     "marks": 3,
+     "commandTerm": "Evaluate",
+     "points": [
+      "A minimum price protects them when world prices fall",
+      "Extra money goes to schools or wells",
+      "Only some farmers take part, and certification costs money"
+     ],
+     "modelAnswer": "Farmers get a more secure income, and villages receive extra money. But only a small part of world trade is fair trade, and the poorest farmers may not be able to pay for the certificate."
+    },
+    {
+     "q": "Explain how gender equality and education can support human development.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Educated women earn more",
+      "They have fewer and healthier children",
+      "They take part in decisions at home and in politics",
+      "So the next generation also starts better"
+     ],
+     "modelAnswer": "Girls who finish school earn more and marry later. Their children are healthier and go to school longer. Women also take part in decisions, so their needs are heard."
+    },
+    {
+     "q": "Outline what a social enterprise does, with an example.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "It earns money by business in order to solve a social problem",
+      "Such as microfinance banks"
+     ],
+     "modelAnswer": "It works like a business but aims at a social goal. Grameen Bank, for example, gives small loans to poor women."
+    }
+   ]
+  },
+  {
+   "topic": "5.2 Changing identities and cultures (HL)",
+   "title": "Culture on the move",
+   "parts": [
+    {
+     "q": "Distinguish between cultural imperialism, homogenization and glocalization.",
+     "marks": 3,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Cultural imperialism: a powerful culture pushes others aside",
+      "Homogenization: places become more alike",
+      "Glocalization: global products are adapted to local tastes"
+     ],
+     "modelAnswer": "Cultural imperialism means that a strong culture dominates others. Homogenization is the result when streets everywhere look the same. Glocalization means that a global product changes locally, such as burgers without beef in India."
+    },
+    {
+     "q": "Discuss whether globalization destroys local cultures.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "Languages and traditions disappear, as media and brands spread",
+      "People mix cultures and create new forms",
+      "The internet also helps minorities to keep their language and find each other",
+      "Culture has always changed, and people choose what they take over"
+     ],
+     "modelAnswer": "Many small languages are dying out, and brands are the same everywhere. But people also mix influences into something new, as in music, and use the internet to keep their language alive. Cultures change more often than they disappear."
+    },
+    {
+     "q": "Outline what a diaspora is and one way in which it keeps its culture.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "People who live spread out far from their homeland",
+      "By festivals, food, language schools or media"
+     ],
+     "modelAnswer": "A diaspora is a community that lives in many countries far from its homeland. It keeps its culture with festivals and language schools."
+    }
+   ]
+  },
+  {
+   "topic": "5.3 Local responses to global interactions (HL)",
+   "title": "Local answers",
+   "parts": [
+    {
+     "q": "Explain three reasons why people protest against globalization.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Jobs move to countries with lower wages",
+      "Local shops and cultures suffer",
+      "Damage to the environment, or a feeling of having lost control to distant organizations"
+     ],
+     "modelAnswer": "Workers lose jobs when factories move away. Local shops close when chains arrive. Others are angry about pollution or about decisions made far away."
+    },
+    {
+     "q": "Outline how a civil society group could resist a global company in its town.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Campaigns, petitions or boycotts",
+      "Support for local shops, or a local currency",
+      "Court action or pressure on politicians"
+     ],
+     "modelAnswer": "It can call for a boycott, promote local shops with a local currency, and ask the council to refuse a building permit."
+    },
+    {
+     "q": "Discuss whether buying only local food is better for the environment.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "Less transport, and support for local farms",
+      "Transport is often only a small part of the emissions of food",
+      "Food from heated greenhouses can be worse than food shipped from a warm country, and what we eat matters more"
+     ],
+     "modelAnswer": "Local food travels less and supports farmers nearby. But for most food, production causes far more emissions than transport. Tomatoes from a heated greenhouse can be worse than tomatoes from the south. Eating less beef usually has a larger effect than buying local."
+    }
+   ]
+  },
+  {
+   "topic": "6.1 Geopolitical and economic risks (HL)",
+   "title": "New risks in a connected world",
+   "parts": [
+    {
+     "q": "Explain three risks that come with more use of digital networks.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Theft of personal data",
+      "Attacks on power grids, banks or hospitals",
+      "Surveillance by states or companies, or the spread of false news"
+     ],
+     "modelAnswer": "Criminals can steal data. Hackers can shut down hospitals or power grids. States and companies can follow what people do."
+    },
+    {
+     "q": "Discuss whether transnational companies weaken the power of states.",
+     "marks": 4,
+     "commandTerm": "Discuss",
+     "points": [
+      "They can move jobs and profits to places with low taxes",
+      "Some have a higher turnover than the GDP of small states",
+      "States make the laws and can fine or ban them",
+      "Together, as with a minimum tax for large companies, states can regain control"
+     ],
+     "modelAnswer": "Companies can threaten to leave and move profits to tax havens, which hurts small states most. But states control access to markets and make the laws. When many act together, as with the agreement on a minimum tax of 15%, their power grows."
+    },
+    {
+     "q": "Outline why nationalism can grow in times of globalization.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "People fear for jobs or identity",
+      "Politicians promise to take back control and close borders"
+     ],
+     "modelAnswer": "People who feel left behind by change listen to parties that promise to protect jobs and national identity."
+    }
+   ]
+  },
+  {
+   "topic": "6.2 Environmental risks (HL)",
+   "title": "Who pays for our goods?",
+   "parts": [
+    {
+     "q": "Explain how global shipping harms the environment.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Ships burn heavy fuel and emit carbon dioxide and sulfur",
+      "Oil spills harm coasts",
+      "Ballast water carries invasive species"
+     ],
+     "modelAnswer": "Ships release carbon dioxide and polluting gases. Accidents cause oil spills. Water in their ballast tanks brings foreign species to new seas."
+    },
+    {
+     "q": "Explain what is meant by exporting pollution.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Dirty industry or waste moves to countries with weaker rules",
+      "The richer country looks cleaner in its statistics",
+      "But it still uses the goods, so its consumption causes the harm"
+     ],
+     "modelAnswer": "Factories and waste move to countries with weaker laws. The richer country then reports lower emissions, although it buys the goods made elsewhere."
+    },
+    {
+     "q": "Suggest how civil society groups can make environmental risks known, and how well this works.",
+     "marks": 4,
+     "commandTerm": "Suggest",
+     "points": [
+      "They collect data, for example with satellite pictures",
+      "They organize protests or campaigns online",
+      "This can push companies or governments to act",
+      "Success depends on media, money and how free the country is"
+     ],
+     "modelAnswer": "Groups watch forests with satellite images and publish the results. Campaigns have made companies change their suppliers. But where protest is forbidden, they have little chance and may be in danger."
+    }
+   ]
+  },
+  {
+   "topic": "6.3 Local and global resilience (HL)",
+   "title": "Bouncing back",
+   "parts": [
+    {
+     "q": "Define resilience for a community.",
+     "marks": 2,
+     "commandTerm": "Define",
+     "points": [
+      "The ability to absorb shocks and recover",
+      "And to adapt so that it is less vulnerable next time"
+     ],
+     "modelAnswer": "It is the ability of a community to withstand a shock, recover from it and learn from it."
+    },
+    {
+     "q": "Explain four strategies that make a company or country less vulnerable to global shocks.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Several suppliers instead of one",
+      "Production closer to home (reshoring)",
+      "Stocks of important goods, such as medicine",
+      "Protected data and back-up systems, or cooperation with others"
+     ],
+     "modelAnswer": "Firms can buy from several countries, bring some production back home and store important parts. Back-up copies protect data from attacks."
+    },
+    {
+     "q": "Discuss one cost of making everything at home again.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "Prices rise, as costs at home are higher",
+      "Poorer countries lose jobs in exports",
+      "A shock at home, such as a flood, would hit all production at once, so a mix is safer"
+     ],
+     "modelAnswer": "Goods get more expensive, and workers in poorer countries lose their jobs. A country that makes everything itself is also not safe, since a disaster at home would stop everything. A mix of home production and several partners is more resilient."
+    }
+   ]
+  },
+  {
+   "topic": "X4 Maps, graphs and statistics",
+   "title": "Numbers and maps",
+   "parts": [
+    {
+     "q": "Calculate the real distance in kilometres.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "7.4 × 50 000 = 370 000 cm",
+      "3.7 km"
+     ],
+     "modelAnswer": "7.4 cm × 50 000 = 370 000 cm = 3.7 km."
+    },
+    {
+     "q": "Calculate the average gradient between the villages.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Height difference 370 m over 3700 m",
+      "1 in 10 (10%)"
+     ],
+     "modelAnswer": "(490 − 120) ÷ 3700 = 0.1, which is 1 in 10 or 10%."
+    },
+    {
+     "q": "Suggest a suitable graph for each: the share of energy sources in one country, and the relation between income and life expectancy in 50 countries.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "Pie chart or divided bar",
+      "Scatter graph with a line of best fit"
+     ],
+     "modelAnswer": "A pie chart for the shares, and a scatter graph for the relation."
+    },
+    {
+     "q": "A choropleth map shows population density by country in shades of colour. Describe one weakness of it.",
+     "marks": 2,
+     "commandTerm": "Describe",
+     "points": [
+      "It shows an average for each area",
+      "So differences inside a country, such as between desert and coast, are hidden"
+     ],
+     "modelAnswer": "Each country has one shade, so Egypt looks evenly populated, although nearly all people live along the Nile."
+    }
+   ],
+   "context": "On a map with a scale of 1 : 50 000 the distance between two villages is 7.4 cm. Village A lies at 120 m and village B at 490 m above sea level."
+  }
+ ]
+}

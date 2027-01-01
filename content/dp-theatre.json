@@ -1,0 +1,1722 @@
+{
+  "slug": "dp-theatre",
+  "name": "Theatre",
+  "description": "DP Theatre as set out in the guide first assessed in 2024, where students make theatre as creators, designers, directors and performers. These notes map each topic to the assessed tasks: the research presentation, the collaborative project, the HL solo theatre piece and the production proposal.",
+  "level": "DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/the-arts/theatre/",
+  "topics": [
+    {
+      "name": "Production proposal",
+      "summary": "Staging play texts through a design and directing vision, assessed in the production proposal, the internally assessed task (SL 30%, HL 20%).",
+      "notes": [
+        "For the production proposal, students choose a published play text they have not studied before and form a vision for staging the whole play for a live audience.",
+        "The proposal combines words and images, such as sketches, mood boards, ground plans and photos, to communicate the vision clearly.",
+        "It should cover the intended impact on the audience, the staging configuration and key design choices for set, costume, lighting and sound.",
+        "Ideas must be feasible: a live production that could really be staged, not a film or an unlimited-budget fantasy.",
+        "Ground choices in the text, for example how the setting, themes or stage directions shape the design concept.",
+        "It is the internal assessment task, so the teacher marks it against IB criteria and the IB moderates a sample."
+      ],
+      "definitions": [
+        [
+          "Production proposal",
+          "A pitch in words and images that sets out a vision for the design and staging of a whole play text."
+        ],
+        [
+          "Staging configuration",
+          "The arrangement of stage and audience, such as proscenium arch, thrust, traverse, in-the-round or end-on."
+        ],
+        [
+          "Ground plan",
+          "A bird's-eye drawing of the stage showing set positions, entrances, exits and the audience."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which kind of text does the production proposal require?",
+          "options": [
+            "An original devised script",
+            "A published play text the student has not studied before",
+            "A film screenplay",
+            "A novel adapted by the student"
+          ],
+          "answer": 1,
+          "explanation": "Students choose a published play text they have not previously studied."
+        },
+        {
+          "q": "An audience sits on two opposite sides with the acting area between them. Which configuration is this?",
+          "options": [
+            "Thrust",
+            "In-the-round",
+            "Proscenium arch",
+            "Traverse"
+          ],
+          "answer": 3,
+          "explanation": "In traverse staging, the audience faces each other across a long central acting area."
+        },
+        {
+          "q": "How is the production proposal assessed?",
+          "options": [
+            "Internally by the teacher, moderated by the IB",
+            "Externally by an examiner only",
+            "By an audience vote",
+            "It is ungraded practice"
+          ],
+          "answer": 0,
+          "explanation": "The production proposal is the internal assessment task in the current guide."
+        },
+        {
+          "q": "Which addition would most strengthen a proposal's design concept?",
+          "options": [
+            "A list of the student's favourite films",
+            "A longer plot summary",
+            "Sketches and a ground plan showing how the set supports the play's themes",
+            "The playwright's full biography"
+          ],
+          "answer": 2,
+          "explanation": "Visual evidence tied to the text's themes shows a clear, feasible vision."
+        }
+      ],
+      "flashcards": [
+        [
+          "Production proposal: weighting",
+          "Internal assessment; SL 30%, HL 20%."
+        ],
+        [
+          "Thrust stage",
+          "The stage extends into the audience, who sit on three sides."
+        ],
+        [
+          "Mood board",
+          "A collage of images, colours and textures that shows the intended look and feel of a design."
+        ],
+        [
+          "Feasibility",
+          "The vision could really be staged for a live audience with realistic resources."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how one design element could communicate a director's vision for a play in a production proposal.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Names a design element",
+              "keywords": [
+                "lighting",
+                "set",
+                "costume",
+                "sound",
+                "props",
+                "projection",
+                "make-up"
+              ]
+            },
+            {
+              "point": "Describes a specific design choice",
+              "keywords": [
+                "colour",
+                "color",
+                "texture",
+                "gobo",
+                "wash",
+                "fabric",
+                "scale",
+                "material",
+                "cue",
+                "level"
+              ]
+            },
+            {
+              "point": "Links the choice to a theme or intended audience impact",
+              "keywords": [
+                "theme",
+                "audience",
+                "impact",
+                "mood",
+                "atmosphere",
+                "symbol",
+                "represent"
+              ]
+            }
+          ],
+          "modelAnswer": "Lighting could communicate a vision of a family trapped by its past. The designer might use cold blue side light and gobos that cast barred shadows across the floor. These shadows act as a symbol of confinement, so the audience feels the characters cannot escape even before anyone says so."
+        }
+      ]
+    },
+    {
+      "name": "Research presentation",
+      "summary": "Exploring world theatre traditions through research and practice, the syllabus area assessed by the externally marked research presentation (SL 30%, HL 20%).",
+      "notes": [
+        "The research presentation is an individual, video-recorded presentation of up to 15 minutes on a world theatre tradition the student has not studied before.",
+        "Students can record it in one non-stop take of up to 15 minutes, or as three separate 5-minute sections recorded over time, one per assessment criterion.",
+        "Examples of traditions include Noh, Kabuki and Bunraku from Japan, Kathakali from India, Peking opera from China, Topeng from Indonesia and Commedia dell'arte from Italy.",
+        "The task needs both academic research (origins, context, purpose) and practical exploration, where the student tries out a convention in their own body and shows it.",
+        "Focus on one specific convention, such as a mask, a movement pattern or a vocal style, and explain how it works and what it does for an audience.",
+        "Use reliable sources and reflect on what the practical work taught you that reading alone could not."
+      ],
+      "definitions": [
+        [
+          "World theatre tradition",
+          "A form of theatre with established conventions that has been practised over time in a particular culture, such as Noh or Kathakali."
+        ],
+        [
+          "Convention",
+          "An agreed feature or technique of a theatre form that audiences recognise, such as a stock mask in Commedia dell'arte."
+        ],
+        [
+          "Practical exploration",
+          "Physically trying out a convention in rehearsal to understand how it is performed and what it communicates."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the maximum length of the research presentation?",
+          "options": [
+            "5 minutes",
+            "10 minutes",
+            "15 minutes",
+            "20 minutes"
+          ],
+          "answer": 2,
+          "explanation": "The research presentation lasts up to 15 minutes, either as one take or as three 5-minute sections."
+        },
+        {
+          "q": "Which tradition uses stock characters such as Arlecchino and Pantalone, usually in half-masks?",
+          "options": [
+            "Commedia dell'arte",
+            "Noh",
+            "Kathakali",
+            "Bunraku"
+          ],
+          "answer": 0,
+          "explanation": "Commedia dell'arte is an Italian tradition built on masked stock characters and improvisation."
+        },
+        {
+          "q": "Which condition applies to the tradition chosen for the research presentation?",
+          "options": [
+            "It must be from the student's own country",
+            "It must use puppets",
+            "It must be performed in English",
+            "The student must not have studied it before"
+          ],
+          "answer": 3,
+          "explanation": "Students research a world theatre tradition they have not previously studied."
+        },
+        {
+          "q": "Bunraku is best described as which kind of theatre?",
+          "options": [
+            "Masked dance-drama from Kerala",
+            "Japanese puppet theatre with visible puppeteers",
+            "Italian improvised comedy",
+            "Indonesian shadow play"
+          ],
+          "answer": 1,
+          "explanation": "Bunraku is Japanese puppet theatre in which puppeteers, often three per puppet, remain visible."
+        }
+      ],
+      "flashcards": [
+        [
+          "Research presentation: format and weighting",
+          "Video-recorded, up to 15 minutes (or three 5-minute sections); external, SL 30%, HL 20%."
+        ],
+        [
+          "Noh",
+          "Slow, stylised Japanese theatre with masks, chanting and a bare stage with a painted pine tree."
+        ],
+        [
+          "Kathakali",
+          "Indian dance-drama from Kerala with elaborate make-up, codified hand gestures (mudras) and eye movements."
+        ],
+        [
+          "Academic and practical research",
+          "Reading about context and purpose, plus trying the convention physically and showing it."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how a student could practically explore one convention of a world theatre tradition for the research presentation.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Names a specific convention of a named tradition",
+              "keywords": [
+                "mask",
+                "mudra",
+                "gesture",
+                "puppet",
+                "chant",
+                "stock character",
+                "lazzi",
+                "kata",
+                "movement"
+              ]
+            },
+            {
+              "point": "Describes a practical activity used to explore it",
+              "keywords": [
+                "rehears",
+                "practis",
+                "practic",
+                "workshop",
+                "tried",
+                "physical",
+                "body",
+                "demonstrat"
+              ]
+            },
+            {
+              "point": "Explains what the exploration revealed about effect or meaning",
+              "keywords": [
+                "effect",
+                "audience",
+                "communicat",
+                "meaning",
+                "learned",
+                "discovered",
+                "understand"
+              ]
+            }
+          ],
+          "modelAnswer": "A student studying Kathakali could focus on mudras, the codified hand gestures. They could learn several mudras from video and practise them in front of a mirror, then demonstrate them in the recording. This would show that each gesture communicates a precise word or emotion, so the audience reads the story through the body as well as the text."
+        }
+      ]
+    },
+    {
+      "name": "Collaborative project",
+      "summary": "The theatre-making process and ensemble devising, assessed in the externally marked collaborative project (SL 40%, HL 25%).",
+      "notes": [
+        "The guide sets out a theatre-making process of inquiring, developing, presenting and evaluating, which runs through every task.",
+        "In the collaborative project, an ensemble creates and performs an original piece of 7 to 10 minutes from a starting point of its choice, such as an image, a news story, a poem or an object.",
+        "Every ensemble member performs in the final piece and is assessed on performance skills.",
+        "Each student also makes an individual artistic contribution as a creator, designer and/or director, assessed on how well it helps achieve the ensemble's intentions.",
+        "Useful devising strategies include improvisation, hot-seating, still images, physical theatre and verbatim material, refined through rehearsal.",
+        "The ensemble should agree a clear intended impact on the audience early, then test choices in rehearsal against that aim."
+      ],
+      "definitions": [
+        [
+          "Devising",
+          "Creating an original piece of theatre as a group, starting from a stimulus instead of a published script."
+        ],
+        [
+          "Starting point",
+          "The stimulus that launches a devised piece, such as an image, text, object, issue or piece of music."
+        ],
+        [
+          "Ensemble",
+          "A group of theatre-makers who create and perform together, sharing responsibility for the work."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "How long is the final piece in the collaborative project?",
+          "options": [
+            "4 to 7 minutes",
+            "7 to 10 minutes",
+            "10 to 15 minutes",
+            "15 to 20 minutes"
+          ],
+          "answer": 1,
+          "explanation": "The collaborative project piece lasts 7 to 10 minutes."
+        },
+        {
+          "q": "Which statement about the collaborative project in the current guide is correct?",
+          "options": [
+            "Only students who want to act need to perform",
+            "It is marked by the teacher only",
+            "Every ensemble member must perform in the final piece",
+            "Students must stage a published play"
+          ],
+          "answer": 2,
+          "explanation": "Every member performs and is assessed on performance skills; the piece is original and externally assessed."
+        },
+        {
+          "q": "Which is the correct order of the theatre-making process in the guide?",
+          "options": [
+            "Inquiring, developing, presenting, evaluating",
+            "Presenting, inquiring, evaluating, developing",
+            "Developing, evaluating, inquiring, presenting",
+            "Evaluating, presenting, developing, inquiring"
+          ],
+          "answer": 0,
+          "explanation": "The process moves from inquiring to developing, then presenting and evaluating."
+        },
+        {
+          "q": "A group freezes into a series of still images to show a family breaking apart. What is this technique called?",
+          "options": [
+            "Hot-seating",
+            "Forum theatre",
+            "Cross-cutting",
+            "Tableau"
+          ],
+          "answer": 3,
+          "explanation": "A tableau, or still image, is a frozen picture that shows a moment or relationship."
+        }
+      ],
+      "flashcards": [
+        [
+          "Collaborative project: format and weighting",
+          "Original ensemble piece of 7 to 10 minutes; external, SL 40%, HL 25%."
+        ],
+        [
+          "Theatre-making process",
+          "Inquiring, developing, presenting, evaluating."
+        ],
+        [
+          "Four perspectives in DP Theatre",
+          "Creator, designer, director and performer."
+        ],
+        [
+          "Hot-seating",
+          "A performer answers questions in role to deepen understanding of a character."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how an ensemble could develop a devised piece from a newspaper headline as its starting point.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Describes initial inquiry into the starting point",
+              "keywords": [
+                "research",
+                "inquir",
+                "discuss",
+                "explor",
+                "brainstorm",
+                "question"
+              ]
+            },
+            {
+              "point": "Names a devising technique used to develop material",
+              "keywords": [
+                "improvis",
+                "tableau",
+                "still image",
+                "hot-seat",
+                "physical theatre",
+                "verbatim",
+                "role-on-the-wall"
+              ]
+            },
+            {
+              "point": "Links choices to an intended impact on the audience",
+              "keywords": [
+                "audience",
+                "intention",
+                "intended",
+                "impact",
+                "effect",
+                "feel"
+              ]
+            }
+          ],
+          "modelAnswer": "The ensemble would first research the story behind the headline and discuss the questions it raises. They could then improvise scenes from different viewpoints and build still images of key moments, keeping the strongest material. Each choice would be tested against the intended impact, for example making the audience feel the human cost behind a statistic."
+        }
+      ]
+    },
+    {
+      "name": "Solo theatre piece (HL)",
+      "summary": "Performing theatre theory for an audience, assessed in the externally marked HL solo theatre piece (HL 35%), with performance skills also assessed in the collaborative project.",
+      "notes": [
+        "In the solo theatre piece, HL students research a theatre theorist they have not studied before and pick one or more aspects of that theory.",
+        "They create and perform a solo piece of 4 to 7 minutes that puts the theory into practice for an audience.",
+        "Common theorists include Stanislavski (psychological realism), Brecht (epic theatre and alienation), Artaud (Theatre of Cruelty), Grotowski (poor theatre), Meyerhold (biomechanics) and Boal (Theatre of the Oppressed).",
+        "The theory must be visible in the performance choices, for example Brechtian placards and direct address, not only explained in words.",
+        "Performance skills include voice (pace, pitch, projection, tone), movement, gesture, facial expression, use of space and focus.",
+        "Design elements such as lighting, sound and props should serve the theory too; a Grotowski piece might use almost none."
+      ],
+      "definitions": [
+        [
+          "Verfremdungseffekt",
+          "Brecht's alienation or distancing effect: techniques that stop the audience losing themselves in the story so they think critically."
+        ],
+        [
+          "Theatre of Cruelty",
+          "Artaud's idea of theatre that overwhelms the senses through sound, light, movement and ritual to shock the audience."
+        ],
+        [
+          "Poor theatre",
+          "Grotowski's approach that strips away sets, costume and effects to focus on the actor's body and the actor-audience relationship."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "How long is the HL solo theatre piece?",
+          "options": [
+            "2 to 4 minutes",
+            "4 to 7 minutes",
+            "7 to 10 minutes",
+            "12 to 15 minutes"
+          ],
+          "answer": 1,
+          "explanation": "The solo theatre piece lasts 4 to 7 minutes."
+        },
+        {
+          "q": "A performer steps out of character, speaks directly to the audience and holds up a sign naming the next scene. Which theorist is this most associated with?",
+          "options": [
+            "Stanislavski",
+            "Artaud",
+            "Brecht",
+            "Grotowski"
+          ],
+          "answer": 2,
+          "explanation": "Direct address and placards are Brechtian devices that create distance and encourage critical thought."
+        },
+        {
+          "q": "Which theorist developed the idea of the 'magic if' and emotion memory?",
+          "options": [
+            "Stanislavski",
+            "Boal",
+            "Meyerhold",
+            "Brecht"
+          ],
+          "answer": 0,
+          "explanation": "Stanislavski's system asks actors to imagine 'what if' they were in the character's situation."
+        },
+        {
+          "q": "What is the weighting of the solo theatre piece at HL?",
+          "options": [
+            "20%",
+            "25%",
+            "30%",
+            "35%"
+          ],
+          "answer": 3,
+          "explanation": "The solo theatre piece is worth 35% of the HL grade."
+        }
+      ],
+      "flashcards": [
+        [
+          "Solo theatre piece (HL): format and weighting",
+          "Solo performance of 4 to 7 minutes applying a theorist's ideas; external, HL 35%."
+        ],
+        [
+          "Gestus (Brecht)",
+          "A gesture or attitude that shows a character's social position or the social meaning of a moment."
+        ],
+        [
+          "Biomechanics (Meyerhold)",
+          "A physical training system of precise, athletic movements that express emotion through the body."
+        ],
+        [
+          "Forum theatre (Boal)",
+          "A scene of oppression is replayed and audience members (spect-actors) step in to try alternatives."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how one aspect of a named theatre theorist's work could be shown in a short solo performance.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Names a theorist and a specific aspect of their theory",
+              "keywords": [
+                "brecht",
+                "stanislavski",
+                "artaud",
+                "grotowski",
+                "meyerhold",
+                "boal",
+                "lecoq",
+                "alienation",
+                "cruelty",
+                "poor theatre",
+                "biomechanic"
+              ]
+            },
+            {
+              "point": "Describes a concrete performance or staging choice that applies it",
+              "keywords": [
+                "direct address",
+                "placard",
+                "gesture",
+                "voice",
+                "movement",
+                "lighting",
+                "sound",
+                "mask",
+                "multi-role",
+                "breath"
+              ]
+            },
+            {
+              "point": "Explains the intended effect on the audience",
+              "keywords": [
+                "audience",
+                "effect",
+                "think",
+                "critical",
+                "shock",
+                "empath",
+                "feel"
+              ]
+            }
+          ],
+          "modelAnswer": "A student could apply Brecht's alienation effect. Mid-scene, they could stop, switch on the house lights and address the audience directly while holding up a placard with a statistic. This breaks the illusion so the audience thinks critically about the issue instead of simply feeling sorry for the character."
+        }
+      ]
+    },
+    {
+      "name": "Evaluating theatre work",
+      "summary": "Evaluating theatre work against intentions and audience response, the evaluating stage of the theatre-making process assessed in the collaborative project and the HL solo theatre piece.",
+      "notes": [
+        "Evaluating is the final stage of the theatre-making process, but reflection should happen throughout rehearsal, not only at the end.",
+        "Keep a theatre journal with rehearsal notes, sketches, photos and feedback; it is the main evidence base for every task.",
+        "Audience feedback supports evaluation of both the collaborative project and the solo theatre piece, so plan how you will gather it (questionnaires, discussion, observation).",
+        "Judge each choice against the intended impact: what worked, what did not, why, and what you would change.",
+        "Reflect from different perspectives, for example as performer on vocal clarity and as designer on whether lighting shifts supported mood.",
+        "Honest, specific reflection with evidence is stronger than general praise of the piece."
+      ],
+      "definitions": [
+        [
+          "Intended impact",
+          "The effect theatre-makers want their work to have on the audience's thoughts or feelings."
+        ],
+        [
+          "Theatre journal",
+          "An ongoing personal record of research, rehearsal, ideas and reflection kept throughout the course."
+        ],
+        [
+          "Audience feedback",
+          "Responses gathered from people who watched the work, used as evidence when evaluating."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is the most useful piece of evidence when evaluating whether a piece achieved its intended impact?",
+          "options": [
+            "The number of rehearsals held",
+            "Audience responses describing how they felt and what they noticed",
+            "The cost of the set",
+            "The length of the script"
+          ],
+          "answer": 1,
+          "explanation": "Audience responses show how the piece was received and can be compared with the intention."
+        },
+        {
+          "q": "Which statement is the best evaluation?",
+          "options": [
+            "The show went well.",
+            "We rehearsed for six weeks.",
+            "The blackout before the final scene shocked the audience as planned, but the pause was too long and lost tension, so it should be halved.",
+            "Everyone liked the costumes."
+          ],
+          "answer": 2,
+          "explanation": "It judges a specific choice against the intention, notes a weakness with a reason and proposes a change."
+        },
+        {
+          "q": "When should reflection happen in the theatre-making process?",
+          "options": [
+            "Throughout the process and in a final evaluation",
+            "Only before rehearsals start",
+            "Only after the IB results arrive",
+            "Never, as it is not assessed"
+          ],
+          "answer": 0,
+          "explanation": "Reflection guides development during rehearsal, and evaluation comes after presenting."
+        },
+        {
+          "q": "A performer notes that the back row could not hear key lines. Which performance skill should they target?",
+          "options": [
+            "Facial expression",
+            "Gesture",
+            "Proxemics",
+            "Vocal projection"
+          ],
+          "answer": 3,
+          "explanation": "Projection is about making the voice carry to the whole audience."
+        }
+      ],
+      "flashcards": [
+        [
+          "Description vs evaluation",
+          "Description says what happened; evaluation judges effect against intention and explains why."
+        ],
+        [
+          "Ways to gather audience feedback",
+          "Short questionnaires, post-show discussion and observing reactions during the performance."
+        ],
+        [
+          "Proxemics",
+          "The use of space and distance between performers, and between performers and audience, to show relationships."
+        ],
+        [
+          "Strong reflection checklist",
+          "Intention, specific choice, evidence, judgement, reason, improvement."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Evaluate how a student could use audience feedback to reflect on a devised piece.",
+          "marks": 4,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Describes a method of collecting feedback",
+              "keywords": [
+                "questionnaire",
+                "survey",
+                "discussion",
+                "interview",
+                "observ",
+                "form"
+              ]
+            },
+            {
+              "point": "Compares feedback with the intended impact",
+              "keywords": [
+                "intention",
+                "intended",
+                "aim",
+                "impact",
+                "planned"
+              ]
+            },
+            {
+              "point": "Identifies a strength or weakness supported by the feedback",
+              "keywords": [
+                "strength",
+                "weakness",
+                "worked",
+                "did not",
+                "didn't",
+                "success",
+                "unclear"
+              ]
+            },
+            {
+              "point": "Notes a limitation of feedback or proposes an improvement",
+              "keywords": [
+                "limit",
+                "bias",
+                "friends",
+                "small sample",
+                "improve",
+                "change",
+                "next time"
+              ]
+            }
+          ],
+          "modelAnswer": "The student could give a short questionnaire after the performance asking what the audience felt in key moments. These answers can be compared with the intended impact, for example discomfort in the interrogation scene. If most viewers say that scene felt tense but the ending was unclear, the student knows one strength and one weakness. However, an audience of friends may be biased, so feedback should be combined with their own observations, and a clearer final image could improve the ending."
+        }
+      ]
+    },
+    {
+      "name": "P1 Performance and production elements",
+      "summary": "Voice, body, space, light, sound, set and costume.",
+      "notes": [
+        "Performance elements: voice (pitch, pace, volume, tone, accent), body (posture, gesture, face), movement and use of space.",
+        "Production elements: set, lighting, sound, costume, make-up, props and technology.",
+        "Stages: proscenium, thrust, traverse, in the round, promenade and black box. Each changes the relation with the audience.",
+        "Proxemics is the meaning of distance between performers. Levels show power.",
+        "Lighting has direction, colour, intensity and focus.",
+        "Tension, emotion, atmosphere and meaning are the usual aims.",
+        "Name the choice, describe it and explain its effect on the audience."
+      ],
+      "definitions": [
+        [
+          "Proxemics",
+          "The meaning of distance between people on stage."
+        ],
+        [
+          "Blocking",
+          "The planned movement and position of performers."
+        ],
+        [
+          "Theatre in the round",
+          "A stage with the audience on all sides."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Two characters stand far apart in a love scene. Which idea explains the effect?",
+          "options": [
+            "Projection",
+            "Pace",
+            "Proxemics",
+            "Prompting"
+          ],
+          "answer": 2,
+          "explanation": "Distance shows coldness or fear."
+        },
+        {
+          "q": "Which stage has the audience on two opposite sides?",
+          "options": [
+            "Thrust",
+            "Traverse",
+            "Proscenium",
+            "In the round"
+          ],
+          "answer": 1,
+          "explanation": "Viewers also see each other."
+        },
+        {
+          "q": "A character is lit from below. What is a likely effect?",
+          "options": [
+            "They look frightening",
+            "They look taller but friendly",
+            "They disappear",
+            "The scene looks like noon"
+          ],
+          "answer": 0,
+          "explanation": "The shadows are unnatural."
+        },
+        {
+          "q": "What is a challenge of theatre in the round?",
+          "options": [
+            "There is no audience",
+            "Sound is impossible",
+            "It needs a curtain",
+            "Someone always sees an actor's back"
+          ],
+          "answer": 3,
+          "explanation": "Actors must turn and move."
+        },
+        {
+          "q": "How can levels show power?",
+          "options": [
+            "All sit in a row",
+            "Everyone lies down",
+            "A ruler stands above the others",
+            "The lights go out"
+          ],
+          "answer": 2,
+          "explanation": "Height suggests status."
+        },
+        {
+          "q": "Which sentence is a strong analysis?",
+          "options": [
+            "She speaks slowly",
+            "The slow pace of her last line makes the audience wait",
+            "She is a good actor",
+            "The play is long"
+          ],
+          "answer": 1,
+          "explanation": "It links a choice with an effect."
+        }
+      ],
+      "flashcards": [
+        [
+          "Four vocal tools",
+          "Pitch, pace, volume and tone."
+        ],
+        [
+          "Six kinds of stage",
+          "Proscenium, thrust, traverse, in the round, promenade and black box."
+        ],
+        [
+          "Four qualities of light",
+          "Direction, colour, intensity and focus."
+        ],
+        [
+          "Fourth wall",
+          "The imagined wall between actors and audience."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how lighting can change the meaning of a scene.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Choice",
+              "keywords": [
+                "blue",
+                "spotlight",
+                "dim"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "audience"
+              ]
+            },
+            {
+              "point": "Meaning",
+              "keywords": [
+                "alone",
+                "danger",
+                "cold"
+              ]
+            }
+          ],
+          "modelAnswer": "A single dim spotlight on one actor makes the rest of the stage vanish. The audience sees that the character is alone. If the light turns cold blue, the mood moves from sad to threatening."
+        },
+        {
+          "q": "Compare proscenium and in-the-round stages for an intimate play.",
+          "marks": 3,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Proscenium",
+              "keywords": [
+                "distance",
+                "picture"
+              ]
+            },
+            {
+              "point": "Round",
+              "keywords": [
+                "close"
+              ]
+            },
+            {
+              "point": "Set",
+              "keywords": [
+                "set"
+              ]
+            }
+          ],
+          "modelAnswer": "A proscenium stage gives a picture with a full set, but keeps distance. In the round the audience is close on all sides, which suits an intimate play, but the set must be low so that all can see."
+        },
+        {
+          "q": "Describe how an actor could show fear without words.",
+          "marks": 3,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Body",
+              "keywords": [
+                "shoulders",
+                "tense"
+              ]
+            },
+            {
+              "point": "Breath or face",
+              "keywords": [
+                "breath",
+                "eyes"
+              ]
+            },
+            {
+              "point": "Movement",
+              "keywords": [
+                "back"
+              ]
+            }
+          ],
+          "modelAnswer": "The actor pulls up the shoulders and keeps the body tense. The breath becomes fast and the eyes move to the door. Small steps back show the wish to escape."
+        }
+      ],
+      "syllabus": "The shared language of theatre-making."
+    },
+    {
+      "name": "P2 Staging a play text",
+      "summary": "From page to stage.",
+      "notes": [
+        "The production proposal is a vision for staging a published play that you have not studied before. It is a plan and not a full production.",
+        "Read three times: for story, for characters and themes, and for stage pictures.",
+        "Note given circumstances: who, where, when, why and what has just happened.",
+        "Research the playwright, the first production and the context.",
+        "Write your intention: what should the audience feel, think or understand?",
+        "Show two moments in detail, with performance and production elements working together.",
+        "Use sketches, plans and swatches, and credit images that are not yours."
+      ],
+      "definitions": [
+        [
+          "Given circumstances",
+          "The facts about character and situation in a text."
+        ],
+        [
+          "Director's concept",
+          "The main idea that guides a production."
+        ],
+        [
+          "Subtext",
+          "Meaning under the spoken words."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is a clear director's intention?",
+          "options": [
+            "The play will be good",
+            "The set is brown",
+            "The audience should feel trapped with the family",
+            "There are five actors"
+          ],
+          "answer": 2,
+          "explanation": "It says what the audience should experience."
+        },
+        {
+          "q": "What are given circumstances?",
+          "options": [
+            "Ticket prices",
+            "Facts in the text about the situation",
+            "The actors' own lives",
+            "The reviews"
+          ],
+          "answer": 1,
+          "explanation": "Stanislavski used the term."
+        },
+        {
+          "q": "A woman says I am fine while tearing a letter. What does this show?",
+          "options": [
+            "Subtext",
+            "Proxemics",
+            "Projection",
+            "Promenade"
+          ],
+          "answer": 0,
+          "explanation": "The action tells another truth."
+        },
+        {
+          "q": "Why describe a moment in detail in the proposal?",
+          "options": [
+            "To fill pages",
+            "To retell the plot",
+            "To list the cast",
+            "To show how elements create an effect together"
+          ],
+          "answer": 3,
+          "explanation": "Detail proves the vision."
+        },
+        {
+          "q": "What should guide each design choice?",
+          "options": [
+            "The cheapest shop",
+            "The latest fashion",
+            "The intention for the audience",
+            "The size of the poster"
+          ],
+          "answer": 2,
+          "explanation": "Every choice has a reason."
+        },
+        {
+          "q": "Which research is most useful?",
+          "options": [
+            "The price of the book",
+            "How the first audience understood the play",
+            "The font of the script",
+            "The playwright's shoe size"
+          ],
+          "answer": 1,
+          "explanation": "Context shapes meaning."
+        }
+      ],
+      "flashcards": [
+        [
+          "Five questions for given circumstances",
+          "Who, where, when, why and what just happened."
+        ],
+        [
+          "Ground plan",
+          "A drawing of the stage seen from above."
+        ],
+        [
+          "Stage picture",
+          "What the audience sees at one moment."
+        ],
+        [
+          "Weight of the production proposal",
+          "30 per cent at SL and 20 per cent at HL."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a director's intention for a play about a flooded village.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Audience",
+              "keywords": [
+                "audience"
+              ]
+            },
+            {
+              "point": "Feeling",
+              "keywords": [
+                "feel"
+              ]
+            },
+            {
+              "point": "Means",
+              "keywords": [
+                "water",
+                "sound",
+                "light"
+              ]
+            }
+          ],
+          "modelAnswer": "I want the audience to feel that the water never leaves. A thin layer of water on the floor and a slow dripping sound will stay in every scene, even the happy ones."
+        },
+        {
+          "q": "Explain how set and costume could support a theme of control.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Set",
+              "keywords": [
+                "set",
+                "walls"
+              ]
+            },
+            {
+              "point": "Costume",
+              "keywords": [
+                "uniform",
+                "costume"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "control"
+              ]
+            }
+          ],
+          "modelAnswer": "A set with straight walls that move closer in each scene shows control growing. Every costume is the same grey uniform, and one red scarf stands for resistance."
+        },
+        {
+          "q": "Outline how to prepare a text for staging.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Read",
+              "keywords": [
+                "read"
+              ]
+            },
+            {
+              "point": "Research",
+              "keywords": [
+                "research"
+              ]
+            },
+            {
+              "point": "Moments",
+              "keywords": [
+                "moment"
+              ]
+            }
+          ],
+          "modelAnswer": "Read it for story, then for themes and images. Research the writer and context. Choose two moments that hold the main idea and plan them in detail."
+        }
+      ],
+      "syllabus": "Internal task: production proposal (SL 30%, HL 20%)."
+    },
+    {
+      "name": "R1 World theatre traditions",
+      "summary": "Learning about a tradition through research and through the body.",
+      "notes": [
+        "The research presentation, up to 15 minutes, explores a world theatre tradition that is new to you. You focus on one performance convention.",
+        "A tradition has a history, a community and rules. A convention is one recognizable technique of performance.",
+        "Examples: Noh and Kabuki (Japan), Kathakali (India), Beijing opera (China), commedia dell'arte (Italy), Topeng (Bali).",
+        "Kathakali uses codified hand gestures (mudras), eye movement and strong make-up.",
+        "Kabuki actors freeze in a powerful pose called mie.",
+        "Commedia has stock characters, masks and comic routines called lazzi.",
+        "Work with respect: use reliable sources, do not use sacred items as costume, and say what you cannot know."
+      ],
+      "definitions": [
+        [
+          "Convention",
+          "A recognizable technique or rule of a form of theatre."
+        ],
+        [
+          "Mudra",
+          "A codified hand gesture in Indian performance."
+        ],
+        [
+          "Stock character",
+          "A fixed type that audiences recognize at once."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which tradition uses the pose called mie?",
+          "options": [
+            "Kathakali",
+            "Commedia dell'arte",
+            "Greek tragedy",
+            "Kabuki"
+          ],
+          "answer": 3,
+          "explanation": "The actor freezes at a high point."
+        },
+        {
+          "q": "What are lazzi?",
+          "options": [
+            "Japanese masks",
+            "Indian drums",
+            "Comic routines in commedia dell'arte",
+            "Chinese boots"
+          ],
+          "answer": 2,
+          "explanation": "They can be added to many scenes."
+        },
+        {
+          "q": "What is the focus of the practical part of the research presentation?",
+          "options": [
+            "A full play",
+            "One performance convention",
+            "The box office",
+            "A film version"
+          ],
+          "answer": 1,
+          "explanation": "It is applied to a short moment of text."
+        },
+        {
+          "q": "Which tradition uses mudras?",
+          "options": [
+            "Kathakali",
+            "Kabuki",
+            "Commedia",
+            "Opera"
+          ],
+          "answer": 0,
+          "explanation": "They work almost like words."
+        },
+        {
+          "q": "What shows respect for a tradition?",
+          "options": [
+            "Joking about its make-up",
+            "Using a sacred mask as a toy",
+            "Saying it is primitive",
+            "Using sources by its practitioners"
+          ],
+          "answer": 3,
+          "explanation": "Learn from people inside it."
+        },
+        {
+          "q": "How does a tradition differ from a convention?",
+          "options": [
+            "They mean the same",
+            "A tradition is always new",
+            "A convention is one technique inside a tradition",
+            "A convention is a building"
+          ],
+          "answer": 2,
+          "explanation": "Mie is a convention of Kabuki."
+        }
+      ],
+      "flashcards": [
+        [
+          "Arlecchino",
+          "A quick, hungry servant in commedia dell'arte."
+        ],
+        [
+          "Noh",
+          "A slow, poetic Japanese theatre with masks and chorus."
+        ],
+        [
+          "Beijing opera",
+          "Chinese theatre with song, speech, acrobatics and painted faces."
+        ],
+        [
+          "Two parts of the research",
+          "Academic research and physical exploration."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how a performance convention creates meaning in one tradition.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Tradition",
+              "keywords": [
+                "kabuki",
+                "kathakali",
+                "commedia"
+              ]
+            },
+            {
+              "point": "Convention",
+              "keywords": [
+                "mie",
+                "mudra",
+                "mask"
+              ]
+            },
+            {
+              "point": "Meaning",
+              "keywords": [
+                "shows",
+                "audience"
+              ]
+            }
+          ],
+          "modelAnswer": "In Kabuki the actor freezes in the mie with crossed eyes at a moment of great feeling. Wooden clappers sound at the same time. The pose shows the hero's power and lets the audience admire it."
+        },
+        {
+          "q": "Describe how a student could explore a convention practically.",
+          "marks": 3,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Learn",
+              "keywords": [
+                "video",
+                "practise"
+              ]
+            },
+            {
+              "point": "Apply",
+              "keywords": [
+                "text",
+                "speech"
+              ]
+            },
+            {
+              "point": "Reflect",
+              "keywords": [
+                "reflect",
+                "felt"
+              ]
+            }
+          ],
+          "modelAnswer": "Study a video and an article by a performer, then practise the walk slowly in front of a mirror. Apply it to a short text. Reflect on what was hard and what the body learned."
+        },
+        {
+          "q": "Discuss the risk of cultural appropriation in student performance.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Risk",
+              "keywords": [
+                "stereotype",
+                "sacred"
+              ]
+            },
+            {
+              "point": "Benefit",
+              "keywords": [
+                "learn"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Copying make-up or sacred items without knowledge can create a stereotype. But careful study lets students learn from other cultures. I conclude that it is right to explore if we use good sources, credit people and present it as learning, not as mastery."
+        }
+      ],
+      "syllabus": "External task: research presentation (SL 30%, HL 20%)."
+    },
+    {
+      "name": "C1 Making original theatre together",
+      "summary": "Devising a piece from a starting point.",
+      "notes": [
+        "An ensemble creates and performs an original piece of 7 to 10 minutes from a starting point, such as an image, object or news story.",
+        "Stages: starting point, research, improvise, select, shape, rehearse, share, review.",
+        "Agree on intentions for the audience early, and return to them.",
+        "Tools: hot seating, still images, thought tracking, physical theatre, chorus and verbatim text.",
+        "Structure can be linear, circular or a montage.",
+        "Good teams share roles, listen, set deadlines and record decisions.",
+        "The project report explains your own part, choices and evaluation, with evidence."
+      ],
+      "definitions": [
+        [
+          "Devising",
+          "Creating original theatre as a group without a finished script."
+        ],
+        [
+          "Ensemble",
+          "A group that works as one, with no star."
+        ],
+        [
+          "Verbatim theatre",
+          "Theatre that uses the real words of people."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is a good starting point for devising?",
+          "options": [
+            "A finished script by a famous writer",
+            "A marking grid",
+            "A list of actors",
+            "An old suitcase found in a station"
+          ],
+          "answer": 3,
+          "explanation": "It raises questions."
+        },
+        {
+          "q": "What is a still image used for?",
+          "options": [
+            "To take a passport photo",
+            "To end rehearsal",
+            "To show a moment clearly and test meaning",
+            "To paint a set"
+          ],
+          "answer": 2,
+          "explanation": "It is also called a freeze-frame."
+        },
+        {
+          "q": "How long should the piece be?",
+          "options": [
+            "1 minute",
+            "7 to 10 minutes",
+            "30 minutes",
+            "2 hours"
+          ],
+          "answer": 1,
+          "explanation": "The limit is set by the guide."
+        },
+        {
+          "q": "An improvised scene is funny but does not fit the intention. What should the group do?",
+          "options": [
+            "Cut or change it",
+            "Keep it because it is funny",
+            "Change the intention each day",
+            "Add more jokes"
+          ],
+          "answer": 0,
+          "explanation": "Selection serves the aim."
+        },
+        {
+          "q": "Which structure ends where it began?",
+          "options": [
+            "Linear",
+            "Montage",
+            "Climactic",
+            "Circular"
+          ],
+          "answer": 3,
+          "explanation": "The end echoes the start."
+        },
+        {
+          "q": "What helps a group in conflict?",
+          "options": [
+            "Voting out a member",
+            "Silence",
+            "Returning to the shared intention and testing both ideas",
+            "Leaving it to the last day"
+          ],
+          "answer": 2,
+          "explanation": "Trying ideas is faster than arguing."
+        }
+      ],
+      "flashcards": [
+        [
+          "Hot seating",
+          "Questioning an actor who answers as the character."
+        ],
+        [
+          "Montage",
+          "A structure of separate scenes linked by an idea."
+        ],
+        [
+          "Physical theatre",
+          "Theatre that tells the story mainly through the body."
+        ],
+        [
+          "Thought tracking",
+          "A character speaks their thoughts aloud during a still image."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how a group could develop a news photo into a scene.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Question",
+              "keywords": [
+                "who",
+                "question"
+              ]
+            },
+            {
+              "point": "Improvise",
+              "keywords": [
+                "improvis"
+              ]
+            },
+            {
+              "point": "Shape",
+              "keywords": [
+                "select",
+                "shape"
+              ]
+            }
+          ],
+          "modelAnswer": "The group asks who the people are and what happened just before. They improvise three versions, one without words. Then they select the strongest moments and shape them for the intention."
+        },
+        {
+          "q": "Evaluate the use of silence in a devised piece.",
+          "marks": 3,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Strength",
+              "keywords": [
+                "tension",
+                "focus"
+              ]
+            },
+            {
+              "point": "Risk",
+              "keywords": [
+                "confus",
+                "slow"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "works"
+              ]
+            }
+          ],
+          "modelAnswer": "Silence can build tension and make the audience focus on small actions. If it lasts too long or has no clear action, it may confuse people. It works best at one key moment."
+        },
+        {
+          "q": "Outline what makes a project report strong.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Own part",
+              "keywords": [
+                "own"
+              ]
+            },
+            {
+              "point": "Evidence",
+              "keywords": [
+                "photo",
+                "evidence"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "audience"
+              ]
+            }
+          ],
+          "modelAnswer": "It explains your own ideas and choices, shows evidence such as notes and photos, and judges the effect on the audience."
+        }
+      ],
+      "syllabus": "External task: collaborative project (SL 40%, HL 25%)."
+    },
+    {
+      "name": "S1 Theatre theorists and the solo piece (HL)",
+      "summary": "Ideas that changed acting and staging.",
+      "notes": [
+        "HL students choose a theorist they have not studied, take one aspect of the theory, and create a solo piece of 4 to 7 minutes.",
+        "Stanislavski: truthful acting through given circumstances, objectives and imagination.",
+        "Brecht: epic theatre with distancing (Verfremdung) through songs, signs and direct address, so that people think.",
+        "Artaud: theatre of cruelty attacks the senses with sound, light and ritual.",
+        "Grotowski: poor theatre needs only the actor and the audience.",
+        "Boal: theatre of the oppressed, where spectators become spect-actors.",
+        "Others: Meyerhold (biomechanics), Lecoq (movement and mask), Bogart (viewpoints).",
+        "The piece should show the theory in action and not explain it."
+      ],
+      "definitions": [
+        [
+          "Distancing effect",
+          "Brecht's methods that remind the audience they are watching a play."
+        ],
+        [
+          "Objective",
+          "What a character wants in a scene."
+        ],
+        [
+          "Spect-actor",
+          "Boal's word for an audience member who takes part in the action."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Actors hold up signs that tell the end of the scene. Whose idea is this closest to?",
+          "options": [
+            "Brecht",
+            "Stanislavski",
+            "Artaud",
+            "Grotowski"
+          ],
+          "answer": 0,
+          "explanation": "It stops suspense and makes people think."
+        },
+        {
+          "q": "What did Grotowski see as essential?",
+          "options": [
+            "Rich costumes",
+            "A large orchestra",
+            "A curtain",
+            "Actor and audience"
+          ],
+          "answer": 3,
+          "explanation": "He called it poor theatre."
+        },
+        {
+          "q": "Which theorist wanted to attack the senses?",
+          "options": [
+            "Boal",
+            "Brecht",
+            "Artaud",
+            "Stanislavski"
+          ],
+          "answer": 2,
+          "explanation": "He wrote The Theatre and Its Double."
+        },
+        {
+          "q": "What is an objective in Stanislavski's work?",
+          "options": [
+            "The price of a ticket",
+            "What a character wants",
+            "The final bow",
+            "The stage plan"
+          ],
+          "answer": 1,
+          "explanation": "It drives action."
+        },
+        {
+          "q": "What happens in forum theatre?",
+          "options": [
+            "Audience members step in to try other solutions",
+            "Critics vote",
+            "Actors read reviews",
+            "The play is silent"
+          ],
+          "answer": 0,
+          "explanation": "Boal used it for social change."
+        },
+        {
+          "q": "What makes a solo piece strong?",
+          "options": [
+            "The actor explains the theory for five minutes",
+            "It has many props",
+            "It is very loud",
+            "The theory can be seen in the performance"
+          ],
+          "answer": 3,
+          "explanation": "Show and do not lecture."
+        }
+      ],
+      "flashcards": [
+        [
+          "Stanislavski's magic if",
+          "What would I do if I were in this situation?"
+        ],
+        [
+          "Epic theatre",
+          "Brecht's theatre that makes people think rather than only feel."
+        ],
+        [
+          "Poor theatre",
+          "Grotowski's theatre without extra effects."
+        ],
+        [
+          "Biomechanics",
+          "Meyerhold's physical training for actors."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Compare the aims of Stanislavski and Brecht.",
+          "marks": 3,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Stanislavski",
+              "keywords": [
+                "truth",
+                "believ"
+              ]
+            },
+            {
+              "point": "Brecht",
+              "keywords": [
+                "think"
+              ]
+            },
+            {
+              "point": "Method",
+              "keywords": [
+                "song",
+                "objective"
+              ]
+            }
+          ],
+          "modelAnswer": "Stanislavski wanted truthful acting so that the audience believes and feels with the character, using objectives. Brecht wanted people to think about society, so he broke the illusion with a song, a sign or direct address."
+        },
+        {
+          "q": "Suggest how one aspect of Artaud's theory could be used in a five-minute solo.",
+          "marks": 3,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Aspect",
+              "keywords": [
+                "sound",
+                "senses"
+              ]
+            },
+            {
+              "point": "Action",
+              "keywords": [
+                "breath",
+                "scream",
+                "drum"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "audience"
+              ]
+            }
+          ],
+          "modelAnswer": "Use sound to attack the senses. The performer begins with a soft breath behind the audience and builds to a drum and a scream in the dark. The audience should feel the fear in the body before they understand it."
+        },
+        {
+          "q": "Discuss whether theatre should change society.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "boal",
+                "brecht"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "entertain",
+                "pleasure"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Boal and Brecht thought that theatre can train people to see and fight injustice. Others go to theatre for pleasure and to feel. I conclude that a play can do both, and that it often changes people most when it first moves them."
+        }
+      ],
+      "syllabus": "External HL task: solo theatre piece (35%)."
+    }
+  ]
+}

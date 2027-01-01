@@ -1,0 +1,883 @@
+{
+  "slug": "pre-dp-global-politics",
+  "name": "Global Politics",
+  "description": "The four units of the school's Pre-DP course: political ideas, rights, peace and conflict, and development. Each one prepares a part of DP Global Politics.",
+  "level": "Pre-DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/individuals-and-societies/global-politics/",
+  "topics": [
+    {
+      "name": "Political Orientation",
+      "summary": "What liberals and conservatives believe, how the political spectrum differs between countries, and the four concepts behind it: power, sovereignty, legitimacy and interdependence.",
+      "syllabus": "School plan: starts week 1 of September, 6 weeks.",
+      "notes": [
+        "An ideology is a set of ideas about how society should work. It shapes what people think about freedom, equality, tradition and the role of government.",
+        "Liberal ideas stress individual rights, equality before the law and limited power. Many modern liberals also support government action to reduce inequality.",
+        "Conservative ideas stress tradition, order, family and gradual change. Many conservatives also favour lower taxes and a smaller role for government in the economy.",
+        "The left to right spectrum usually places parties that want more equality and public spending on the left, and parties that want free markets or tradition on the right. A second scale, from libertarian to authoritarian, shows how much control a party wants over people's lives.",
+        "The same word can mean different things in different places. 'Liberal' usually means left of centre in the United States, but in much of Europe and in Australia it often describes parties that support free markets.",
+        "In the United States the Democrats are generally to the left of the Republicans. In the United Kingdom, Labour is traditionally centre-left and the Conservatives centre-right. Parties change over time, so judge them by their policies.",
+        "Power is the ability to make others act. Sovereignty is a state's right to govern itself. Legitimacy is the belief that a ruler has the right to rule. Interdependence means that states rely on each other.",
+        "To describe a party's stance on an issue such as migration, tax or climate, give the policy, the value behind it and who supports it. Report opposing views fairly before you judge them."
+      ],
+      "definitions": [
+        [
+          "Ideology",
+          "A linked set of ideas and values about how society and government should work."
+        ],
+        [
+          "Sovereignty",
+          "A state's right to govern its own territory without outside control."
+        ],
+        [
+          "Legitimacy",
+          "The belief that a government or leader has the right to rule and should be obeyed."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which idea is most closely linked with conservatism?",
+          "options": [
+            "Ending all private property",
+            "Respect for tradition and gradual change",
+            "Removing all national borders",
+            "Rapid revolution"
+          ],
+          "answer": 1,
+          "explanation": "Conservatives usually value institutions that have lasted and prefer slow reform to sudden change."
+        },
+        {
+          "q": "A party wants higher taxes on the rich to pay for more public services. Where is it usually placed?",
+          "options": [
+            "On the left",
+            "On the right",
+            "Off the spectrum",
+            "At the libertarian end"
+          ],
+          "answer": 0,
+          "explanation": "Redistribution and public spending are usually described as left-wing policies."
+        },
+        {
+          "q": "Why must the word 'liberal' be used with care?",
+          "options": [
+            "It has no meaning in politics",
+            "It always means conservative",
+            "It is used only in France",
+            "Its meaning differs between countries"
+          ],
+          "answer": 3,
+          "explanation": "In the United States it suggests left of centre. In several other countries it is used for parties that support free markets."
+        },
+        {
+          "q": "A military group takes control of a country, but most citizens do not accept its right to rule. What does it lack?",
+          "options": [
+            "Power",
+            "Territory",
+            "Legitimacy",
+            "Interdependence"
+          ],
+          "answer": 2,
+          "explanation": "It has power, because it can force people to act. It lacks legitimacy, because people do not accept its right to rule."
+        },
+        {
+          "q": "Two countries depend on each other for gas and food. Which concept does this show?",
+          "options": [
+            "Sovereignty",
+            "Interdependence",
+            "Legitimacy",
+            "Ideology"
+          ],
+          "answer": 1,
+          "explanation": "Each country relies on the other, so a problem in one affects both."
+        },
+        {
+          "q": "What does an authoritarian government do?",
+          "options": [
+            "Limits personal freedom and concentrates power",
+            "Shares power as widely as possible",
+            "Always has low taxes",
+            "Holds a referendum on every law"
+          ],
+          "answer": 0,
+          "explanation": "Authoritarian describes how tightly a government controls people, not its tax policy."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is a political spectrum?",
+          "A way of placing ideas or parties in order, often from left to right."
+        ],
+        [
+          "Give one value often linked with liberalism.",
+          "Individual rights, equality before the law or tolerance."
+        ],
+        [
+          "Power or legitimacy: 'People obey because they believe the leader has the right to rule'?",
+          "Legitimacy"
+        ],
+        [
+          "Which two scales are used on a political compass?",
+          "Economic left to right, and libertarian to authoritarian."
+        ],
+        [
+          "What is a stance?",
+          "The position a person or party takes on an issue."
+        ],
+        [
+          "What can limit a state's sovereignty?",
+          "Treaties, membership of organisations, economic pressure or foreign troops."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Compare liberal and conservative views on the role of government.",
+          "marks": 4,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "States a liberal view about rights or equality",
+              "keywords": [
+                "individual rights",
+                "equality",
+                "freedom"
+              ]
+            },
+            {
+              "point": "States a conservative view about tradition or order",
+              "keywords": [
+                "tradition",
+                "order"
+              ]
+            },
+            {
+              "point": "Compares their views on spending, tax or the economy",
+              "keywords": [
+                "tax",
+                "public services",
+                "free market",
+                "spending"
+              ]
+            },
+            {
+              "point": "Notes that the meaning varies between countries or parties",
+              "keywords": [
+                "differ",
+                "vary",
+                "varies",
+                "depends on the country"
+              ]
+            }
+          ],
+          "modelAnswer": "Liberals usually say that government should protect individual rights and equality, and many support public services to reduce inequality. Conservatives usually value tradition and order, and many prefer lower taxes and free markets. Both accept the rule of law. The meanings of the two words vary between countries, so it is best to compare actual policies."
+        },
+        {
+          "q": "Explain why a government needs legitimacy as well as power.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Defines power as making others act",
+              "keywords": [
+                "make people",
+                "force",
+                "control"
+              ]
+            },
+            {
+              "point": "Defines legitimacy as the accepted right to rule",
+              "keywords": [
+                "right to rule",
+                "accept"
+              ]
+            },
+            {
+              "point": "Explains the benefit of legitimacy, such as people obeying willingly",
+              "keywords": [
+                "willingly",
+                "without force",
+                "cooperat",
+                "stable"
+              ]
+            },
+            {
+              "point": "Gives an example or source of legitimacy, such as elections",
+              "keywords": [
+                "election",
+                "constitution",
+                "tradition"
+              ]
+            }
+          ],
+          "modelAnswer": "Power lets a government force people to obey, for example through the police. Legitimacy means that people accept its right to rule, often because it won a fair election or follows a constitution. When citizens accept a government they obey the law willingly, so it is more stable and needs less force."
+        }
+      ]
+    },
+    {
+      "name": "Rights and Justice",
+      "summary": "What human rights are, where the Universal Declaration came from, how rights are protected, and why people still argue about them.",
+      "syllabus": "School plan: starts week 2 of October, 10 weeks.",
+      "notes": [
+        "Human rights belong to every person simply because they are human. They are described as universal, inalienable (they cannot be taken away) and indivisible (each one supports the others).",
+        "The UN General Assembly adopted the Universal Declaration of Human Rights on 10 December 1948, after the Second World War. It has 30 articles.",
+        "The Declaration is not itself a treaty, but it led to binding agreements, including the two International Covenants of 1966: one on civil and political rights, the other on economic, social and cultural rights.",
+        "Civil and political rights include free speech, a fair trial and voting. Economic, social and cultural rights include education, health and fair pay. A few rights, such as freedom from torture, may never be limited.",
+        "Rights are protected inside a country by constitutions, courts and ombudsmen. They are protected across borders by treaties, the UN Human Rights Council, regional courts such as the European Court of Human Rights, and NGOs such as Amnesty International.",
+        "Enforcement is weak when a government refuses to cooperate, because states are sovereign. Reports, sanctions, court cases and public pressure are the main tools.",
+        "Universalists say that the same rights apply everywhere. Cultural relativists say that rights must be understood within each culture. Many people take a middle position.",
+        "Justice means fairness. It can be about fair procedures, fair shares (social justice) or a fair response to wrongs, by punishment or by repairing the harm.",
+        "Liberty and equality can pull against each other: a tax that pays for schools limits one person's choice but widens another's chances. A good answer explains the balance."
+      ],
+      "definitions": [
+        [
+          "Human rights",
+          "Basic rights and freedoms that belong to every person, whatever their nationality, sex, religion or status."
+        ],
+        [
+          "Cultural relativism",
+          "The view that values, including rights, should be understood within each culture and not judged by one universal standard."
+        ],
+        [
+          "Social justice",
+          "The fair sharing of wealth, opportunities and rights within a society."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "When was the Universal Declaration of Human Rights adopted?",
+          "options": [
+            "1918",
+            "1945",
+            "1948",
+            "1966"
+          ],
+          "answer": 2,
+          "explanation": "The UN General Assembly adopted it on 10 December 1948. The UN itself was founded in 1945, and the two covenants date from 1966."
+        },
+        {
+          "q": "Which is an economic, social or cultural right?",
+          "options": [
+            "The right to vote",
+            "The right to education",
+            "The right to a fair trial",
+            "Freedom of speech"
+          ],
+          "answer": 1,
+          "explanation": "Education is in the group of economic, social and cultural rights. The others are civil and political rights."
+        },
+        {
+          "q": "What does it mean to say that rights are inalienable?",
+          "options": [
+            "They cannot be taken away or given up",
+            "They apply only to citizens",
+            "They change with each government",
+            "They must be earned"
+          ],
+          "answer": 0,
+          "explanation": "People have these rights because they are human. A government can violate them, but it cannot cancel them."
+        },
+        {
+          "q": "Why is it hard to enforce human rights against a government?",
+          "options": [
+            "No treaties exist",
+            "The UN has a world police force",
+            "Rights apply only in peacetime",
+            "States are sovereign and may refuse to cooperate"
+          ],
+          "answer": 3,
+          "explanation": "Outside bodies can report, judge or apply pressure, but they usually need the state to cooperate."
+        },
+        {
+          "q": "Someone says: 'We should not judge another culture's customs by our own idea of rights.' Which view is this?",
+          "options": [
+            "Universalism",
+            "Realism",
+            "Cultural relativism",
+            "Pacifism"
+          ],
+          "answer": 2,
+          "explanation": "Relativists see rights as shaped by culture. Universalists say the same rights apply everywhere."
+        },
+        {
+          "q": "Which body is an NGO?",
+          "options": [
+            "The UN Human Rights Council",
+            "Amnesty International",
+            "The European Court of Human Rights",
+            "A national parliament"
+          ],
+          "answer": 1,
+          "explanation": "NGOs are independent of governments. The other three were set up by states."
+        }
+      ],
+      "flashcards": [
+        [
+          "How many articles does the UDHR have?",
+          "30 articles"
+        ],
+        [
+          "What does universal mean for human rights?",
+          "They apply to everyone, everywhere."
+        ],
+        [
+          "Give one civil or political right.",
+          "Freedom of speech, a fair trial or the right to vote."
+        ],
+        [
+          "What does an ombudsman do?",
+          "Investigates complaints by citizens about public bodies."
+        ],
+        [
+          "What does indivisible mean for human rights?",
+          "All rights matter, and losing one weakens the others."
+        ],
+        [
+          "What is the difference between equality and justice?",
+          "Equality means the same status or treatment. Justice means what is fair, which can mean extra help for some."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain two ways in which human rights are protected.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Names a way within a country, such as a constitution or courts",
+              "keywords": [
+                "constitution",
+                "court"
+              ]
+            },
+            {
+              "point": "Explains how it works",
+              "keywords": [
+                "challenge",
+                "strike down",
+                "judge",
+                "laws that"
+              ]
+            },
+            {
+              "point": "Names a way across borders, such as treaties, the UN or NGOs",
+              "keywords": [
+                "treat",
+                "un ",
+                "ngo",
+                "amnesty"
+              ]
+            },
+            {
+              "point": "Explains how it works",
+              "keywords": [
+                "pressure",
+                "report",
+                "publicity",
+                "monitor"
+              ]
+            }
+          ],
+          "modelAnswer": "Within a country, a constitution can list rights, and courts can strike down laws that break them, so citizens have somewhere to challenge the government. Across borders, NGOs such as Amnesty International report abuses. The publicity puts pressure on governments to change."
+        },
+        {
+          "q": "'Human rights are the same for everyone, everywhere.' Discuss this claim.",
+          "marks": 5,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Explains the universalist view",
+              "keywords": [
+                "universal",
+                "because they are human",
+                "every person"
+              ]
+            },
+            {
+              "point": "Supports it, for example with the UDHR",
+              "keywords": [
+                "declaration",
+                "1948",
+                "udhr"
+              ]
+            },
+            {
+              "point": "Explains the relativist view",
+              "keywords": [
+                "cultur",
+                "relativis"
+              ]
+            },
+            {
+              "point": "Shows a weakness of one view",
+              "keywords": [
+                "excuse",
+                "western",
+                "ignore"
+              ]
+            },
+            {
+              "point": "Reaches a judgement",
+              "keywords": [
+                "overall",
+                "in conclusion",
+                "on balance"
+              ]
+            }
+          ],
+          "modelAnswer": "Universalists agree, because rights belong to people because they are human, and the Universal Declaration of 1948 was written for everyone. Cultural relativists reply that ideas of rights were shaped largely by Western countries and that cultures give different weight to the community. However, governments can use culture as an excuse for abuse. Overall, a core of rights, such as freedom from torture, should be universal, while the way others are applied can vary."
+        }
+      ]
+    },
+    {
+      "name": "Peace and Conflict",
+      "summary": "What peace means, why conflicts start, the forms they take, how violence is justified, and how conflicts are ended and repaired.",
+      "syllabus": "School plan: starts week 2 of January, 10 weeks.",
+      "notes": [
+        "Negative peace is the absence of direct violence. Positive peace goes further: the causes of violence, such as injustice and discrimination, have been dealt with too. Peace can also be studied at different levels, from the personal to the international.",
+        "Ideas of peace differ. Many religions link it with inner calm and justice. Feminist writers point out that women may be unsafe at home even when no war is being fought, so peace must include everyday life.",
+        "Conflicts have several causes at once: identity, ideology, interests, resources and poverty. The 'greed versus grievance' debate asks whether groups fight for gain or because they are treated unfairly.",
+        "Inter-state conflict is between states and intra-state conflict is inside one state. Non-state conflict is between groups without a government, and extra-state conflict is between a state and a group outside its territory, as in many colonial wars.",
+        "Conflict can be non-violent (protests, civil disobedience) or violent (guerrilla war, terrorism, genocide). Nuclear deterrence tries to prevent attack by threatening a terrible reply.",
+        "Just War theory asks whether there is a just cause, a proper authority, a last resort and a proportionate response, and whether civilians are protected. Pacifists believe that war is always wrong. People also justify violence by law, culture or religion, and these claims need testing.",
+        "Peacemaking ends the fighting through negotiation, mediation, arbitration, ceasefires and treaties. A mediator helps the sides to agree, while an arbitrator decides for them.",
+        "Peacekeeping holds the peace, for example with UN troops or observers. Peacebuilding repairs society over years through courts, truth commissions, reconciliation and forgiveness.",
+        "Galtung's triangle has three corners: direct violence (visible), and structural and cultural violence (often hidden). PIN compares positions (what each side says), interests (what it wants) and needs (what it must have). Conflict cycles show how a dispute rises, peaks and calms.",
+        "For a case study, learn the parties, causes, type, key dates, attempts at peace and the result, and choose at least one violent and one non-violent case from different regions."
+      ],
+      "definitions": [
+        [
+          "Positive peace",
+          "A situation with no direct violence, where the causes of violence, such as injustice, have also been removed."
+        ],
+        [
+          "Structural violence",
+          "Harm caused by unfair systems, such as laws or poverty that stop some people from meeting their basic needs."
+        ],
+        [
+          "Mediation",
+          "Help from a neutral third party so that the two sides can reach their own agreement."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A ceasefire holds, but one ethnic group is still banned from many jobs. What kind of peace is this?",
+          "options": [
+            "Positive peace",
+            "Feminist peace",
+            "Negative peace",
+            "No conflict of any kind"
+          ],
+          "answer": 2,
+          "explanation": "The direct violence has stopped, but the unfair system remains, so it is not positive peace."
+        },
+        {
+          "q": "Rebels fight their own government inside the country. Which type of conflict is it?",
+          "options": [
+            "Inter-state",
+            "Intra-state",
+            "Extra-state",
+            "Non-state"
+          ],
+          "answer": 1,
+          "explanation": "Intra means within: the conflict is inside one state. Inter-state means between states, and non-state means that no government is taking part."
+        },
+        {
+          "q": "In Galtung's triangle, a law that keeps one group poor is an example of...",
+          "options": [
+            "structural violence",
+            "direct violence",
+            "cultural violence",
+            "positive peace"
+          ],
+          "answer": 0,
+          "explanation": "The harm comes from a system. Cultural violence would be the ideas used to make the law seem right."
+        },
+        {
+          "q": "Which is a condition in Just War theory?",
+          "options": [
+            "The stronger side must win",
+            "Civilians may be targeted",
+            "War needs no reason",
+            "War must be the last resort"
+          ],
+          "answer": 3,
+          "explanation": "Just War theory limits when and how war is fought. Peaceful options must be tried first."
+        },
+        {
+          "q": "Truth commissions and reconciliation projects are examples of...",
+          "options": [
+            "peacekeeping",
+            "deterrence",
+            "peacebuilding",
+            "arbitration"
+          ],
+          "answer": 2,
+          "explanation": "They repair relationships over the long term. Peacekeeping only stops fighting from starting again."
+        },
+        {
+          "q": "In a PIN analysis, one side says 'We will never leave this valley'. What is this?",
+          "options": [
+            "An interest",
+            "A position",
+            "A need",
+            "A treaty"
+          ],
+          "answer": 1,
+          "explanation": "A position is what a side says publicly. Its interest might be farming income and its need might be security."
+        },
+        {
+          "q": "Which action is civil disobedience?",
+          "options": [
+            "Peacefully refusing to obey an unjust law",
+            "Planting a bomb in a market",
+            "Voting in an election",
+            "Signing a treaty"
+          ],
+          "answer": 0,
+          "explanation": "Civil disobedience breaks a law openly and peacefully, to protest against it."
+        }
+      ],
+      "flashcards": [
+        [
+          "Who created the conflict triangle?",
+          "Johan Galtung"
+        ],
+        [
+          "Peacemaking, peacekeeping, peacebuilding: what is each for?",
+          "Making ends the fighting, keeping holds the peace, building repairs society."
+        ],
+        [
+          "What does PIN stand for?",
+          "Positions, interests and needs."
+        ],
+        [
+          "What is nuclear deterrence?",
+          "Preventing an attack by threatening to strike back with nuclear weapons."
+        ],
+        [
+          "Mediation or arbitration: who decides?",
+          "In mediation the two sides decide. In arbitration the third party decides."
+        ],
+        [
+          "What is the greed versus grievance debate about?",
+          "Whether groups fight for gain or because of unfair treatment."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain the difference between negative peace and positive peace, using an example.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Defines negative peace as no direct violence",
+              "keywords": [
+                "absence of direct violence",
+                "no direct violence",
+                "fighting has stopped",
+                "no fighting"
+              ]
+            },
+            {
+              "point": "Defines positive peace as removing the causes of violence",
+              "keywords": [
+                "causes",
+                "justice",
+                "injustice"
+              ]
+            },
+            {
+              "point": "Gives a suitable example",
+              "keywords": [
+                "for example",
+                "such as",
+                "for instance"
+              ]
+            },
+            {
+              "point": "Explains why negative peace may not last",
+              "keywords": [
+                "start again",
+                "return",
+                "not last",
+                "unstable",
+                "fragile"
+              ]
+            }
+          ],
+          "modelAnswer": "Negative peace is the absence of direct violence, such as after a ceasefire. Positive peace also removes the causes of the conflict, so there is justice and equal treatment. For example, a country may stop fighting but still ban a minority from public jobs. That is only negative peace, and the violence could start again because the grievance remains."
+        },
+        {
+          "q": "Evaluate how well peacekeeping can end a violent conflict.",
+          "marks": 5,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Explains what peacekeeping does",
+              "keywords": [
+                "ceasefire",
+                "observ",
+                "separate",
+                "troops",
+                "protect civilians"
+              ]
+            },
+            {
+              "point": "Gives a strength",
+              "keywords": [
+                "reduce violence",
+                "time to talk",
+                "time for talks",
+                "safer",
+                "space for"
+              ]
+            },
+            {
+              "point": "Gives a limitation",
+              "keywords": [
+                "consent",
+                "limited",
+                "causes",
+                "does not solve",
+                "few troops"
+              ]
+            },
+            {
+              "point": "Says that peacemaking or peacebuilding is also needed",
+              "keywords": [
+                "peacebuilding",
+                "peacemaking",
+                "negotiat",
+                "reconciliation"
+              ]
+            },
+            {
+              "point": "Reaches a judgement",
+              "keywords": [
+                "overall",
+                "on balance",
+                "in conclusion"
+              ]
+            }
+          ],
+          "modelAnswer": "Peacekeeping troops watch a ceasefire, separate the two sides and protect civilians. This can reduce violence and give leaders time to talk. However, peacekeepers usually need the consent of the parties, have limited powers and do not solve the causes of the conflict. Overall, peacekeeping can hold the peace but cannot end a conflict alone. It needs peacemaking to reach an agreement and peacebuilding to make it last."
+        }
+      ]
+    },
+    {
+      "name": "Development and Sustainability",
+      "summary": "What development means, the social, political and environmental factors behind it, how it has changed since the Second World War, and the work of the World Bank, the IMF and NGOs.",
+      "syllabus": "School plan: starts week 1 of April, 10 weeks.",
+      "notes": [
+        "Development means improving people's lives, not only raising income. GDP per person measures income, while the Human Development Index (HDI) combines income, education and life expectancy.",
+        "Social factors include health, education and equality for women. Political factors include stable government, low corruption and peace. Environmental factors include climate, natural resources and disasters.",
+        "After the Second World War, the Marshall Plan helped to rebuild Western Europe, and the World Bank and the IMF, both agreed at Bretton Woods in 1944, became central to the world economy.",
+        "From the 1940s to the 1970s most colonies in Asia and Africa became independent. Many inherited economies built to export a few raw materials, which made growth harder.",
+        "Neocolonialism means that richer countries or companies still control poorer ones through trade, debt or investment, without ruling them directly.",
+        "The North-South divide describes the gap between richer countries, mostly in the northern hemisphere, and poorer ones, mostly in the south. It is a rough picture: Australia is rich, and several Asian economies have grown very fast.",
+        "The World Bank lends for long-term projects such as roads and schools. The IMF lends to countries that cannot pay their foreign debts. Critics say that loan conditions, such as cutting public spending, have hurt the poor.",
+        "NGOs run local projects and speak up for people who are ignored. They can work close to communities, but they depend on donations and may cover only small areas.",
+        "Sustainable development meets the needs of today without harming the ability of future generations to meet theirs. In 2015 the UN agreed 17 Sustainable Development Goals to be reached by 2030."
+      ],
+      "definitions": [
+        [
+          "Sustainable development",
+          "Meeting the needs of the present without damaging the ability of future generations to meet their own needs."
+        ],
+        [
+          "Neocolonialism",
+          "Control of a poorer country by richer states or companies through economic or cultural pressure instead of direct rule."
+        ],
+        [
+          "Human Development Index",
+          "A measure from 0 to 1 that combines income per person, education and life expectancy."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which three things does the HDI combine?",
+          "options": [
+            "Income, population and land area",
+            "Trade, army and exports",
+            "Income, education and life expectancy",
+            "Education, religion and climate"
+          ],
+          "answer": 2,
+          "explanation": "The HDI looks at standard of living, knowledge and a long, healthy life."
+        },
+        {
+          "q": "Which institution mainly helps countries that cannot pay their foreign debts?",
+          "options": [
+            "The World Bank",
+            "The IMF",
+            "NATO",
+            "UNESCO"
+          ],
+          "answer": 1,
+          "explanation": "The IMF gives short to medium-term support for payment problems. The World Bank lends for long-term development projects."
+        },
+        {
+          "q": "A former colony is independent, but foreign companies control its mines and set the prices. Which term fits best?",
+          "options": [
+            "Neocolonialism",
+            "Decolonisation",
+            "Sustainability",
+            "Sovereignty"
+          ],
+          "answer": 0,
+          "explanation": "Direct rule has ended, but economic control from outside continues."
+        },
+        {
+          "q": "Why is GDP per person an incomplete measure of development?",
+          "options": [
+            "It cannot be compared between countries",
+            "It is measured only once in a century",
+            "It counts only education",
+            "It does not show how income is shared or how healthy people are"
+          ],
+          "answer": 3,
+          "explanation": "A high average can hide inequality, poor health or poor schools."
+        },
+        {
+          "q": "How many Sustainable Development Goals did the UN agree in 2015?",
+          "options": [
+            "8",
+            "10",
+            "17",
+            "30"
+          ],
+          "answer": 2,
+          "explanation": "The 17 SDGs followed the 8 Millennium Development Goals and are meant to be reached by 2030."
+        },
+        {
+          "q": "Which is an environmental factor that can slow development?",
+          "options": [
+            "Corruption",
+            "Frequent droughts",
+            "Low literacy",
+            "A disputed election"
+          ],
+          "answer": 1,
+          "explanation": "Droughts reduce harvests and water supplies. Corruption and disputed elections are political, and literacy is social."
+        }
+      ],
+      "flashcards": [
+        [
+          "What was agreed at Bretton Woods in 1944?",
+          "The plan that set up the World Bank and the IMF."
+        ],
+        [
+          "What is decolonisation?",
+          "The process by which colonies become independent states."
+        ],
+        [
+          "Give one criticism of IMF loans.",
+          "Their conditions can mean cuts to public services."
+        ],
+        [
+          "Why is the North-South divide only a rough picture?",
+          "Some southern countries are rich, and many countries are developing fast."
+        ],
+        [
+          "Name one strength and one limit of NGOs.",
+          "Strength: close to local people. Limit: they depend on donations."
+        ],
+        [
+          "Which HDI value shows higher development, 0.45 or 0.85?",
+          "0.85, because the scale runs from 0 to 1."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how colonial rule can still affect a country's development after independence.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Says that the economy was built to export raw materials",
+              "keywords": [
+                "raw material",
+                "export"
+              ]
+            },
+            {
+              "point": "Explains why this is a problem, such as changing prices",
+              "keywords": [
+                "prices",
+                "depend"
+              ]
+            },
+            {
+              "point": "Mentions borders, conflict or weak institutions",
+              "keywords": [
+                "border",
+                "conflict",
+                "institution"
+              ]
+            },
+            {
+              "point": "Links to continuing outside control or debt",
+              "keywords": [
+                "neocolonial",
+                "debt",
+                "foreign compan"
+              ]
+            }
+          ],
+          "modelAnswer": "Many colonies were organised to export a few raw materials, so after independence their income depended on world prices that they could not control. Borders drawn by colonial powers sometimes put rival groups together and led to conflict. Debt and foreign companies can continue the outside control, which is called neocolonialism."
+        },
+        {
+          "q": "Discuss whether economic growth is enough for a country to be developed.",
+          "marks": 5,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Explains what growth can bring, such as jobs or tax income",
+              "keywords": [
+                "jobs",
+                "income",
+                "tax"
+              ]
+            },
+            {
+              "point": "Says that growth may not be shared",
+              "keywords": [
+                "unequal",
+                "inequal",
+                "shared",
+                "only a few"
+              ]
+            },
+            {
+              "point": "Mentions health, education or rights",
+              "keywords": [
+                "health",
+                "education",
+                "rights"
+              ]
+            },
+            {
+              "point": "Mentions the environment or sustainability",
+              "keywords": [
+                "environment",
+                "sustainab",
+                "pollution"
+              ]
+            },
+            {
+              "point": "Reaches a judgement",
+              "keywords": [
+                "overall",
+                "on balance",
+                "in conclusion"
+              ]
+            }
+          ],
+          "modelAnswer": "Growth creates jobs and tax income that can pay for schools and hospitals. But the gains may be unequal, so many people stay poor. Development also means better health, education and rights, which growth does not guarantee. Growth that causes pollution can harm future generations, so it is not sustainable. Overall, growth helps, but it is only one part of development."
+        }
+      ]
+    }
+  ]
+}

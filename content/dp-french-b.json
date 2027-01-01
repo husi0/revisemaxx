@@ -1,0 +1,2034 @@
+{
+  "slug": "dp-french-b",
+  "name": "French B",
+  "description": "French B is a language acquisition course for students with some prior French, built around five themes explored through texts from across the French-speaking world. It covers Paper 1 writing, Paper 2 listening and reading, and the individual oral, with two literary works at HL (current guide, first assessment 2020).",
+  "level": "DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/language-acquisition/language-b/",
+  "topics": [
+    {
+      "name": "Identités",
+      "summary": "This theme explores who we are: lifestyles, health and well-being, beliefs and values, subcultures, and the link between language and identity in the French-speaking world.",
+      "notes": [
+        "French B follows the Language B guide first assessed in 2020, built around five prescribed themes: identités, expériences, ingéniosité humaine, organisation sociale and partage de la planète.",
+        "Recommended topics for identités are lifestyles (les modes de vie), health and well-being (la santé et le bien-être), beliefs and values, subcultures, and language and identity.",
+        "The francophone world gives strong examples: bilingual identity in Quebec, Belgium or Switzerland, and French used alongside local languages in Senegal, Morocco or Haiti.",
+        "To talk about yourself, use reflexive verbs (je me sens, je m'intéresse à) and make adjectives agree in gender and number (fier, fière; heureux, heureuse).",
+        "Give opinions with à mon avis, je trouve que or je pense que (followed by the indicative), but je ne pense pas que is followed by the subjunctive (je ne pense pas que ce soit juste).",
+        "Themes give the content, while the five concepts of audience, context, purpose, meaning and variation guide how you read and write every text."
+      ],
+      "definitions": [
+        [
+          "La francophonie",
+          "The community of people and countries that use French, from France and Quebec to Senegal and Haiti; with a capital F it also names the international organisation of French-speaking states."
+        ],
+        [
+          "Le bien-être",
+          "Well-being: a state of feeling healthy, comfortable and content in body and mind."
+        ],
+        [
+          "Reflexive verb",
+          "A verb used with a pronoun that refers back to the subject, such as se sentir (je me sens, I feel) or s'habiller (je m'habille, I get dressed)."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which of these is NOT one of the five French B themes?",
+          "options": [
+            "Identités",
+            "Partage de la planète",
+            "Ingéniosité humaine",
+            "Politique mondiale"
+          ],
+          "answer": 3,
+          "explanation": "The five themes are identités, expériences, ingéniosité humaine, organisation sociale and partage de la planète."
+        },
+        {
+          "q": "Choose the correct adjective: 'Ma sœur est très ___ de ses origines sénégalaises.'",
+          "options": [
+            "fier",
+            "fière",
+            "fiers",
+            "fières"
+          ],
+          "answer": 1,
+          "explanation": "Sœur is feminine singular, so the adjective takes the feminine singular form fière, with a grave accent."
+        },
+        {
+          "q": "Choose the correct verb: 'Je ne pense pas que la pression des pairs ___ toujours négative.'",
+          "options": [
+            "soit",
+            "est",
+            "sera",
+            "était"
+          ],
+          "answer": 0,
+          "explanation": "A negative opinion verb (je ne pense pas que) is followed by the subjunctive, and soit is the subjunctive of être."
+        },
+        {
+          "q": "What does 'le bien-être' mean?",
+          "options": [
+            "Wealth",
+            "Behaviour",
+            "Well-being",
+            "Belonging"
+          ],
+          "answer": 2,
+          "explanation": "Le bien-être means well-being. Wealth is la richesse, behaviour is le comportement and belonging is l'appartenance."
+        }
+      ],
+      "flashcards": [
+        [
+          "la pression des pairs",
+          "peer pressure"
+        ],
+        [
+          "l'estime de soi (f)",
+          "self-esteem"
+        ],
+        [
+          "le mode de vie",
+          "lifestyle"
+        ],
+        [
+          "les croyances (f)",
+          "beliefs"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a paragraph of about 80 words in French for a school blog explaining how speaking two languages has shaped your identity. Then state, in English, two features that make your paragraph suitable for a blog.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Uses a personal, first-person voice in French.",
+              "keywords": [
+                "je ",
+                "j'",
+                "mon ",
+                "ma ",
+                "mes ",
+                "first person"
+              ]
+            },
+            {
+              "point": "Links languages clearly to identity.",
+              "keywords": [
+                "langue",
+                "bilingue",
+                "identit",
+                "language",
+                "identity"
+              ]
+            },
+            {
+              "point": "Expresses an opinion with a suitable French phrase.",
+              "keywords": [
+                "à mon avis",
+                "je pense",
+                "je trouve",
+                "selon moi",
+                "opinion"
+              ]
+            },
+            {
+              "point": "Includes a blog feature such as a title, direct address to readers or an invitation to comment.",
+              "keywords": [
+                "titre",
+                "title",
+                "lecteurs",
+                "readers",
+                "commentaire",
+                "comment",
+                "question"
+              ]
+            }
+          ],
+          "modelAnswer": "Titre : Deux langues, une seule identité ? Chez moi, je parle arabe avec mes grands-parents, mais au lycée je parle français avec mes amis. Pendant longtemps, je me sentais partagée entre deux cultures. Aujourd'hui, à mon avis, c'est une richesse : chaque langue me montre une partie différente de moi. Et vous, est-ce que vous vous sentez différents quand vous changez de langue ? Laissez un commentaire ! The paragraph suits a blog because it uses a personal first-person voice and a friendly register, and it has a title and a question that invites readers to comment."
+        }
+      ]
+    },
+    {
+      "name": "Expériences",
+      "summary": "This theme explores the events and journeys that shape our lives: leisure, holidays and travel, life stories, rites of passage, customs and traditions, and migration.",
+      "notes": [
+        "Recommended topics are leisure activities (les loisirs), holidays and travel, life stories, rites of passage, customs and traditions, and migration.",
+        "To narrate, use the passé composé for completed actions and the imparfait for background, description and habits: 'Il pleuvait quand nous sommes arrivés.'",
+        "Verbs of movement such as aller, arriver, partir and venir, and all reflexive verbs, take être in the passé composé, and the past participle agrees with the subject (elle est partie).",
+        "Paper 1 is the writing paper, worth 25%: you choose one of three tasks, each asking for a different text type; SL write 250 to 400 words in 1 hour 15 minutes, HL write 450 to 600 words in 1 hour 30 minutes.",
+        "Paper 1 is marked out of 30: criterion A language (12), criterion B message (12) and criterion C conceptual understanding (6), which rewards the right text type, register and format.",
+        "Text types fall into three groups: personal (blog, journal intime, lettre amicale), professional (lettre formelle, courriel, rapport, proposition) and mass media (article, critique, discours, brochure, interview)."
+      ],
+      "definitions": [
+        [
+          "Passé composé",
+          "The French compound past tense (avoir or être plus a past participle) used for completed actions, such as j'ai visité Dakar."
+        ],
+        [
+          "Imparfait",
+          "The French past tense used for description, background and repeated actions in the past, such as il faisait beau or je jouais au foot le samedi."
+        ],
+        [
+          "Rite de passage",
+          "A ceremony or event that marks a move from one stage of life to another, such as passing le baccalauréat or a wedding."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Choose the correct verb: 'L'été dernier, ma famille et moi ___ au Maroc.'",
+          "options": [
+            "avons allé",
+            "sont allés",
+            "sommes allés",
+            "allions"
+          ],
+          "answer": 2,
+          "explanation": "Ma famille et moi means nous, and aller takes être in the passé composé, so the answer is sommes allés. A single completed trip needs the passé composé, not the imparfait."
+        },
+        {
+          "q": "Choose the correct verb: 'Quand j'étais petit, je ___ chez mes grands-parents tous les dimanches.'",
+          "options": [
+            "suis allé",
+            "allais",
+            "irai",
+            "aille"
+          ],
+          "answer": 1,
+          "explanation": "Tous les dimanches shows a repeated habit in the past, so the imparfait allais is needed."
+        },
+        {
+          "q": "How long is the SL Paper 1 writing response?",
+          "options": [
+            "250 to 400 words",
+            "450 to 600 words",
+            "100 to 200 words",
+            "600 to 800 words"
+          ],
+          "answer": 0,
+          "explanation": "SL students write 250 to 400 words; HL students write 450 to 600 words."
+        },
+        {
+          "q": "A Paper 1 task asks you to share your exchange trip to Quebec with other students online. Which text type fits best?",
+          "options": [
+            "Un rapport",
+            "Une lettre formelle",
+            "Un mode d'emploi",
+            "Un blog"
+          ],
+          "answer": 3,
+          "explanation": "A blog is a personal text type suited to sharing experiences with a wide, informal audience. A mode d'emploi is a set of instructions."
+        }
+      ],
+      "flashcards": [
+        [
+          "le séjour linguistique",
+          "language-learning trip abroad"
+        ],
+        [
+          "les coutumes (f)",
+          "customs"
+        ],
+        [
+          "dépaysé(e)",
+          "feeling out of place in unfamiliar surroundings"
+        ],
+        [
+          "s'installer",
+          "to settle (in a new place), to move in"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write the opening of a journal intime (diary) entry in French, about 60 words, describing your first day in a new country. Use at least one verb in the passé composé and one in the imparfait.",
+          "marks": 4,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Uses diary conventions such as a date or 'Cher journal'.",
+              "keywords": [
+                "cher journal",
+                "lundi",
+                "mardi",
+                "mercredi",
+                "jeudi",
+                "vendredi",
+                "samedi",
+                "dimanche",
+                "date"
+              ]
+            },
+            {
+              "point": "Uses the passé composé correctly for a completed action.",
+              "keywords": [
+                "suis arrivé",
+                "je suis",
+                "j'ai ",
+                "nous sommes",
+                "nous avons",
+                "passé composé"
+              ]
+            },
+            {
+              "point": "Uses the imparfait correctly for background or feelings.",
+              "keywords": [
+                "était",
+                "j'étais",
+                "faisait",
+                "avait",
+                "pleuvait",
+                "attendait",
+                "imparfait"
+              ]
+            },
+            {
+              "point": "Describes feelings about arriving in a new place.",
+              "keywords": [
+                "dépaysé",
+                "nerv",
+                "stress",
+                "fatigué",
+                "content",
+                "peur",
+                "feeling"
+              ]
+            }
+          ],
+          "modelAnswer": "Lundi 3 septembre. Cher journal, je suis enfin arrivée à Montréal ! Quand l'avion a atterri, il faisait déjà nuit et il pleuvait. J'étais fatiguée et un peu dépaysée, mais ma famille d'accueil m'attendait à l'aéroport avec une pancarte à mon nom. Nous avons mangé une poutine ensemble et j'ai vite oublié ma nervosité. The entry uses the passé composé for completed actions (je suis arrivée, nous avons mangé) and the imparfait for background and feelings (il faisait nuit, j'étais fatiguée)."
+        }
+      ]
+    },
+    {
+      "name": "Ingéniosité humaine",
+      "summary": "This theme explores how human creativity and innovation affect the world: entertainment, artistic expression, communication and media, technology and scientific innovation.",
+      "notes": [
+        "Recommended topics are entertainment (les divertissements), artistic expressions, communication and media, technology, and scientific innovation.",
+        "Typical questions: how do the arts express who we are, how do social networks change the way we communicate, and what are the ethical limits of science?",
+        "Paper 2 tests receptive skills in two sections, listening and reading, together worth 50% of the final grade.",
+        "The listening section uses three audio texts and lasts 45 minutes at SL and 1 hour at HL (25 marks); the reading section uses three written texts and lasts 1 hour (40 marks).",
+        "Paper 2 questions are in French and include multiple choice, short answers, vrai ou faux with a justification from the text, matching, and finding a word in the text that means the same as a given word.",
+        "To discuss what technology will or might do, use the future (on créera) and the conditional (on pourrait): si plus présent leads to the future, si plus imparfait leads to the conditional."
+      ],
+      "definitions": [
+        [
+          "Les réseaux sociaux",
+          "Social networks: online platforms where users share content and interact with each other."
+        ],
+        [
+          "La désinformation",
+          "False information spread on purpose to mislead people."
+        ],
+        [
+          "Conditionnel",
+          "The French verb form for hypothetical or polite statements (je voudrais, on pourrait), formed from the future stem plus the imparfait endings."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Choose the correct verb: 'Si les robots remplaçaient les professeurs, les élèves ___ moins motivés.'",
+          "options": [
+            "seront",
+            "seraient",
+            "sont",
+            "soient"
+          ],
+          "answer": 1,
+          "explanation": "Si plus imparfait (remplaçaient) is followed by the conditional, so seraient is correct."
+        },
+        {
+          "q": "What does 'une découverte' mean?",
+          "options": [
+            "A cover",
+            "A disappointment",
+            "A download",
+            "A discovery"
+          ],
+          "answer": 3,
+          "explanation": "Une découverte comes from découvrir, to discover. A download is un téléchargement and a disappointment is une déception."
+        },
+        {
+          "q": "How long is the Paper 2 reading section?",
+          "options": [
+            "1 hour",
+            "45 minutes",
+            "1 hour 30 minutes",
+            "2 hours"
+          ],
+          "answer": 0,
+          "explanation": "The reading section lasts 1 hour at both SL and HL and is marked out of 40."
+        },
+        {
+          "q": "In a 'vrai ou faux' item on Paper 2, what must you do as well as ticking true or false?",
+          "options": [
+            "Translate the sentence into English",
+            "Give a personal opinion",
+            "Justify your choice with words from the text",
+            "Summarise the whole text"
+          ],
+          "answer": 2,
+          "explanation": "A correct tick earns no mark without a justification quoted from the text."
+        }
+      ],
+      "flashcards": [
+        [
+          "le logiciel",
+          "software"
+        ],
+        [
+          "télécharger",
+          "to download"
+        ],
+        [
+          "l'intelligence artificielle (f)",
+          "artificial intelligence"
+        ],
+        [
+          "les fausses nouvelles (f)",
+          "fake news"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Read this extract: 'Pour certains, les écouteurs traducteurs rendront l'apprentissage des langues inutile. Mais selon les professeurs, une machine peut traduire des mots ; elle ne peut pas comprendre une blague, sentir une émotion ou créer une amitié.' Explain the teachers' view of the earbuds, using evidence from the text.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States that the teachers think learning languages is still worthwhile because machines cannot replace it.",
+              "keywords": [
+                "still",
+                "worth",
+                "not useless",
+                "pas inutile",
+                "cannot replace",
+                "can't replace",
+                "only translate",
+                "limit"
+              ]
+            },
+            {
+              "point": "Uses the evidence that a machine cannot understand a joke or feel an emotion.",
+              "keywords": [
+                "blague",
+                "joke",
+                "émotion",
+                "emotion",
+                "feeling"
+              ]
+            },
+            {
+              "point": "Uses the evidence that a machine cannot create a friendship or human connection.",
+              "keywords": [
+                "amitié",
+                "friendship",
+                "relationship",
+                "human connection",
+                "connect"
+              ]
+            }
+          ],
+          "modelAnswer": "The teachers believe that learning languages is still worthwhile, because translation earbuds have clear limits: they can only translate words. According to the text, a machine cannot understand a joke (une blague) or sense an emotion, and it cannot build a friendship (une amitié). So for the teachers, real communication between people still needs a shared language."
+        }
+      ]
+    },
+    {
+      "name": "Organisation sociale",
+      "summary": "This theme explores how people organise themselves in groups and systems: social relationships, community, social engagement, education, the working world, and law and order.",
+      "notes": [
+        "Recommended topics are social relationships, community, social engagement, education, the working world (le monde du travail), and law and order.",
+        "The individual oral is internally assessed, lasts 12 to 15 minutes after 15 minutes of supervised preparation, and is worth 25% of the grade.",
+        "At SL the oral is based on a visual stimulus linked to one of the themes; at HL it is based on an extract from one of the two literary works studied in French.",
+        "The oral has three parts: a 3 to 4 minute presentation, a 4 to 5 minute follow-up discussion of the stimulus, then a 5 to 6 minute general conversation on at least one other theme.",
+        "It is marked out of 30: A language (12), B1 message about the stimulus or extract (6), B2 message in the conversation (6) and C interactive skills (6).",
+        "Formal letters and emails use vous, open with 'Madame, Monsieur,' and close with a set formula such as 'Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.'"
+      ],
+      "definitions": [
+        [
+          "Le bénévolat",
+          "Unpaid voluntary work done to help other people or a community."
+        ],
+        [
+          "Le vouvoiement",
+          "Using vous rather than tu to address someone politely or formally, as in a letter to a head teacher or an employer."
+        ],
+        [
+          "Stimulus visuel",
+          "The photo or image, linked to a theme, on which the SL individual oral presentation is based."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which greeting is suitable to open a formal letter in French to a reader whose name you do not know?",
+          "options": [
+            "Salut,",
+            "Cher ami,",
+            "Madame, Monsieur,",
+            "Coucou,"
+          ],
+          "answer": 2,
+          "explanation": "Madame, Monsieur is the standard formal opening; the other three are informal."
+        },
+        {
+          "q": "Choose the correct verb: 'Il faut que tous les élèves ___ leurs devoirs avant le cours.'",
+          "options": [
+            "font",
+            "fassent",
+            "feront",
+            "faisaient"
+          ],
+          "answer": 1,
+          "explanation": "Il faut que is always followed by the subjunctive, and the subjunctive of faire for ils is fassent."
+        },
+        {
+          "q": "What does 'le chômage' mean?",
+          "options": [
+            "Unemployment",
+            "A job interview",
+            "A salary",
+            "A strike"
+          ],
+          "answer": 0,
+          "explanation": "Le chômage means unemployment. A job interview is un entretien d'embauche, a salary is un salaire and a strike is une grève."
+        },
+        {
+          "q": "What is the SL individual oral presentation based on?",
+          "options": [
+            "An extract from a literary work",
+            "A written essay",
+            "A recorded podcast",
+            "A visual stimulus linked to a theme"
+          ],
+          "answer": 3,
+          "explanation": "SL students present on a visual stimulus; HL students present on an extract from a literary work."
+        }
+      ],
+      "flashcards": [
+        [
+          "l'entretien d'embauche (m)",
+          "job interview"
+        ],
+        [
+          "le harcèlement scolaire",
+          "school bullying"
+        ],
+        [
+          "faire du bénévolat",
+          "to do voluntary work"
+        ],
+        [
+          "la loi",
+          "the law"
+        ]
+      ],
+      "free": [
+        {
+          "q": "An SL oral stimulus shows teenagers cleaning up a city park, with the caption 'Notre quartier, notre responsabilité'. Outline three points a student could make in the presentation, linking the image to the theme of organisation sociale.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Describes what the image shows.",
+              "keywords": [
+                "describ",
+                "photo",
+                "image",
+                "on voit",
+                "jeunes",
+                "teenagers",
+                "young people"
+              ]
+            },
+            {
+              "point": "Links the image to community or social engagement.",
+              "keywords": [
+                "communaut",
+                "community",
+                "engagement",
+                "bénévol",
+                "volunteer",
+                "quartier",
+                "neighbourhood"
+              ]
+            },
+            {
+              "point": "Relates the stimulus to personal experience or a French-speaking culture.",
+              "keywords": [
+                "mon lycée",
+                "my school",
+                "own experience",
+                "personal",
+                "chez moi",
+                "francophone",
+                "in my town"
+              ]
+            }
+          ],
+          "modelAnswer": "First, the student describes the image: on voit des jeunes qui ramassent des déchets dans un parc. Second, they link it to community and social engagement, explaining that the caption suggests young people share responsibility for their quartier and that bénévolat builds a sense of belonging. Third, they relate it to personal experience, for example a clean-up day at their own school, or a similar project in a French-speaking city."
+        }
+      ]
+    },
+    {
+      "name": "Partage de la planète",
+      "summary": "This theme explores the challenges and opportunities facing people and the planet: the environment, human rights, peace and conflict, equality, globalisation, ethics, and urban and rural life.",
+      "notes": [
+        "Recommended topics are the environment, human rights (les droits de l'homme), peace and conflict, equality, globalisation (la mondialisation), ethics, and urban and rural environments.",
+        "Typical questions: what do we owe future generations, how does globalisation affect local cultures, and what does equality look like in practice?",
+        "These topics suit persuasive text types such as speeches, opinion articles and letters to the editor, so practise rhetorical questions, the inclusive nous, the imperative (agissons !) and il faut que plus the subjunctive.",
+        "HL students also study two literary works in French, which can be linked to any theme and are the basis of the HL individual oral.",
+        "Variation is one of the five concepts: French differs across regions, so Quebec says magasiner and fin de semaine where France says faire du shopping and week-end, and Belgium and Switzerland say septante and nonante for 70 and 90.",
+        "Final grade weighting is the same at SL and HL: Paper 1 25%, Paper 2 50% and the individual oral 25%; HL differs through longer writing, harder texts and literature."
+      ],
+      "definitions": [
+        [
+          "La mondialisation",
+          "Globalisation: the growing links between countries through trade, travel, media and technology."
+        ],
+        [
+          "Le développement durable",
+          "Sustainable development: meeting the needs of people today without harming the ability of future generations to meet theirs."
+        ],
+        [
+          "L'empreinte carbone",
+          "Carbon footprint: the total amount of greenhouse gases caused by a person, product or activity."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Choose the correct verb: 'Pour protéger la planète, il faut que nous ___ moins de plastique.'",
+          "options": [
+            "utilisons",
+            "utiliserons",
+            "utilisions",
+            "utilisez"
+          ],
+          "answer": 2,
+          "explanation": "Il faut que needs the subjunctive. For nous, the subjunctive of utiliser is utilisions."
+        },
+        {
+          "q": "What does 'le réchauffement climatique' mean?",
+          "options": [
+            "Global warming",
+            "Climate refugee",
+            "Heat wave",
+            "Weather forecast"
+          ],
+          "answer": 0,
+          "explanation": "Le réchauffement climatique is global warming. A heat wave is une canicule and a weather forecast is la météo."
+        },
+        {
+          "q": "Which feature is most typical of a persuasive speech?",
+          "options": [
+            "A bibliography",
+            "Rhetorical questions and the inclusive 'nous'",
+            "Numbered step-by-step instructions",
+            "A dated diary heading"
+          ],
+          "answer": 1,
+          "explanation": "Speeches persuade by involving listeners: rhetorical questions and nous make the audience feel part of the cause."
+        },
+        {
+          "q": "Which recommended topic belongs to the theme partage de la planète?",
+          "options": [
+            "Les rites de passage",
+            "L'éducation",
+            "La santé et le bien-être",
+            "La mondialisation"
+          ],
+          "answer": 3,
+          "explanation": "Globalisation sits under partage de la planète; rites of passage are expériences, education is organisation sociale and health is identités."
+        }
+      ],
+      "flashcards": [
+        [
+          "les énergies renouvelables (f)",
+          "renewable energy"
+        ],
+        [
+          "le gaspillage alimentaire",
+          "food waste"
+        ],
+        [
+          "les droits de l'homme (m)",
+          "human rights"
+        ],
+        [
+          "trier les déchets",
+          "to sort rubbish for recycling"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write the opening of a speech in French, about 80 words, to your school assembly encouraging students to reduce food waste. Then identify, in English, two persuasive techniques you used.",
+          "marks": 4,
+          "commandTerm": "Identify",
+          "markScheme": [
+            {
+              "point": "Addresses the audience directly, as a speech should.",
+              "keywords": [
+                "chers",
+                "chères",
+                "camarades",
+                "élèves",
+                "mesdames",
+                "address"
+              ]
+            },
+            {
+              "point": "Stays on the topic of food waste.",
+              "keywords": [
+                "gaspillage",
+                "nourriture",
+                "jet",
+                "poubelle",
+                "food waste"
+              ]
+            },
+            {
+              "point": "Uses and identifies a rhetorical question.",
+              "keywords": [
+                "?",
+                "rhetorical"
+              ]
+            },
+            {
+              "point": "Uses and identifies another technique such as inclusive nous, the imperative or a statistic.",
+              "keywords": [
+                "nous",
+                "agissons",
+                "ensemble",
+                "inclusive",
+                "imperative",
+                "statistic",
+                "tiers"
+              ]
+            }
+          ],
+          "modelAnswer": "Chers camarades, savez-vous qu'environ un tiers de la nourriture produite dans le monde finit à la poubelle ? Chaque midi, à la cantine, nous jetons des plateaux encore pleins. Pourtant, ensemble, nous pouvons changer cela. Il suffit de prendre seulement ce que nous allons manger et de partager ce qui reste. Agissons dès aujourd'hui : notre planète ne peut pas attendre ! I used a rhetorical question with a striking statistic to catch the audience's attention, and the inclusive nous with the imperative agissons to make every listener feel responsible."
+        }
+      ]
+    },
+    {
+      "name": "G1 Les temps du passé",
+      "summary": "Telling a story in the past.",
+      "notes": [
+        "Passé composé is for finished events: j'ai mangé, elle est partie.",
+        "Most verbs use avoir. Verbs of movement and state such as aller, venir, naître and rester, and all reflexive verbs, use être.",
+        "With être the participle usually agrees with the subject: elles sont arrivées.",
+        "With avoir it agrees with a direct object that comes before: les lettres que j'ai écrites.",
+        "Imparfait is for description, habit and background: il pleuvait, je jouais chaque jour.",
+        "Plus-que-parfait is for an earlier past: j'avais oublié mes clés.",
+        "Common participles: eu, été, fait, pris, mis, vu, lu, écrit, ouvert."
+      ],
+      "definitions": [
+        [
+          "Le passé composé",
+          "The past tense for completed actions, formed with avoir or être and a past participle."
+        ],
+        [
+          "L'imparfait",
+          "The past tense for description, habits and actions in progress."
+        ],
+        [
+          "Le plus-que-parfait",
+          "The tense for an action that happened before another past action."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Complétez : Hier, elles ___ au cinéma.",
+          "options": [
+            "ont allé",
+            "sont allées",
+            "sont allé",
+            "étaient allée"
+          ],
+          "answer": 1,
+          "explanation": "Aller takes être, and the participle agrees with elles."
+        },
+        {
+          "q": "Complétez : Quand j'étais petit, je ___ au foot tous les jours.",
+          "options": [
+            "jouais",
+            "ai joué",
+            "avais joué",
+            "jouerai"
+          ],
+          "answer": 0,
+          "explanation": "A habit in the past needs the imparfait."
+        },
+        {
+          "q": "Complétez : Il pleuvait quand nous ___ de la maison.",
+          "options": [
+            "sortions chaque",
+            "avons sorti",
+            "sortirons",
+            "sommes sortis"
+          ],
+          "answer": 3,
+          "explanation": "A single event interrupts the background."
+        },
+        {
+          "q": "Complétez : Les photos que j'ai ___ sont belles.",
+          "options": [
+            "pris",
+            "prendre",
+            "prises",
+            "prenait"
+          ],
+          "answer": 2,
+          "explanation": "The direct object les photos comes before the verb and is feminine plural."
+        },
+        {
+          "q": "Complétez : Elle a raté le train parce qu'elle ___ son billet.",
+          "options": [
+            "oublie",
+            "avait oublié",
+            "oubliera",
+            "a oubliée"
+          ],
+          "answer": 1,
+          "explanation": "Forgetting came first."
+        },
+        {
+          "q": "Quel verbe se conjugue avec être ?",
+          "options": [
+            "Naître",
+            "Manger",
+            "Voir",
+            "Écrire"
+          ],
+          "answer": 0,
+          "explanation": "Je suis né or née."
+        }
+      ],
+      "flashcards": [
+        [
+          "Participe passé de prendre",
+          "pris"
+        ],
+        [
+          "Participe passé de lire",
+          "lu, comme dans j'ai lu"
+        ],
+        [
+          "Terminaisons de l'imparfait",
+          "-ais, -ais, -ait, -ions, -iez, -aient"
+        ],
+        [
+          "Mots qui annoncent l'imparfait",
+          "D'habitude, souvent, tous les jours, autrefois."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Écrivez deux phrases sur vos vacances avec un passé composé et un imparfait.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Imparfait",
+              "keywords": [
+                "faisait",
+                "était",
+                "jouions",
+                "avait"
+              ]
+            },
+            {
+              "point": "Passé composé",
+              "keywords": [
+                "ai ",
+                "suis ",
+                "avons ",
+                "sommes "
+              ]
+            }
+          ],
+          "modelAnswer": "Il faisait très chaud et la plage était presque vide. Le dernier jour, nous avons visité un petit port."
+        },
+        {
+          "q": "Expliquez en anglais la différence entre je lisais et j'ai lu.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Imparfait",
+              "keywords": [
+                "progress",
+                "habit"
+              ]
+            },
+            {
+              "point": "Passé composé",
+              "keywords": [
+                "finished",
+                "completed"
+              ]
+            }
+          ],
+          "modelAnswer": "Je lisais shows an action in progress or a habit: I was reading or used to read. J'ai lu shows a completed action: I read it to the end or once."
+        },
+        {
+          "q": "Corrigez : Ma sœur a né en 2010 et elle est eu un chien.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Naître",
+              "keywords": [
+                "est née"
+              ]
+            },
+            {
+              "point": "Avoir",
+              "keywords": [
+                "a eu"
+              ]
+            }
+          ],
+          "modelAnswer": "Ma sœur est née en 2010 et elle a eu un chien."
+        }
+      ],
+      "syllabus": "Language: passé composé, imparfait, plus-que-parfait."
+    },
+    {
+      "name": "G2 Futur, conditionnel et hypothèses",
+      "summary": "Plans, dreams and polite requests.",
+      "notes": [
+        "Futur proche: aller + infinitif: je vais partir.",
+        "Futur simple: infinitive plus -ai, -as, -a, -ons, -ez, -ont: je parlerai. Irregular stems: ser-, aur-, ir-, fer-, viendr-, pourr-, verr-.",
+        "Conditionnel: the same stem with the endings of the imparfait: je voudrais, on pourrait.",
+        "Si + présent, futur: Si tu viens, nous mangerons.",
+        "Si + imparfait, conditionnel: Si j'avais le temps, je voyagerais.",
+        "Si + plus-que-parfait, conditionnel passé: Si j'avais su, je serais venu.",
+        "Never put the futur or the conditionnel right after si in these sentences."
+      ],
+      "definitions": [
+        [
+          "Le futur simple",
+          "The future tense made with the infinitive and endings such as -ai."
+        ],
+        [
+          "Le conditionnel",
+          "The form for wishes, politeness and unreal results."
+        ],
+        [
+          "La proposition avec si",
+          "A clause that gives a condition."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Complétez : Si j'étais riche, j'___ une école.",
+          "options": [
+            "ouvrirai",
+            "ouvrais",
+            "ouvrirais",
+            "ai ouvert"
+          ],
+          "answer": 2,
+          "explanation": "Si with the imparfait needs the conditionnel."
+        },
+        {
+          "q": "Complétez : Si nous ___ maintenant, nous arriverons à l'heure.",
+          "options": [
+            "partirons",
+            "partons",
+            "partirions",
+            "étions partis"
+          ],
+          "answer": 1,
+          "explanation": "Si with a real condition takes the présent."
+        },
+        {
+          "q": "Quelle est la forme correcte ? Demain, tu ___ le résultat.",
+          "options": [
+            "verras",
+            "voiras",
+            "voyais",
+            "verrait"
+          ],
+          "answer": 0,
+          "explanation": "The stem of voir is verr-."
+        },
+        {
+          "q": "Quelle phrase est la plus polie ?",
+          "options": [
+            "Aidez-moi !",
+            "Tu m'aides ?",
+            "Pourriez-vous m'aider ?",
+            "Il faut m'aider"
+          ],
+          "answer": 2,
+          "explanation": "The conditionnel with vous is polite."
+        },
+        {
+          "q": "Complétez : S'il avait étudié, il ___ l'examen.",
+          "options": [
+            "réussira",
+            "réussit",
+            "avait réussi",
+            "aurait réussi"
+          ],
+          "answer": 3,
+          "explanation": "An unreal past needs the conditionnel passé."
+        },
+        {
+          "q": "Quel est le radical du futur de faire ?",
+          "options": [
+            "fair-",
+            "fais-",
+            "fer-",
+            "feras-"
+          ],
+          "answer": 2,
+          "explanation": "Je ferai, tu feras."
+        }
+      ],
+      "flashcards": [
+        [
+          "Je serai et je serais",
+          "I will be, and I would be."
+        ],
+        [
+          "Radical futur de avoir",
+          "aur-"
+        ],
+        [
+          "Radical futur de venir",
+          "viendr-"
+        ],
+        [
+          "Si + imparfait",
+          "Conditionnel in the other clause."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Écrivez une phrase avec si sur l'environnement.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Condition",
+              "keywords": [
+                "si "
+              ]
+            },
+            {
+              "point": "Résultat",
+              "keywords": [
+                "rait",
+                "raient",
+                "rions",
+                "rons",
+                "ront"
+              ]
+            }
+          ],
+          "modelAnswer": "Si tout le monde prenait le bus, l'air de la ville serait plus propre."
+        },
+        {
+          "q": "Expliquez en anglais comment former le conditionnel présent.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Stem",
+              "keywords": [
+                "future stem"
+              ]
+            },
+            {
+              "point": "Endings",
+              "keywords": [
+                "imparfait"
+              ]
+            }
+          ],
+          "modelAnswer": "Take the future stem of the verb, for example parler- or ser-. Add the endings of the imparfait: -ais, -ais, -ait, -ions, -iez, -aient."
+        },
+        {
+          "q": "Formulez une demande polie à une directrice d'école.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Poli",
+              "keywords": [
+                "pourriez-vous",
+                "serait-il",
+                "voudrais"
+              ]
+            },
+            {
+              "point": "Demande",
+              "keywords": [
+                "salle",
+                "rendez-vous",
+                "autoris"
+              ]
+            }
+          ],
+          "modelAnswer": "Madame la directrice, je voudrais organiser un concert. Pourriez-vous nous prêter la grande salle ?"
+        }
+      ],
+      "syllabus": "Language: future, conditional and si clauses."
+    },
+    {
+      "name": "G3 Le subjonctif et les opinions",
+      "summary": "Saying what must be done and how you feel about it.",
+      "notes": [
+        "Use the subjonctif after il faut que, vouloir que, il est important que, bien que, pour que, avant que and after feelings: je suis content que.",
+        "Form: stem of ils in the present plus -e, -es, -e, -ions, -iez, -ent: que je finisse.",
+        "Irregular: être (que je sois), avoir (que j'aie), aller (que j'aille), faire (que je fasse), pouvoir (que je puisse), savoir (que je sache).",
+        "Penser que and croire que take the indicatif in the affirmative, and usually the subjonctif in the negative.",
+        "Espérer que takes the indicatif.",
+        "If the subject is the same, use the infinitive: je veux partir.",
+        "Opinion phrases: à mon avis, selon moi, il me semble que, je trouve que."
+      ],
+      "definitions": [
+        [
+          "Le subjonctif",
+          "A verb form used after expressions of will, doubt, feeling or need."
+        ],
+        [
+          "L'indicatif",
+          "The verb forms for facts."
+        ],
+        [
+          "Une conjonction",
+          "A word that joins clauses, such as bien que."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Complétez : Il faut que tu ___ plus d'eau.",
+          "options": [
+            "boives",
+            "bois",
+            "boiras",
+            "buvais"
+          ],
+          "answer": 0,
+          "explanation": "Il faut que needs the subjonctif."
+        },
+        {
+          "q": "Complétez : Je pense qu'il ___ raison.",
+          "options": [
+            "ait bien",
+            "aurait eu que",
+            "ayant",
+            "a bien"
+          ],
+          "answer": 3,
+          "explanation": "Penser que in the affirmative takes the indicatif."
+        },
+        {
+          "q": "Complétez : Bien qu'il ___ malade, il travaille.",
+          "options": [
+            "est déjà",
+            "était",
+            "soit",
+            "sera"
+          ],
+          "answer": 2,
+          "explanation": "Bien que takes the subjonctif."
+        },
+        {
+          "q": "Quelle phrase est correcte ?",
+          "options": [
+            "Je veux que j'apprenne le piano",
+            "Je veux apprendre le piano",
+            "Je veux que apprendre le piano",
+            "Je veux apprends le piano"
+          ],
+          "answer": 1,
+          "explanation": "The same subject takes an infinitive."
+        },
+        {
+          "q": "Complétez : Je suis triste que vous ___ partir.",
+          "options": [
+            "deviez",
+            "devez",
+            "devrez",
+            "avez dû que"
+          ],
+          "answer": 0,
+          "explanation": "A feeling followed by que takes the subjonctif."
+        },
+        {
+          "q": "Complétez : J'espère que tu ___ demain.",
+          "options": [
+            "viennes",
+            "venir",
+            "vienne",
+            "viendras"
+          ],
+          "answer": 3,
+          "explanation": "Espérer que takes the indicatif."
+        }
+      ],
+      "flashcards": [
+        [
+          "Que je (faire)",
+          "fasse"
+        ],
+        [
+          "Que nous (être)",
+          "soyons"
+        ],
+        [
+          "Expressions suivies du subjonctif",
+          "Il faut que, pour que, bien que, avant que."
+        ],
+        [
+          "À mon avis",
+          "In my opinion."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Donnez deux conseils pour être en bonne santé avec il faut que ou il est important que.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Expression",
+              "keywords": [
+                "il faut que",
+                "il est important que"
+              ]
+            },
+            {
+              "point": "Subjonctif",
+              "keywords": [
+                "dormes",
+                "fasses",
+                "manges",
+                "soyez",
+                "fassions"
+              ]
+            }
+          ],
+          "modelAnswer": "Il faut que tu dormes huit heures par nuit. Il est important que tu fasses du sport avec des amis."
+        },
+        {
+          "q": "Expliquez en anglais quand on utilise l'infinitif et non le subjonctif.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Same subject",
+              "keywords": [
+                "same"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "je veux"
+              ]
+            }
+          ],
+          "modelAnswer": "When the subject of both verbs is the same, French uses the infinitive. Compare je veux partir (I want to leave) with je veux que tu partes (I want you to leave)."
+        },
+        {
+          "q": "Exprimez une opinion et un doute sur les réseaux sociaux.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Opinion",
+              "keywords": [
+                "je pense que",
+                "à mon avis",
+                "je trouve que"
+              ]
+            },
+            {
+              "point": "Doute",
+              "keywords": [
+                "je ne crois pas que",
+                "je doute que"
+              ]
+            }
+          ],
+          "modelAnswer": "Je pense que les réseaux sociaux aident les jeunes à rester en contact. Pourtant, je ne crois pas que ce soit une vraie solution à la solitude."
+        }
+      ],
+      "syllabus": "Language: subjunctive after will, doubt, feeling and need."
+    },
+    {
+      "name": "G4 Pronoms et connecteurs",
+      "summary": "Avoiding repetition and joining ideas.",
+      "notes": [
+        "Direct object: le, la, les. Indirect object (à + person): lui, leur.",
+        "Y replaces à + thing or a place. En replaces de + thing or a quantity: j'en ai trois.",
+        "Pronouns go before the verb: je le vois, je ne lui ai pas parlé.",
+        "Relative pronouns: qui (subject), que (object), où (place, time), dont (de).",
+        "Add: de plus, en outre, d'ailleurs. Contrast: cependant, pourtant, en revanche, malgré.",
+        "Cause: car, parce que, grâce à (good), à cause de (bad). Result: donc, c'est pourquoi, par conséquent.",
+        "Order: d'abord, ensuite, enfin."
+      ],
+      "definitions": [
+        [
+          "Dont",
+          "A relative pronoun that replaces de + noun."
+        ],
+        [
+          "Un connecteur logique",
+          "A word that shows the link between ideas."
+        ],
+        [
+          "Le pronom y",
+          "A pronoun that replaces a place or à + thing."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Complétez : Le livre ___ je parle est célèbre.",
+          "options": [
+            "que",
+            "qui",
+            "lequel",
+            "dont"
+          ],
+          "answer": 3,
+          "explanation": "Parler de needs dont."
+        },
+        {
+          "q": "Remplacez : Je téléphone à mes parents.",
+          "options": [
+            "Je les téléphone",
+            "Je lui téléphone",
+            "J'y téléphone",
+            "Je leur téléphone"
+          ],
+          "answer": 3,
+          "explanation": "Téléphoner à takes an indirect object, plural."
+        },
+        {
+          "q": "Complétez : Tu as des frères ? Oui, j'___ ai deux.",
+          "options": [
+            "y, donc j'y ai deux",
+            "en, donc j'en ai deux",
+            "les, donc je les ai deux",
+            "leur, donc je leur ai deux"
+          ],
+          "answer": 1,
+          "explanation": "En replaces de + noun with a number."
+        },
+        {
+          "q": "Complétez : ___ la pluie, le match a été annulé.",
+          "options": [
+            "Grâce à",
+            "Pourtant",
+            "À cause de",
+            "Afin que"
+          ],
+          "answer": 2,
+          "explanation": "The cause is negative."
+        },
+        {
+          "q": "Complétez : C'est la ville ___ je suis née.",
+          "options": [
+            "où, le lieu",
+            "qui, le sujet",
+            "que, l'objet",
+            "dont, avec de"
+          ],
+          "answer": 0,
+          "explanation": "Où is for place."
+        },
+        {
+          "q": "Quel mot exprime l'opposition ?",
+          "options": [
+            "Donc",
+            "Car",
+            "De plus",
+            "Cependant"
+          ],
+          "answer": 3,
+          "explanation": "It means however."
+        }
+      ],
+      "flashcards": [
+        [
+          "Grâce à et à cause de",
+          "Thanks to, and because of (something bad)."
+        ],
+        [
+          "Qui et que",
+          "Subject, and object of the relative clause."
+        ],
+        [
+          "Trois connecteurs de conséquence",
+          "Donc, par conséquent, c'est pourquoi."
+        ],
+        [
+          "Place du pronom",
+          "Before the verb: je le lui donne."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Reliez avec un pronom relatif : J'ai un ami. Il habite au Sénégal.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Qui",
+              "keywords": [
+                "qui"
+              ]
+            },
+            {
+              "point": "Phrase",
+              "keywords": [
+                "sénégal"
+              ]
+            }
+          ],
+          "modelAnswer": "J'ai un ami qui habite au Sénégal."
+        },
+        {
+          "q": "Écrivez trois phrases sur le télétravail avec d'abord, cependant et donc.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Ordre",
+              "keywords": [
+                "d'abord"
+              ]
+            },
+            {
+              "point": "Opposition",
+              "keywords": [
+                "cependant"
+              ]
+            },
+            {
+              "point": "Conséquence",
+              "keywords": [
+                "donc"
+              ]
+            }
+          ],
+          "modelAnswer": "D'abord, le télétravail fait gagner du temps. Cependant, certains employés se sentent seuls. Il faut donc garder des jours au bureau."
+        },
+        {
+          "q": "Remplacez les noms par des pronoms : Je donne les clés à Marie.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Les",
+              "keywords": [
+                "les"
+              ]
+            },
+            {
+              "point": "Lui",
+              "keywords": [
+                "lui"
+              ]
+            }
+          ],
+          "modelAnswer": "Je les lui donne."
+        }
+      ],
+      "syllabus": "Language: pronouns and linking words."
+    },
+    {
+      "name": "V1 Vocabulaire des cinq thèmes",
+      "summary": "Useful words and examples from the French-speaking world.",
+      "notes": [
+        "Identités : le bien-être, l'appartenance, un préjugé, les racines, s'épanouir.",
+        "Expériences : un voyage, une coutume, un souvenir, surmonter un obstacle, l'étranger.",
+        "Ingéniosité humaine : un outil, une découverte, l'intelligence artificielle, les réseaux sociaux, une œuvre.",
+        "Organisation sociale : le bénévolat, l'inégalité, un citoyen, le marché du travail, s'engager.",
+        "Partage de la planète : le réchauffement climatique, les déchets, les énergies renouvelables, la pauvreté, les droits de l'homme.",
+        "La Francophonie: French is spoken on five continents, for example in Senegal, Quebec, Belgium, Switzerland, Haiti and Vanuatu.",
+        "Use exact examples: le carnaval de Québec, la teranga au Sénégal, les vendanges en France."
+      ],
+      "definitions": [
+        [
+          "Le bénévolat",
+          "Voluntary work."
+        ],
+        [
+          "La Francophonie",
+          "The countries and people who share the French language."
+        ],
+        [
+          "Le réchauffement climatique",
+          "Global warming."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Que veut dire surmonter un obstacle ?",
+          "options": [
+            "To build a wall",
+            "To climb a hill for fun",
+            "To forget a problem",
+            "To overcome an obstacle"
+          ],
+          "answer": 3,
+          "explanation": "It fits the theme expériences."
+        },
+        {
+          "q": "Quel mot désigne un travail non payé pour aider les autres ?",
+          "options": [
+            "Le chômage",
+            "Le bénévolat",
+            "Le salaire",
+            "La retraite"
+          ],
+          "answer": 1,
+          "explanation": "A volunteer is un or une bénévole."
+        },
+        {
+          "q": "Quel verbe va avec les déchets ?",
+          "options": [
+            "Trier",
+            "Marier",
+            "Naître",
+            "Voter"
+          ],
+          "answer": 0,
+          "explanation": "Trier les déchets means to sort waste."
+        },
+        {
+          "q": "Dans quel pays parle-t-on de la teranga, l'hospitalité ?",
+          "options": [
+            "La Suisse",
+            "Le Canada",
+            "La Belgique",
+            "Le Sénégal"
+          ],
+          "answer": 3,
+          "explanation": "The word comes from Wolof."
+        },
+        {
+          "q": "Quel est un faux ami ?",
+          "options": [
+            "Assister à, qui veut dire to attend",
+            "Animal, qui veut dire animal",
+            "Table, qui veut dire table",
+            "Musique, qui veut dire music"
+          ],
+          "answer": 0,
+          "explanation": "To assist is aider."
+        },
+        {
+          "q": "Complétez : Les panneaux solaires produisent une énergie ___.",
+          "options": [
+            "polluante",
+            "épuisée",
+            "renouvelable",
+            "fossile"
+          ],
+          "answer": 2,
+          "explanation": "It means renewable."
+        }
+      ],
+      "flashcards": [
+        [
+          "S'épanouir",
+          "To flourish, to feel fulfilled."
+        ],
+        [
+          "Un préjugé",
+          "A prejudice."
+        ],
+        [
+          "Actuellement",
+          "At present (a false friend: not actually)."
+        ],
+        [
+          "Les droits de l'homme",
+          "Human rights."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Écrivez deux phrases sur l'environnement avec trois mots du thème.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Mot 1",
+              "keywords": [
+                "déchets"
+              ]
+            },
+            {
+              "point": "Mot 2",
+              "keywords": [
+                "renouvelable",
+                "climatique"
+              ]
+            },
+            {
+              "point": "Verbe",
+              "keywords": [
+                "trier",
+                "réduire",
+                "protéger"
+              ]
+            }
+          ],
+          "modelAnswer": "Pour lutter contre le réchauffement climatique, nous devons réduire nos déchets. Ma ville utilise aussi des énergies renouvelables."
+        },
+        {
+          "q": "Donnez un exemple culturel francophone pour le thème des expériences.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Lieu",
+              "keywords": [
+                "québec",
+                "sénégal",
+                "france",
+                "haïti",
+                "belgique"
+              ]
+            },
+            {
+              "point": "Détail",
+              "keywords": [
+                "fête",
+                "carnaval",
+                "neige",
+                "musique"
+              ]
+            }
+          ],
+          "modelAnswer": "Au carnaval de Québec, en hiver, les familles dansent dehors et admirent des sculptures de neige."
+        },
+        {
+          "q": "Expliquez en anglais deux faux amis.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "First",
+              "keywords": [
+                "attend"
+              ]
+            },
+            {
+              "point": "Second",
+              "keywords": [
+                "at present",
+                "currently"
+              ]
+            }
+          ],
+          "modelAnswer": "Assister à means to attend and not to assist. Actuellement means at present and not actually."
+        }
+      ],
+      "syllabus": "Identités, expériences, ingéniosité humaine, organisation sociale, partage de la planète."
+    },
+    {
+      "name": "T1 Les types de textes",
+      "summary": "Letters, emails, blogs, articles and speeches.",
+      "notes": [
+        "Choose tu or vous and keep it to the end.",
+        "Formal letter: place and date, Madame, Monsieur, purpose, and a closing such as Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
+        "Friendly message: Salut or Cher or Chère, warm tone, Bises or À bientôt.",
+        "Article: title, short introduction (chapô), paragraphs, conclusion.",
+        "Blog: title, date, direct address, Et vous, qu'en pensez-vous ?",
+        "Speech: Mesdames et messieurs or Chers camarades, repetition, thanks at the end.",
+        "Diary: Cher journal, date, feelings, first person."
+      ],
+      "definitions": [
+        [
+          "La formule de politesse",
+          "The polite closing of a letter."
+        ],
+        [
+          "Le registre",
+          "The level of formality."
+        ],
+        [
+          "Le destinataire",
+          "The person who receives a text."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Quelle formule convient au maire ?",
+          "options": [
+            "Salut toi",
+            "Coucou",
+            "Monsieur le Maire",
+            "Mon cher pote"
+          ],
+          "answer": 2,
+          "explanation": "The register is formal."
+        },
+        {
+          "q": "Vous écrivez à la directrice. Quel pronom choisir ?",
+          "options": [
+            "Toi",
+            "Vous",
+            "Eux",
+            "Leur"
+          ],
+          "answer": 1,
+          "explanation": "Vous shows respect."
+        },
+        {
+          "q": "Quel texte commence souvent par Cher journal ?",
+          "options": [
+            "Le journal intime",
+            "Le rapport",
+            "La lettre officielle",
+            "Le discours"
+          ],
+          "answer": 0,
+          "explanation": "It is a private text."
+        },
+        {
+          "q": "Quelle phrase convient à la fin d'un blog ?",
+          "options": [
+            "Veuillez agréer mes salutations distinguées",
+            "Fait à Paris, le 3 mai",
+            "Je soussigné",
+            "Et vous, qu'en pensez-vous ?"
+          ],
+          "answer": 3,
+          "explanation": "It invites comments."
+        },
+        {
+          "q": "Quel élément attire le lecteur d'un article ?",
+          "options": [
+            "La signature",
+            "La formule de politesse",
+            "Le titre",
+            "Le code postal"
+          ],
+          "answer": 2,
+          "explanation": "It should be short and clear."
+        },
+        {
+          "q": "Quelle erreur faut-il éviter ?",
+          "options": [
+            "Écrire un titre",
+            "Mélanger tu et vous",
+            "Saluer le public",
+            "Faire des paragraphes"
+          ],
+          "answer": 1,
+          "explanation": "The form should stay the same."
+        }
+      ],
+      "flashcards": [
+        [
+          "Début d'un courriel formel",
+          "Madame, Monsieur,"
+        ],
+        [
+          "Fin d'un message amical",
+          "Bises, À bientôt, Je t'embrasse."
+        ],
+        [
+          "Objet",
+          "The subject line of an email or letter."
+        ],
+        [
+          "Début d'un discours",
+          "Mesdames et messieurs, chers camarades."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Écrivez le début d'une lettre formelle pour demander un stage dans une bibliothèque.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Salutation",
+              "keywords": [
+                "madame",
+                "monsieur"
+              ]
+            },
+            {
+              "point": "But",
+              "keywords": [
+                "je vous écris"
+              ]
+            },
+            {
+              "point": "Demande",
+              "keywords": [
+                "stage"
+              ]
+            }
+          ],
+          "modelAnswer": "Madame, Monsieur, je vous écris pour vous demander un stage de deux semaines dans votre bibliothèque au mois de juillet."
+        },
+        {
+          "q": "Transformez en registre formel : Salut, tu peux m'envoyer les infos ?",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Vous",
+              "keywords": [
+                "pourriez-vous",
+                "vous"
+              ]
+            },
+            {
+              "point": "Mot",
+              "keywords": [
+                "informations",
+                "renseignements"
+              ]
+            }
+          ],
+          "modelAnswer": "Bonjour Madame, pourriez-vous m'envoyer les renseignements, s'il vous plaît ?"
+        },
+        {
+          "q": "Écrivez la conclusion d'un discours sur le recyclage.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Appel",
+              "keywords": [
+                "ensemble",
+                "nous"
+              ]
+            },
+            {
+              "point": "Merci",
+              "keywords": [
+                "merci"
+              ]
+            }
+          ],
+          "modelAnswer": "Chers camarades, commençons aujourd'hui, ensemble, avec un geste simple : trier. Merci de votre attention."
+        }
+      ],
+      "syllabus": "Paper 1: conventions in French."
+    },
+    {
+      "name": "S1 Réussir les épreuves",
+      "summary": "What the exams ask and how to practise.",
+      "notes": [
+        "Paper 1, writing: SL 1 h 15 min and 250 to 400 words; HL 1 h 30 min and 450 to 600 words.",
+        "Paper 2: listening (SL 45 min, HL 1 h) and reading (1 h). Each is worth 25 per cent.",
+        "Oral: at SL a photo, at HL an extract from a literary work. Present for 3 to 4 minutes, then talk.",
+        "Useful for a photo: Au premier plan, à l'arrière-plan, on dirait que, cette photo illustre le thème de.",
+        "To win time: C'est une bonne question ; laissez-moi réfléchir.",
+        "In reading, answer in the words asked for. Justify with a quote if the task says so.",
+        "A new guide is first examined in May 2029. The IB says that the assessment model stays the same."
+      ],
+      "definitions": [
+        [
+          "Au premier plan",
+          "In the foreground."
+        ],
+        [
+          "L'épreuve orale",
+          "The oral exam."
+        ],
+        [
+          "Justifier",
+          "To give proof from the text."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Combien de mots faut-il écrire au niveau supérieur ?",
+          "options": [
+            "De 100 à 150 mots",
+            "De 250 à 400 mots",
+            "Plus de 1000 mots",
+            "De 450 à 600 mots"
+          ],
+          "answer": 3,
+          "explanation": "SL writes 250 to 400."
+        },
+        {
+          "q": "Que faut-il décrire en premier sur une photo ?",
+          "options": [
+            "La fin de l'année",
+            "Le prix de la photo",
+            "Ce que l'on voit et où",
+            "Votre note"
+          ],
+          "answer": 2,
+          "explanation": "Then interpret and link with a theme."
+        },
+        {
+          "q": "Quelle phrase aide à gagner du temps ?",
+          "options": [
+            "Je ne parle pas",
+            "Laissez-moi réfléchir un instant",
+            "C'est fini",
+            "Au revoir"
+          ],
+          "answer": 1,
+          "explanation": "It is natural and polite."
+        },
+        {
+          "q": "Au niveau supérieur, l'oral commence avec quoi ?",
+          "options": [
+            "Un extrait d'une œuvre littéraire",
+            "Une chanson",
+            "Une photo de famille",
+            "Un test de grammaire"
+          ],
+          "answer": 0,
+          "explanation": "At SL it is a photo."
+        },
+        {
+          "q": "Que faut-il faire avant d'écouter ?",
+          "options": [
+            "Écrire un essai",
+            "Fermer le livret",
+            "Traduire le titre seulement",
+            "Lire les questions"
+          ],
+          "answer": 3,
+          "explanation": "You know what to listen for."
+        },
+        {
+          "q": "Que veut dire on dirait que ?",
+          "options": [
+            "We must",
+            "It is forbidden that",
+            "It looks as if",
+            "One said yes"
+          ],
+          "answer": 2,
+          "explanation": "It is useful for guessing."
+        }
+      ],
+      "flashcards": [
+        [
+          "À l'arrière-plan",
+          "In the background."
+        ],
+        [
+          "Pour donner un exemple",
+          "Par exemple, prenons le cas de..."
+        ],
+        [
+          "Pour nuancer",
+          "Cela dépend, dans une certaine mesure..."
+        ],
+        [
+          "Pour demander de répéter",
+          "Pourriez-vous répéter, s'il vous plaît ?"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Décrivez en trois phrases une photo de jeunes qui nettoient une plage.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Plan",
+              "keywords": [
+                "au premier plan"
+              ]
+            },
+            {
+              "point": "Thème",
+              "keywords": [
+                "partage de la planète"
+              ]
+            },
+            {
+              "point": "Opinion",
+              "keywords": [
+                "à mon avis",
+                "je pense"
+              ]
+            }
+          ],
+          "modelAnswer": "Au premier plan, des jeunes ramassent des bouteilles sur la plage. Cette photo illustre le thème du partage de la planète. À mon avis, leur geste est petit, mais il encourage les autres."
+        },
+        {
+          "q": "Outline a plan for one Paper 1 task in ten minutes.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Audience",
+              "keywords": [
+                "audience"
+              ]
+            },
+            {
+              "point": "Type",
+              "keywords": [
+                "text type"
+              ]
+            },
+            {
+              "point": "Ideas",
+              "keywords": [
+                "ideas"
+              ]
+            }
+          ],
+          "modelAnswer": "Decide the audience, purpose and text type, and choose tu or vous. Note three ideas with an example each. Add two connectors, one si sentence and one subjonctif that you want to use."
+        },
+        {
+          "q": "Répondez à la question : Faut-il interdire les téléphones à l'école ?",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Position",
+              "keywords": [
+                "à mon avis",
+                "je pense",
+                "je trouve"
+              ]
+            },
+            {
+              "point": "Raison",
+              "keywords": [
+                "car",
+                "parce que"
+              ]
+            },
+            {
+              "point": "Nuance",
+              "keywords": [
+                "cependant",
+                "mais"
+              ]
+            }
+          ],
+          "modelAnswer": "Je pense qu'il faut les limiter, car ils distraient les élèves. Cependant, ils peuvent être utiles pour certains cours. Chez nous, on les range pendant la classe et on les reprend à midi."
+        }
+      ],
+      "syllabus": "Paper 1 (25%), Paper 2 (50%) and individual oral (25%)."
+    }
+  ]
+}

@@ -1,0 +1,1054 @@
+{
+  "slug": "sat-math-problem-solving-and-data-analysis",
+  "name": "SAT Math: Problem-Solving and Data Analysis",
+  "description": "The quantitative reasoning domain of the Digital SAT: ratios, rates and unit conversion, percentages, one-variable and two-variable data, probability, inference from samples with margin of error, and evaluating statistical claims from studies and experiments. These questions lean on careful reading and unit checking as much as on algebra, and the built-in graphing calculator is available for all 44 questions in the 70-minute Math section.",
+  "level": "SAT",
+  "officialUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test",
+  "topics": [
+    {
+      "name": "Ratios",
+      "summary": "Ratios, rates and proportional relationships, including scale drawings, unit rates and converting between units of length, time and currency.",
+      "notes": [
+        "Set up a proportion with the same quantity on the top of both fractions, then cross-multiply, since mixing up which quantity goes on top is the most common error in this topic.",
+        "For a part-to-part ratio such as 3:4, add the parts to find the total number of shares, then divide the total amount by that number to get the value of one share.",
+        "A unit rate is the amount per one unit, so divide to get miles per gallon, dollars per ounce or pages per second before comparing two options.",
+        "Convert units before you calculate, not after: write the conversion as a fraction equal to 1, such as 1000 m / 1 km, and cancel the units you do not want.",
+        "Check that your answer is in the unit the question asks for, since a question may give a rate per minute and ask for a total per hour.",
+        "If the answer choices are numbers, you can often test them against the ratio instead of solving: multiply a choice by the ratio and see whether the total matches."
+      ],
+      "definitions": [
+        [
+          "Ratio",
+          "A comparison of two quantities by division, written a:b or a/b, which keeps its meaning when both parts are multiplied by the same number."
+        ],
+        [
+          "Unit rate",
+          "A rate written with a denominator of 1, such as 30 miles per gallon or $4.50 per kilogram."
+        ],
+        [
+          "Proportional relationship",
+          "A relationship in which y = kx for a constant k, so the ratio y/x is the same for every pair of values."
+        ]
+      ],
+      "formulas": [
+        "a/b = c/d gives ad = bc",
+        "Unit rate = total quantity ÷ number of units",
+        "distance = speed × time, with matching units",
+        "1 km = 1000 m, 1 hour = 3600 s, so x km h⁻¹ = x × 1000/3600 m s⁻¹",
+        "Scale drawing: real distance = map distance × scale factor"
+      ],
+      "mcq": [
+        {
+          "q": "A recipe uses flour and sugar in the ratio 5:2. If 350 g of flour is used, how much sugar is needed?",
+          "options": [
+            "140 g",
+            "175 g",
+            "875 g",
+            "100 g"
+          ],
+          "answer": 0,
+          "explanation": "One share of flour is 350 ÷ 5 = 70 g, so sugar is 2 × 70 = 140 g. Check: 350:140 simplifies to 5:2."
+        },
+        {
+          "q": "A printer produces 18 pages in 40 seconds. At the same rate, how many pages does it produce in 5 minutes?",
+          "options": [
+            "90",
+            "120",
+            "135",
+            "150"
+          ],
+          "answer": 2,
+          "explanation": "Convert first: 5 minutes is 300 seconds. The unit rate is 18 ÷ 40 = 0.45 pages per second, so 0.45 × 300 = 135 pages."
+        },
+        {
+          "q": "A map is drawn to a scale of 1 cm to 2.5 km. Two towns are 14 cm apart on the map. How far apart are they in reality?",
+          "options": [
+            "5.6 km",
+            "35 km",
+            "56 km",
+            "350 km"
+          ],
+          "answer": 1,
+          "explanation": "Each centimetre stands for 2.5 km, so the real distance is 14 × 2.5 = 35 km. Dividing instead of multiplying would give 5.6 km."
+        },
+        {
+          "q": "A car travels 240 miles using 8 gallons of fuel. At the same rate, how many gallons are needed for 390 miles?",
+          "options": [
+            "11",
+            "11.7",
+            "12",
+            "13"
+          ],
+          "answer": 3,
+          "explanation": "The unit rate is 240 ÷ 8 = 30 miles per gallon, so 390 ÷ 30 = 13 gallons. Check: 13 × 30 = 390 miles."
+        }
+      ],
+      "flashcards": [
+        [
+          "Total shares in the ratio 3:5",
+          "8 shares, so divide the total amount by 8 to find one share."
+        ],
+        [
+          "Convert 72 km h⁻¹ to m s⁻¹",
+          "72 × 1000 ÷ 3600 = 20 m s⁻¹"
+        ],
+        [
+          "How do you compare two prices for different sizes?",
+          "Work out the unit rate, the price per gram or per litre, for each."
+        ],
+        [
+          "Scale of 1 cm to 4 km, map distance 6.5 cm",
+          "6.5 × 4 = 26 km in reality."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A nursery must have at least one member of staff for every 6 children. There are 75 children enrolled. Calculate the smallest number of staff that meets this requirement.",
+          "marks": 3,
+          "commandTerm": "Calculate",
+          "markScheme": [
+            {
+              "point": "Divides 75 by 6 to get 12.5",
+              "keywords": [
+                "75 / 6",
+                "75 ÷ 6",
+                "75/6",
+                "12.5"
+              ]
+            },
+            {
+              "point": "Recognises that staff must be a whole number and rounds up",
+              "keywords": [
+                "round up",
+                "rounds up",
+                "whole number",
+                "cannot have half",
+                "can't have half",
+                "rounded up",
+                "round it up",
+                "whole people"
+              ]
+            },
+            {
+              "point": "States 13 staff",
+              "keywords": [
+                "13"
+              ]
+            }
+          ],
+          "modelAnswer": "Each member of staff covers at most 6 children, so the number of staff needed is 75 ÷ 6 = 12.5. Staff come in whole people and 12 staff would only cover 72 children, so the number must be rounded up. The nursery needs 13 staff, who together cover up to 78 children."
+        },
+        {
+          "q": "A cyclist rides 45 km in 1 hour 48 minutes. Calculate the average speed in km h⁻¹ and then in m s⁻¹, giving the second answer to 3 significant figures.",
+          "marks": 3,
+          "commandTerm": "Calculate",
+          "markScheme": [
+            {
+              "point": "Converts 1 hour 48 minutes to 1.8 hours",
+              "keywords": [
+                "1.8",
+                "1 4/5",
+                "108 min"
+              ]
+            },
+            {
+              "point": "Finds 25 km h⁻¹",
+              "keywords": [
+                "25 km",
+                "25km",
+                "= 25"
+              ]
+            },
+            {
+              "point": "Converts to about 6.94 m s⁻¹",
+              "keywords": [
+                "6.94",
+                "6.944"
+              ]
+            }
+          ],
+          "modelAnswer": "48 minutes is 48/60 = 0.8 of an hour, so the time is 1.8 hours. The average speed is 45 ÷ 1.8 = 25 km h⁻¹. To convert, multiply by 1000 and divide by 3600: 25 × 1000 ÷ 3600 = 6.944, so the speed is about 6.94 m s⁻¹."
+        }
+      ]
+    },
+    {
+      "name": "Percentages",
+      "summary": "Percent of a total, percent increase and decrease, successive percentage changes, and working backwards from a price or amount after a change.",
+      "notes": [
+        "Turn every percentage into a multiplier first: a 25% discount is × 0.75, an 8% tax is × 1.08, and a 12% loss is × 0.88.",
+        "Successive changes multiply, so a 20% rise followed by a 20% fall gives 1.2 × 0.8 = 0.96, a 4% fall overall rather than no change at all.",
+        "Percent change is always measured against the original amount: percent change = (new − original) ÷ original × 100.",
+        "To undo a percentage change, divide by the multiplier rather than subtracting the percentage, so a price of $66 after a 20% rise started at 66 ÷ 1.2 = $55.",
+        "Read whether the question wants the amount of the change or the amount after the change, since both appear among the answer choices.",
+        "Student-produced response boxes accept decimals, so enter 0.36 or 36 depending on whether the question asks for a probability or a percent, and leave out the percent sign."
+      ],
+      "definitions": [
+        [
+          "Percent change",
+          "The change in a quantity expressed as a percentage of its original value, positive for an increase and negative for a decrease."
+        ],
+        [
+          "Multiplier",
+          "The single number that produces the result of a percentage change, equal to 1 + r for an increase and 1 − r for a decrease."
+        ],
+        [
+          "Percent of a total",
+          "A part written as a percentage of a whole, found by dividing the part by the whole and multiplying by 100."
+        ]
+      ],
+      "formulas": [
+        "Percent change = (new value − original value) / original value × 100",
+        "New value = original × (1 + r) for an increase, original × (1 − r) for a decrease",
+        "Original = new value ÷ multiplier",
+        "Successive changes: overall multiplier = m₁ × m₂",
+        "Part = percent × whole, so percent = part / whole"
+      ],
+      "mcq": [
+        {
+          "q": "A jacket priced at $80 is discounted by 25%, and then 8% sales tax is added to the discounted price. What is the final price?",
+          "options": [
+            "$62.40",
+            "$64.80",
+            "$66.40",
+            "$68.00"
+          ],
+          "answer": 1,
+          "explanation": "The discount gives 80 × 0.75 = $60, and the tax gives 60 × 1.08 = $64.80. Applying the two changes in the other order gives the same result, since 0.75 × 1.08 = 0.81 either way."
+        },
+        {
+          "q": "A town's population rose from 12,500 to 13,750. What was the percent increase?",
+          "options": [
+            "1.25%",
+            "9.1%",
+            "10%",
+            "11%"
+          ],
+          "answer": 2,
+          "explanation": "The increase is 13,750 − 12,500 = 1,250, and 1,250 ÷ 12,500 = 0.10, which is 10%. Dividing by the new value instead gives 9.1%, a common trap."
+        },
+        {
+          "q": "After a 20% increase, the price of a bicycle is $66. What was the price before the increase?",
+          "options": [
+            "$55.00",
+            "$52.80",
+            "$79.20",
+            "$46.00"
+          ],
+          "answer": 0,
+          "explanation": "The multiplier was 1.2, so the original price is 66 ÷ 1.2 = $55. Check: 55 × 1.2 = $66. Subtracting 20% from $66 instead gives $52.80, which is wrong because 20% was taken of the larger amount."
+        },
+        {
+          "q": "In a survey of 250 students, 90 chose geography as their favourite subject. What percent of those surveyed is this?",
+          "options": [
+            "27%",
+            "30%",
+            "32%",
+            "36%"
+          ],
+          "answer": 3,
+          "explanation": "90 ÷ 250 = 0.36, which is 36%. A quick check: 25% of 250 is 62.5 and 50% is 125, so 90 sits between those, nearer the middle."
+        }
+      ],
+      "flashcards": [
+        [
+          "Multiplier for a 15% decrease",
+          "0.85"
+        ],
+        [
+          "Overall effect of a 10% rise then a 10% fall",
+          "× 1.1 × 0.9 = 0.99, a 1% fall overall."
+        ],
+        [
+          "Price is $90 after a 25% discount. Original price?",
+          "90 ÷ 0.75 = $120"
+        ],
+        [
+          "Formula for percent increase",
+          "(new − original) ÷ original × 100"
+        ]
+      ],
+      "free": [
+        {
+          "q": "A laptop is priced at $1,250 before tax, and sales tax is 7.5%. Calculate the total price, and state the single multiplier that converts the pre-tax price into the total.",
+          "marks": 3,
+          "commandTerm": "Calculate",
+          "markScheme": [
+            {
+              "point": "Finds the tax as $93.75",
+              "keywords": [
+                "93.75",
+                "93.8"
+              ]
+            },
+            {
+              "point": "States a total of $1,343.75",
+              "keywords": [
+                "1343.75",
+                "1,343.75",
+                "1343.8"
+              ]
+            },
+            {
+              "point": "States the multiplier 1.075",
+              "keywords": [
+                "1.075"
+              ]
+            }
+          ],
+          "modelAnswer": "The tax is 7.5% of $1,250, which is 0.075 × 1250 = $93.75. The total price is 1250 + 93.75 = $1,343.75. The same result comes from one step, 1250 × 1.075, so the multiplier is 1.075."
+        },
+        {
+          "q": "A shop raises the price of an item by 20%, then later reduces the new price by 20%. Explain why the final price is not the same as the original price, and calculate the overall percent change.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Explains that the 20% decrease is taken from the larger, increased price",
+              "keywords": [
+                "larger",
+                "increased price",
+                "bigger",
+                "different base",
+                "new price"
+              ]
+            },
+            {
+              "point": "Multiplies the multipliers: 1.2 × 0.8 = 0.96",
+              "keywords": [
+                "1.2 × 0.8",
+                "1.2 x 0.8",
+                "1.2*0.8",
+                "0.96"
+              ]
+            },
+            {
+              "point": "States an overall decrease of 4%",
+              "keywords": [
+                "4%",
+                "4 percent",
+                "decrease of 4"
+              ]
+            }
+          ],
+          "modelAnswer": "The two changes are percentages of different amounts: the rise is 20% of the original price, but the fall is 20% of the larger, increased price, so the fall is worth more money than the rise. Combining the multipliers gives 1.2 × 0.8 = 0.96, so the final price is 96% of the original. That is an overall decrease of 4%, for example $100 becomes $120 and then $96."
+        }
+      ]
+    },
+    {
+      "name": "One-variable data",
+      "summary": "Describing a single data set with measures of centre and spread, reading dot plots, histograms and box plots, and judging how outliers change the mean and the median.",
+      "notes": [
+        "The mean is the total divided by the number of values; the median is the middle value when the data is in order (the average of the two middle values if there is an even number).",
+        "An outlier pulls the mean towards it but barely moves the median, so the median is the better summary for skewed data such as incomes or house prices.",
+        "Range is maximum minus minimum. The interquartile range is Q3 − Q1 and shows the spread of the middle half of the data, so it is not affected by outliers.",
+        "Standard deviation measures how far values typically are from the mean. On the SAT you compare it rather than calculate it: data bunched close to the mean has a smaller standard deviation.",
+        "A box plot shows the minimum, Q1, median, Q3 and maximum. A histogram groups values into intervals; to find a median from one, count up to the middle value.",
+        "If you know the mean and the number of values, you know the total: mean × count. This is the fastest way to handle questions where a value is added or removed."
+      ],
+      "definitions": [
+        [
+          "Median",
+          "The middle value of an ordered data set, or the mean of the two middle values when there is an even number of values."
+        ],
+        [
+          "Interquartile range",
+          "The difference between the third quartile and the first quartile, Q3 − Q1."
+        ],
+        [
+          "Standard deviation",
+          "A measure of how spread out the values are around the mean."
+        ]
+      ],
+      "formulas": [
+        "Mean = sum of values ÷ number of values",
+        "Range = maximum − minimum; IQR = Q3 − Q1",
+        "Sum of values = mean × number of values"
+      ],
+      "mcq": [
+        {
+          "q": "For the data 2, 4, 4, 5, 10, which statement is true?",
+          "options": [
+            "The mean and median are both 4",
+            "The mean is 5 and the median is 4",
+            "The mean is 4 and the median is 5",
+            "The mean and median are both 5"
+          ],
+          "answer": 1,
+          "explanation": "Mean = 25 ÷ 5 = 5. The middle value of the ordered data is 4."
+        },
+        {
+          "q": "A value of 95 is added to a data set whose values all lie between 10 and 20. What is the most likely effect?",
+          "options": [
+            "The median rises much more than the mean",
+            "Neither changes",
+            "The mean falls",
+            "The mean rises much more than the median"
+          ],
+          "answer": 3,
+          "explanation": "An outlier pulls the mean strongly but moves the median at most one place."
+        },
+        {
+          "q": "A box plot has Q1 = 12, median = 15 and Q3 = 20. What is the interquartile range?",
+          "options": [
+            "8",
+            "3",
+            "5",
+            "20"
+          ],
+          "answer": 0,
+          "explanation": "IQR = 20 − 12 = 8."
+        },
+        {
+          "q": "Data set A is 10, 10, 10, 10. Data set B is 4, 8, 12, 16. Which statement is true?",
+          "options": [
+            "A has the larger standard deviation",
+            "Both have the same standard deviation",
+            "B has the larger standard deviation",
+            "Neither has a standard deviation"
+          ],
+          "answer": 2,
+          "explanation": "All values in A equal the mean, so its standard deviation is 0. B is spread out."
+        }
+      ],
+      "flashcards": [
+        [
+          "Mean vs median with outliers",
+          "Outliers pull the mean but hardly affect the median."
+        ],
+        [
+          "Range vs IQR",
+          "Range uses the extremes; IQR uses the middle half, so it resists outliers."
+        ],
+        [
+          "Standard deviation on the SAT",
+          "Compare spread: values closer to the mean give a smaller standard deviation."
+        ],
+        [
+          "Mean trick",
+          "Total = mean × count, so adding or removing a value changes the total by that value."
+        ]
+      ],
+      "free": [
+        {
+          "q": "The mean of five numbers is 12. When a sixth number is added, the mean of the six numbers is 14. Find the sixth number.",
+          "marks": 2,
+          "commandTerm": "Find",
+          "markScheme": [
+            {
+              "point": "Finds the original total as 5 × 12 = 60",
+              "keywords": [
+                "60"
+              ]
+            },
+            {
+              "point": "Finds the new total as 6 × 14 = 84 and the sixth number as 24",
+              "keywords": [
+                "24"
+              ]
+            }
+          ],
+          "modelAnswer": "The five numbers total 5 × 12 = 60. The six numbers total 6 × 14 = 84. The sixth number is 84 − 60 = 24."
+        }
+      ]
+    },
+    {
+      "name": "Scatterplots",
+      "summary": "Reading two-variable data from a scatterplot, choosing a suitable model, and interpreting the slope, the intercept and individual points relative to a line of best fit.",
+      "notes": [
+        "In a line of best fit y = mx + b, the slope is the predicted change in y for each one-unit increase in x, and the intercept is the predicted y when x is 0.",
+        "Describe the shape before you pick a model: points rising in a straight band suggest a linear model, a curve that rises ever more steeply suggests an exponential model, and a curve that turns suggests a quadratic one.",
+        "A point above the line means the model underestimates that value, and a point below it means the model overestimates; the gap is the residual, actual value minus predicted value.",
+        "Predicting inside the range of the data is reasonable, but extrapolating far beyond it is not, and it can produce impossible answers such as negative times.",
+        "An association in a scatterplot is not proof that one variable causes the other, so do not read a causal claim into a strong trend.",
+        "Read the axis labels and scales carefully, including the units and any gridline worth more than 1, since a misread scale ruins an otherwise correct interpretation."
+      ],
+      "definitions": [
+        [
+          "Line of best fit",
+          "A straight line drawn through a scatterplot to model the overall trend, used to predict one variable from the other."
+        ],
+        [
+          "Association",
+          "The pattern linking two variables: positive when y tends to rise with x, negative when y tends to fall as x rises."
+        ],
+        [
+          "Extrapolation",
+          "Using a model to predict beyond the range of the data collected, which can give unreliable or impossible results."
+        ]
+      ],
+      "formulas": [
+        "Line of best fit: y = mx + b, with m the predicted change in y per unit of x",
+        "Residual = actual y value − predicted y value",
+        "Linear model: y = mx + b; exponential model: y = a·bˣ; quadratic model: y = ax² + bx + c"
+      ],
+      "mcq": [
+        {
+          "q": "For a scatterplot of hours studied x against test score y, the line of best fit is y = 4.5x + 52. What does the 4.5 represent?",
+          "options": [
+            "The predicted score for a student who studies for 0 hours",
+            "The predicted increase in score for each additional hour of study",
+            "The number of students in the sample",
+            "The highest score in the data set"
+          ],
+          "answer": 1,
+          "explanation": "The slope of a line of best fit is the predicted change in the output for each one-unit increase in the input, so each extra hour of study is associated with about 4.5 more points. The value 52 is the predicted score at 0 hours."
+        },
+        {
+          "q": "Using the model y = 4.5x + 52, what score does the line of best fit predict for a student who studies for 6 hours?",
+          "options": [
+            "52",
+            "58.5",
+            "74",
+            "79"
+          ],
+          "answer": 3,
+          "explanation": "Substituting x = 6 gives y = 4.5(6) + 52 = 27 + 52 = 79. The value 58.5 comes from forgetting to multiply by 6, and 52 is the intercept."
+        },
+        {
+          "q": "A scatterplot of a population over time curves upward ever more steeply, and no straight line fits the points well. Which model is most appropriate?",
+          "options": [
+            "An exponential model",
+            "A linear model with positive slope",
+            "A linear model with negative slope",
+            "No model can be fitted to the data"
+          ],
+          "answer": 0,
+          "explanation": "A curve that climbs at an increasing rate is the signature of exponential growth, where the quantity is multiplied by the same factor each period. A straight line would understate the later values badly."
+        },
+        {
+          "q": "At x = 10, a line of best fit predicts y = 97, but the actual data point is at y = 90. Which statement is true?",
+          "options": [
+            "The model underestimates the value by 7",
+            "The model is incorrect and must be redrawn",
+            "The model overestimates the value by 7",
+            "The point lies exactly on the line"
+          ],
+          "answer": 2,
+          "explanation": "The predicted value 97 is larger than the actual value 90, so the model overestimates by 7, and the residual is 90 − 97 = −7. A single point off the line is normal and does not invalidate a model."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does the slope of a line of best fit mean in context?",
+          "The predicted change in the y variable for each one-unit increase in the x variable."
+        ],
+        [
+          "Point sits above the line of best fit: what does that tell you?",
+          "The model underestimates that value, so the residual is positive."
+        ],
+        [
+          "Shape of data that suits an exponential model",
+          "A curve that rises more and more steeply, with no straight line fitting well."
+        ],
+        [
+          "Why is extrapolation risky?",
+          "The pattern may not continue outside the range of the data, and predictions can become impossible."
+        ]
+      ],
+      "free": [
+        {
+          "q": "For a group of runners, a scatterplot of x, the number of weekly training sessions, against y, the time in minutes to run 5 km, has the line of best fit y = −1.8x + 34. Interpret the slope and the y-intercept in context, and predict the time for a runner who trains 5 times a week.",
+          "marks": 3,
+          "commandTerm": "Interpret",
+          "markScheme": [
+            {
+              "point": "Interprets the slope as about 1.8 minutes faster for each extra weekly session",
+              "keywords": [
+                "1.8 min",
+                "1.8 minutes",
+                "faster",
+                "decrease",
+                "fewer minutes"
+              ]
+            },
+            {
+              "point": "Interprets 34 as the predicted time for a runner who does no training sessions",
+              "keywords": [
+                "34",
+                "no sessions",
+                "zero sessions",
+                "0 sessions"
+              ]
+            },
+            {
+              "point": "Predicts 25 minutes for 5 sessions",
+              "keywords": [
+                "25 min",
+                "25 minutes",
+                "= 25"
+              ]
+            }
+          ],
+          "modelAnswer": "The slope of −1.8 means that each additional weekly training session is associated with a predicted fall of 1.8 minutes in the 5 km time. The intercept of 34 is the predicted time, 34 minutes, for a runner who does no training sessions. For 5 sessions the model predicts y = −1.8(5) + 34 = −9 + 34 = 25 minutes."
+        },
+        {
+          "q": "Using the same model y = −1.8x + 34, explain why it should not be used to predict the 5 km time of a runner who trains 20 times a week.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Substitutes x = 20 to get a predicted time of −2 minutes",
+              "keywords": [
+                "−2",
+                "-2",
+                "negative"
+              ]
+            },
+            {
+              "point": "States that a negative time is impossible",
+              "keywords": [
+                "impossible",
+                "cannot be negative",
+                "can't be negative",
+                "no meaning",
+                "not possible"
+              ]
+            },
+            {
+              "point": "Identifies this as extrapolating beyond the range of the data",
+              "keywords": [
+                "extrapolat",
+                "outside the range",
+                "beyond the range",
+                "outside the data"
+              ]
+            }
+          ],
+          "modelAnswer": "Substituting x = 20 gives y = −1.8(20) + 34 = −36 + 34 = −2 minutes, and a running time cannot be negative. The problem is that 20 sessions a week lies far outside the range of training amounts the data covered, so using the line there is extrapolation. The real relationship almost certainly flattens out instead of continuing to fall by 1.8 minutes per session."
+        }
+      ]
+    },
+    {
+      "name": "Probability",
+      "summary": "Simple and conditional probability, reading probabilities from two-way tables, relative frequency from samples, and using a probability to predict an expected number of outcomes.",
+      "notes": [
+        "Probability is the number of favourable outcomes divided by the total number of equally likely outcomes, and it always lies between 0 and 1.",
+        "In a two-way table question, the hardest part is choosing the denominator: use the grand total for a plain probability, and a single row or column total for a conditional probability.",
+        "The phrase \"given that\" or \"of those who\" signals a conditional probability, so restrict yourself to that group before counting.",
+        "Sometimes it is quicker to find the probability of the opposite event and subtract from 1, especially with phrases such as \"at least one\".",
+        "To predict a count, multiply the probability by the number of trials, so a relative frequency of 0.175 over 1,000 spins predicts 175 results.",
+        "Leave answers as exact fractions or terminating decimals in the response box, since rounding a probability like 1/3 too early can lose the mark."
+      ],
+      "definitions": [
+        [
+          "Probability",
+          "A measure of how likely an event is, equal to favourable outcomes divided by total equally likely outcomes, between 0 and 1."
+        ],
+        [
+          "Conditional probability",
+          "The probability of an event given that another event has already happened, found by restricting the count to that group."
+        ],
+        [
+          "Relative frequency",
+          "The proportion of trials in which an outcome actually occurred, used as an estimate of its probability."
+        ]
+      ],
+      "formulas": [
+        "P(A) = number of favourable outcomes / total number of outcomes",
+        "P(not A) = 1 − P(A)",
+        "P(A given B) = n(A and B) / n(B)",
+        "Expected number of occurrences = probability × number of trials",
+        "Relative frequency = number of times the outcome occurred / number of trials"
+      ],
+      "mcq": [
+        {
+          "q": "A survey of 200 people included 120 adults and 80 children. Of the adults, 90 own a bicycle, and of the children, 60 own a bicycle. If one bicycle owner is chosen at random, what is the probability that the person is a child?",
+          "options": [
+            "0.3",
+            "0.4",
+            "0.5",
+            "0.75"
+          ],
+          "answer": 1,
+          "explanation": "The number of bicycle owners is 90 + 60 = 150, of whom 60 are children, so the probability is 60 ÷ 150 = 0.4. Using 200 as the denominator would give 0.3, which answers a different question."
+        },
+        {
+          "q": "A bag contains 4 red, 5 blue and 11 green marbles. One marble is drawn at random. What is the probability that it is not green?",
+          "options": [
+            "9/20",
+            "11/20",
+            "1/20",
+            "1/5"
+          ],
+          "answer": 0,
+          "explanation": "There are 20 marbles in total and 11 are green, so 9 are not green and the probability is 9/20. The same answer comes from 1 − 11/20 = 9/20."
+        },
+        {
+          "q": "In the survey above, with 120 adults of whom 90 own a bicycle, which expression gives the probability that a randomly chosen adult owns a bicycle?",
+          "options": [
+            "90/200",
+            "120/200",
+            "60/80",
+            "90/120"
+          ],
+          "answer": 3,
+          "explanation": "The question restricts attention to adults, so the denominator is the number of adults, 120, giving 90/120 = 0.75. The first expression is the probability of being an adult who owns a bicycle out of everyone surveyed."
+        },
+        {
+          "q": "A spinner was spun 400 times and landed on red 70 times. Based on this relative frequency, how many red results would you expect in 1,000 spins?",
+          "options": [
+            "140",
+            "170",
+            "175",
+            "250"
+          ],
+          "answer": 2,
+          "explanation": "The relative frequency is 70 ÷ 400 = 0.175, so in 1,000 spins the expected number is 0.175 × 1000 = 175."
+        }
+      ],
+      "flashcards": [
+        [
+          "Which total goes on the bottom for a conditional probability?",
+          "The total of the group named after \"given that\", a single row or column of the table."
+        ],
+        [
+          "P(at least one) in terms of the opposite event",
+          "1 − P(none)"
+        ],
+        [
+          "Probability 0.2 over 350 trials: expected count?",
+          "0.2 × 350 = 70"
+        ],
+        [
+          "Range of possible probability values",
+          "0 to 1 inclusive, where 0 is impossible and 1 is certain."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Of 300 commuters surveyed, 180 travel by train and 120 do not. Of those who travel by train, 45 also cycle part of the journey, and of those who do not travel by train, 24 cycle. Calculate the probability that a randomly chosen commuter cycles, and the probability that a commuter cycles given that they travel by train.",
+          "marks": 3,
+          "commandTerm": "Calculate",
+          "markScheme": [
+            {
+              "point": "Finds the total number who cycle as 69",
+              "keywords": [
+                "69",
+                "45 + 24",
+                "45+24"
+              ]
+            },
+            {
+              "point": "States P(cycles) = 69/300 = 0.23",
+              "keywords": [
+                "0.23",
+                "69/300",
+                "23%"
+              ]
+            },
+            {
+              "point": "States P(cycles given train) = 45/180 = 0.25",
+              "keywords": [
+                "0.25",
+                "45/180",
+                "25%",
+                "1/4"
+              ]
+            }
+          ],
+          "modelAnswer": "The number who cycle is 45 + 24 = 69 out of 300, so P(cycles) = 69 ÷ 300 = 0.23. For the conditional probability the denominator is only the train travellers, so P(cycles given train) = 45 ÷ 180 = 0.25. Cycling is slightly more common among train travellers than in the whole group."
+        },
+        {
+          "q": "A fair spinner has 8 equal sections numbered 1 to 8. Calculate the probability of landing on a number greater than 5, and the probability of landing on an even number greater than 5.",
+          "marks": 3,
+          "commandTerm": "Calculate",
+          "markScheme": [
+            {
+              "point": "Identifies the outcomes greater than 5 as 6, 7 and 8",
+              "keywords": [
+                "6, 7",
+                "6,7",
+                "three outcomes",
+                "3 outcomes"
+              ]
+            },
+            {
+              "point": "States P(greater than 5) = 3/8 = 0.375",
+              "keywords": [
+                "3/8",
+                "0.375"
+              ]
+            },
+            {
+              "point": "States P(even and greater than 5) = 2/8 = 0.25",
+              "keywords": [
+                "2/8",
+                "1/4",
+                "0.25"
+              ]
+            }
+          ],
+          "modelAnswer": "The numbers greater than 5 are 6, 7 and 8, so P(greater than 5) = 3/8 = 0.375. Of those, only 6 and 8 are even, so P(even and greater than 5) = 2/8 = 1/4 = 0.25. The second probability is smaller because its event is a subset of the first."
+        }
+      ]
+    },
+    {
+      "name": "Sample statistics and margin of error",
+      "summary": "Using a random sample to estimate a value for a population, interpreting a margin of error, and knowing which population the results can describe.",
+      "notes": [
+        "A sample statistic, such as the percentage of a sample who agree, is used to estimate a population parameter. The estimate is only trustworthy if the sample was selected at random from that population.",
+        "A margin of error gives a range of plausible values: an estimate of 62% with a margin of error of 4% suggests the true value is likely between 58% and 66%.",
+        "Larger random samples give smaller margins of error. Doubling the sample does not halve the margin, but bigger samples are always at least as precise.",
+        "Results can only be generalised to the population that was sampled. A random sample of ninth graders at one school says nothing reliable about all high school students in the country.",
+        "Samples of volunteers, people at one location, or anyone who chooses to reply can be biased, because those people may differ from the population in ways that matter.",
+        "On the SAT, answer choices that claim the true value is exactly the sample value, or certainly outside the interval, are usually wrong; the margin of error describes what is plausible."
+      ],
+      "definitions": [
+        [
+          "Population",
+          "The whole group that a study wants to draw conclusions about."
+        ],
+        [
+          "Margin of error",
+          "The amount added to and subtracted from a sample estimate to give a range of plausible values for the population."
+        ],
+        [
+          "Random sample",
+          "A sample chosen so that every member of the population has a chance of being selected, reducing selection bias."
+        ]
+      ],
+      "formulas": [
+        "Plausible interval = sample estimate ± margin of error"
+      ],
+      "mcq": [
+        {
+          "q": "A random sample of 400 students at a school finds that 62% prefer a later start time, with a margin of error of 4%. Which conclusion is best supported?",
+          "options": [
+            "Exactly 62% of all students prefer a later start",
+            "It is plausible that between 58% and 66% of all students at the school prefer a later start",
+            "Between 58% and 66% of all students in the country prefer a later start",
+            "At least 66% of students prefer a later start"
+          ],
+          "answer": 1,
+          "explanation": "The interval 62% ± 4% describes plausible values for the school's students only."
+        },
+        {
+          "q": "Which change would most likely reduce the margin of error of a survey?",
+          "options": [
+            "Surveying a larger random sample",
+            "Asking only volunteers",
+            "Surveying people in one place",
+            "Using a smaller sample"
+          ],
+          "answer": 0,
+          "explanation": "Larger random samples give more precise estimates."
+        },
+        {
+          "q": "A researcher surveys a random sample of ninth graders at one high school. To which group can the results be generalised?",
+          "options": [
+            "All high school students in the country",
+            "All students at the school",
+            "All teenagers",
+            "Ninth graders at that school"
+          ],
+          "answer": 3,
+          "explanation": "Results apply only to the population that was randomly sampled."
+        },
+        {
+          "q": "A website asks visitors to vote on whether they like a new design, and 80% say yes. Why is this a poor estimate for all users?",
+          "options": [
+            "The sample is too large",
+            "80% is too high to be true",
+            "People who choose to vote may differ from users who do not",
+            "Online surveys always have no margin of error"
+          ],
+          "answer": 2,
+          "explanation": "Self-selected samples are often biased."
+        }
+      ],
+      "flashcards": [
+        [
+          "What a margin of error tells you",
+          "A range of plausible values for the population: estimate ± margin."
+        ],
+        [
+          "Effect of sample size",
+          "Larger random samples give smaller margins of error."
+        ],
+        [
+          "Generalising results",
+          "Only to the population the random sample was drawn from."
+        ],
+        [
+          "Voluntary response bias",
+          "People who choose to respond can differ from the whole population."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A sports club surveys 50 people at its gym and finds that they exercise an average of 5 hours a week. Explain why this result should not be used to estimate exercise habits for the whole city, and suggest a better method.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States that the sample was not chosen at random from the city's population",
+              "keywords": [
+                "not random",
+                "random"
+              ]
+            },
+            {
+              "point": "Explains that gym users are likely to exercise more than typical residents, so the estimate is biased",
+              "keywords": [
+                "bias",
+                "more than",
+                "exercise more",
+                "gym users"
+              ]
+            },
+            {
+              "point": "States that results can only be generalised to the population sampled",
+              "keywords": [
+                "generali",
+                "population"
+              ]
+            },
+            {
+              "point": "Suggests a random sample of city residents",
+              "keywords": [
+                "random sample of",
+                "residents",
+                "city"
+              ]
+            }
+          ],
+          "modelAnswer": "The sample was not selected at random from the city's population, since everyone surveyed was already at a gym. Gym users probably exercise more than typical residents, so the estimate is biased upwards. Results can only be generalised to the population that was sampled, here people at that gym. A better method is to survey a random sample of residents from across the city."
+        }
+      ]
+    },
+    {
+      "name": "Evaluating statistical claims",
+      "summary": "Telling observational studies from experiments, and deciding when data supports a claim about cause and effect or a claim about a wider population.",
+      "notes": [
+        "In an observational study researchers record what people already do; in an experiment they assign the treatment. Only a well-designed experiment can show cause and effect.",
+        "Random assignment of subjects to treatment and control groups lets you conclude that the treatment caused a difference. Random sampling from a population lets you generalise to that population. A study can have one, both or neither.",
+        "Correlation is not causation: two variables can rise together because a third, confounding variable affects both, such as hot weather increasing both ice cream sales and swimming accidents.",
+        "If volunteers are randomly assigned to groups, a causal conclusion is justified, but only for people like those volunteers, not for everyone.",
+        "Look out for answer choices that go too far: 'proves', 'all people' or 'will cause' are rarely supported. The best answer usually limits the claim to what the design allows.",
+        "Control groups, placebo treatments and blinding make experiments fairer by making the groups as alike as possible except for the treatment."
+      ],
+      "definitions": [
+        [
+          "Observational study",
+          "A study in which researchers observe and measure variables without assigning any treatment."
+        ],
+        [
+          "Random assignment",
+          "Using chance to decide which subjects receive which treatment in an experiment."
+        ],
+        [
+          "Confounding variable",
+          "A variable that affects both the explanatory and response variables, making it look as if one causes the other."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Researchers find that students who eat breakfast have higher test scores than those who do not. The data comes from a survey of student habits. Which conclusion is appropriate?",
+          "options": [
+            "Eating breakfast causes higher scores",
+            "There is an association, but the study cannot show that breakfast causes higher scores",
+            "Skipping breakfast causes lower scores for all students",
+            "There is no relationship between breakfast and scores"
+          ],
+          "answer": 1,
+          "explanation": "This is observational, so only an association can be claimed."
+        },
+        {
+          "q": "Two hundred volunteers are randomly assigned to take a new sleep aid or a placebo. The sleep aid group sleeps longer on average. Which conclusion is best supported?",
+          "options": [
+            "The sleep aid causes longer sleep for all adults",
+            "The sleep aid has no effect",
+            "The sleep aid is likely to cause longer sleep for people similar to the volunteers",
+            "Longer sleep causes people to take the sleep aid"
+          ],
+          "answer": 2,
+          "explanation": "Random assignment supports cause and effect, but the volunteers were not a random sample, so generalising is limited."
+        },
+        {
+          "q": "Which design allows a conclusion about cause and effect that applies to a whole population?",
+          "options": [
+            "Random sampling from the population and random assignment to treatments",
+            "A survey of volunteers",
+            "An observational study of a random sample",
+            "An experiment with no control group"
+          ],
+          "answer": 0,
+          "explanation": "Random assignment supports causation; random sampling supports generalisation."
+        },
+        {
+          "q": "Cities with more fire stations have more fires each year. What is the most likely explanation?",
+          "options": [
+            "Fire stations cause fires",
+            "Fires cause fire stations to close",
+            "The data must be wrong",
+            "A confounding variable such as city size affects both"
+          ],
+          "answer": 3,
+          "explanation": "Bigger cities have both more fires and more fire stations."
+        }
+      ],
+      "flashcards": [
+        [
+          "Random assignment vs random sampling",
+          "Assignment supports cause and effect. Sampling supports generalising to a population."
+        ],
+        [
+          "Observational study conclusion",
+          "Association only, not causation."
+        ],
+        [
+          "Confounding variable",
+          "A third factor that affects both variables and creates a misleading link."
+        ],
+        [
+          "Words that usually signal a wrong answer",
+          "Proves, all people, always, will cause."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain the difference between an observational study and an experiment, and why only one of them can usually show cause and effect.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States that in an observational study researchers only observe or measure existing behaviour",
+              "keywords": [
+                "observ",
+                "measure",
+                "record"
+              ]
+            },
+            {
+              "point": "States that in an experiment researchers assign the treatment",
+              "keywords": [
+                "assign",
+                "impose",
+                "give"
+              ]
+            },
+            {
+              "point": "Explains that random assignment makes the groups alike except for the treatment",
+              "keywords": [
+                "random assign",
+                "randomly assign",
+                "alike",
+                "similar"
+              ]
+            },
+            {
+              "point": "Explains that observational studies may be affected by confounding variables",
+              "keywords": [
+                "confound",
+                "third variable",
+                "other factor"
+              ]
+            }
+          ],
+          "modelAnswer": "In an observational study researchers simply observe and measure what people already do, while in an experiment they assign the treatment to the subjects. When the treatment is randomly assigned, the groups are alike in every way except the treatment, so a difference in results can be put down to the treatment. In an observational study, confounding variables could explain the link, so it can show association but not cause and effect."
+        }
+      ]
+    }
+  ]
+}

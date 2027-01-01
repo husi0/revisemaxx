@@ -1,0 +1,1665 @@
+{
+  "slug": "dp-extended-essay",
+  "name": "Extended Essay",
+  "description": "The extended essay is an independent 4,000-word research project on a question you choose. These notes follow the current guide (first assessment May 2027), with its two research pathways, redesigned criteria and new reflection requirements.",
+  "level": "DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/extended-essay/",
+  "topics": [
+    {
+      "name": "Choosing a topic",
+      "summary": "How to pick a pathway, subject and topic that you care about and that can realistically be researched within 4,000 words.",
+      "notes": [
+        "The current EE guide (first assessment 2027) offers two pathways: a subject-focused essay in one DP subject, or an interdisciplinary essay that combines the lenses of two DP subjects.",
+        "The interdisciplinary pathway replaces the old world studies option, and both subjects must shape the analysis rather than one being decoration.",
+        "Language A and language B essays no longer have separate categories, so you simply frame the research within the subject's methods.",
+        "Choose a topic you are curious about, that you can access good sources or data for, and that is narrow enough to treat in depth within 4,000 words.",
+        "Choosing a subject you study in the DP is strongly advised, because you will already know its concepts, terminology and methods.",
+        "Check feasibility and ethics early with your supervisor: some topics need data you cannot collect safely or legally, or involve people or animals in ways the IB does not allow."
+      ],
+      "definitions": [
+        [
+          "Subject-focused pathway",
+          "An EE written within one DP subject, using that subject's concepts and methods to answer the research question."
+        ],
+        [
+          "Interdisciplinary pathway",
+          "An EE that brings together two DP subjects so that both shape the research question and analysis; it absorbs the former world studies EE."
+        ],
+        [
+          "Feasibility",
+          "Whether a topic can realistically be researched with the sources, data, time and word count available."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which option has been absorbed into the interdisciplinary pathway in the current EE guide?",
+          "options": [
+            "Language B category 3",
+            "World studies",
+            "Theory of knowledge essay",
+            "Group 4 project"
+          ],
+          "answer": 1,
+          "explanation": "The former world studies EE is now covered by the interdisciplinary pathway."
+        },
+        {
+          "q": "What is the maximum word count of the extended essay?",
+          "options": [
+            "1,600 words",
+            "2,500 words",
+            "3,000 words",
+            "4,000 words"
+          ],
+          "answer": 3,
+          "explanation": "The EE has a 4,000-word maximum."
+        },
+        {
+          "q": "Which topic is most suitable for an extended essay?",
+          "options": [
+            "The causes of all wars in the twentieth century",
+            "A general history of the internet",
+            "How effective was a specific 2019 city cycling scheme in reducing car use in its first two years?",
+            "Everything about climate change"
+          ],
+          "answer": 2,
+          "explanation": "It is narrow, specific and researchable in 4,000 words. The others are far too broad."
+        },
+        {
+          "q": "In an interdisciplinary EE, what is required of the two subjects?",
+          "options": [
+            "Both must shape the research question and analysis",
+            "One subject must be TOK",
+            "They must be from the same subject group",
+            "Each subject gets a separate 2,000-word essay"
+          ],
+          "answer": 0,
+          "explanation": "An interdisciplinary EE integrates two DP subjects so that both contribute to the argument."
+        }
+      ],
+      "flashcards": [
+        [
+          "Two EE pathways",
+          "Subject-focused (one DP subject) and interdisciplinary (two DP subjects)."
+        ],
+        [
+          "First assessment of the current EE guide",
+          "May 2027."
+        ],
+        [
+          "Three tests for a good topic",
+          "You are interested in it, it can be researched with available sources, and it is narrow enough for 4,000 words."
+        ],
+        [
+          "What changed for language EEs?",
+          "Language A and B essays no longer have categories."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain why a student should narrow a broad topic before writing their extended essay.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States that 4,000 words limits how much can be covered.",
+              "keywords": [
+                "4,000",
+                "4000",
+                "word"
+              ]
+            },
+            {
+              "point": "States that a narrow topic allows depth of analysis or argument.",
+              "keywords": [
+                "depth",
+                "detail",
+                "in-depth",
+                "analys"
+              ]
+            },
+            {
+              "point": "States that a narrow topic makes research feasible with available sources or data.",
+              "keywords": [
+                "feasib",
+                "source",
+                "data",
+                "manageable",
+                "realistic"
+              ]
+            }
+          ],
+          "modelAnswer": "The essay has a limit of 4,000 words, so a broad topic can only be covered on the surface. Narrowing it lets the student build a detailed, in-depth analysis and a focused argument. A narrower topic is also more feasible, because the student can find enough specific sources or collect the data needed to answer it properly."
+        }
+      ]
+    },
+    {
+      "name": "Research question",
+      "summary": "How to turn a topic into a focused, arguable research question that frames the whole essay.",
+      "notes": [
+        "The research question is the single question the essay sets out to answer; everything in the essay should help answer it.",
+        "A strong question is focused, clear and arguable, so it invites analysis and evaluation rather than a simple description or a yes or no answer.",
+        "Command phrases such as 'to what extent', 'how far' and 'how effectively' help build in room for evaluation.",
+        "The question is part of criterion A, Framework for the essay (6 marks), which looks at how well the topic, question, methods and structure are set up.",
+        "Expect to refine the question several times as you read and test it with your supervisor; a first draft question is rarely the final one.",
+        "Interdisciplinary questions need to show clearly how both subjects are needed to answer them."
+      ],
+      "definitions": [
+        [
+          "Research question",
+          "The precise, focused question that the extended essay aims to answer through research and argument."
+        ],
+        [
+          "Arguable",
+          "Open to reasoned debate, so that evidence can be weighed to reach a supported conclusion."
+        ],
+        [
+          "Criterion A: Framework for the essay",
+          "The criterion (6 marks) that assesses how the essay is set up, including the research question, methods and structure."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is the best extended essay research question?",
+          "options": [
+            "What is photosynthesis?",
+            "Is pollution bad?",
+            "Shakespeare's plays",
+            "To what extent does light intensity affect the rate of photosynthesis in Elodea at 25 °C?"
+          ],
+          "answer": 3,
+          "explanation": "It is focused, specific and allows analysis. The others are descriptive, vague or not questions."
+        },
+        {
+          "q": "Under which criterion is the research question mainly assessed in the current guide?",
+          "options": [
+            "Criterion A: Framework for the essay",
+            "Criterion C: Analysis and line of argument",
+            "Criterion E: Reflection",
+            "Criterion D: Discussion and evaluation"
+          ],
+          "answer": 0,
+          "explanation": "Criterion A looks at how the essay is framed, which includes the research question."
+        },
+        {
+          "q": "Why is 'Was the Treaty of Versailles unfair?' weaker than 'To what extent was the Treaty of Versailles responsible for German economic instability between 1919 and 1923?'",
+          "options": [
+            "It is too long",
+            "It is too broad and invites a yes or no answer",
+            "It uses a historical event",
+            "It cannot be researched at all"
+          ],
+          "answer": 1,
+          "explanation": "The second question narrows the focus and builds in evaluation with 'to what extent'."
+        },
+        {
+          "q": "When should a research question usually be finalised?",
+          "options": [
+            "Before any reading at all",
+            "Only after the viva voce",
+            "After initial research and discussion with the supervisor",
+            "It must never change once written"
+          ],
+          "answer": 2,
+          "explanation": "Questions are refined after early reading and supervisor feedback, then fixed before the main writing."
+        }
+      ],
+      "flashcards": [
+        [
+          "Features of a strong RQ",
+          "Focused, clear, arguable and researchable within 4,000 words."
+        ],
+        [
+          "Useful RQ openings",
+          "To what extent, how far, how effectively, how significant."
+        ],
+        [
+          "Criterion A (2027 guide)",
+          "Framework for the essay, 6 marks."
+        ],
+        [
+          "Interdisciplinary RQ check",
+          "Does answering it really need both subjects?"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Evaluate the research question 'How does social media affect teenagers?' and suggest an improved version.",
+          "marks": 4,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Identifies that it is too broad or vague.",
+              "keywords": [
+                "broad",
+                "vague",
+                "general",
+                "unfocused"
+              ]
+            },
+            {
+              "point": "Notes that key terms such as which platform, which effect or which group are undefined.",
+              "keywords": [
+                "platform",
+                "which",
+                "defin",
+                "specific"
+              ]
+            },
+            {
+              "point": "Notes a strength, such as being relevant or open-ended.",
+              "keywords": [
+                "relevant",
+                "open",
+                "interesting",
+                "strength"
+              ]
+            },
+            {
+              "point": "Suggests a narrower, arguable question with a clear scope.",
+              "keywords": [
+                "to what extent",
+                "how far",
+                "how effectively"
+              ]
+            }
+          ],
+          "modelAnswer": "The question has a strength in that it is relevant and open, but it is far too broad: it does not say which platform, which effect or which group of teenagers it means, so it cannot be answered in depth in 4,000 words. A better version would be: 'To what extent is daily Instagram use linked to reported sleep quality among 16 to 18-year-olds at one school?' This version is specific, measurable and invites evaluation."
+        }
+      ]
+    },
+    {
+      "name": "Research methods",
+      "summary": "How to gather and evaluate evidence using methods suited to your subject, while following ethical and academic integrity rules.",
+      "notes": [
+        "Methods should fit the subject: experiments in the sciences, source analysis in history, close reading in literature, data or surveys in the human sciences.",
+        "Primary research collects new data (experiments, surveys, interviews), while secondary research uses existing published sources; many essays use both.",
+        "Evaluate every source for reliability, relevance, date, purpose and possible bias, and say in the essay why your sources can be trusted.",
+        "Criterion B, Knowledge and understanding (6 marks), rewards accurate subject knowledge, correct terminology and well-chosen sources.",
+        "Follow the IB ethical guidelines: get informed consent, protect privacy, and avoid any experiment that causes harm to people or animals.",
+        "Reference every source consistently and keep notes of where ideas came from; academic misconduct can lead to no grade being awarded."
+      ],
+      "definitions": [
+        [
+          "Primary research",
+          "Research that collects new data first-hand, for example through an experiment, survey or interview."
+        ],
+        [
+          "Secondary source",
+          "Existing material produced by others, such as books, journal articles or reports, that comments on or analyses a topic."
+        ],
+        [
+          "Criterion B: Knowledge and understanding",
+          "The criterion (6 marks) that assesses subject knowledge, use of terminology and the selection and use of sources."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is an example of primary research?",
+          "options": [
+            "Reading a journal article",
+            "Summarising a textbook chapter",
+            "Running your own titration experiment",
+            "Quoting a newspaper editorial"
+          ],
+          "answer": 2,
+          "explanation": "Collecting your own data first-hand is primary research."
+        },
+        {
+          "q": "Which question is most useful when evaluating a source?",
+          "options": [
+            "Who wrote it, when and for what purpose?",
+            "How long is it?",
+            "Is it in colour?",
+            "Was it the first result online?"
+          ],
+          "answer": 0,
+          "explanation": "Authorship, date and purpose help judge reliability and possible bias."
+        },
+        {
+          "q": "A student plans a survey of classmates for a psychology EE. What must they obtain first?",
+          "options": [
+            "A grade from the examiner",
+            "Informed consent from participants",
+            "A published textbook",
+            "Approval from every DP teacher"
+          ],
+          "answer": 1,
+          "explanation": "Ethical guidelines require informed consent and protection of participants."
+        },
+        {
+          "q": "How many marks is criterion B, Knowledge and understanding, worth in the current guide?",
+          "options": [
+            "4",
+            "8",
+            "10",
+            "6"
+          ],
+          "answer": 3,
+          "explanation": "Criterion B is worth 6 marks."
+        }
+      ],
+      "flashcards": [
+        [
+          "Primary vs secondary research",
+          "Primary: you collect new data. Secondary: you use sources others produced."
+        ],
+        [
+          "Source evaluation checklist",
+          "Author, date, purpose, audience, evidence used, possible bias."
+        ],
+        [
+          "Key ethical rules",
+          "Informed consent, privacy, no harm to people or animals."
+        ],
+        [
+          "Criterion B (2027 guide)",
+          "Knowledge and understanding, 6 marks."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain why evaluating sources is important in an extended essay.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States that sources may be unreliable or biased.",
+              "keywords": [
+                "bias",
+                "unreliable",
+                "reliab"
+              ]
+            },
+            {
+              "point": "States that evaluation strengthens the argument or conclusions.",
+              "keywords": [
+                "argument",
+                "conclusion",
+                "support",
+                "strength"
+              ]
+            },
+            {
+              "point": "Links evaluation to assessment, such as criterion B or D, or to showing understanding.",
+              "keywords": [
+                "criterion",
+                "knowledge and understanding",
+                "discussion and evaluation",
+                "understanding"
+              ]
+            }
+          ],
+          "modelAnswer": "Sources differ in reliability, and some may be biased or out of date, so using them without question can weaken the essay. Evaluating them shows which evidence deserves more weight, which makes the argument and conclusion stronger. It also shows the examiner that the student understands the topic and its research, which is rewarded under knowledge and understanding and under discussion and evaluation."
+        }
+      ]
+    },
+    {
+      "name": "Writing",
+      "summary": "How to structure, argue and present a formal 4,000-word essay that meets the analysis and evaluation criteria.",
+      "notes": [
+        "A typical structure is a title page, contents page, introduction, body sections, conclusion and a list of references; subject guidance may add methods or data sections.",
+        "The current criteria total 30 marks: A Framework for the essay (6), B Knowledge and understanding (6), C Analysis and line of argument (6), D Discussion and evaluation (8) and E Reflection (4).",
+        "Criterion C rewards analysis that builds a clear, coherent line of argument which answers the research question.",
+        "Criterion D, the largest criterion, rewards a discussion that weighs evidence, considers other views, recognises limitations and reaches a supported conclusion.",
+        "Write in a formal academic register, use subject terminology accurately and keep every section focused on the research question.",
+        "The word limit is strict: examiners do not read beyond 4,000 words, while tables, charts, references and the reflection form do not count."
+      ],
+      "definitions": [
+        [
+          "Line of argument",
+          "The clear, logical thread that runs through the essay and leads to a conclusion answering the research question."
+        ],
+        [
+          "Criterion D: Discussion and evaluation",
+          "The criterion (8 marks) that rewards weighing evidence, recognising limitations and reaching reasoned conclusions."
+        ],
+        [
+          "Academic register",
+          "Formal, precise and objective writing style suited to scholarly work."
+        ]
+      ],
+      "formulas": [
+        "Total EE marks = A (6) + B (6) + C (6) + D (8) + E (4) = 30"
+      ],
+      "mcq": [
+        {
+          "q": "Which criterion carries the most marks in the current EE guide?",
+          "options": [
+            "Framework for the essay",
+            "Reflection",
+            "Discussion and evaluation",
+            "Knowledge and understanding"
+          ],
+          "answer": 2,
+          "explanation": "Discussion and evaluation is worth 8 marks; the others are 6 or 4."
+        },
+        {
+          "q": "What is the total number of marks available for the EE under the current criteria?",
+          "options": [
+            "30",
+            "34",
+            "36",
+            "40"
+          ],
+          "answer": 0,
+          "explanation": "6 + 6 + 6 + 8 + 4 = 30."
+        },
+        {
+          "q": "Which of these counts towards the 4,000-word limit?",
+          "options": [
+            "The bibliography",
+            "The main body text, including quotations",
+            "The contents page",
+            "Data tables"
+          ],
+          "answer": 1,
+          "explanation": "The introduction, body, conclusion and quotations count; contents, tables, references and the reflection form do not."
+        },
+        {
+          "q": "What does criterion C, Analysis and line of argument, mainly reward?",
+          "options": [
+            "Correct referencing style",
+            "The length of the bibliography",
+            "The number of graphs",
+            "A coherent argument built from analysis that answers the research question"
+          ],
+          "answer": 3,
+          "explanation": "Criterion C focuses on analysis and a clear, logical argument."
+        }
+      ],
+      "flashcards": [
+        [
+          "The five EE criteria (2027 guide)",
+          "A Framework for the essay 6, B Knowledge and understanding 6, C Analysis and line of argument 6, D Discussion and evaluation 8, E Reflection 4."
+        ],
+        [
+          "What happens after 4,000 words?",
+          "Examiners stop reading, so anything after the limit earns nothing."
+        ],
+        [
+          "What makes a good conclusion?",
+          "It answers the research question, follows from the evidence, and notes limitations and unresolved questions."
+        ],
+        [
+          "Viva voce",
+          "The short closing interview with the supervisor after the final essay is handed in."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe how a student can score well on criterion D, Discussion and evaluation.",
+          "marks": 4,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Weighs the strength of evidence or sources.",
+              "keywords": [
+                "weigh",
+                "strength",
+                "evidence",
+                "reliab"
+              ]
+            },
+            {
+              "point": "Considers alternative views or interpretations.",
+              "keywords": [
+                "alternative",
+                "other view",
+                "counter",
+                "interpretation",
+                "perspective"
+              ]
+            },
+            {
+              "point": "Recognises limitations of the research or methods.",
+              "keywords": [
+                "limitation",
+                "weakness",
+                "uncertain",
+                "error"
+              ]
+            },
+            {
+              "point": "Reaches a reasoned conclusion that answers the research question.",
+              "keywords": [
+                "conclu",
+                "answer",
+                "research question"
+              ]
+            }
+          ],
+          "modelAnswer": "The student should weigh the strength of the evidence rather than simply presenting it, explaining which sources or results are most reliable and why. They should consider alternative interpretations or counterarguments and respond to them. They should openly recognise the limitations of their methods or data, such as a small sample. Finally, they should reach a reasoned conclusion that directly answers the research question and follows from the discussion."
+        }
+      ]
+    },
+    {
+      "name": "Reflection (RPF)",
+      "summary": "How reflection works in the current EE: the RPPF has been replaced by the Reflection and Progress Form, with one reflective statement assessed under criterion E.",
+      "notes": [
+        "For first assessment 2027 the old Reflections on Planning and Progress Form (RPPF) is replaced by the Reflection and Progress Form (RPF).",
+        "You still have three mandatory reflection sessions with your supervisor: an initial session, an interim session and the final viva voce.",
+        "Instead of three written reflections, you write one reflective statement of up to 500 words, completed after the viva voce.",
+        "The statement focuses on your growth as a learner: the skills you developed, how you overcame setbacks and how you could transfer those skills to future work.",
+        "Reflection is assessed by criterion E, Reflection (4 marks), which replaced the old criterion E, Engagement (6 marks).",
+        "Keeping a research journal or reflection space throughout the process makes the final statement much easier and more specific."
+      ],
+      "definitions": [
+        [
+          "Reflection and Progress Form (RPF)",
+          "The form in the current EE guide that records the reflection sessions and holds the student's single reflective statement; it replaces the RPPF."
+        ],
+        [
+          "Viva voce",
+          "The final reflection session: a short interview with the supervisor after the essay is completed."
+        ],
+        [
+          "Criterion E: Reflection",
+          "The criterion (4 marks) that assesses the reflective statement, focusing on growth, skills development and transfer."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What replaces the RPPF for EEs first assessed in 2027?",
+          "options": [
+            "The TOK planning form",
+            "The Reflection and Progress Form (RPF)",
+            "The CAS portfolio",
+            "A recorded presentation"
+          ],
+          "answer": 1,
+          "explanation": "The current guide uses the Reflection and Progress Form."
+        },
+        {
+          "q": "When is the reflective statement written in the current EE?",
+          "options": [
+            "Before choosing a topic",
+            "After the first session only",
+            "Halfway through the research",
+            "After the viva voce"
+          ],
+          "answer": 3,
+          "explanation": "One reflective statement is written at the end, after the viva voce."
+        },
+        {
+          "q": "How many marks is criterion E, Reflection, worth?",
+          "options": [
+            "4",
+            "6",
+            "8",
+            "2"
+          ],
+          "answer": 0,
+          "explanation": "Criterion E is now worth 4 marks; the old Engagement criterion was worth 6."
+        },
+        {
+          "q": "What should the reflective statement mainly focus on?",
+          "options": [
+            "A summary of the essay's findings",
+            "A list of sources used",
+            "The student's growth, skills development and how skills transfer",
+            "Praise for the supervisor"
+          ],
+          "answer": 2,
+          "explanation": "The current guide shifts reflection towards growth and transferable skills."
+        }
+      ],
+      "flashcards": [
+        [
+          "RPPF vs RPF",
+          "RPPF: old form with three written reflections. RPF: new form with one reflective statement after the viva voce."
+        ],
+        [
+          "Three reflection sessions",
+          "Initial, interim, viva voce."
+        ],
+        [
+          "Reflective statement length",
+          "Up to 500 words."
+        ],
+        [
+          "Old vs new criterion E",
+          "Old: Engagement, 6 marks. New: Reflection, 4 marks."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline what a strong EE reflective statement should include under the current guide.",
+          "marks": 4,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Describes specific skills developed during the research.",
+              "keywords": [
+                "skill",
+                "research skill",
+                "time management",
+                "develop"
+              ]
+            },
+            {
+              "point": "Discusses challenges or setbacks and how they were handled.",
+              "keywords": [
+                "challeng",
+                "setback",
+                "difficult",
+                "problem",
+                "overc"
+              ]
+            },
+            {
+              "point": "Shows personal growth or change in thinking.",
+              "keywords": [
+                "growth",
+                "grew",
+                "learned",
+                "learnt",
+                "changed"
+              ]
+            },
+            {
+              "point": "Explains how skills could transfer to future study or work.",
+              "keywords": [
+                "transfer",
+                "future",
+                "univers",
+                "apply"
+              ]
+            }
+          ],
+          "modelAnswer": "A strong statement names specific skills the student developed, such as evaluating sources or managing time over several months. It explains a real challenge, for example a failed experiment or a research question that had to be narrowed, and how the student responded. It shows how the student's thinking changed and what they learned about themselves as a researcher. It ends by explaining how these skills will transfer to university study or future projects."
+        }
+      ]
+    },
+    {
+      "name": "E1 The new model and the criteria",
+      "summary": "What the examiner looks for.",
+      "notes": [
+        "The essay has up to 4,000 words and is marked out of 30 by an external examiner.",
+        "Criteria: A framework for the essay (6), B knowledge and understanding (6), C analysis and line of argument (6), D discussion and evaluation (8), E reflection (4).",
+        "Two pathways: subject-focused (one DP subject) or interdisciplinary (two subjects).",
+        "Together with TOK the essay can add up to 3 points to the diploma. A grade E in either is a failing condition.",
+        "You have a supervisor and three reflection sessions. The last is the viva voce, a short interview.",
+        "The IB suggests about 40 hours of student work.",
+        "November 2026 was the last session of the old model, which was marked out of 34. Do not use old rubrics."
+      ],
+      "definitions": [
+        [
+          "Interdisciplinary",
+          "Using two subjects together."
+        ],
+        [
+          "Viva voce",
+          "A short final interview with the supervisor."
+        ],
+        [
+          "Criterion",
+          "A standard used for marking."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "How many marks does the new extended essay have?",
+          "options": [
+            "20",
+            "30",
+            "34",
+            "100"
+          ],
+          "answer": 1,
+          "explanation": "The old model had 34."
+        },
+        {
+          "q": "Which criterion has the most marks?",
+          "options": [
+            "Discussion and evaluation",
+            "Reflection",
+            "Framework for the essay",
+            "Knowledge and understanding"
+          ],
+          "answer": 0,
+          "explanation": "It has 8 marks."
+        },
+        {
+          "q": "How many bonus points can the essay and TOK give together?",
+          "options": [
+            "Up to 1",
+            "Up to 7",
+            "Up to 10",
+            "Up to 3"
+          ],
+          "answer": 3,
+          "explanation": "They depend on both grades."
+        },
+        {
+          "q": "What is the interdisciplinary pathway?",
+          "options": [
+            "An essay by two students",
+            "An essay with no subject",
+            "An essay that uses two DP subjects",
+            "Two essays"
+          ],
+          "answer": 2,
+          "explanation": "It replaced world studies as a wider route."
+        },
+        {
+          "q": "Your school gives you a rubric out of 34 for May 2027. What should you do?",
+          "options": [
+            "Follow it",
+            "Ask for the new guide",
+            "Average the two",
+            "Ignore all rubrics"
+          ],
+          "answer": 1,
+          "explanation": "The old model is no longer used."
+        },
+        {
+          "q": "What is the word limit?",
+          "options": [
+            "4,000 words",
+            "1,600 words",
+            "2,000 words",
+            "6,000 words"
+          ],
+          "answer": 0,
+          "explanation": "Examiners do not read beyond it."
+        }
+      ],
+      "flashcards": [
+        [
+          "Five criteria",
+          "Framework, knowledge, analysis, discussion and evaluation, reflection."
+        ],
+        [
+          "Marks for A to E",
+          "6, 6, 6, 8 and 4."
+        ],
+        [
+          "Number of reflection sessions",
+          "Three, with the viva voce at the end."
+        ],
+        [
+          "What a supervisor may do",
+          "Guide and comment on one draft, but not edit it."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain the difference between criteria C and D.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Criterion C",
+              "keywords": [
+                "analys",
+                "argument"
+              ]
+            },
+            {
+              "point": "Criterion D",
+              "keywords": [
+                "evaluat",
+                "limit"
+              ]
+            }
+          ],
+          "modelAnswer": "Criterion C looks at how well you analyse findings and build a line of argument. Criterion D looks at how you discuss their meaning and evaluate the strengths and limits of the research."
+        },
+        {
+          "q": "Outline two reasons to choose a subject that you study at HL.",
+          "marks": 2,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Knowledge",
+              "keywords": [
+                "knowledge",
+                "terms"
+              ]
+            },
+            {
+              "point": "Method",
+              "keywords": [
+                "method"
+              ]
+            }
+          ],
+          "modelAnswer": "You already have knowledge and know the terms. You have also practised the research method of the subject."
+        },
+        {
+          "q": "Discuss whether an interdisciplinary essay is harder than a subject essay.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Harder",
+              "keywords": [
+                "two"
+              ]
+            },
+            {
+              "point": "Benefit",
+              "keywords": [
+                "real",
+                "complex"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "It needs concepts and methods from two subjects, and they must work together. It can also fit a real and complex problem better. I conclude that it is harder to plan, but a good choice when the question truly needs both."
+        }
+      ],
+      "syllabus": "First assessment May 2027."
+    },
+    {
+      "name": "E2 From topic to research question",
+      "summary": "Narrow, clear and possible.",
+      "notes": [
+        "Start with interest, then read for a few days before you decide.",
+        "Test a topic: is there enough evidence? Is it safe, legal and ethical? Can it be done in 4,000 words?",
+        "A research question is one focused question. It names what, where, when or which case.",
+        "Good stems: to what extent, how far, how does, what is the effect of.",
+        "Avoid questions that are too broad, answered by one fact or based on the future.",
+        "Changing the question as you learn more is normal.",
+        "Write down why it is worth asking."
+      ],
+      "definitions": [
+        [
+          "Research question",
+          "The focused question that the whole essay answers."
+        ],
+        [
+          "Feasible",
+          "Possible with the time and tools you have."
+        ],
+        [
+          "Preliminary reading",
+          "Early reading to get an overview before the question is fixed."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which question is best?",
+          "options": [
+            "How is traffic?",
+            "Will cars exist in 2100?",
+            "To what extent did the 2019 bus lanes reduce travel time on one Baku avenue?",
+            "Is Baku big?"
+          ],
+          "answer": 2,
+          "explanation": "It has a case, a time and a measure."
+        },
+        {
+          "q": "Why is When did the war begin? a poor question?",
+          "options": [
+            "It is too hard",
+            "One fact answers it",
+            "It is unethical",
+            "It is too long"
+          ],
+          "answer": 1,
+          "explanation": "There is nothing to argue."
+        },
+        {
+          "q": "A student wants to test a new drug on classmates. What is wrong?",
+          "options": [
+            "It is unsafe and unethical",
+            "It is too short",
+            "It has no subject",
+            "It is too cheap"
+          ],
+          "answer": 0,
+          "explanation": "Such a study would not be allowed."
+        },
+        {
+          "q": "What should you do first?",
+          "options": [
+            "Write the conclusion",
+            "Design the title page",
+            "Count words",
+            "Read widely on an area that interests you"
+          ],
+          "answer": 3,
+          "explanation": "Reading shows what is possible."
+        },
+        {
+          "q": "How can you narrow Women in films?",
+          "options": [
+            "Add more countries",
+            "Remove the films",
+            "Choose two films and one technique",
+            "Write 10,000 words"
+          ],
+          "answer": 2,
+          "explanation": "Case, time and method make it smaller."
+        },
+        {
+          "q": "Is it wrong to change the question later?",
+          "options": [
+            "Yes, always",
+            "No, if evidence leads you to a better one",
+            "Yes, it costs marks",
+            "Only in science"
+          ],
+          "answer": 1,
+          "explanation": "Note the change for your reflection."
+        }
+      ],
+      "flashcards": [
+        [
+          "Five tests for a topic",
+          "Interest, evidence, safety, ethics and size."
+        ],
+        [
+          "Good question stems",
+          "To what extent, how does, what is the effect of."
+        ],
+        [
+          "Ways to narrow a topic",
+          "By place, time, group, case or method."
+        ],
+        [
+          "Scope",
+          "The limits of what an essay will cover."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Narrow this topic into a research question: social media and sleep.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Group",
+              "keywords": [
+                "students",
+                "year"
+              ]
+            },
+            {
+              "point": "Measure",
+              "keywords": [
+                "hours",
+                "minutes"
+              ]
+            },
+            {
+              "point": "Stem",
+              "keywords": [
+                "to what extent",
+                "how",
+                "what is the effect"
+              ]
+            }
+          ],
+          "modelAnswer": "To what extent is evening use of short-video apps linked with hours of sleep among 16-year-old students at one school?"
+        },
+        {
+          "q": "Explain why a question must fit the subject in which it is registered.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Method",
+              "keywords": [
+                "method"
+              ]
+            },
+            {
+              "point": "Criteria",
+              "keywords": [
+                "marks",
+                "examiner"
+              ]
+            }
+          ],
+          "modelAnswer": "The examiner expects the concepts and method of that subject. A history question in an economics essay loses marks because it does not use economic theory."
+        },
+        {
+          "q": "Suggest how to check in one hour whether a topic is feasible.",
+          "marks": 3,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Search",
+              "keywords": [
+                "search"
+              ]
+            },
+            {
+              "point": "Sources",
+              "keywords": [
+                "source"
+              ]
+            },
+            {
+              "point": "Data",
+              "keywords": [
+                "data"
+              ]
+            }
+          ],
+          "modelAnswer": "Search a library catalogue and one academic database. Try to find five good sources. Check if the data you need is open or can be collected in a month."
+        }
+      ],
+      "syllabus": "Criterion A."
+    },
+    {
+      "name": "E3 Sources, methods and ethics",
+      "summary": "Finding evidence that you can trust.",
+      "notes": [
+        "Primary research creates data: experiments, interviews, surveys, fieldwork, close reading of texts. Secondary research uses the work of others.",
+        "Subjects differ: a literature essay is based on the text, a physics essay on data or theory.",
+        "Judge sources by author, purpose, date, evidence and place of publication.",
+        "Keep a research log: source, page, key idea, your comment.",
+        "Use quotation marks for exact words. Paraphrase still needs a reference.",
+        "Pick one citation style and use it everywhere. AI tools must be cited if used, and they may not write the essay for you.",
+        "Ethics: consent, privacy, no harm, honest data."
+      ],
+      "definitions": [
+        [
+          "Primary source",
+          "First-hand material or data."
+        ],
+        [
+          "Citation",
+          "A note that shows where an idea or quote comes from."
+        ],
+        [
+          "Plagiarism",
+          "Using the words or ideas of others as your own."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is primary research?",
+          "options": [
+            "Your own interviews with six shop owners",
+            "A textbook chapter",
+            "A review article",
+            "An encyclopedia"
+          ],
+          "answer": 0,
+          "explanation": "You create the data."
+        },
+        {
+          "q": "Does a paraphrase need a reference?",
+          "options": [
+            "Yes, the idea is not yours",
+            "No, the words are new",
+            "Only in science",
+            "Only if it is long"
+          ],
+          "answer": 0,
+          "explanation": "Ideas belong to authors too."
+        },
+        {
+          "q": "Which source is likely to be strongest for a biology essay?",
+          "options": [
+            "An advert",
+            "An anonymous post",
+            "A film",
+            "A peer-reviewed article"
+          ],
+          "answer": 3,
+          "explanation": "Experts have checked it."
+        },
+        {
+          "q": "What should a research log contain?",
+          "options": [
+            "Only titles",
+            "Only your mood",
+            "Source, page, key idea and your comment",
+            "Only dates"
+          ],
+          "answer": 2,
+          "explanation": "It saves hours later."
+        },
+        {
+          "q": "An AI tool wrote one paragraph that you copied without saying so. What is this?",
+          "options": [
+            "Good time use",
+            "Academic misconduct",
+            "Paraphrase",
+            "Primary research"
+          ],
+          "answer": 1,
+          "explanation": "The work must be your own."
+        },
+        {
+          "q": "What must you do before an interview?",
+          "options": [
+            "Record in secret",
+            "Promise money",
+            "Explain the aim and get consent",
+            "Publish the name"
+          ],
+          "answer": 2,
+          "explanation": "People can say no."
+        }
+      ],
+      "flashcards": [
+        [
+          "CRAAP test",
+          "Currency, relevance, authority, accuracy and purpose."
+        ],
+        [
+          "Common citation styles",
+          "MLA, APA, Chicago and Harvard."
+        ],
+        [
+          "Triangulation",
+          "Checking a point with several kinds of evidence."
+        ],
+        [
+          "Bibliography",
+          "The list of sources used."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Evaluate a government website as a source for an essay on unemployment.",
+          "marks": 3,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Strength",
+              "keywords": [
+                "data",
+                "official"
+              ]
+            },
+            {
+              "point": "Limit",
+              "keywords": [
+                "definition",
+                "interest"
+              ]
+            },
+            {
+              "point": "Use",
+              "keywords": [
+                "compare"
+              ]
+            }
+          ],
+          "modelAnswer": "It gives official data over many years. But the state has an interest in low numbers, and its definition may leave out people who stopped looking for work. I would compare it with an international source."
+        },
+        {
+          "q": "Outline a plan for a survey of 40 students.",
+          "marks": 4,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Questions",
+              "keywords": [
+                "question"
+              ]
+            },
+            {
+              "point": "Sample",
+              "keywords": [
+                "sample"
+              ]
+            },
+            {
+              "point": "Consent",
+              "keywords": [
+                "consent"
+              ]
+            },
+            {
+              "point": "Test",
+              "keywords": [
+                "pilot",
+                "test"
+              ]
+            }
+          ],
+          "modelAnswer": "Write ten short, neutral questions. Test them with three people. Choose a sample from each year group. Get consent and collect no names."
+        },
+        {
+          "q": "Explain how a research log helps to avoid plagiarism.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Mark",
+              "keywords": [
+                "quotation",
+                "exact words"
+              ]
+            },
+            {
+              "point": "Reference",
+              "keywords": [
+                "page",
+                "source"
+              ]
+            }
+          ],
+          "modelAnswer": "It marks which notes are the exact words of an author and which are your own. Each note has a source and page, so you can add the reference at once."
+        }
+      ],
+      "syllabus": "Criteria A and B."
+    },
+    {
+      "name": "E4 Writing: structure and argument",
+      "summary": "From notes to a convincing essay.",
+      "notes": [
+        "Required parts: title page, contents page, introduction, body, conclusion and references.",
+        "The introduction gives the question, why it matters, the scope and the approach.",
+        "The body is an argument in sections. Each section answers part of the question.",
+        "Analysis: what does the evidence show? Discussion: what does it mean, and are there other explanations?",
+        "Evaluation: how strong are the sources, method and findings?",
+        "The conclusion answers the question and brings no new evidence. It may name open questions.",
+        "Give graphs and tables a number, title and source. Appendices are not marked, so keep key points in the essay."
+      ],
+      "definitions": [
+        [
+          "Line of argument",
+          "The chain of reasoning that leads from question to conclusion."
+        ],
+        [
+          "Appendix",
+          "Extra material placed after the essay."
+        ],
+        [
+          "Limitation",
+          "A weakness that affects how far results can be trusted."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What belongs in a conclusion?",
+          "options": [
+            "New data",
+            "A story about your life",
+            "The answer to the question based on the evidence",
+            "A list of all sources"
+          ],
+          "answer": 2,
+          "explanation": "It should match the argument."
+        },
+        {
+          "q": "Where should an important table go?",
+          "options": [
+            "In the appendix only",
+            "In the body",
+            "On the title page",
+            "In an email"
+          ],
+          "answer": 1,
+          "explanation": "Examiners need not read appendices."
+        },
+        {
+          "q": "Which sentence shows evaluation?",
+          "options": [
+            "As all six interviews were in one shop, the result may not hold for others",
+            "I did six interviews",
+            "The shop is blue",
+            "Interviews are common"
+          ],
+          "answer": 0,
+          "explanation": "It judges the strength of evidence."
+        },
+        {
+          "q": "What is wrong with a body that lists facts by source?",
+          "options": [
+            "It is too short",
+            "It has references",
+            "It uses sections",
+            "It has no line of argument"
+          ],
+          "answer": 3,
+          "explanation": "Organize by idea."
+        },
+        {
+          "q": "What is the function of the introduction?",
+          "options": [
+            "To thank friends",
+            "To give the full results",
+            "To give question, scope and approach",
+            "To list weaknesses only"
+          ],
+          "answer": 2,
+          "explanation": "The reader learns where the essay is going."
+        },
+        {
+          "q": "Which phrase starts a discussion of another explanation?",
+          "options": [
+            "It is clear to all",
+            "This change could also be due to",
+            "In conclusion",
+            "Table 3 shows"
+          ],
+          "answer": 1,
+          "explanation": "It opens an alternative."
+        }
+      ],
+      "flashcards": [
+        [
+          "Required parts of the essay",
+          "Title page, contents, introduction, body, conclusion and references."
+        ],
+        [
+          "Topic sentence",
+          "The first sentence of a paragraph, which gives its point."
+        ],
+        [
+          "Counterargument",
+          "A reasoned view against yours."
+        ],
+        [
+          "Signpost",
+          "A phrase that tells the reader where the argument goes next."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a paragraph opening that links analysis to the question on bus lanes and travel time.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Finding",
+              "keywords": [
+                "minutes",
+                "fell"
+              ]
+            },
+            {
+              "point": "Meaning",
+              "keywords": [
+                "suggests"
+              ]
+            },
+            {
+              "point": "Caution",
+              "keywords": [
+                "however",
+                "may"
+              ]
+            }
+          ],
+          "modelAnswer": "Average travel time fell by four minutes after the lanes opened, which suggests that they had an effect. However, a new metro station opened in the same month and may explain part of the change."
+        },
+        {
+          "q": "Explain how to turn a list of facts into an argument.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Claim",
+              "keywords": [
+                "claim"
+              ]
+            },
+            {
+              "point": "Order",
+              "keywords": [
+                "order"
+              ]
+            },
+            {
+              "point": "Link",
+              "keywords": [
+                "link",
+                "because"
+              ]
+            }
+          ],
+          "modelAnswer": "Write one claim for each section. Put the claims in an order that leads to the answer. Then link each fact to its claim and say because or therefore."
+        },
+        {
+          "q": "Suggest how to cut 600 words from a draft.",
+          "marks": 3,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Repeat",
+              "keywords": [
+                "repeat"
+              ]
+            },
+            {
+              "point": "Background",
+              "keywords": [
+                "background"
+              ]
+            },
+            {
+              "point": "Quotes",
+              "keywords": [
+                "quote"
+              ]
+            }
+          ],
+          "modelAnswer": "Remove points that repeat. Cut background that does not help to answer the question. Shorten long quotes to the few words that matter."
+        }
+      ],
+      "syllabus": "Criteria C and D."
+    },
+    {
+      "name": "E5 Reflection and time plan",
+      "summary": "Showing how you grew as a learner.",
+      "notes": [
+        "You write one reflective statement of up to 500 words at the end, on the Reflection and Progress Form (RPF).",
+        "It is about the effect of the experience on you as a learner, not a diary of dates.",
+        "Strong reflection names a decision or problem, what you learned, and how you will use it.",
+        "Keep notes during the process so that the statement is specific.",
+        "The three sessions: first (idea and plan), interim (progress and draft), viva voce (finished essay).",
+        "Plan backwards from the deadline: question, reading, research, draft, feedback, final, reflection.",
+        "Send a complete draft for comments. The supervisor comments on one draft only."
+      ],
+      "definitions": [
+        [
+          "Reflective statement",
+          "A text of up to 500 words on the learning experience."
+        ],
+        [
+          "RPF",
+          "Reflection and Progress Form, which holds the statement."
+        ],
+        [
+          "Interim session",
+          "The middle meeting with the supervisor."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which sentence shows strong reflection?",
+          "options": [
+            "I started in May",
+            "It was hard but fun",
+            "My supervisor is nice",
+            "When my survey failed, I learned to test questions first, and I now do this in biology"
+          ],
+          "answer": 3,
+          "explanation": "It has a problem, learning and transfer."
+        },
+        {
+          "q": "How long may the statement be?",
+          "options": [
+            "100 words",
+            "950 words",
+            "500 words",
+            "4,000 words"
+          ],
+          "answer": 2,
+          "explanation": "Only this statement is marked for criterion E."
+        },
+        {
+          "q": "When is it written?",
+          "options": [
+            "Before the topic",
+            "At the end of the process",
+            "After the first session only",
+            "During the summer exam"
+          ],
+          "answer": 1,
+          "explanation": "Notes on the way make it better."
+        },
+        {
+          "q": "What is the viva voce?",
+          "options": [
+            "A short interview after the essay is finished",
+            "A written test",
+            "A singing exam",
+            "A class talk"
+          ],
+          "answer": 0,
+          "explanation": "It lets you talk about the process."
+        },
+        {
+          "q": "On how many drafts may the supervisor comment?",
+          "options": [
+            "None",
+            "Three",
+            "As many as you want",
+            "One"
+          ],
+          "answer": 3,
+          "explanation": "So send a complete one."
+        },
+        {
+          "q": "What is the best way to plan time?",
+          "options": [
+            "Wait for a free week",
+            "Write all in one night",
+            "Work back from the deadline with small steps",
+            "Begin with the title page"
+          ],
+          "answer": 2,
+          "explanation": "Leave a buffer for problems."
+        }
+      ],
+      "flashcards": [
+        [
+          "Marks for reflection",
+          "4 marks of the 30."
+        ],
+        [
+          "Three parts of strong reflection",
+          "What happened, what I learned, how I will use it."
+        ],
+        [
+          "Three sessions",
+          "First, interim and viva voce."
+        ],
+        [
+          "Buffer",
+          "Extra time in a plan for surprises."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Rewrite this so that it is reflective: I changed my question in October.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Reason",
+              "keywords": [
+                "because"
+              ]
+            },
+            {
+              "point": "Learning",
+              "keywords": [
+                "learned",
+                "realized"
+              ]
+            },
+            {
+              "point": "Use",
+              "keywords": [
+                "now",
+                "next time"
+              ]
+            }
+          ],
+          "modelAnswer": "I changed my question in October because my sources answered a different one. I learned to let evidence lead me, and I now test a question with five sources before I commit to it."
+        },
+        {
+          "q": "Construct a simple ten-week plan for the main work.",
+          "marks": 4,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Read",
+              "keywords": [
+                "read"
+              ]
+            },
+            {
+              "point": "Research",
+              "keywords": [
+                "research",
+                "data"
+              ]
+            },
+            {
+              "point": "Draft",
+              "keywords": [
+                "draft"
+              ]
+            },
+            {
+              "point": "Final",
+              "keywords": [
+                "final",
+                "check"
+              ]
+            }
+          ],
+          "modelAnswer": "Weeks 1 and 2: read and fix the question. Weeks 3 to 5: research and collect data. Weeks 6 and 7: write the full draft. Week 8: feedback. Week 9: final version. Week 10: check references and write the reflection."
+        },
+        {
+          "q": "Suggest three questions to prepare for the viva voce.",
+          "marks": 3,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Finding",
+              "keywords": [
+                "surpris",
+                "find"
+              ]
+            },
+            {
+              "point": "Problem",
+              "keywords": [
+                "problem",
+                "difficult"
+              ]
+            },
+            {
+              "point": "Change",
+              "keywords": [
+                "different",
+                "change"
+              ]
+            }
+          ],
+          "modelAnswer": "What surprised you most? What was the most difficult problem and how did you solve it? What would you do in a different way?"
+        }
+      ],
+      "syllabus": "Criterion E: 4 marks."
+    }
+  ]
+}

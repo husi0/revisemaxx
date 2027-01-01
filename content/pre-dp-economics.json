@@ -1,0 +1,411 @@
+{
+  "slug": "pre-dp-economics",
+  "name": "Economics",
+  "description": "The introduction to economics and Unit 1 of the school's Pre-DP course. The school plan also lists Unit 2: The Allocation of Resources: Markets and Government, Unit 3: Microeconomic Decision Makers, Unit 4: Government and the Macroeconomy, Unit 5: Economic Development and Unit 6: International Trade and Globalization. Those five aren't covered here yet.",
+  "level": "Pre-DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/individuals-and-societies/economics/",
+  "topics": [
+    {
+      "name": "Introduction to Economics",
+      "summary": "Economics as a social science: facts and opinions, simple models, scarcity, opportunity cost and the production possibilities curve.",
+      "syllabus": "School plan: starts week 1 of September, 2 weeks.",
+      "notes": [
+        "Economics is a social science. It studies how people, firms and governments choose when they cannot have everything they want.",
+        "A positive statement can be tested with evidence, such as 'a higher tax reduces cigarette sales'. A normative statement is a value judgement and often uses 'should', 'fair' or 'too much'.",
+        "Economists use models, which are simplified pictures of reality. They change one thing at a time and assume that everything else stays the same (ceteris paribus), so that cause and effect are clear.",
+        "Scarcity exists because wants are unlimited but resources are finite. The four resources, or factors of production, are land, labour, capital and entrepreneurship.",
+        "Scarcity forces choice, and every choice has an opportunity cost: the next best alternative you give up, not everything you could have done.",
+        "A production possibilities curve (PPC) shows the most an economy can make of two goods when it uses all its resources fully and efficiently.",
+        "Points on the curve are efficient. Points inside it are inefficient because resources are unused or badly used. Points outside it cannot be reached with today's resources and technology.",
+        "The PPC shifts outwards when the quantity or quality of resources rises, or technology improves. Moving from a point inside the curve to the curve is better use of what you already have, not a shift.",
+        "A curved PPC, bowed out from the origin, shows rising opportunity cost, because resources are not equally good at making both things. A straight-line PPC has a constant opportunity cost."
+      ],
+      "definitions": [
+        [
+          "Scarcity",
+          "The basic problem that resources are limited while human wants are unlimited."
+        ],
+        [
+          "Opportunity cost",
+          "The next best alternative given up when a choice is made."
+        ],
+        [
+          "Normative statement",
+          "A statement based on opinion or values, which cannot be proved true or false with evidence."
+        ]
+      ],
+      "formulas": [
+        "Opportunity cost per unit = amount given up / amount gained"
+      ],
+      "mcq": [
+        {
+          "q": "Which of these is a normative statement?",
+          "options": [
+            "Inflation was 4% last year",
+            "The government should spend more on schools",
+            "A higher price usually reduces the quantity demanded",
+            "Unemployment rose in March"
+          ],
+          "answer": 1,
+          "explanation": "'Should' shows a value judgement. The others can be checked against evidence, even if they turned out to be false."
+        },
+        {
+          "q": "Leyla can work and earn 20 manat, see a film she values at 12 manat, or rest, which she values at 8 manat. She works. What is her opportunity cost?",
+          "options": [
+            "Seeing the film",
+            "Resting",
+            "The film and the rest together",
+            "20 manat"
+          ],
+          "answer": 0,
+          "explanation": "Opportunity cost is only the next best alternative, which is the film."
+        },
+        {
+          "q": "An economy is producing at a point inside its PPC. What does this show?",
+          "options": [
+            "The economy has grown",
+            "Production there is impossible",
+            "All resources are fully used",
+            "Some resources are unused or used inefficiently"
+          ],
+          "answer": 3,
+          "explanation": "On the curve, all resources are used efficiently. Inside it, more could be made with the same resources."
+        },
+        {
+          "q": "Which change would shift a country's PPC outwards?",
+          "options": [
+            "Unemployed workers finding jobs",
+            "A move along the curve",
+            "Better training for workers",
+            "Closing half of the factories"
+          ],
+          "answer": 2,
+          "explanation": "Training raises the quality of labour, so the country can make more. Hiring unemployed workers only moves the economy from inside the curve towards it."
+        },
+        {
+          "q": "An economy can make 100 phones and 40 bikes, or 80 phones and 50 bikes. What is the opportunity cost of the extra 10 bikes?",
+          "options": [
+            "80 phones",
+            "20 phones",
+            "2 phones",
+            "10 phones"
+          ],
+          "answer": 1,
+          "explanation": "Making 10 more bikes means giving up 100 − 80 = 20 phones, or 2 phones for each bike."
+        },
+        {
+          "q": "Which factor of production is a delivery van?",
+          "options": [
+            "Capital",
+            "Land",
+            "Labour",
+            "Entrepreneurship"
+          ],
+          "answer": 0,
+          "explanation": "Capital means human-made goods used to produce other goods and services."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name the four factors of production.",
+          "Land, labour, capital and entrepreneurship."
+        ],
+        [
+          "What does ceteris paribus mean?",
+          "All other things stay the same."
+        ],
+        [
+          "Where are unattainable points on a PPC diagram?",
+          "Outside the curve."
+        ],
+        [
+          "What does an outward shift of the PPC show?",
+          "Growth in what the economy is able to produce."
+        ],
+        [
+          "Positive or normative: 'Taxes are too high'?",
+          "Normative, because 'too high' is a judgement."
+        ],
+        [
+          "Why does choice exist in economics?",
+          "Because resources are scarce, so not every want can be met."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Using the idea of a production possibilities curve, explain the difference between using resources better and economic growth.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Says that points inside the PPC show unused or inefficient resources",
+              "keywords": [
+                "inside"
+              ]
+            },
+            {
+              "point": "Says that moving to the curve makes better use of existing resources",
+              "keywords": [
+                "to the curve",
+                "towards the curve",
+                "onto the curve"
+              ]
+            },
+            {
+              "point": "Says that growth shifts the curve outwards",
+              "keywords": [
+                "outward",
+                "shifts out"
+              ]
+            },
+            {
+              "point": "Gives a cause of growth such as more resources or better technology",
+              "keywords": [
+                "technology",
+                "more resources",
+                "quality of",
+                "training"
+              ]
+            }
+          ],
+          "modelAnswer": "A point inside the PPC shows that some resources are unused or wasted. If unemployed workers find jobs, the economy moves from inside to the curve, but the curve does not change. Economic growth shifts the whole curve outwards, because the country has more resources, better training or improved technology and can now reach combinations that were impossible before."
+        },
+        {
+          "q": "A government has enough money to build a hospital or a motorway, but not both. Explain how this shows scarcity, choice and opportunity cost.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Links scarcity to limited money or resources",
+              "keywords": [
+                "limited",
+                "scarc"
+              ]
+            },
+            {
+              "point": "Says that the government must choose",
+              "keywords": [
+                "choose",
+                "choice"
+              ]
+            },
+            {
+              "point": "Identifies the option given up as the opportunity cost",
+              "keywords": [
+                "opportunity cost"
+              ]
+            }
+          ],
+          "modelAnswer": "The government's money and resources are limited, but people want both projects, which is scarcity. It therefore has to choose one. If it builds the hospital, the opportunity cost is the motorway, the next best alternative that it gave up."
+        }
+      ]
+    },
+    {
+      "name": "Unit 1: The Basic Economic Problem",
+      "summary": "How different societies decide what to produce, how and for whom, and how incentives and efficiency shape those decisions.",
+      "syllabus": "School plan: Unit 1. Starts week 3 of June, 3 weeks.",
+      "notes": [
+        "Because resources are scarce, every society must answer three questions: what to produce, how to produce it, and for whom.",
+        "Each factor of production earns a reward: land earns rent, labour earns wages, capital earns interest and entrepreneurship earns profit.",
+        "In a market economy, private buyers and sellers decide and prices send the signals. A high price tells firms that people want more of something, so they move resources towards it.",
+        "In a planned economy, the government owns most resources and decides what is made. This can give everyone basic goods, but shortages and surpluses are common because planners lack information.",
+        "Most countries have a mixed economy: markets supply most goods, while the government provides services such as schools and sets rules, taxes and benefits.",
+        "Incentives change behaviour. Higher wages can attract workers, profit attracts firms, a tax discourages a purchase and a subsidy encourages it. Some incentives have results that nobody planned.",
+        "Productive efficiency means making goods at the lowest possible cost, with nothing wasted. Allocative efficiency means making the mix of goods that people want most.",
+        "The PPC brings these ideas together: scarcity is the curve itself, choice is the point chosen, opportunity cost is the slope, and inefficiency is any point inside."
+      ],
+      "definitions": [
+        [
+          "Resource allocation",
+          "How an economy decides which goods and services its limited resources are used to make."
+        ],
+        [
+          "Mixed economy",
+          "An economy where both private markets and the government decide how resources are used."
+        ],
+        [
+          "Incentive",
+          "Something that encourages a person or firm to act in a certain way, such as a wage, a price, a tax or a subsidy."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which reward goes to entrepreneurship?",
+          "options": [
+            "Rent",
+            "Wages",
+            "Profit",
+            "Interest"
+          ],
+          "answer": 2,
+          "explanation": "Entrepreneurs take the risk and receive profit. Rent goes to land, wages to labour and interest to capital."
+        },
+        {
+          "q": "In a pure market economy, what mainly decides which goods are made?",
+          "options": [
+            "A government plan",
+            "Prices set by demand and supply",
+            "Tradition only",
+            "The central bank"
+          ],
+          "answer": 1,
+          "explanation": "Prices show what buyers want and what it costs to supply, so firms respond to them."
+        },
+        {
+          "q": "Which is an example of a mixed economy at work?",
+          "options": [
+            "Private shops and free state schools in the same country",
+            "The government owns every farm and factory",
+            "There is no government at all",
+            "All goods are shared equally"
+          ],
+          "answer": 0,
+          "explanation": "A mixed economy has both private markets and government provision."
+        },
+        {
+          "q": "A government adds a tax to plastic bags and people start to bring their own. What does this show?",
+          "options": [
+            "Demand for bags never changes",
+            "Plastic bags are a free good",
+            "Scarcity has ended",
+            "People respond to incentives"
+          ],
+          "answer": 3,
+          "explanation": "The tax makes using a bag cost more, so people change what they do."
+        },
+        {
+          "q": "Shops are full of shoes nobody wants, although they were made at the lowest possible cost. What kind of efficiency is missing?",
+          "options": [
+            "Productive efficiency",
+            "Both kinds",
+            "Allocative efficiency",
+            "Neither kind"
+          ],
+          "answer": 2,
+          "explanation": "The shoes were made cheaply, so production was efficient, but resources went to the wrong goods."
+        },
+        {
+          "q": "Which is a common problem in a planned economy?",
+          "options": [
+            "Too much advertising",
+            "Shortages, because planners cannot know what everyone wants",
+            "Prices that change every hour",
+            "Too many competing firms"
+          ],
+          "answer": 1,
+          "explanation": "Without price signals, planners often produce too much of some goods and too little of others."
+        }
+      ],
+      "flashcards": [
+        [
+          "What are the three basic economic questions?",
+          "What to produce, how to produce it and for whom."
+        ],
+        [
+          "Who owns most resources in a planned economy?",
+          "The government."
+        ],
+        [
+          "Give one strength of a market economy.",
+          "Wide choice, or firms that compete to be efficient."
+        ],
+        [
+          "Give one weakness of a market economy.",
+          "People with low incomes may go without, and some useful services may not be provided."
+        ],
+        [
+          "What is a subsidy?",
+          "A government payment to producers that lowers their costs and encourages production."
+        ],
+        [
+          "What is the reward for capital?",
+          "Interest"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Compare how a market economy and a planned economy decide what to produce.",
+          "marks": 4,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Says that prices, demand or consumers decide in a market economy",
+              "keywords": [
+                "prices",
+                "demand",
+                "consumers"
+              ]
+            },
+            {
+              "point": "Says that the government decides in a planned economy",
+              "keywords": [
+                "government"
+              ]
+            },
+            {
+              "point": "Compares the results, such as choice against basic provision",
+              "keywords": [
+                "choice",
+                "basic goods",
+                "basic needs",
+                "variety"
+              ]
+            },
+            {
+              "point": "Mentions a drawback of either system",
+              "keywords": [
+                "shortage",
+                "surplus",
+                "unequal",
+                "cannot afford"
+              ]
+            }
+          ],
+          "modelAnswer": "In a market economy, consumers' demand and prices guide private firms, which make whatever is profitable. In a planned economy, the government decides what is made and how much. The market usually gives more choice, but people who cannot afford goods go without. The planned economy can aim to give everyone basic goods, but it often suffers from shortages."
+        },
+        {
+          "q": "A city wants fewer cars in its centre. Explain two incentives it could use.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Names a first incentive, such as a charge or tax on cars",
+              "keywords": [
+                "charge",
+                "tax",
+                "parking"
+              ]
+            },
+            {
+              "point": "Explains its effect on drivers",
+              "keywords": [
+                "more expensive",
+                "cost more",
+                "costs more"
+              ]
+            },
+            {
+              "point": "Names a second incentive, such as cheaper public transport",
+              "keywords": [
+                "bus",
+                "metro",
+                "public transport",
+                "subsid"
+              ]
+            },
+            {
+              "point": "Explains its effect on travel choices",
+              "keywords": [
+                "switch",
+                "instead",
+                "choose"
+              ]
+            }
+          ],
+          "modelAnswer": "The city could charge drivers a fee to enter the centre. Driving becomes more expensive, so some people will leave the car at home. It could also give a subsidy to buses and the metro so that tickets are cheaper, and more people will switch to public transport."
+        }
+      ]
+    }
+  ]
+}

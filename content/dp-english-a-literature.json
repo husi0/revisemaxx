@@ -1,0 +1,2676 @@
+{
+  "slug": "dp-english-a-literature",
+  "name": "English A: Literature",
+  "description": "English A: Literature studies literary works in English and in translation across forms, periods and places, through three areas of exploration. It covers Paper 1 guided literary analysis, the Paper 2 comparative essay, the individual oral and the HL essay (current guide, first assessment 2021).",
+  "level": "DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/language-and-literature/language-a-literature/",
+  "topics": [
+    {
+      "name": "Readers, writers and texts",
+      "summary": "This area of exploration focuses on close reading: how writers use literary methods to create meaning, and how readers respond to and interpret literature.",
+      "notes": [
+        "SL students study 9 works and HL students study 13, chosen to cover the four literary forms (poetry, drama, prose fiction and prose non-fiction), several periods and several places.",
+        "Some works are written originally in English and some are studied in translation, so you consider how translation affects what reaches the reader.",
+        "Close reading means linking specific choices (diction, imagery, sound, structure, point of view, characterisation) to effects and meanings.",
+        "This area prepares you for Paper 1, a guided literary analysis of unseen passages: SL write on one of two passages in 1 hour 15 minutes, HL write on both in 2 hours 15 minutes, worth 35%.",
+        "Each Paper 1 passage has a guiding question; the four criteria, each out of 5, are understanding and interpretation, analysis and evaluation, focus and organization, and language.",
+        "Readers are active: a work can support several valid interpretations, as long as each is grounded in evidence from the text."
+      ],
+      "definitions": [
+        [
+          "Literary form",
+          "One of the four broad kinds of literature in the course: poetry, drama, prose fiction and prose non-fiction."
+        ],
+        [
+          "Narrative voice",
+          "The perspective and personality through which a story is told, such as a first-person narrator or a detached third-person narrator."
+        ],
+        [
+          "Imagery",
+          "Descriptive language that appeals to the senses, often through metaphor or simile, to create pictures and feelings in the reader's mind."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "In the line 'The kettle sulked on the stove, refusing to sing', which technique is used?",
+          "options": [
+            "Alliteration",
+            "Personification",
+            "Enjambment",
+            "Hyperbole"
+          ],
+          "answer": 1,
+          "explanation": "The kettle is given human moods and choices (sulking, refusing), which is personification."
+        },
+        {
+          "q": "How many works does an HL Literature student study?",
+          "options": [
+            "6",
+            "9",
+            "13",
+            "15"
+          ],
+          "answer": 2,
+          "explanation": "HL Literature students study 13 works; SL students study 9."
+        },
+        {
+          "q": "What does Paper 1 in English A: Literature ask SL students to do?",
+          "options": [
+            "Write a guided analysis of one of two unseen literary passages",
+            "Compare two works studied in class",
+            "Analyse two non-literary texts",
+            "Answer short questions on set texts"
+          ],
+          "answer": 0,
+          "explanation": "SL students choose one of two unseen literary passages and write a guided analysis; HL students analyse both."
+        },
+        {
+          "q": "A poem uses short lines, frequent full stops and harsh consonants to describe a storm. What is the most likely effect?",
+          "options": [
+            "A calm, flowing mood",
+            "A sense of comic relief",
+            "A nostalgic, gentle tone",
+            "A broken, violent rhythm that mirrors the storm"
+          ],
+          "answer": 3,
+          "explanation": "Short lines, caesura and harsh sounds create a jagged rhythm that matches the violence of the storm."
+        }
+      ],
+      "flashcards": [
+        [
+          "Four literary forms",
+          "Poetry, drama, prose fiction, prose non-fiction."
+        ],
+        [
+          "Number of works",
+          "SL: 9 works. HL: 13 works. Some are studied in translation."
+        ],
+        [
+          "Paper 1 in Literature",
+          "Guided analysis of unseen literary passages. SL: one passage, 1 h 15. HL: both, 2 h 15. 35%."
+        ],
+        [
+          "Analysis formula in words",
+          "Feature + quotation + effect on reader + link to meaning or thesis."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Read these lines from a short poem: 'My grandmother's hands / were maps I could not read, / every crease a road / she never told me she had walked.' Analyse how the poet presents the grandmother.",
+          "marks": 4,
+          "commandTerm": "Analyse",
+          "markScheme": [
+            {
+              "point": "Identifies the metaphor of hands as maps.",
+              "keywords": [
+                "metaphor",
+                "map"
+              ]
+            },
+            {
+              "point": "Explains that the creases suggest a long life or hidden experiences.",
+              "keywords": [
+                "experience",
+                "life",
+                "past",
+                "journey",
+                "age",
+                "history"
+              ]
+            },
+            {
+              "point": "Comments on the speaker's distance or lack of understanding ('could not read', 'never told').",
+              "keywords": [
+                "distance",
+                "understand",
+                "secret",
+                "unknown",
+                "mystery",
+                "never told",
+                "silence"
+              ]
+            },
+            {
+              "point": "Comments on form or structure, such as enjambment or line breaks.",
+              "keywords": [
+                "enjamb",
+                "line break",
+                "structure",
+                "free verse",
+                "form"
+              ]
+            }
+          ],
+          "modelAnswer": "The poet presents the grandmother through the extended metaphor of her hands as 'maps', suggesting that her body holds the record of a long life. Each 'crease' is a 'road', implying journeys and hardships she lived through. Yet the speaker 'could not read' them and she 'never told', so the grandmother remains partly a mystery, and the poem expresses regret at this distance between generations. The enjambment across the lines carries the reader forward like a road, slowly revealing how much was left unsaid."
+        }
+      ]
+    },
+    {
+      "name": "Time and space",
+      "summary": "This area of exploration looks at how literary works are shaped by their historical and cultural contexts, and how readers in other times and places respond to them.",
+      "notes": [
+        "Every work is produced in a particular time and place, and its values, language and conventions reflect that context.",
+        "Readers also have a context: a modern reader may respond to a nineteenth-century novel's treatment of class or gender very differently from its first readers.",
+        "Works in translation raise questions of culture: some references, idioms or wordplay may not carry over, and translators make choices that shape meaning.",
+        "Use context to illuminate the text, for example explaining why a character's choice to leave home is shocking in its society, rather than writing paragraphs of background history.",
+        "The concept of culture asks how works represent customs, beliefs and values, and whether they reinforce or challenge them.",
+        "Setting is a literary method too: time and place inside the work (a city, a war, a village) can carry symbolic weight."
+      ],
+      "definitions": [
+        [
+          "Context",
+          "The circumstances surrounding a work, including when, where and why it was written and when, where and by whom it is read."
+        ],
+        [
+          "Work in translation",
+          "A literary work originally written in another language and read in an English version produced by a translator."
+        ],
+        [
+          "Setting",
+          "The time, place and social environment in which a literary work takes place."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which sentence best uses context in literary analysis?",
+          "options": [
+            "The author lived in Lagos and liked football.",
+            "Because the play was first staged under strict censorship, its use of allegory lets the writer criticise the government indirectly.",
+            "The novel is set in the past.",
+            "History is important for understanding books."
+          ],
+          "answer": 1,
+          "explanation": "It links a contextual fact (censorship) to a literary choice (allegory) and explains the effect."
+        },
+        {
+          "q": "Why might a reader of a work in translation miss part of its meaning?",
+          "options": [
+            "Translations always change the plot",
+            "Translated works cannot be analysed",
+            "Puns, idioms and cultural references may not transfer exactly into English",
+            "Translators remove all imagery"
+          ],
+          "answer": 2,
+          "explanation": "Wordplay and culturally specific references often have no exact equivalent, so translators must choose how to render them."
+        },
+        {
+          "q": "A novel set in a drought-stricken village describes the cracked earth as 'a mouth begging for rain'. The setting here mainly works as:",
+          "options": [
+            "A symbol of the villagers' own need and desperation",
+            "Comic relief",
+            "A purely factual background",
+            "An unreliable narrator"
+          ],
+          "answer": 0,
+          "explanation": "The personified landscape mirrors the villagers' hunger and need, so setting carries symbolic meaning."
+        },
+        {
+          "q": "A 21st-century reader finds a play's ending, in which a wife is punished for disobedience, unjust, while first audiences saw it as fitting. This difference shows the importance of:",
+          "options": [
+            "Genre conventions",
+            "Narrative voice",
+            "Allusion",
+            "The reader's context of reception"
+          ],
+          "answer": 3,
+          "explanation": "The readers' own values and time shape how they judge the ending, which is the context of reception."
+        }
+      ],
+      "flashcards": [
+        [
+          "Context of production",
+          "The time, place and circumstances in which a work was written."
+        ],
+        [
+          "Context of reception",
+          "The time, place and values of the reader or audience, which affect interpretation."
+        ],
+        [
+          "Translation issues to discuss",
+          "Idioms, wordplay, cultural references, register, the translator's choices."
+        ],
+        [
+          "How to use context well",
+          "Brief, relevant, and always tied to a specific feature of the text and its effect."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how the time and place in which a literary work is read can affect a reader's interpretation. Refer to an example.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States that readers bring values or assumptions from their own time and place.",
+              "keywords": [
+                "values",
+                "assumption",
+                "belief",
+                "attitude",
+                "own time",
+                "own culture"
+              ]
+            },
+            {
+              "point": "Explains that this can change how characters, events or themes are judged.",
+              "keywords": [
+                "judge",
+                "interpret",
+                "differ",
+                "sympath",
+                "react"
+              ]
+            },
+            {
+              "point": "Gives a relevant example.",
+              "keywords": [
+                "for example",
+                "for instance",
+                "such as",
+                "e.g."
+              ]
+            }
+          ],
+          "modelAnswer": "Readers bring the values and assumptions of their own time and place to a work. These shape how they judge characters and events, so the same scene can seem heroic to one audience and troubling to another. For example, a modern reader may see a colonial adventure novel's portrayal of local people as stereotyped and racist, while many original readers accepted it as natural, so the work now reads as a record of prejudice as much as a story of adventure."
+        }
+      ]
+    },
+    {
+      "name": "Intertextuality",
+      "summary": "This area of exploration, intertextuality: connecting texts, looks at how literary works relate to each other through genre, conventions, themes and references.",
+      "notes": [
+        "Works can be compared through shared themes (power, loss, identity), shared forms (tragedy, the sonnet, the coming-of-age novel) or direct references between them.",
+        "Writers inherit conventions from earlier literature and can follow, adapt or subvert them; recognising this helps explain their choices.",
+        "This area prepares you for Paper 2: in 1 hour 45 minutes you answer one of four general questions by comparing two works studied, marked out of 30.",
+        "Paper 2 is worth 35% at SL and 25% at HL, and you cannot use works you used in the individual oral or the HL essay.",
+        "Paper 2 criteria: knowledge, understanding and interpretation (10); analysis and evaluation (10); focus and organization (5); language (5).",
+        "Good comparison shows both what the works share and how their different methods (form, structure, voice) lead to different effects."
+      ],
+      "definitions": [
+        [
+          "Genre",
+          "A category of literature defined by shared conventions, such as tragedy, gothic fiction or the dramatic monologue."
+        ],
+        [
+          "Subversion",
+          "Deliberately breaking or reversing an expected convention to surprise the reader or challenge ideas."
+        ],
+        [
+          "Archetype",
+          "A recurring character type, plot pattern or symbol found across many works, such as the mentor, the journey or the flood."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A modern novel retells a Greek myth from the point of view of a minor female character. This is an example of:",
+          "options": [
+            "Pathetic fallacy",
+            "Stream of consciousness",
+            "A rewriting that responds to an earlier text",
+            "Dramatic irony"
+          ],
+          "answer": 2,
+          "explanation": "The novel reworks an earlier story from a new perspective, a clear form of intertextuality."
+        },
+        {
+          "q": "How many marks is the Paper 2 comparative essay out of?",
+          "options": [
+            "20",
+            "40",
+            "25",
+            "30"
+          ],
+          "answer": 3,
+          "explanation": "Paper 2 is marked out of 30: 10 + 10 + 5 + 5 across four criteria."
+        },
+        {
+          "q": "A detective story ends with the detective failing to solve the crime. In terms of genre, this is:",
+          "options": [
+            "Subversion of a convention",
+            "An archetype",
+            "An allusion",
+            "A frame narrative"
+          ],
+          "answer": 0,
+          "explanation": "Detective fiction normally ends with a solution, so a failed investigation deliberately subverts the convention."
+        },
+        {
+          "q": "Which paragraph opening shows the strongest comparison?",
+          "options": [
+            "In Work A there is a storm.",
+            "While both works use storms to mark a turning point, Work A treats the storm as divine punishment, whereas Work B presents it as indifferent nature.",
+            "Work B is a play and it has five acts.",
+            "Storms are common in literature."
+          ],
+          "answer": 1,
+          "explanation": "It makes a point about both works at once and sets up a similarity and a difference."
+        }
+      ],
+      "flashcards": [
+        [
+          "Paper 2 in Literature",
+          "1 h 45, one of four general questions, compare two works studied, 30 marks."
+        ],
+        [
+          "Paper 2 weighting",
+          "35% at SL, 25% at HL."
+        ],
+        [
+          "Ways works connect",
+          "Theme, genre, form, archetype, allusion, rewriting, shared global issue."
+        ],
+        [
+          "Archetype examples",
+          "The hero's journey, the mentor, the outsider, the fall from innocence."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how comparing two literary works can deepen your understanding of each one.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States that comparison reveals shared themes or conventions.",
+              "keywords": [
+                "similar",
+                "shared",
+                "common",
+                "both"
+              ]
+            },
+            {
+              "point": "States that differences highlight each writer's distinctive choices.",
+              "keywords": [
+                "differ",
+                "contrast",
+                "distinct",
+                "choice",
+                "unique"
+              ]
+            },
+            {
+              "point": "Links this to a deeper interpretation of meaning or context.",
+              "keywords": [
+                "meaning",
+                "interpret",
+                "context",
+                "understand",
+                "insight"
+              ]
+            }
+          ],
+          "modelAnswer": "Comparing two works shows what they have in common, such as a shared concern with exile or a shared tragic structure. Their differences then stand out more clearly, so a reader notices each writer's distinctive choices of voice, form or setting. This helps you interpret each work more precisely, for example seeing that one presents exile as freedom and the other as loss, which may reflect their different cultural contexts."
+        }
+      ]
+    },
+    {
+      "name": "Individual oral",
+      "summary": "The individual oral is an internally assessed talk in which you explore a global issue through extracts from two literary works studied in the course.",
+      "notes": [
+        "In English A: Literature the oral uses an extract from one work originally written in English and an extract from one work studied in translation.",
+        "Each extract is up to 40 lines, and you bring both with an outline of no more than 10 bullet points; the fixed prompt asks how your chosen global issue is presented through both the content and the form of the two works.",
+        "The oral lasts 15 minutes: 10 minutes for your prepared talk and 5 minutes of questions from your teacher.",
+        "It is worth 30% at SL and 20% at HL, marked out of 40 across four criteria of 10 marks each: knowledge, understanding and interpretation; analysis and evaluation; focus and organization; language.",
+        "The global issue should be specific, significant across cultures and present in everyday life, and it falls under one of five fields of inquiry, such as politics, power and justice.",
+        "Spend roughly equal time on both works, discuss the extracts and the wider works, and analyse authorial choices (form) as well as ideas (content)."
+      ],
+      "definitions": [
+        [
+          "Global issue",
+          "A significant, transnational matter that is felt in everyday life, such as the pressure to conform to gender roles, used as the focus of the oral."
+        ],
+        [
+          "Field of inquiry",
+          "One of five broad areas from which a global issue is drawn: culture, identity and community; beliefs, values and education; politics, power and justice; art, creativity and the imagination; science, technology and the environment."
+        ],
+        [
+          "Content and form",
+          "Content is what a work says (ideas, events, characters); form is how it says it (structure, style, language and genre)."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "How is the 15-minute individual oral divided?",
+          "options": [
+            "5 minutes talk, 10 minutes questions",
+            "15 minutes talk, no questions",
+            "8 minutes talk, 7 minutes questions",
+            "10 minutes talk, 5 minutes questions"
+          ],
+          "answer": 3,
+          "explanation": "The student speaks for 10 minutes, followed by 5 minutes of teacher questions."
+        },
+        {
+          "q": "Which pair of extracts is valid for the Literature individual oral?",
+          "options": [
+            "Two works both written originally in English",
+            "One work written originally in English and one work studied in translation",
+            "One literary work and one advertising campaign",
+            "Two unseen poems chosen by the teacher"
+          ],
+          "answer": 1,
+          "explanation": "In Literature the oral pairs a work originally in the language studied with a work in translation."
+        },
+        {
+          "q": "Which is the most effective global issue for an oral?",
+          "options": [
+            "The way young people are pressured to sacrifice personal dreams to meet family expectations",
+            "Families",
+            "The plot of the novel",
+            "Poetry is good"
+          ],
+          "answer": 0,
+          "explanation": "It is specific, relevant across cultures and present in everyday life, which makes it a strong global issue."
+        },
+        {
+          "q": "What is the maximum length of the outline you may bring into the oral?",
+          "options": [
+            "A full written script",
+            "One page of quotations",
+            "10 bullet points",
+            "No notes are allowed"
+          ],
+          "answer": 2,
+          "explanation": "Students may bring the two extracts and a brief outline of no more than 10 bullet points."
+        }
+      ],
+      "flashcards": [
+        [
+          "IO format",
+          "15 minutes: 10 minutes talk + 5 minutes teacher questions."
+        ],
+        [
+          "IO weighting and marks",
+          "40 marks; 30% at SL, 20% at HL."
+        ],
+        [
+          "IO extracts in Literature",
+          "One work originally in English, one work in translation, each extract up to 40 lines."
+        ],
+        [
+          "IO criteria",
+          "A knowledge, understanding and interpretation; B analysis and evaluation; C focus and organization; D language (10 each)."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline how a student should structure a 10-minute individual oral to score well on focus and organization.",
+          "marks": 4,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Opens by introducing the global issue and both works.",
+              "keywords": [
+                "introduc",
+                "global issue",
+                "open"
+              ]
+            },
+            {
+              "point": "Gives balanced time to both works or extracts.",
+              "keywords": [
+                "balance",
+                "equal",
+                "both works",
+                "both extracts",
+                "five minutes"
+              ]
+            },
+            {
+              "point": "Moves from the extract to the wider work.",
+              "keywords": [
+                "wider work",
+                "whole work",
+                "beyond the extract",
+                "rest of the work"
+              ]
+            },
+            {
+              "point": "Ends with a conclusion linking both works back to the global issue.",
+              "keywords": [
+                "conclu",
+                "link",
+                "connect",
+                "sum"
+              ]
+            }
+          ],
+          "modelAnswer": "The student should open by introducing a specific global issue and both works in a clear thesis. The talk should then give roughly equal time to each work, around five minutes each. For each, the student analyses the extract closely before moving to the wider work to show how the issue is developed elsewhere. Finally, a short conclusion links both works back to the global issue and compares how their content and form present it."
+        }
+      ]
+    },
+    {
+      "name": "Higher level essay",
+      "summary": "The HL essay is a formal written essay of 1,200 to 1,500 words that develops a line of inquiry about one literary work studied in the course.",
+      "notes": [
+        "Only HL students write it; it is externally assessed coursework worth 20% of the final grade, marked out of 20.",
+        "The essay is on one work studied in the course, and that work cannot also be used in Paper 2 or the individual oral.",
+        "You develop your own line of inquiry, often phrased as a question, which can grow out of your learner portfolio and one of the seven key concepts.",
+        "The criteria, each out of 5, are: A knowledge, understanding and interpretation; B analysis and evaluation; C focus, organization and development; D language.",
+        "Your teacher can give general oral or written feedback on one draft, but the essay must be your own work and secondary sources must be referenced.",
+        "A strong essay keeps a narrow focus: for example, how the motif of mirrors shapes our view of a protagonist, rather than the whole novel's themes."
+      ],
+      "definitions": [
+        [
+          "Line of inquiry",
+          "The specific, focused question or angle that the HL essay investigates about a literary work."
+        ],
+        [
+          "Formal essay",
+          "An extended piece of academic writing with a clear thesis, structured argument, textual evidence and appropriate referencing."
+        ],
+        [
+          "Secondary source",
+          "Material about the work written by others, such as criticism, which must be cited if used."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the word range for the HL essay?",
+          "options": [
+            "800 to 1,000 words",
+            "1,200 to 1,500 words",
+            "2,000 to 2,500 words",
+            "4,000 words"
+          ],
+          "answer": 1,
+          "explanation": "The HL essay is 1,200 to 1,500 words."
+        },
+        {
+          "q": "Which line of inquiry is most suitable for the HL essay?",
+          "options": [
+            "How does the recurring image of locked doors in the play reflect the protagonist's growing isolation?",
+            "What is the play about?",
+            "Was the author a good person?",
+            "Compare all the works studied this year"
+          ],
+          "answer": 0,
+          "explanation": "It is focused on one work and a specific literary feature, and leads to analysis rather than summary."
+        },
+        {
+          "q": "How much is the HL essay worth for an HL student?",
+          "options": [
+            "35%",
+            "30%",
+            "25%",
+            "20%"
+          ],
+          "answer": 3,
+          "explanation": "The HL essay is worth 20%; it is marked out of 20 by an external examiner."
+        },
+        {
+          "q": "Which statement about drafts is correct?",
+          "options": [
+            "Teachers may rewrite weak paragraphs",
+            "No teacher feedback is allowed at all",
+            "The teacher may give general feedback on one draft",
+            "Students may submit three drafts for marking"
+          ],
+          "answer": 2,
+          "explanation": "The teacher may comment generally on one draft but must not edit or correct it."
+        }
+      ],
+      "flashcards": [
+        [
+          "HL essay length",
+          "1,200 to 1,500 words."
+        ],
+        [
+          "HL essay weighting and marks",
+          "20% of the HL grade, marked out of 20, externally assessed."
+        ],
+        [
+          "HL essay criteria",
+          "A knowledge, understanding and interpretation; B analysis and evaluation; C focus, organization and development; D language (5 each)."
+        ],
+        [
+          "Work rule",
+          "One work studied in class, not used in Paper 2 or the individual oral."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Evaluate the line of inquiry 'Is the novel about love?' for an HL essay and suggest an improved version.",
+          "marks": 4,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Judges the question as too broad or vague.",
+              "keywords": [
+                "broad",
+                "vague",
+                "general",
+                "wide"
+              ]
+            },
+            {
+              "point": "Notes it invites a yes or no answer or summary rather than analysis.",
+              "keywords": [
+                "yes or no",
+                "summar",
+                "closed",
+                "describ"
+              ]
+            },
+            {
+              "point": "Suggests a narrower question focused on a specific literary feature.",
+              "keywords": [
+                "specific",
+                "narrow",
+                "focus",
+                "feature",
+                "motif",
+                "image",
+                "symbol",
+                "structure"
+              ]
+            },
+            {
+              "point": "Gives an improved line of inquiry that asks how or to what extent.",
+              "keywords": [
+                "how does",
+                "to what extent",
+                "in what ways"
+              ]
+            }
+          ],
+          "modelAnswer": "The question is too broad, since almost any novel could be said to be about love, and it invites a yes or no answer or a summary of the plot. It does not point to any literary method, so the essay would lack focus within 1,500 words. A better line of inquiry would be: 'How does the writer use letters that are never sent to present love as a form of silence?' This is narrow, centres on a specific feature, and asks how, which leads to analysis."
+        }
+      ]
+    },
+    {
+      "name": "L1 Reading prose fiction",
+      "summary": "Narrators, characters, time and place in novels and stories.",
+      "notes": [
+        "Ask who tells the story, how much they know, and how far we can trust them.",
+        "First person gives closeness. Third person may be limited to one mind or know all.",
+        "Character is built through speech, action, thought, description and what others say.",
+        "Setting can mirror mood, shape action or act as a symbol.",
+        "Time: flashback, foreshadowing, ellipsis (skipping) and pace.",
+        "Style: sentence length, imagery, irony and dialogue.",
+        "Structure matters: chapter ends, repetition, frame stories and contrasts."
+      ],
+      "definitions": [
+        [
+          "Focalization",
+          "The point of view through which events are seen."
+        ],
+        [
+          "Foreshadowing",
+          "Hints of what will come."
+        ],
+        [
+          "Frame story",
+          "A story that holds another story inside it."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A novel follows one character's thoughts but uses she. Which narration is it?",
+          "options": [
+            "Third-person limited",
+            "First person",
+            "Omniscient",
+            "Second person"
+          ],
+          "answer": 0,
+          "explanation": "We know only one mind."
+        },
+        {
+          "q": "A storm breaks as a family argues. What might the setting do?",
+          "options": [
+            "Give a weather report only",
+            "Name the author",
+            "End the story",
+            "Mirror the emotion"
+          ],
+          "answer": 3,
+          "explanation": "This is sometimes called pathetic fallacy."
+        },
+        {
+          "q": "Ten years pass in one sentence. What is this?",
+          "options": [
+            "Foreshadowing",
+            "Dialogue",
+            "Ellipsis",
+            "Irony"
+          ],
+          "answer": 2,
+          "explanation": "The narrator skips time."
+        },
+        {
+          "q": "How can dialogue reveal character?",
+          "options": [
+            "Only through names",
+            "Through what is said, how, and what is avoided",
+            "Only through length",
+            "It cannot"
+          ],
+          "answer": 1,
+          "explanation": "Silences count too."
+        },
+        {
+          "q": "Which effect does a frame story often have?",
+          "options": [
+            "It makes us question how the tale is told",
+            "It removes the narrator",
+            "It makes the book shorter",
+            "It explains grammar"
+          ],
+          "answer": 0,
+          "explanation": "Someone chooses to tell it, to someone, for a reason."
+        },
+        {
+          "q": "Which detail is most likely symbolic?",
+          "options": [
+            "One chair mentioned once",
+            "A page number",
+            "A comma",
+            "A cracked mirror that appears in each chapter"
+          ],
+          "answer": 3,
+          "explanation": "Repetition invites meaning."
+        }
+      ],
+      "flashcards": [
+        [
+          "Five ways to build a character",
+          "Speech, action, thought, description and others' views."
+        ],
+        [
+          "Omniscient narrator",
+          "A narrator who knows everything about all characters."
+        ],
+        [
+          "Pace",
+          "How quickly the story moves."
+        ],
+        [
+          "Motif",
+          "A repeated image, object or idea."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Analyse this invented opening: Nobody told me the shop was closing. They told the cat.",
+          "marks": 3,
+          "commandTerm": "Analyse",
+          "markScheme": [
+            {
+              "point": "Voice",
+              "keywords": [
+                "first-person",
+                "voice"
+              ]
+            },
+            {
+              "point": "Humour",
+              "keywords": [
+                "comic",
+                "humour"
+              ]
+            },
+            {
+              "point": "Meaning",
+              "keywords": [
+                "ignored",
+                "outsider"
+              ]
+            }
+          ],
+          "modelAnswer": "The first-person voice is dry and gives us two short sentences. The second is comic, because telling the cat is absurd. Under the humour we feel that the narrator is ignored by the people around them."
+        },
+        {
+          "q": "Explain how narrative time can create tension.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Slow",
+              "keywords": [
+                "slow"
+              ]
+            },
+            {
+              "point": "Foreshadow",
+              "keywords": [
+                "foreshadow",
+                "hint"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "reader"
+              ]
+            }
+          ],
+          "modelAnswer": "A narrator can slow down a few seconds into a page, so the reader waits. A hint at the start, such as it was the last summer, makes each happy scene feel in danger."
+        },
+        {
+          "q": "Compare first-person and omniscient narration.",
+          "marks": 3,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "First",
+              "keywords": [
+                "close",
+                "limited"
+              ]
+            },
+            {
+              "point": "Omniscient",
+              "keywords": [
+                "all",
+                "distance"
+              ]
+            },
+            {
+              "point": "Trust",
+              "keywords": [
+                "trust",
+                "reliab"
+              ]
+            }
+          ],
+          "modelAnswer": "First-person narration feels close but is limited to one view, and we may not trust it. An omniscient narrator can show all minds and judge events, with more distance."
+        }
+      ],
+      "syllabus": "Area: readers, writers and texts."
+    },
+    {
+      "name": "L2 Reading poetry",
+      "summary": "Form, sound, image and line.",
+      "notes": [
+        "Read aloud at least once. Then ask who speaks, to whom, where and why.",
+        "Form: sonnet, ode, elegy, ballad, dramatic monologue, haiku and free verse.",
+        "Metre: an iamb is unstressed then stressed. Iambic pentameter has five iambs in a line.",
+        "Sound: rhyme, alliteration, assonance, consonance, sibilance and onomatopoeia.",
+        "Imagery: simile, metaphor, personification, symbol and conceit.",
+        "Line breaks, stanza breaks and punctuation control breath and meaning.",
+        "When a poem breaks its own pattern, ask why there."
+      ],
+      "definitions": [
+        [
+          "Conceit",
+          "A long and surprising comparison."
+        ],
+        [
+          "Assonance",
+          "Repeated vowel sounds in nearby words."
+        ],
+        [
+          "Elegy",
+          "A poem of mourning."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "How many iambs does a line of iambic pentameter have?",
+          "options": [
+            "Three",
+            "Five",
+            "Four",
+            "Ten"
+          ],
+          "answer": 1,
+          "explanation": "It has ten syllables."
+        },
+        {
+          "q": "Slow stones rolled home shows which sound device?",
+          "options": [
+            "Assonance",
+            "Rhyme scheme",
+            "Onomatopoeia",
+            "Metre only"
+          ],
+          "answer": 0,
+          "explanation": "The long o is repeated."
+        },
+        {
+          "q": "Which form has 14 lines?",
+          "options": [
+            "Haiku",
+            "Ballad",
+            "Limerick",
+            "Sonnet"
+          ],
+          "answer": 3,
+          "explanation": "It often has a turn."
+        },
+        {
+          "q": "What is a dramatic monologue?",
+          "options": [
+            "A play with one act",
+            "A poem without a speaker",
+            "A poem in which a character speaks to a silent listener",
+            "A song for a choir"
+          ],
+          "answer": 2,
+          "explanation": "We learn more than the speaker intends."
+        },
+        {
+          "q": "A regular poem has one line that is much shorter. What should you ask?",
+          "options": [
+            "Whether it is a mistake",
+            "What this break draws attention to",
+            "Nothing",
+            "Who printed it"
+          ],
+          "answer": 1,
+          "explanation": "Breaks in pattern carry meaning."
+        },
+        {
+          "q": "What does sibilance often suggest?",
+          "options": [
+            "Whisper, sea or threat, depending on context",
+            "Always joy",
+            "Always anger",
+            "A fixed meaning"
+          ],
+          "answer": 0,
+          "explanation": "Sound works together with sense."
+        }
+      ],
+      "flashcards": [
+        [
+          "Free verse",
+          "Poetry without regular metre or rhyme."
+        ],
+        [
+          "End-stopped line",
+          "A line that ends with a pause or punctuation."
+        ],
+        [
+          "Alliteration",
+          "Repeated sounds at the start of nearby words."
+        ],
+        [
+          "Shakespearean sonnet",
+          "Three quatrains and a couplet."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Analyse this invented couplet: I folded up the summer, sleeve by sleeve, / and set it in the drawer where jackets grieve.",
+          "marks": 3,
+          "commandTerm": "Analyse",
+          "markScheme": [
+            {
+              "point": "Metaphor",
+              "keywords": [
+                "metaphor",
+                "cloth"
+              ]
+            },
+            {
+              "point": "Personification",
+              "keywords": [
+                "grieve"
+              ]
+            },
+            {
+              "point": "Sound",
+              "keywords": [
+                "rhyme"
+              ]
+            }
+          ],
+          "modelAnswer": "Summer becomes a cloth that can be folded, a metaphor for putting away a happy time. The jackets grieve, so the feeling moves from the speaker to objects. The rhyme of sleeve and grieve joins care with loss."
+        },
+        {
+          "q": "Explain how form can work against content.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Form",
+              "keywords": [
+                "regular",
+                "rhyme"
+              ]
+            },
+            {
+              "point": "Content",
+              "keywords": [
+                "horror",
+                "violence",
+                "death"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "tension",
+                "disturb"
+              ]
+            }
+          ],
+          "modelAnswer": "A poem about death may use a light, regular rhyme like a nursery song. The tension between the two disturbs the reader more than a dark form would."
+        },
+        {
+          "q": "Outline a method for a first reading of an unseen poem.",
+          "marks": 4,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Aloud",
+              "keywords": [
+                "aloud"
+              ]
+            },
+            {
+              "point": "Situation",
+              "keywords": [
+                "who speaks"
+              ]
+            },
+            {
+              "point": "Turn",
+              "keywords": [
+                "turn",
+                "change"
+              ]
+            },
+            {
+              "point": "Pattern",
+              "keywords": [
+                "pattern"
+              ]
+            }
+          ],
+          "modelAnswer": "Read it aloud. Decide who speaks and what happens. Mark the turn or change in mood. Then look for a pattern in sound, image and form, and where it breaks."
+        }
+      ],
+      "syllabus": "Area: readers, writers and texts."
+    },
+    {
+      "name": "L3 Reading drama",
+      "summary": "Plays are written for the stage.",
+      "notes": [
+        "Read a play as a plan for performance. Think of voice, body, space, light and sound.",
+        "Structure: exposition, rising action, climax, falling action and end. Many modern plays refuse this shape.",
+        "Tragedy often shows a fall through error, fate or society. Comedy often ends in union.",
+        "Speech types: dialogue, monologue, soliloquy, aside and chorus.",
+        "Silence and pauses can say more than words, as in Pinter or Beckett.",
+        "Stage directions carry meaning about mood, power and space.",
+        "Who enters, who leaves and who stays silent shows power."
+      ],
+      "definitions": [
+        [
+          "Soliloquy",
+          "A speech in which a character alone on stage speaks their thoughts."
+        ],
+        [
+          "Aside",
+          "Words heard by the audience but not by other characters."
+        ],
+        [
+          "Catharsis",
+          "The release of feeling at the end of a tragedy."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the difference between an aside and a soliloquy?",
+          "options": [
+            "An aside is said while others are on stage",
+            "An aside is longer",
+            "A soliloquy is sung",
+            "There is none"
+          ],
+          "answer": 0,
+          "explanation": "The others do not hear it."
+        },
+        {
+          "q": "A play ends with nothing solved. What is this?",
+          "options": [
+            "A chorus",
+            "An open ending",
+            "A prologue",
+            "A stage direction"
+          ],
+          "answer": 1,
+          "explanation": "It leaves the audience with a question."
+        },
+        {
+          "q": "Which question is about staging?",
+          "options": [
+            "When was the author born?",
+            "How many acts are there?",
+            "Where does she stand when he lies to her?",
+            "Is it in verse?"
+          ],
+          "answer": 2,
+          "explanation": "Position gives meaning."
+        },
+        {
+          "q": "Two people talk about soup while their marriage ends. What carries the real meaning?",
+          "options": [
+            "Prologue",
+            "Subtext",
+            "Rhyme",
+            "Costume list"
+          ],
+          "answer": 1,
+          "explanation": "The topic hides the conflict."
+        },
+        {
+          "q": "What does a chorus often do in Greek tragedy?",
+          "options": [
+            "Kills the hero",
+            "Comments on the action",
+            "Writes the play",
+            "Sells tickets"
+          ],
+          "answer": 1,
+          "explanation": "It guides and questions the audience."
+        },
+        {
+          "q": "Why does a pause in a script matter?",
+          "options": [
+            "It fills time",
+            "It is a printing error",
+            "It helps actors to rest only",
+            "It is a choice that creates meaning on stage"
+          ],
+          "answer": 3,
+          "explanation": "It may show fear or power."
+        }
+      ],
+      "flashcards": [
+        [
+          "Five parts of classic structure",
+          "Exposition, rising action, climax, falling action and end."
+        ],
+        [
+          "Hamartia",
+          "The error that leads to a tragic hero's fall."
+        ],
+        [
+          "Stage directions",
+          "Instructions on movement, setting, light and sound."
+        ],
+        [
+          "Fourth wall",
+          "The imagined wall between stage and audience."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how stage directions can show power.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Position",
+              "keywords": [
+                "stand",
+                "chair",
+                "sit"
+              ]
+            },
+            {
+              "point": "Movement",
+              "keywords": [
+                "move",
+                "cross"
+              ]
+            },
+            {
+              "point": "Meaning",
+              "keywords": [
+                "power"
+              ]
+            }
+          ],
+          "modelAnswer": "If one man sits in the only chair while the others stand, we see his power at once. When a servant later sits in it and nobody moves, the balance has changed without a word."
+        },
+        {
+          "q": "Compare how tragedy and comedy treat mistakes.",
+          "marks": 2,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Tragedy",
+              "keywords": [
+                "death",
+                "too late"
+              ]
+            },
+            {
+              "point": "Comedy",
+              "keywords": [
+                "marriage",
+                "forgiv",
+                "laugh"
+              ]
+            }
+          ],
+          "modelAnswer": "In tragedy a mistake leads step by step to loss, and truth comes too late. In comedy the same kind of mistake makes us laugh and is forgiven, often with a marriage at the end."
+        },
+        {
+          "q": "Analyse this invented exchange: HE: You kept the key. SHE: (Pause.) It opens nothing now.",
+          "marks": 3,
+          "commandTerm": "Analyse",
+          "markScheme": [
+            {
+              "point": "Symbol",
+              "keywords": [
+                "key"
+              ]
+            },
+            {
+              "point": "Pause",
+              "keywords": [
+                "pause"
+              ]
+            },
+            {
+              "point": "Subtext",
+              "keywords": [
+                "relationship",
+                "love",
+                "past"
+              ]
+            }
+          ],
+          "modelAnswer": "The key is a symbol of a home and of a relationship that has ended. The pause shows that she chooses her answer with care. She says that it opens nothing, yet she has kept it, so the past is not fully closed."
+        }
+      ],
+      "syllabus": "Area: readers, writers and texts."
+    },
+    {
+      "name": "L4 Literary non-fiction",
+      "summary": "Memoir, essay, travel writing, letters and diaries.",
+      "notes": [
+        "Literary non-fiction uses the tools of literature for real events.",
+        "Forms: memoir, autobiography, essay, biography, travel writing, letters, diary, reportage and graphic memoir.",
+        "The I on the page is a constructed voice (persona).",
+        "Memory selects and shapes. Truth of feeling and truth of fact may differ.",
+        "Look at the gap between the self who lived it and the self who writes it.",
+        "Essays often move from a small event to a wide idea.",
+        "Travel writing shows the traveller as much as the place. Ask who is described, and who may speak."
+      ],
+      "definitions": [
+        [
+          "Memoir",
+          "A true account of part of the writer's life."
+        ],
+        [
+          "Persona",
+          "The voice or character that a writer creates to speak."
+        ],
+        [
+          "Reportage",
+          "Factual writing by someone who was there."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "How does a memoir differ from an autobiography?",
+          "options": [
+            "It is always false",
+            "It is in verse",
+            "It covers a part or theme of a life",
+            "It is written by a historian"
+          ],
+          "answer": 2,
+          "explanation": "An autobiography usually covers the whole life."
+        },
+        {
+          "q": "Why is the I in an essay a persona?",
+          "options": [
+            "The writer is dead",
+            "The writer chooses what to show",
+            "It is a computer",
+            "It has no name"
+          ],
+          "answer": 1,
+          "explanation": "Voice is built."
+        },
+        {
+          "q": "What is a common pattern in personal essays?",
+          "options": [
+            "From law to law",
+            "From a small event to a wide idea",
+            "From end to title",
+            "From chorus to verse"
+          ],
+          "answer": 1,
+          "explanation": "The small detail carries the thought."
+        },
+        {
+          "q": "Which question should we ask of travel writing?",
+          "options": [
+            "How many hotels are there?",
+            "Is the cover blue?",
+            "Is it long?",
+            "Do local people speak for themselves?"
+          ],
+          "answer": 3,
+          "explanation": "It shows who holds power over the story."
+        },
+        {
+          "q": "What is dual perspective in memoir?",
+          "options": [
+            "Two authors",
+            "Two languages",
+            "The child who lived it and the adult who tells it",
+            "Two endings"
+          ],
+          "answer": 2,
+          "explanation": "The gap creates irony or sorrow."
+        },
+        {
+          "q": "How can graphic memoir create meaning?",
+          "options": [
+            "Through panels, gutters and drawing as well as words",
+            "Only through captions",
+            "Only through colour",
+            "It cannot"
+          ],
+          "answer": 0,
+          "explanation": "The gap between panels asks the reader to join them."
+        }
+      ],
+      "flashcards": [
+        [
+          "Forms of literary non-fiction",
+          "Memoir, essay, travel writing, letters, diary and reportage."
+        ],
+        [
+          "Gutter",
+          "The space between panels in a comic or graphic memoir."
+        ],
+        [
+          "Selection",
+          "What a writer includes and leaves out."
+        ],
+        [
+          "Reflective voice",
+          "A voice that thinks back on events and what they mean."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain the effect of a gap between the child and adult voice in a memoir.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Child",
+              "keywords": [
+                "child"
+              ]
+            },
+            {
+              "point": "Adult",
+              "keywords": [
+                "adult"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "reader",
+                "irony"
+              ]
+            }
+          ],
+          "modelAnswer": "The child sees that father has a new job in the night. The adult writer, and the reader, understand that he was being watched. The irony makes the innocence painful."
+        },
+        {
+          "q": "Discuss whether a memoir may change facts.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "memory",
+                "feeling"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "trust"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Memory is never complete, and a writer may join two scenes to show a true feeling. But readers trust that events happened. I conclude that small shaping is acceptable, while invented events should be called fiction."
+        },
+        {
+          "q": "Analyse this invented sentence from a travel book: The village, unchanged for centuries, waited for us.",
+          "marks": 3,
+          "commandTerm": "Analyse",
+          "markScheme": [
+            {
+              "point": "Claim",
+              "keywords": [
+                "unchanged"
+              ]
+            },
+            {
+              "point": "Personification",
+              "keywords": [
+                "waited"
+              ]
+            },
+            {
+              "point": "Power",
+              "keywords": [
+                "traveller",
+                "centre"
+              ]
+            }
+          ],
+          "modelAnswer": "Unchanged for centuries turns the village into a museum and denies its history. The verb waited suggests that it exists for the visitors. The sentence tells us more about the traveller, who stands at the centre, than about the place."
+        }
+      ],
+      "syllabus": "Area: readers, writers and texts."
+    },
+    {
+      "name": "T1 Context, culture and global issues",
+      "summary": "How texts belong to their world and to ours.",
+      "notes": [
+        "Texts are shaped by when, where and by whom they are written, and by when and where they are read.",
+        "Contexts of production and reception may differ. A text admired once may shock today.",
+        "Use context to explain a choice in the text, not as a separate history lesson.",
+        "A global issue has wide significance, crosses borders and is felt in local life.",
+        "Fields for global issues: culture, identity and community; beliefs, values and education; politics, power and justice; art, creativity and imagination; science, technology and the environment.",
+        "Narrow the issue: not racism, but how school language policies silence minority children.",
+        "Seven course concepts: identity, culture, creativity, communication, perspective, transformation and representation."
+      ],
+      "definitions": [
+        [
+          "Global issue",
+          "An issue of wide significance that crosses borders and is felt locally."
+        ],
+        [
+          "Reception",
+          "How readers respond to a text in a time and place."
+        ],
+        [
+          "Representation",
+          "How people, places or ideas are shown in a text."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is a well-focused global issue?",
+          "options": [
+            "Women",
+            "How beauty adverts teach girls to distrust their own faces",
+            "Media",
+            "Life"
+          ],
+          "answer": 1,
+          "explanation": "It is narrow and can be seen in texts."
+        },
+        {
+          "q": "Which use of context is best?",
+          "options": [
+            "Censorship explains why the poet speaks through animals",
+            "The poet was born in May",
+            "The country has mountains",
+            "The book has 200 pages"
+          ],
+          "answer": 0,
+          "explanation": "Context explains a choice."
+        },
+        {
+          "q": "What are contexts of reception?",
+          "options": [
+            "Where it was printed",
+            "The writer's school",
+            "The price",
+            "When and where a text is read"
+          ],
+          "answer": 3,
+          "explanation": "Meaning can change with readers."
+        },
+        {
+          "q": "How many concepts does the course name?",
+          "options": [
+            "Two",
+            "Four",
+            "Seven",
+            "Twelve"
+          ],
+          "answer": 2,
+          "explanation": "Representation is one."
+        },
+        {
+          "q": "Why can the same text be read in different ways?",
+          "options": [
+            "Words change by themselves",
+            "Readers bring their own time, culture and values",
+            "Copies differ",
+            "Authors forbid one reading"
+          ],
+          "answer": 1,
+          "explanation": "Interpretation needs evidence, though."
+        },
+        {
+          "q": "Which makes an issue global?",
+          "options": [
+            "It is found in different countries and in daily life",
+            "It is in the news once",
+            "It is about a planet",
+            "It is very old"
+          ],
+          "answer": 0,
+          "explanation": "It has local forms."
+        }
+      ],
+      "flashcards": [
+        [
+          "Five fields for global issues",
+          "Culture; beliefs and values; politics and justice; art and imagination; science and environment."
+        ],
+        [
+          "Seven concepts",
+          "Identity, culture, creativity, communication, perspective, transformation and representation."
+        ],
+        [
+          "Stereotype",
+          "A fixed, simple idea of a group."
+        ],
+        [
+          "Canon",
+          "Works that a culture treats as most important."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Turn the topic migration into a focused global issue and explain why it works.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Issue",
+              "keywords": [
+                "how"
+              ]
+            },
+            {
+              "point": "Global",
+              "keywords": [
+                "countries",
+                "borders"
+              ]
+            },
+            {
+              "point": "Local",
+              "keywords": [
+                "family",
+                "daily"
+              ]
+            }
+          ],
+          "modelAnswer": "How migrant children become translators for their parents. It is found in many countries, and it is visible in the daily life of a family, for example at a doctor's."
+        },
+        {
+          "q": "Explain how the time of reading can change the meaning of a text.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Then",
+              "keywords": [
+                "at the time"
+              ]
+            },
+            {
+              "point": "Now",
+              "keywords": [
+                "today"
+              ]
+            },
+            {
+              "point": "Reason",
+              "keywords": [
+                "values"
+              ]
+            }
+          ],
+          "modelAnswer": "At the time a joke about a wife's duty may have seemed harmless. Today many readers see control in it, because values have changed. The words are the same, but the meaning for the reader is not."
+        },
+        {
+          "q": "Discuss whether we should read texts by writers who did wrong.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "value",
+                "learn"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "harm",
+                "profit"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Such texts may still have value and help us to learn how people think. Critics say that reading them can excuse harm or bring profit to the writer. I conclude that they can be read in class if the facts are discussed openly."
+        }
+      ],
+      "syllabus": "Area: time and space."
+    },
+    {
+      "name": "T2 Intertextuality and comparison",
+      "summary": "Texts talk to each other.",
+      "notes": [
+        "Intertextuality is the link between texts: allusion, adaptation, parody, genre and shared themes.",
+        "Writers use, change or break the conventions of a form.",
+        "Good comparison is balanced: similarity, difference and why it matters.",
+        "Compare methods as well as themes. How is power shown, and not only that it is shown.",
+        "Organize by idea and move between both works in each paragraph.",
+        "Useful words: similarly, by contrast, whereas, both, unlike.",
+        "Prepare a grid for each work: themes, characters, methods, key moments, short quotes."
+      ],
+      "definitions": [
+        [
+          "Intertextuality",
+          "The ways in which texts are connected with other texts."
+        ],
+        [
+          "Allusion",
+          "An indirect reference to another text, person or event."
+        ],
+        [
+          "Parody",
+          "A comic imitation of a style or work."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which structure shows the best comparison?",
+          "options": [
+            "All of work A, then all of work B",
+            "Two plot summaries",
+            "One work only",
+            "Each paragraph has one idea and both works"
+          ],
+          "answer": 3,
+          "explanation": "The link stays visible."
+        },
+        {
+          "q": "A film sets Romeo and Juliet in modern gangs. What is it?",
+          "options": [
+            "A parody only",
+            "An adaptation",
+            "A footnote",
+            "A review"
+          ],
+          "answer": 1,
+          "explanation": "The old story meets a new context."
+        },
+        {
+          "q": "Which word signals difference?",
+          "options": [
+            "Similarly",
+            "Whereas",
+            "Likewise",
+            "Both"
+          ],
+          "answer": 1,
+          "explanation": "It sets two points against each other."
+        },
+        {
+          "q": "Which sentence compares methods?",
+          "options": [
+            "Both books are sad",
+            "Both have a mother",
+            "One writer uses a child narrator, while the other gives us letters",
+            "One is longer"
+          ],
+          "answer": 2,
+          "explanation": "It is about how meaning is made."
+        },
+        {
+          "q": "Why might a writer allude to a myth?",
+          "options": [
+            "To fill pages",
+            "To add meaning with few words",
+            "To avoid ideas",
+            "To change the language"
+          ],
+          "answer": 1,
+          "explanation": "Readers bring what they know."
+        },
+        {
+          "q": "What should go into a revision grid?",
+          "options": [
+            "Themes, methods, moments and short quotes",
+            "Full chapters",
+            "Only names",
+            "Only dates"
+          ],
+          "answer": 0,
+          "explanation": "It helps to choose works fast."
+        }
+      ],
+      "flashcards": [
+        [
+          "Forms of intertextuality",
+          "Allusion, adaptation, parody, genre and shared theme."
+        ],
+        [
+          "Comparative connectives",
+          "Similarly, by contrast, whereas and both."
+        ],
+        [
+          "Pastiche",
+          "A respectful imitation of a style."
+        ],
+        [
+          "Convention",
+          "A usual feature of a form or genre."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a comparative topic sentence on two works about war.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Both",
+              "keywords": [
+                "both"
+              ]
+            },
+            {
+              "point": "Difference",
+              "keywords": [
+                "while",
+                "whereas"
+              ]
+            },
+            {
+              "point": "Method",
+              "keywords": [
+                "narrator",
+                "image",
+                "structure"
+              ]
+            }
+          ],
+          "modelAnswer": "Both writers show war as a theft of childhood, but the first uses a calm child narrator, while the second breaks the structure into fragments."
+        },
+        {
+          "q": "Explain how parody depends on the reader.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Know",
+              "keywords": [
+                "know"
+              ]
+            },
+            {
+              "point": "Change",
+              "keywords": [
+                "exaggerat"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "comic",
+                "critic"
+              ]
+            }
+          ],
+          "modelAnswer": "The reader must know the original style. The parody then exaggerates its features. The comic effect also works as criticism of the original or of its world."
+        },
+        {
+          "q": "Outline how to revise two works for a comparative essay.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Grid",
+              "keywords": [
+                "grid",
+                "table"
+              ]
+            },
+            {
+              "point": "Quotes",
+              "keywords": [
+                "quote"
+              ]
+            },
+            {
+              "point": "Practice",
+              "keywords": [
+                "practise",
+                "plan"
+              ]
+            }
+          ],
+          "modelAnswer": "Make a table of themes and methods for both works. Learn ten short quotes from each. Practise by planning a different question in ten minutes each day."
+        }
+      ],
+      "syllabus": "Area: intertextuality: connecting texts. Needed for Paper 2."
+    },
+    {
+      "name": "P1 Paper 1: guided literary analysis",
+      "summary": "Unseen literary texts.",
+      "notes": [
+        "SL: 1 h 15 min, one analysis from a choice of two literary extracts. HL: 2 h 15 min, analyses of both.",
+        "The two texts come from different literary forms.",
+        "Each has a guiding question on a technical or formal aspect. You may use it or choose another.",
+        "Read twice: first for situation and feeling, then for method.",
+        "Build a thesis that joins what the text explores with how it does so.",
+        "Quote short pieces and explain them fully.",
+        "Accept that there may be more than one reading. Use may and suggests."
+      ],
+      "definitions": [
+        [
+          "Extract",
+          "A part taken from a longer work."
+        ],
+        [
+          "Ambiguity",
+          "The quality of having more than one possible meaning."
+        ],
+        [
+          "Formal aspect",
+          "Something about how a text is made, such as structure or voice."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "How do the two texts in Paper 1 differ?",
+          "options": [
+            "One is a chart",
+            "One is in another language",
+            "One is by a student",
+            "They are from different literary forms"
+          ],
+          "answer": 3,
+          "explanation": "For example, a poem and a prose extract."
+        },
+        {
+          "q": "Which thesis is strongest?",
+          "options": [
+            "The scene has dialogue",
+            "Through broken dialogue the scene shows love that can no longer be spoken",
+            "I liked the scene",
+            "The scene is about two people"
+          ],
+          "answer": 1,
+          "explanation": "It joins method and idea."
+        },
+        {
+          "q": "What should you do with ambiguity?",
+          "options": [
+            "Explore both readings with evidence",
+            "Ignore it",
+            "Say the text is bad",
+            "Choose at random"
+          ],
+          "answer": 0,
+          "explanation": "It shows careful reading."
+        },
+        {
+          "q": "How much time does HL have for both analyses?",
+          "options": [
+            "1 h",
+            "1 h 15 min",
+            "2 h 15 min",
+            "4 h"
+          ],
+          "answer": 2,
+          "explanation": "That is a little over an hour for each."
+        },
+        {
+          "q": "What is the danger of retelling the story?",
+          "options": [
+            "It is illegal",
+            "It is too creative",
+            "It leaves no room for analysis",
+            "It needs quotes"
+          ],
+          "answer": 2,
+          "explanation": "Assume that the examiner has read it."
+        },
+        {
+          "q": "Which phrase is careful?",
+          "options": [
+            "This proves for ever",
+            "Everybody knows",
+            "Obviously",
+            "The image may suggest"
+          ],
+          "answer": 3,
+          "explanation": "Interpretation is argued and not proved."
+        }
+      ],
+      "flashcards": [
+        [
+          "Two readings of an unseen text",
+          "First for situation and feeling, then for method."
+        ],
+        [
+          "Good length for a quote",
+          "A few words."
+        ],
+        [
+          "Verbs for analysis",
+          "Suggests, reveals, contrasts, echoes, undermines."
+        ],
+        [
+          "End of an analysis",
+          "Return to the thesis and say why it matters."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a thesis for a poem in which a man repairs a boat he will never sail.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Method",
+              "keywords": [
+                "through",
+                "verbs",
+                "image"
+              ]
+            },
+            {
+              "point": "Idea",
+              "keywords": [
+                "loss",
+                "hope",
+                "grief"
+              ]
+            }
+          ],
+          "modelAnswer": "Through slow, exact verbs of work and one image of an empty harbour, the poem shows repair as a form of grief."
+        },
+        {
+          "q": "Explain how to use the guiding question well.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Focus",
+              "keywords": [
+                "focus"
+              ]
+            },
+            {
+              "point": "Beyond",
+              "keywords": [
+                "other",
+                "beyond"
+              ]
+            }
+          ],
+          "modelAnswer": "Let it give you a first focus, such as the role of sound. Then go beyond it and link this feature with other choices, so that the whole text is discussed."
+        },
+        {
+          "q": "Suggest a paragraph plan for an extract from a play.",
+          "marks": 3,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Opening",
+              "keywords": [
+                "situation"
+              ]
+            },
+            {
+              "point": "Points",
+              "keywords": [
+                "silence",
+                "stage",
+                "language"
+              ]
+            },
+            {
+              "point": "End",
+              "keywords": [
+                "end"
+              ]
+            }
+          ],
+          "modelAnswer": "First set out the situation and thesis. Then write on language and who controls it, on stage movement, and on silence. Finish with how the end changes what we thought."
+        }
+      ],
+      "syllabus": "Exam: 35% at SL and HL."
+    },
+    {
+      "name": "P2 Paper 2: comparative essay",
+      "summary": "Two literary works, one question.",
+      "notes": [
+        "You choose one of four general questions and answer it with two literary works studied in the course.",
+        "You may not use a work that you used for the oral or the HL essay.",
+        "Break the question down: key words, limits, hidden assumptions.",
+        "Take a position. Do not only say that both works show it.",
+        "Choose works that allow both likeness and contrast.",
+        "Balance time between the works, and refer to methods and structure.",
+        "You have no books, so learn short quotes and exact moments."
+      ],
+      "definitions": [
+        [
+          "Assumption",
+          "Something taken as true without being said."
+        ],
+        [
+          "Counterpoint",
+          "A point that complicates the main argument."
+        ],
+        [
+          "Balance",
+          "Equal and fair attention to both works."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "How many questions do you answer in Paper 2?",
+          "options": [
+            "Two",
+            "One",
+            "Three",
+            "Four"
+          ],
+          "answer": 1,
+          "explanation": "You choose from four."
+        },
+        {
+          "q": "Which works may not be used?",
+          "options": [
+            "Those used in the oral or HL essay",
+            "Any in translation",
+            "Any poem",
+            "Any older than 50 years"
+          ],
+          "answer": 0,
+          "explanation": "Each work is used once in assessment."
+        },
+        {
+          "q": "The question asks how far you agree that endings bring hope. What must you do?",
+          "options": [
+            "Retell both endings",
+            "Say yes only",
+            "Write on beginnings",
+            "Take a position and test it with both works"
+          ],
+          "answer": 3,
+          "explanation": "How far asks for judgement."
+        },
+        {
+          "q": "What can replace an exact quote if you forget it?",
+          "options": [
+            "An invented quote",
+            "Nothing at all",
+            "A precise reference to a moment and its method",
+            "A different book"
+          ],
+          "answer": 2,
+          "explanation": "Never make up quotes."
+        },
+        {
+          "q": "What makes a pair of works useful?",
+          "options": [
+            "Same length",
+            "Shared theme with different methods",
+            "Same cover",
+            "Same number of characters"
+          ],
+          "answer": 1,
+          "explanation": "Contrast gives you something to say."
+        },
+        {
+          "q": "What does balance mean here?",
+          "options": [
+            "Both works get similar attention",
+            "Both get praise",
+            "Half a page each only",
+            "No contrast"
+          ],
+          "answer": 0,
+          "explanation": "The essay is comparative."
+        }
+      ],
+      "flashcards": [
+        [
+          "Paper 2 time",
+          "1 h 45 min."
+        ],
+        [
+          "Weight of Paper 2",
+          "35 per cent at SL and 25 per cent at HL."
+        ],
+        [
+          "Plan in five steps",
+          "Unpack, choose works, thesis, three points, order."
+        ],
+        [
+          "Best kind of evidence without books",
+          "Short quotes and exact moments."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Unpack this question: To what extent are silent characters the most powerful in two works?",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Key words",
+              "keywords": [
+                "silent"
+              ]
+            },
+            {
+              "point": "Extent",
+              "keywords": [
+                "extent"
+              ]
+            },
+            {
+              "point": "Assumption",
+              "keywords": [
+                "assum"
+              ]
+            }
+          ],
+          "modelAnswer": "Silent may mean without speech or not allowed to speak. To what extent asks for a judgement with limits. The question assumes that power and speech are opposites, which I can test."
+        },
+        {
+          "q": "Write a thesis for that question using two invented works, The Salt Road and Blue Glass.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Both",
+              "keywords": [
+                "both"
+              ]
+            },
+            {
+              "point": "Position",
+              "keywords": [
+                "power"
+              ]
+            },
+            {
+              "point": "Difference",
+              "keywords": [
+                "while",
+                "whereas"
+              ]
+            }
+          ],
+          "modelAnswer": "In both works silence gives power, but of different kinds: in The Salt Road the servant's silence is a chosen weapon, while in Blue Glass the mother's silence has power only over the reader, who sees what the family ignores."
+        },
+        {
+          "q": "Explain how to deal with a quote you cannot remember exactly.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Paraphrase",
+              "keywords": [
+                "own words",
+                "paraphrase"
+              ]
+            },
+            {
+              "point": "Exact moment",
+              "keywords": [
+                "scene",
+                "moment"
+              ]
+            },
+            {
+              "point": "Honest",
+              "keywords": [
+                "not invent",
+                "never"
+              ]
+            }
+          ],
+          "modelAnswer": "Describe the moment and the scene in your own words and name the method. Quote only the two or three words you are sure of. Do not invent the rest, because false quotes weaken the argument; never put guesswork in quotation marks."
+        }
+      ],
+      "syllabus": "Exam: 1 h 45 min, 35% at SL and 25% at HL."
+    },
+    {
+      "name": "I1 Individual oral",
+      "summary": "One global issue in two literary works.",
+      "notes": [
+        "You speak for 10 minutes and answer questions for 5.",
+        "Use two literary works: one written originally in the language of the course and one in translation.",
+        "Choose an extract of up to 40 lines from each, linked to one global issue.",
+        "Bring the extracts and an outline of up to 10 bullet points.",
+        "Discuss extract and whole work for both, in balance.",
+        "Show how form presents the issue: voice, structure, image, staging.",
+        "Marks (out of 40): knowledge and understanding, analysis and evaluation, focus and organization, language."
+      ],
+      "definitions": [
+        [
+          "Work in translation",
+          "A work first written in another language."
+        ],
+        [
+          "Global issue",
+          "An issue of wide significance, found across borders and in daily life."
+        ],
+        [
+          "Balance",
+          "Fair attention to both works, and to extract and whole."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which pair of works fits the oral?",
+          "options": [
+            "Two adverts",
+            "One film and one song",
+            "One in English and one in translation",
+            "Two works in translation only"
+          ],
+          "answer": 2,
+          "explanation": "This is the rule for the literature course."
+        },
+        {
+          "q": "Which global issue is well focused?",
+          "options": [
+            "Families",
+            "How silence in families protects violent men",
+            "Violence",
+            "Silence"
+          ],
+          "answer": 1,
+          "explanation": "It can be traced in methods."
+        },
+        {
+          "q": "What can you bring to the room?",
+          "options": [
+            "Extracts and a short outline",
+            "A full script",
+            "The whole library",
+            "A phone with notes"
+          ],
+          "answer": 0,
+          "explanation": "The outline has up to 10 points."
+        },
+        {
+          "q": "How should you treat a translated text?",
+          "options": [
+            "Refuse to analyse it",
+            "Judge the translator only",
+            "Say it is less good",
+            "Discuss choices such as structure and image, with care on exact sound"
+          ],
+          "answer": 3,
+          "explanation": "Sound may differ from the original."
+        },
+        {
+          "q": "Which closing is best?",
+          "options": [
+            "That is all",
+            "Thank you, I am done",
+            "Both works suggest that being heard can be as dangerous as being silenced",
+            "I liked both"
+          ],
+          "answer": 2,
+          "explanation": "It gives a final insight."
+        },
+        {
+          "q": "How do you prepare for the questions?",
+          "options": [
+            "Learn the script by heart",
+            "Know other moments in each work that support or test your claim",
+            "Avoid eye contact",
+            "Read the same extract again"
+          ],
+          "answer": 1,
+          "explanation": "The questions often go beyond the extract."
+        }
+      ],
+      "flashcards": [
+        [
+          "Time in the oral",
+          "10 minutes of speech and 5 minutes of questions."
+        ],
+        [
+          "Extract length",
+          "Up to 40 lines."
+        ],
+        [
+          "Outline",
+          "Up to 10 bullet points."
+        ],
+        [
+          "Marks in the oral",
+          "40, in four criteria of 10."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Turn the topic borders into a global issue for two novels.",
+          "marks": 2,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Issue",
+              "keywords": [
+                "how"
+              ]
+            },
+            {
+              "point": "Focus",
+              "keywords": [
+                "name",
+                "language",
+                "waiting",
+                "paper"
+              ]
+            }
+          ],
+          "modelAnswer": "How official papers and waiting rooms take away a person's name and sense of self."
+        },
+        {
+          "q": "Outline a 10-minute structure.",
+          "marks": 4,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Intro",
+              "keywords": [
+                "introduc"
+              ]
+            },
+            {
+              "point": "Work one",
+              "keywords": [
+                "first work"
+              ]
+            },
+            {
+              "point": "Work two",
+              "keywords": [
+                "second work"
+              ]
+            },
+            {
+              "point": "End",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Introduce the issue and works in one minute. Give four minutes to the first work: extract, then whole. Give four minutes to the second work with links back. Use the last minute to conclude."
+        },
+        {
+          "q": "Explain how staging could present a global issue in a play.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Staging",
+              "keywords": [
+                "stage",
+                "light",
+                "space"
+              ]
+            },
+            {
+              "point": "Issue",
+              "keywords": [
+                "power",
+                "exile",
+                "poverty"
+              ]
+            },
+            {
+              "point": "Audience",
+              "keywords": [
+                "audience"
+              ]
+            }
+          ],
+          "modelAnswer": "If the refugees never leave a small lit square while others cross the whole stage, space itself shows exile. The audience feels the limit before anyone speaks of it."
+        }
+      ],
+      "syllabus": "Internal: 15 minutes, 30% at SL and 20% at HL."
+    },
+    {
+      "name": "H1 Higher level essay",
+      "summary": "A close study of one literary work.",
+      "notes": [
+        "The essay follows your own line of inquiry on one literary work studied in the course.",
+        "It may not be on a work that you use in the oral or Paper 2.",
+        "Length: 1,200 to 1,500 words. It is formal, with references, and is marked externally.",
+        "Begin with something that puzzles you in the text.",
+        "Ask how or to what effect, so that you must analyse method.",
+        "For a collection of poems or stories, show knowledge of more than one piece.",
+        "Revise for argument first, then style, then references."
+      ],
+      "definitions": [
+        [
+          "Line of inquiry",
+          "The question or idea that an essay follows."
+        ],
+        [
+          "Close reading",
+          "Careful study of how words and form make meaning."
+        ],
+        [
+          "Reference",
+          "Exact information on where a quote or idea comes from."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which question fits the HL essay?",
+          "options": [
+            "Is the novel sad?",
+            "Who wrote the novel?",
+            "How does the narrator's use of lists hide grief in the novel?",
+            "What is grief?"
+          ],
+          "answer": 2,
+          "explanation": "It is about method and effect."
+        },
+        {
+          "q": "What is a good place to start?",
+          "options": [
+            "The back cover",
+            "A summary website",
+            "A pattern that puzzles you",
+            "The longest chapter"
+          ],
+          "answer": 2,
+          "explanation": "Curiosity gives a real question."
+        },
+        {
+          "q": "Your essay is on a poet. What should you do?",
+          "options": [
+            "Use one line only",
+            "Compare three poets",
+            "Avoid quotes",
+            "Refer to several poems by that poet"
+          ],
+          "answer": 3,
+          "explanation": "The work is the collection."
+        },
+        {
+          "q": "What should you revise first?",
+          "options": [
+            "Commas",
+            "The font",
+            "The title page",
+            "The argument"
+          ],
+          "answer": 3,
+          "explanation": "Structure affects everything else."
+        },
+        {
+          "q": "Which is over the limit?",
+          "options": [
+            "1,250 words",
+            "1,800 words",
+            "1,400 words",
+            "1,500 words"
+          ],
+          "answer": 1,
+          "explanation": "Examiners need not read beyond 1,500."
+        },
+        {
+          "q": "When are critics useful?",
+          "options": [
+            "When you respond to them with your own reading",
+            "When they fill space",
+            "When they replace the text",
+            "Always, at least ten"
+          ],
+          "answer": 0,
+          "explanation": "The text comes first."
+        }
+      ],
+      "flashcards": [
+        [
+          "Weight of the HL essay",
+          "20 per cent."
+        ],
+        [
+          "Good question words",
+          "How, in what ways and to what effect."
+        ],
+        [
+          "Topic sentence",
+          "The first sentence of a paragraph, which gives its claim."
+        ],
+        [
+          "Reuse rule",
+          "A work used here cannot be used in the oral or Paper 2."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Improve this question: What is the role of women in the play?",
+          "marks": 2,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Narrow",
+              "keywords": [
+                "how"
+              ]
+            },
+            {
+              "point": "Method",
+              "keywords": [
+                "silence",
+                "entrances",
+                "song",
+                "stage"
+              ]
+            }
+          ],
+          "modelAnswer": "How do the entrances and silences of the two sisters question the hero's story in the play?"
+        },
+        {
+          "q": "Explain how to link paragraphs in a short essay.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Thesis",
+              "keywords": [
+                "thesis"
+              ]
+            },
+            {
+              "point": "Step",
+              "keywords": [
+                "next",
+                "builds"
+              ]
+            }
+          ],
+          "modelAnswer": "Each paragraph should take the thesis one step further. End with an idea that leads to the next one, so that the argument builds and does not become a list."
+        },
+        {
+          "q": "Outline a timetable of four weeks for the essay.",
+          "marks": 4,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Week one",
+              "keywords": [
+                "notes"
+              ]
+            },
+            {
+              "point": "Week two",
+              "keywords": [
+                "plan"
+              ]
+            },
+            {
+              "point": "Week three",
+              "keywords": [
+                "draft"
+              ]
+            },
+            {
+              "point": "Week four",
+              "keywords": [
+                "revise"
+              ]
+            }
+          ],
+          "modelAnswer": "Week one: reread and take notes on a pattern. Week two: write the question and plan. Week three: write the full draft and get feedback. Week four: revise, cut and check references."
+        }
+      ],
+      "syllabus": "HL only: 1,200 to 1,500 words, 20%."
+    }
+  ]
+}

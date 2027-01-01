@@ -1,0 +1,923 @@
+{
+ "also": [
+  "dp-math-aa-hl",
+  "dp-math-ai-sl",
+  "dp-math-ai-hl"
+ ],
+ "questions": [
+  {
+   "topic": "1.1 Standard form",
+   "title": "Light from a distant star",
+   "parts": [
+    {
+     "q": "Find the time, in seconds, that light takes to travel from the star to Earth. Give your answer in the form \\(a \\times 10^{k}\\), where \\(1 \\le a < 10\\) and \\(k\\) is an integer.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Divides the distance by the speed",
+      "\\(1.36 \\times 10^{8}\\) s (or 1.357 × 10⁸)"
+     ],
+     "modelAnswer": "\\(\\dfrac{4.07 \\times 10^{16}}{3.00 \\times 10^{8}} = 1.36 \\times 10^{8}\\) s."
+    },
+    {
+     "q": "Calculate this time in years. Use 1 year = \\(3.16 \\times 10^{7}\\) s.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Divides by \\(3.16 \\times 10^{7}\\)",
+      "4.29 years (or 4.30 from the rounded value)"
+     ],
+     "modelAnswer": "\\(\\dfrac{1.357 \\times 10^{8}}{3.16 \\times 10^{7}} = 4.29\\) years."
+    },
+    {
+     "q": "A second star is \\(2.5 \\times 10^{3}\\) times as far away. Find its distance from Earth in metres, in standard form.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Multiplies the distance by \\(2.5 \\times 10^{3}\\)",
+      "\\(1.02 \\times 10^{20}\\) m"
+     ],
+     "modelAnswer": "\\(4.07 \\times 10^{16} \\times 2.5 \\times 10^{3} = 10.175 \\times 10^{19} = 1.02 \\times 10^{20}\\) m."
+    }
+   ],
+   "context": "Light travels at \\(3.00 \\times 10^{8}\\) m s⁻¹. A star is \\(4.07 \\times 10^{16}\\) m from Earth."
+  },
+  {
+   "topic": "1.3 Geometric sequences and series",
+   "title": "A bouncing ball",
+   "parts": [
+    {
+     "q": "Find the height reached after the 5th bounce.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Uses \\(160 \\times 0.75^{4}\\)",
+      "50.6 cm"
+     ],
+     "modelAnswer": "\\(u_5 = 160 \\times 0.75^{4} = 50.6\\) cm (50.625)."
+    },
+    {
+     "q": "Find the number of the first bounce after which the ball reaches less than 10 cm.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Sets up \\(160 \\times 0.75^{n-1} < 10\\)",
+      "\\(n - 1 > 9.63\\ldots\\), from logarithms, a graph or a table",
+      "The 11th bounce"
+     ],
+     "modelAnswer": "\\(0.75^{n-1} < 0.0625\\), so \\(n - 1 > \\dfrac{\\ln 0.0625}{\\ln 0.75} = 9.64\\). So \\(n > 10.64\\) and the 11th bounce is the first."
+    },
+    {
+     "q": "Find the total distance the ball travels between the first bounce and the 6th bounce.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Recognizes that each height is travelled twice, up and down",
+      "Uses the sum of 5 terms, \\(S_5 = \\dfrac{160(1 - 0.75^{5})}{1 - 0.75}\\)",
+      "976 cm"
+     ],
+     "modelAnswer": "The ball goes up and down after bounces 1 to 5. \\(S_5 = \\dfrac{160(1 - 0.75^{5})}{0.25} = 488.1\\) cm, so the distance is \\(2 \\times 488.1 = 976\\) cm."
+    }
+   ],
+   "context": "A ball is dropped. After its first bounce it reaches a height of 160 cm. After each later bounce it reaches 75% of the height before."
+  },
+  {
+   "topic": "1.5 Exponents and introducing logarithms",
+   "title": "How loud is it?",
+   "parts": [
+    {
+     "q": "Find the sound level of a conversation with an intensity of \\(3.2 \\times 10^{-6}\\) W m⁻².",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Substitutes into the formula, \\(10\\log_{10}(3.2 \\times 10^{6})\\)",
+      "65.1 decibels"
+     ],
+     "modelAnswer": "\\(L = 10\\log_{10}\\left(\\dfrac{3.2 \\times 10^{-6}}{10^{-12}}\\right) = 65.1\\) decibels."
+    },
+    {
+     "q": "Find the intensity of a concert with a sound level of 110 decibels.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\log_{10}\\left(\\dfrac{I}{10^{-12}}\\right) = 11\\)",
+      "Writes it as a power, \\(\\dfrac{I}{10^{-12}} = 10^{11}\\)",
+      "\\(I = 0.1\\) W m⁻²"
+     ],
+     "modelAnswer": "\\(110 = 10\\log_{10}(I \\times 10^{12})\\), so \\(I \\times 10^{12} = 10^{11}\\) and \\(I = 10^{-1} = 0.1\\) W m⁻²."
+    },
+    {
+     "q": "Show that making the intensity 10 times as large adds 10 decibels.",
+     "marks": 2,
+     "commandTerm": "Show that",
+     "points": [
+      "Writes the new level as \\(10\\log_{10}\\left(\\dfrac{10I}{10^{-12}}\\right)\\), or takes the ratio of two levels",
+      "Shows that this is \\(10 + L\\), as \\(\\log_{10} 10 = 1\\)"
+     ],
+     "modelAnswer": "\\(10\\log_{10}\\left(\\dfrac{10I}{10^{-12}}\\right) = 10\\left(\\log_{10} 10 + \\log_{10}\\dfrac{I}{10^{-12}}\\right) = 10 + L\\)."
+    }
+   ],
+   "context": "The sound level \\(L\\), in decibels, is \\(L = 10\\log_{10}\\left(\\dfrac{I}{10^{-12}}\\right)\\), where \\(I\\) is the intensity in W m⁻²."
+  },
+  {
+   "topic": "2.1 Straight lines",
+   "title": "Two roads and a petrol station",
+   "parts": [
+    {
+     "q": "Find the equation of the road in the form \\(ax + by + d = 0\\), where \\(a\\), \\(b\\) and \\(d\\) are integers.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Gradient \\(\\dfrac{4-1}{8-2} = \\dfrac{1}{2}\\)",
+      "Uses a point, for example \\(y - 1 = \\dfrac{1}{2}(x - 2)\\)",
+      "\\(x - 2y = 0\\), or a multiple of it"
+     ],
+     "modelAnswer": "The gradient is \\(\\dfrac{3}{6} = \\dfrac{1}{2}\\). \\(y - 1 = \\dfrac{1}{2}(x - 2)\\) gives \\(y = \\dfrac{1}{2}x\\), so \\(x - 2y = 0\\) (with \\(d = 0\\))."
+    },
+    {
+     "q": "A new path from P meets the road at a right angle. Find the equation of the path.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "The gradients of perpendicular lines multiply to −1",
+      "Gradient \\(-2\\)",
+      "\\(y = -2x + 15\\), or an equivalent form"
+     ],
+     "modelAnswer": "The path has gradient \\(-2\\). Through (3, 9): \\(y - 9 = -2(x - 3)\\), so \\(y = -2x + 15\\)."
+    },
+    {
+     "q": "Find the length of the path.",
+     "marks": 4,
+     "commandTerm": "Find",
+     "points": [
+      "Solves \\(\\dfrac{1}{2}x = -2x + 15\\)",
+      "The path meets the road at (6, 3)",
+      "Uses the distance formula, \\(\\sqrt{(6-3)^2 + (3-9)^2}\\)",
+      "6.71 km (or \\(3\\sqrt{5}\\) km)"
+     ],
+     "modelAnswer": "\\(2.5x = 15\\) gives \\(x = 6\\) and \\(y = 3\\). The length is \\(\\sqrt{3^2 + 6^2} = \\sqrt{45} = 6.71\\) km."
+    }
+   ],
+   "context": "On a map, a straight road passes through A(2, 1) and B(8, 4). Distances are in kilometres. A petrol station is at P(3, 9)."
+  },
+  {
+   "topic": "2.2 Functions and their graphs",
+   "title": "A height function and its domain",
+   "parts": [
+    {
+     "q": "Find \\(f(5)\\) and the value of \\(x\\) for which \\(f(x) = 2\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(f(5) = 4\\)",
+      "\\(x = -1\\)"
+     ],
+     "modelAnswer": "\\(f(5) = \\sqrt{16} = 4\\). For \\(f(x) = 2\\), \\(2x + 6 = 4\\), so \\(x = -1\\)."
+    },
+    {
+     "q": "Write down the range of \\(f\\).",
+     "marks": 2,
+     "commandTerm": "Write down",
+     "points": [
+      "The least value is 0 and the greatest is 6",
+      "\\(0 \\le f(x) \\le 6\\)"
+     ],
+     "modelAnswer": "\\(f\\) rises from \\(f(-3) = 0\\) to \\(f(15) = 6\\), so the range is \\(0 \\le f(x) \\le 6\\)."
+    },
+    {
+     "q": "The graph of \\(f\\) meets the line \\(y = x - 1\\) at one point. Find the coordinates of this point.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Sets \\(\\sqrt{2x + 6} = x - 1\\), or finds the intersection on a graph",
+      "\\(x = 5\\) (and rejects \\(x = -1\\) if solved by squaring)",
+      "(5, 4)"
+     ],
+     "modelAnswer": "Squaring gives \\(2x + 6 = x^2 - 2x + 1\\), so \\(x^2 - 4x - 5 = 0\\) and \\(x = 5\\) or \\(x = -1\\). At \\(x = -1\\) the line is negative, so only \\(x = 5\\) works. The point is (5, 4)."
+    }
+   ],
+   "context": "The function \\(f(x) = \\sqrt{2x + 6}\\) is defined for \\(-3 \\le x \\le 15\\)."
+  },
+  {
+   "topic": "3.1 Three-dimensional geometry",
+   "title": "A grain silo",
+   "parts": [
+    {
+     "q": "Find the total volume of the silo, including the space under the roof.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Volume of the cylinder, \\(\\pi \\times 3^2 \\times 8 = 226\\) m³",
+      "Volume of the cone, \\(\\dfrac{1}{3}\\pi \\times 3^2 \\times 2 = 18.8\\) m³",
+      "245 m³"
+     ],
+     "modelAnswer": "\\(72\\pi + 6\\pi = 78\\pi = 245\\) m³."
+    },
+    {
+     "q": "Find the slant height of the roof.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Uses \\(\\sqrt{3^2 + 2^2}\\)",
+      "3.61 m (or \\(\\sqrt{13}\\) m)"
+     ],
+     "modelAnswer": "\\(l = \\sqrt{9 + 4} = \\sqrt{13} = 3.61\\) m."
+    },
+    {
+     "q": "The curved wall and the roof are painted. One litre of paint covers 12 m². Find how many whole litres must be bought.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Curved wall \\(2\\pi \\times 3 \\times 8 = 151\\) m²",
+      "Roof \\(\\pi \\times 3 \\times \\sqrt{13} = 34.0\\) m²",
+      "16 litres, rounding 15.4 up"
+     ],
+     "modelAnswer": "The area is \\(48\\pi + 3\\sqrt{13}\\pi = 184.8\\) m². \\(184.8 \\div 12 = 15.4\\), so 16 litres are needed."
+    },
+    {
+     "q": "Find the angle between the sloping side of the roof and the horizontal.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Uses \\(\\tan\\theta = \\dfrac{2}{3}\\)",
+      "33.7° (or 0.588 radians)"
+     ],
+     "modelAnswer": "\\(\\theta = \\tan^{-1}\\left(\\dfrac{2}{3}\\right) = 33.7°\\)."
+    }
+   ],
+   "context": "A silo is a cylinder with radius 3 m and height 8 m. A cone with the same radius and a height of 2 m sits on top as a roof."
+  },
+  {
+   "topic": "4.1 Sampling and data",
+   "title": "A survey at school",
+   "parts": [
+    {
+     "q": "Find how many students from each group should be in a stratified sample.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "30 from the lower years",
+      "20 from the upper years"
+     ],
+     "modelAnswer": "\\(\\dfrac{480}{800} \\times 50 = 30\\) lower years and \\(\\dfrac{320}{800} \\times 50 = 20\\) upper years."
+    },
+    {
+     "q": "The council instead asks the first 50 students in the lunch queue. State the name of this sampling method and one reason why it may be biased.",
+     "marks": 2,
+     "commandTerm": "State",
+     "points": [
+      "Convenience sampling",
+      "Students who don't eat a school lunch, or who come late, can't be picked"
+     ],
+     "modelAnswer": "It is convenience sampling. Students who bring their own lunch are never in the queue, so their views are missing."
+    },
+    {
+     "q": "The times, in minutes, that students spend in the queue have a lower quartile of 4 and an upper quartile of 9. Determine whether a time of 18 minutes is an outlier.",
+     "marks": 3,
+     "commandTerm": "Determine",
+     "points": [
+      "The interquartile range is 5",
+      "The upper limit is \\(9 + 1.5 \\times 5 = 16.5\\)",
+      "18 > 16.5, so it is an outlier"
+     ],
+     "modelAnswer": "IQR = 5. The upper limit is \\(9 + 7.5 = 16.5\\) minutes. As 18 is larger than 16.5, it is an outlier."
+    }
+   ],
+   "context": "A school has 480 students in the lower years and 320 in the upper years. A student council wants to ask 50 students about lunch."
+  },
+  {
+   "topic": "4.2 Presenting data, averages and spread",
+   "title": "Hours of sleep",
+   "parts": [
+    {
+     "q": "Write down the modal class.",
+     "marks": 1,
+     "commandTerm": "Write down",
+     "points": [
+      "7 ≤ h < 8"
+     ],
+     "modelAnswer": "The modal class is 7 ≤ h < 8, with 14 students."
+    },
+    {
+     "q": "Calculate an estimate of the mean number of hours.",
+     "marks": 3,
+     "commandTerm": "Calculate",
+     "points": [
+      "Uses the midpoints 5.5, 6.5, 7.5, 8.5 and 9.5",
+      "Total 297 hours",
+      "7.43 hours (7.425)"
+     ],
+     "modelAnswer": "\\(\\dfrac{4(5.5) + 10(6.5) + 14(7.5) + 9(8.5) + 3(9.5)}{40} = \\dfrac{297}{40} = 7.43\\) hours."
+    },
+    {
+     "q": "Explain why this mean is only an estimate.",
+     "marks": 1,
+     "commandTerm": "Explain",
+     "points": [
+      "The exact times inside each class aren't known, so midpoints are used"
+     ],
+     "modelAnswer": "We don't know the exact times, only the class each one is in, so we used the midpoints."
+    },
+    {
+     "q": "Find the class that contains the median, and show your reasoning.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Uses the 20th and 21st values, or a cumulative frequency of 14 before the class and 28 after it",
+      "7 ≤ h < 8"
+     ],
+     "modelAnswer": "The median lies between the 20th and 21st values. The first two classes hold 14 students and the first three hold 28, so it is in 7 ≤ h < 8."
+    }
+   ],
+   "context": "The table shows how many hours 40 students slept on a school night.",
+   "table": {
+    "head": [
+     "Hours, h",
+     "5 ≤ h < 6",
+     "6 ≤ h < 7",
+     "7 ≤ h < 8",
+     "8 ≤ h < 9",
+     "9 ≤ h < 10"
+    ],
+    "rows": [
+     [
+      "Students",
+      "4",
+      "10",
+      "14",
+      "9",
+      "3"
+     ]
+    ]
+   }
+  },
+  {
+   "topic": "4.4 Correlation and regression",
+   "title": "Temperature and hot chocolate",
+   "parts": [
+    {
+     "q": "Find Pearson's correlation coefficient, \\(r\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "−0.994, or a value that rounds to −0.99",
+      "The sign is negative"
+     ],
+     "modelAnswer": "From technology, \\(r = -0.994\\)."
+    },
+    {
+     "q": "Describe the correlation, and what it means here.",
+     "marks": 2,
+     "commandTerm": "Describe",
+     "points": [
+      "Strong and negative",
+      "On warmer days, fewer hot chocolates are sold"
+     ],
+     "modelAnswer": "It is a strong negative linear correlation. As the temperature rises, the café sells fewer hot chocolates."
+    },
+    {
+     "q": "Find the equation of the regression line of \\(y\\) on \\(x\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Gradient −2.21",
+      "\\(y = -2.21x + 65.7\\)"
+     ],
+     "modelAnswer": "From technology, \\(y = -2.21x + 65.7\\)."
+    },
+    {
+     "q": "Estimate the number sold on a day at 10 °C.",
+     "marks": 2,
+     "commandTerm": "Estimate",
+     "points": [
+      "Substitutes \\(x = 10\\)",
+      "About 43 or 44"
+     ],
+     "modelAnswer": "\\(y = -2.210 \\times 10 + 65.66 = 43.6\\), so about 44."
+    },
+    {
+     "q": "Explain why the line should not be used for a day at 32 °C.",
+     "marks": 1,
+     "commandTerm": "Explain",
+     "points": [
+      "32 °C is outside the range of the data (extrapolation), or it would give a negative number"
+     ],
+     "modelAnswer": "32 °C is far outside the data, which goes from 2 to 17 °C. The line would even predict a negative number of sales."
+    }
+   ],
+   "context": "A café records the midday temperature, \\(x\\) °C, and the number of hot chocolates sold, \\(y\\), on six days.",
+   "table": {
+    "head": [
+     "x (°C)",
+     "2",
+     "5",
+     "8",
+     "11",
+     "14",
+     "17"
+    ],
+    "rows": [
+     [
+      "y",
+      "61",
+      "54",
+      "50",
+      "41",
+      "33",
+      "29"
+     ]
+    ]
+   }
+  },
+  {
+   "topic": "4.5 Probability",
+   "title": "Music and sport",
+   "parts": [
+    {
+     "q": "Find how many students do both.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "25 students do at least one",
+      "9"
+     ],
+     "modelAnswer": "\\(30 - 5 = 25\\) do at least one, so \\(16 + 18 - 25 = 9\\) do both."
+    },
+    {
+     "q": "One student is chosen at random. Find the probability that this student plays an instrument but no sport.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "7 students",
+      "\\(\\dfrac{7}{30}\\) (0.233)"
+     ],
+     "modelAnswer": "\\(16 - 9 = 7\\) students, so the probability is \\(\\dfrac{7}{30}\\)."
+    },
+    {
+     "q": "A student who plays a sport is chosen at random. Find the probability that this student also plays an instrument.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Uses 18 as the total",
+      "\\(\\dfrac{9}{18} = \\dfrac{1}{2}\\)"
+     ],
+     "modelAnswer": "\\(\\dfrac{9}{18} = 0.5\\)."
+    },
+    {
+     "q": "Two students are chosen from the class at random. Find the probability that neither of them does music or sport.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\dfrac{5}{30}\\) for the first",
+      "Multiplies by \\(\\dfrac{4}{29}\\), as the first student isn't put back",
+      "\\(\\dfrac{2}{87}\\) (0.0230)"
+     ],
+     "modelAnswer": "\\(\\dfrac{5}{30} \\times \\dfrac{4}{29} = \\dfrac{20}{870} = \\dfrac{2}{87} = 0.0230\\)."
+    }
+   ],
+   "context": "In a class of 30 students, 16 play an instrument, 18 play a sport and 5 do neither."
+  },
+  {
+   "topic": "4.7 Discrete random variables",
+   "title": "A game at the school fair",
+   "parts": [
+    {
+     "q": "Find the value of \\(k\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "The probabilities add up to 1",
+      "\\(k = 0.28\\)"
+     ],
+     "modelAnswer": "\\(0.55 + k + 0.12 + 0.05 = 1\\), so \\(k = 0.28\\)."
+    },
+    {
+     "q": "Find the expected prize, \\(E(X)\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(0 \\times 0.55 + 1 \\times 0.28 + 5 \\times 0.12 + 10 \\times 0.05\\)",
+      "1.38 dollars"
+     ],
+     "modelAnswer": "\\(E(X) = 0.28 + 0.60 + 0.50 = 1.38\\) dollars."
+    },
+    {
+     "q": "Determine, with a reason, whether the game is fair.",
+     "marks": 2,
+     "commandTerm": "Determine",
+     "points": [
+      "Compares 1.38 with the price of 2 dollars",
+      "It isn't fair, as the player loses 0.62 dollars per game on average"
+     ],
+     "modelAnswer": "The expected prize of 1.38 dollars is less than the 2 dollars paid, so the game isn't fair. A player loses 0.62 dollars per game on average."
+    },
+    {
+     "q": "The prize of 10 dollars is changed so that the game becomes fair. Find the new prize.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(0.88 + 0.05p = 2\\)",
+      "22.40 dollars"
+     ],
+     "modelAnswer": "\\(0.28 + 0.60 + 0.05p = 2\\), so \\(0.05p = 1.12\\) and \\(p = 22.40\\) dollars."
+    }
+   ],
+   "context": "A player pays 2 dollars to spin a wheel and win a prize of \\(X\\) dollars. The table shows the probabilities.",
+   "table": {
+    "head": [
+     "x",
+     "0",
+     "1",
+     "5",
+     "10"
+    ],
+    "rows": [
+     [
+      "P(X = x)",
+      "0.55",
+      "k",
+      "0.12",
+      "0.05"
+     ]
+    ]
+   }
+  },
+  {
+   "topic": "5.1 Introducing derivatives",
+   "title": "The gradient of a slide",
+   "parts": [
+    {
+     "q": "Find \\(h'(x)\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(0.5x\\)",
+      "\\(-2\\), with the constant gone"
+     ],
+     "modelAnswer": "\\(h'(x) = 0.5x - 2\\)."
+    },
+    {
+     "q": "Find the gradient of the slide where \\(x = 1\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Substitutes \\(x = 1\\) into \\(h'(x)\\)",
+      "−1.5"
+     ],
+     "modelAnswer": "\\(h'(1) = 0.5 - 2 = -1.5\\)."
+    },
+    {
+     "q": "Find the value of \\(x\\) where the gradient is −0.5.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(0.5x - 2 = -0.5\\)",
+      "\\(x = 3\\)"
+     ],
+     "modelAnswer": "\\(0.5x = 1.5\\), so \\(x = 3\\)."
+    },
+    {
+     "q": "Interpret what \\(h'(4) = 0\\) means for the slide.",
+     "marks": 2,
+     "commandTerm": "Interpret",
+     "points": [
+      "The gradient is zero at \\(x = 4\\)",
+      "The slide is level at its end, so a child leaves it horizontally"
+     ],
+     "modelAnswer": "At the end of the slide the gradient is 0. The slide is flat there, so a child leaves it moving horizontally."
+    }
+   ],
+   "context": "The height of a slide, in metres, is modelled by \\(h(x) = 0.25x^2 - 2x + 4\\) for \\(0 \\le x \\le 4\\), where \\(x\\) is the horizontal distance from the top, in metres."
+  },
+  {
+   "topic": "5.4 Tangents and normals",
+   "title": "A tangent and a normal",
+   "parts": [
+    {
+     "q": "Find \\(\\dfrac{dy}{dx}\\).",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(3x^2\\)",
+      "\\(-4\\), with the constant gone"
+     ],
+     "modelAnswer": "\\(\\dfrac{dy}{dx} = 3x^2 - 4\\)."
+    },
+    {
+     "q": "Find the equation of the tangent to \\(C\\) where \\(x = 2\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "The point is (2, 2)",
+      "The gradient is 8",
+      "\\(y = 8x - 14\\)"
+     ],
+     "modelAnswer": "At \\(x = 2\\), \\(y = 8 - 8 + 2 = 2\\) and the gradient is \\(12 - 4 = 8\\). So \\(y - 2 = 8(x - 2)\\), which is \\(y = 8x - 14\\)."
+    },
+    {
+     "q": "Find the equation of the normal to \\(C\\) at the same point.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "The gradient of the normal is \\(-\\dfrac{1}{8}\\)",
+      "Uses the point (2, 2)",
+      "\\(y = -\\dfrac{1}{8}x + \\dfrac{9}{4}\\), or an equivalent form"
+     ],
+     "modelAnswer": "The normal has gradient \\(-\\dfrac{1}{8}\\), so \\(y - 2 = -\\dfrac{1}{8}(x - 2)\\) and \\(y = -\\dfrac{1}{8}x + \\dfrac{9}{4}\\)."
+    },
+    {
+     "q": "Find the other point where the tangent at \\(x = 2\\) meets \\(C\\).",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(x^3 - 4x + 2 = 8x - 14\\)",
+      "\\(x = -4\\)",
+      "\\((-4, -46)\\)"
+     ],
+     "modelAnswer": "\\(x^3 - 12x + 16 = 0\\) has the solutions \\(x = 2\\) (twice) and \\(x = -4\\). Then \\(y = 8(-4) - 14 = -46\\)."
+    }
+   ],
+   "context": "The curve \\(C\\) has equation \\(y = x^3 - 4x + 2\\)."
+  },
+  {
+   "topic": "5.5 Introducing integration",
+   "title": "Water flowing into a tank",
+   "parts": [
+    {
+     "q": "Find an expression for \\(V(t)\\), the volume in the tank.",
+     "marks": 4,
+     "commandTerm": "Find",
+     "points": [
+      "\\(3t^2\\)",
+      "\\(-\\dfrac{t^3}{3}\\)",
+      "Adds a constant, \\(+c\\)",
+      "Uses \\(V(0) = 5\\) to get \\(c = 5\\)"
+     ],
+     "modelAnswer": "\\(V(t) = 3t^2 - \\dfrac{t^3}{3} + c\\). As \\(V(0) = 5\\), \\(c = 5\\), so \\(V(t) = 3t^2 - \\dfrac{t^3}{3} + 5\\)."
+    },
+    {
+     "q": "Find the volume in the tank after 6 minutes.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Substitutes \\(t = 6\\)",
+      "41 litres"
+     ],
+     "modelAnswer": "\\(V(6) = 108 - 72 + 5 = 41\\) litres."
+    },
+    {
+     "q": "Write down a definite integral for the volume that flows in between \\(t = 1\\) and \\(t = 3\\), and find its value.",
+     "marks": 2,
+     "commandTerm": "Write down",
+     "points": [
+      "\\(\\displaystyle\\int_1^3 (6t - t^2)\\,dt\\)",
+      "15.3 litres (or \\(\\dfrac{46}{3}\\))"
+     ],
+     "modelAnswer": "\\(\\displaystyle\\int_1^3 (6t - t^2)\\,dt = \\left[3t^2 - \\dfrac{t^3}{3}\\right]_1^3 = 18 - \\dfrac{8}{3} = \\dfrac{46}{3} = 15.3\\) litres."
+    }
+   ],
+   "context": "Water flows into a tank at a rate of \\(V'(t) = 6t - t^2\\) litres per minute, for \\(0 \\le t \\le 6\\). The tank holds 5 litres at \\(t = 0\\)."
+  },
+  {
+   "topic": "Number and Algebra",
+   "title": "Saving in two ways",
+   "parts": [
+    {
+     "q": "Find how much Lina saves in the 12th month.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(200 + 11 \\times 15\\)",
+      "365 dollars"
+     ],
+     "modelAnswer": "\\(u_{12} = 200 + 11(15) = 365\\) dollars."
+    },
+    {
+     "q": "Find the total Lina saves in 12 months.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "\\(\\dfrac{12}{2}(200 + 365)\\)",
+      "3390 dollars"
+     ],
+     "modelAnswer": "\\(S_{12} = 6(565) = 3390\\) dollars."
+    },
+    {
+     "q": "Find the value of Omar's account after 3 years, to the nearest dollar.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Monthly factor \\(1 + \\dfrac{0.048}{12} = 1.004\\)",
+      "Power of 36",
+      "5773 dollars"
+     ],
+     "modelAnswer": "\\(5000 \\times 1.004^{36} = 5772.76\\), so 5773 dollars."
+    },
+    {
+     "q": "Find the least number of whole months until Omar's account reaches 6000 dollars.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(5000 \\times 1.004^{n} \\ge 6000\\)",
+      "\\(n \\ge 45.7\\)",
+      "46 months"
+     ],
+     "modelAnswer": "\\(n \\ge \\dfrac{\\ln 1.2}{\\ln 1.004} = 45.67\\), so 46 months."
+    }
+   ],
+   "context": "Lina saves 200 dollars in the first month and 15 dollars more each month than the month before. Omar puts 5000 dollars into an account that pays 4.8% a year, compounded monthly."
+  },
+  {
+   "topic": "Functions",
+   "title": "A cooling drink",
+   "parts": [
+    {
+     "q": "Find the temperature of the drink when it was made.",
+     "marks": 1,
+     "commandTerm": "Find",
+     "points": [
+      "85 °C"
+     ],
+     "modelAnswer": "\\(T(0) = 21 + 64 = 85\\) °C."
+    },
+    {
+     "q": "Find the temperature after 10 minutes.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Substitutes \\(t = 10\\)",
+      "52.0 °C"
+     ],
+     "modelAnswer": "\\(T(10) = 21 + 64 \\times 0.93^{10} = 52.0\\) °C."
+    },
+    {
+     "q": "The drink can be enjoyed when it is below 60 °C. Find the time this takes.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "\\(64 \\times 0.93^{t} = 39\\)",
+      "Uses logarithms or a graph",
+      "6.83 minutes"
+     ],
+     "modelAnswer": "\\(0.93^{t} = \\dfrac{39}{64}\\), so \\(t = \\dfrac{\\ln(39/64)}{\\ln 0.93} = 6.83\\) minutes."
+    },
+    {
+     "q": "Write down the equation of the horizontal asymptote of the graph and say what it means.",
+     "marks": 2,
+     "commandTerm": "Write down",
+     "points": [
+      "\\(T = 21\\)",
+      "It is the temperature of the room, which the drink gets closer and closer to"
+     ],
+     "modelAnswer": "\\(T = 21\\). The drink cools towards the temperature of the room, 21 °C."
+    }
+   ],
+   "context": "The temperature of a drink, in °C, \\(t\\) minutes after it was made is \\(T(t) = 21 + 64 \\times 0.93^{t}\\)."
+  },
+  {
+   "topic": "Geometry and Trigonometry",
+   "title": "Two boats",
+   "parts": [
+    {
+     "q": "Write down the size of angle AHB.",
+     "marks": 1,
+     "commandTerm": "Write down",
+     "points": [
+      "75°"
+     ],
+     "modelAnswer": "\\(115° - 40° = 75°\\)."
+    },
+    {
+     "q": "Find the distance between the boats.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Chooses the cosine rule",
+      "\\(14^2 + 9^2 - 2(14)(9)\\cos 75°\\)",
+      "14.6 km"
+     ],
+     "modelAnswer": "\\(AB^2 = 196 + 81 - 252\\cos 75° = 211.8\\), so \\(AB = 14.6\\) km."
+    },
+    {
+     "q": "Find angle HAB.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Chooses the sine rule (or the cosine rule)",
+      "\\(\\sin A = \\dfrac{9\\sin 75°}{14.55}\\)",
+      "36.7°"
+     ],
+     "modelAnswer": "\\(\\sin A = \\dfrac{9\\sin 75°}{14.55} = 0.597\\), so \\(A = 36.7°\\)."
+    },
+    {
+     "q": "Boat A wants to sail straight to boat B. Find the bearing it must take.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "The bearing from A back to H is 220°",
+      "Subtracts angle HAB",
+      "183°"
+     ],
+     "modelAnswer": "The bearing of H from A is \\(040° + 180° = 220°\\). B lies 36.7° less than that, so the bearing is \\(220° - 36.7° = 183°\\)."
+    }
+   ],
+   "context": "Boat A sails 14 km from a harbour H on a bearing of 040°. Boat B sails 9 km from H on a bearing of 115°."
+  },
+  {
+   "topic": "Probability and Statistics",
+   "title": "Battery life",
+   "parts": [
+    {
+     "q": "Find the probability that a battery lasts more than 24 hours.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Uses the normal distribution with mean 21 and standard deviation 2.5",
+      "0.115"
+     ],
+     "modelAnswer": "\\(P(X > 24) = 0.115\\)."
+    },
+    {
+     "q": "Eight batteries are chosen at random. Find the probability that exactly two of them last more than 24 hours.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Uses a binomial distribution with \\(n = 8\\)",
+      "Uses \\(p = 0.115\\)",
+      "0.178"
+     ],
+     "modelAnswer": "\\(Y \\sim B(8, 0.115)\\), so \\(P(Y = 2) = 0.178\\)."
+    },
+    {
+     "q": "The worst 5% of batteries are replaced for free. Find the longest life, in hours, of a battery that is replaced.",
+     "marks": 2,
+     "commandTerm": "Find",
+     "points": [
+      "Uses the inverse normal with 0.05",
+      "16.9 hours"
+     ],
+     "modelAnswer": "\\(P(X < k) = 0.05\\) gives \\(k = 16.9\\) hours."
+    },
+    {
+     "q": "State one assumption you made about the eight batteries.",
+     "marks": 2,
+     "commandTerm": "State",
+     "points": [
+      "They are independent of each other",
+      "Each has the same probability of lasting more than 24 hours"
+     ],
+     "modelAnswer": "The life of one battery doesn't affect the others, and each has the same probability of 0.115."
+    }
+   ],
+   "context": "The life of a phone battery is normally distributed with a mean of 21 hours and a standard deviation of 2.5 hours."
+  },
+  {
+   "topic": "Calculus",
+   "title": "A pen next to a river",
+   "parts": [
+    {
+     "q": "Show that the area is \\(A = 80x - 2x^2\\).",
+     "marks": 2,
+     "commandTerm": "Show that",
+     "points": [
+      "The side along the river is \\(80 - 2x\\)",
+      "Multiplies by \\(x\\) and expands"
+     ],
+     "modelAnswer": "The third side is \\(80 - 2x\\), so \\(A = x(80 - 2x) = 80x - 2x^2\\)."
+    },
+    {
+     "q": "Find \\(\\dfrac{dA}{dx}\\).",
+     "marks": 1,
+     "commandTerm": "Find",
+     "points": [
+      "\\(80 - 4x\\)"
+     ],
+     "modelAnswer": "\\(\\dfrac{dA}{dx} = 80 - 4x\\)."
+    },
+    {
+     "q": "Find the largest possible area and the length of each side of that pen.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Sets \\(80 - 4x = 0\\)",
+      "\\(x = 20\\), so the sides are 20 m and 40 m",
+      "800 m²"
+     ],
+     "modelAnswer": "\\(80 - 4x = 0\\) gives \\(x = 20\\). The other side is \\(80 - 40 = 40\\) m and the area is \\(20 \\times 40 = 800\\) m²."
+    },
+    {
+     "q": "The river bank is really curved. The strip between the pen and the river has the shape under \\(y = 0.01x(40 - x)\\) for \\(0 \\le x \\le 40\\). Find the area of the strip.",
+     "marks": 3,
+     "commandTerm": "Find",
+     "points": [
+      "Sets up \\(\\displaystyle\\int_0^{40} 0.01x(40 - x)\\,dx\\)",
+      "\\(\\left[0.2x^2 - \\dfrac{0.01x^3}{3}\\right]_0^{40}\\), or uses technology",
+      "107 m² (106.67)"
+     ],
+     "modelAnswer": "\\(\\displaystyle\\int_0^{40}(0.4x - 0.01x^2)\\,dx = 320 - 213.3 = 107\\) m²."
+    }
+   ],
+   "context": "A farmer has 80 m of fence for a rectangular pen next to a straight river. The side along the river needs no fence. The two sides at right angles to the river are each \\(x\\) m long."
+  }
+ ]
+}

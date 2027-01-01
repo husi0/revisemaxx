@@ -1,0 +1,1159 @@
+{
+ "also": [],
+ "questions": [
+  {
+   "topic": "A1.1 Water",
+   "title": "Why ice floats and insects walk on water",
+   "parts": [
+    {
+     "q": "Outline how hydrogen bonds form between water molecules.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Water is polar: oxygen is slightly negative and hydrogen slightly positive",
+      "The slightly positive hydrogen of one molecule is attracted to the slightly negative oxygen of another"
+     ],
+     "modelAnswer": "Oxygen pulls the shared electrons more strongly than hydrogen, so it is slightly negative and the hydrogens are slightly positive. The hydrogen of one molecule is attracted to the oxygen of the next, which is a hydrogen bond."
+    },
+    {
+     "q": "Explain two properties of water that help living things, referring to hydrogen bonds.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Cohesion: water molecules stick to each other",
+      "This lets columns of water be pulled up the xylem, or gives surface tension that small animals can live on",
+      "High specific heat capacity: much energy is needed to break hydrogen bonds",
+      "So the temperature of cells, bodies or seas changes slowly",
+      "Solvent: polar and charged particles are surrounded by water, so they can be carried in blood or react in the cytoplasm"
+     ],
+     "modelAnswer": "Hydrogen bonds hold water molecules together (cohesion), so a column of water can be pulled up a plant without breaking. Much energy is needed to break hydrogen bonds, so water has a high specific heat capacity and lakes and bodies change temperature slowly."
+    },
+    {
+     "q": "Water has a higher thermal conductivity and a higher viscosity than air. Explain how each affects a ringed seal in the Arctic Ocean compared with a bird in the air.",
+     "marks": 3,
+     "commandTerm": "Compare and contrast",
+     "points": [
+      "Heat is lost faster in water than in air, because it conducts heat better",
+      "So the seal needs insulation, such as blubber",
+      "Higher viscosity means more friction when moving, so a streamlined shape matters more"
+     ],
+     "modelAnswer": "Water conducts heat much better than air, so the seal loses heat quickly and needs a thick layer of blubber. Water is also more viscous, so there is more friction on the seal, and its streamlined body reduces this."
+    }
+   ]
+  },
+  {
+   "topic": "A1.2 Nucleic acids",
+   "title": "Reading the structure of DNA",
+   "parts": [
+    {
+     "q": "Calculate the percentage of guanine.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Adenine and thymine together are 44%",
+      "28%"
+     ],
+     "modelAnswer": "A = T = 22%, so A + T = 44%. The other 56% is G + C, so G = 28%."
+    },
+    {
+     "q": "Compare and contrast the structure of DNA and RNA.",
+     "marks": 3,
+     "commandTerm": "Compare and contrast",
+     "points": [
+      "Both are polymers of nucleotides with a sugar-phosphate backbone",
+      "DNA has deoxyribose and RNA has ribose",
+      "DNA has thymine and RNA has uracil",
+      "DNA is usually double-stranded and RNA single-stranded"
+     ],
+     "modelAnswer": "Both are chains of nucleotides joined by sugar-phosphate bonds. DNA contains deoxyribose and thymine and is usually a double helix, while RNA contains ribose and uracil and is usually a single strand."
+    },
+    {
+     "q": "Explain why complementary base pairing is important for storing genetic information.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Each strand is a template for the other, so DNA can be copied exactly",
+      "The sequence is kept from cell to cell, or can be passed to mRNA in transcription"
+     ],
+     "modelAnswer": "A pairs only with T and G only with C, so each strand holds the information to rebuild the other. The sequence can be copied accurately when cells divide."
+    }
+   ],
+   "context": "A sample of double-stranded DNA contains 22% adenine."
+  },
+  {
+   "topic": "A2.2 Cell structure",
+   "title": "Two cells under the microscope",
+   "parts": [
+    {
+     "q": "A cell is 48 mm wide on a micrograph with a magnification of ×1200. Calculate its actual width in micrometres.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "Divides 48 mm by 1200",
+      "40 μm"
+     ],
+     "modelAnswer": "48 mm ÷ 1200 = 0.04 mm = 40 μm."
+    },
+    {
+     "q": "Compare and contrast the cells of a prokaryote and a eukaryote.",
+     "marks": 3,
+     "commandTerm": "Compare and contrast",
+     "points": [
+      "Both have a plasma membrane, cytoplasm, DNA and ribosomes",
+      "Prokaryotes have no nucleus, while eukaryotes do",
+      "Prokaryotes have 70S ribosomes, while eukaryotes have 80S ribosomes in the cytoplasm",
+      "Eukaryotes have membrane-bound organelles, such as mitochondria"
+     ],
+     "modelAnswer": "Both have a plasma membrane, cytoplasm, DNA and ribosomes. A prokaryote has its DNA in a nucleoid and 70S ribosomes. A eukaryote has a nucleus, 80S ribosomes and membrane-bound organelles such as mitochondria."
+    },
+    {
+     "q": "An unknown cell has a cell wall, a large central vacuole and no chloroplasts. Deduce, with reasons, whether it could be from an animal, a fungus or a plant.",
+     "marks": 3,
+     "commandTerm": "Deduce",
+     "points": [
+      "Not an animal, as animal cells have no cell wall",
+      "It could be a plant cell from a part that gets no light, such as a root",
+      "The large permanent vacuole fits a plant, although fungi can also have a wall and vacuoles"
+     ],
+     "modelAnswer": "It isn't an animal cell, because it has a wall. It could be a plant cell from a root, where there is no light and so no chloroplasts. Fungal cells also have walls and vacuoles, so the material of the wall (cellulose or chitin) would have to be tested."
+    }
+   ]
+  },
+  {
+   "topic": "A3.1 Diversity of organisms",
+   "title": "What is a species?",
+   "parts": [
+    {
+     "q": "Outline the biological species concept.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "A species is a group of organisms that can interbreed",
+      "Their offspring are fertile"
+     ],
+     "modelAnswer": "A species is a group of organisms that can breed with each other and have fertile offspring."
+    },
+    {
+     "q": "Discuss two problems with this definition.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "It can't be used for organisms that only reproduce asexually",
+      "It can't be tested on fossils",
+      "Some separate species can form fertile hybrids",
+      "Populations that are splitting don't fit neatly into one or two species"
+     ],
+     "modelAnswer": "It doesn't work for bacteria and other organisms that reproduce asexually. It also can't be tested for extinct organisms that we know only from fossils."
+    },
+    {
+     "q": "A human has 46 chromosomes and a chimpanzee has 48. Explain why this difference can come from chromosomes joining together.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Two chromosomes of an ancestor joined to become human chromosome 2",
+      "Chromosome 2 matches two chimpanzee chromosomes, and has traces of telomeres in the middle or a second centromere"
+     ],
+     "modelAnswer": "Two shorter chromosomes in an ancestor fused to form human chromosome 2. Evidence is that its bands match two chimpanzee chromosomes, and that it has telomere sequences in the middle."
+    }
+   ]
+  },
+  {
+   "topic": "A4.1 Evolution and speciation",
+   "title": "Finches on two islands",
+   "parts": [
+    {
+     "q": "State the type of speciation.",
+     "marks": 1,
+     "commandTerm": "State",
+     "points": [
+      "Allopatric speciation"
+     ],
+     "modelAnswer": "Allopatric speciation, as the groups were separated by geography."
+    },
+    {
+     "q": "Explain how the two species formed.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "The populations were separated, so there was no gene flow between them",
+      "The islands had different selection pressures, such as food or predators",
+      "Different individuals survived and reproduced, so allele frequencies changed in different directions",
+      "In time the differences were so large that they could not interbreed (reproductive isolation)"
+     ],
+     "modelAnswer": "The sea stopped birds from moving between the islands, so no genes were exchanged. On each island different features helped birds survive, so natural selection changed the alleles in different ways. After many generations the groups were too different to interbreed."
+    },
+    {
+     "q": "Outline how DNA sequences and homologous structures give evidence for evolution.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Species with a recent common ancestor have fewer differences in their sequences",
+      "Homologous structures, such as the pentadactyl limb, have the same basic plan but different functions",
+      "This is best explained by descent from a common ancestor"
+     ],
+     "modelAnswer": "The more recently two species shared an ancestor, the more alike their DNA is. The limbs of bats, whales and humans have the same bones but are used differently, which is explained by a common ancestor with that limb."
+    }
+   ],
+   "context": "A few birds of one species reach a second island far from the first. After a very long time the two groups look different and can no longer interbreed."
+  },
+  {
+   "topic": "A4.2 Conservation of biodiversity",
+   "title": "Saving a rare frog",
+   "parts": [
+    {
+     "q": "Outline two human causes of the present loss of biodiversity.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Habitat loss, for example from farming or building",
+      "Overexploitation, by hunting or fishing",
+      "Pollution, invasive species or climate change"
+     ],
+     "modelAnswer": "Forests are cleared for farms, so habitats disappear. Some species are hunted or fished faster than they can reproduce."
+    },
+    {
+     "q": "Compare and contrast in situ and ex situ conservation, for a frog that lives in one small forest.",
+     "marks": 4,
+     "commandTerm": "Compare and contrast",
+     "points": [
+      "Both aim to stop the species from dying out",
+      "In situ protects the frog in its forest, for example as a nature reserve",
+      "Ex situ breeds it outside the forest, for example in a zoo",
+      "In situ keeps the whole ecosystem and lets the frog go on adapting, while ex situ protects it from a disease or a fire in the forest"
+     ],
+     "modelAnswer": "Both try to save the species. In situ conservation protects the forest itself, so the frog keeps its natural behaviour and other species are saved too. Ex situ conservation keeps frogs in captivity, where they are safe if the forest is destroyed, but the population is small and may lose genetic diversity."
+    },
+    {
+     "q": "Explain what the EDGE of Existence programme uses to choose species.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "How evolutionarily distinct they are, with few close relatives",
+      "How globally endangered they are"
+     ],
+     "modelAnswer": "It gives priority to species that are both evolutionarily distinct, with few living relatives, and globally endangered."
+    }
+   ]
+  },
+  {
+   "topic": "B1.1 Carbohydrates and lipids",
+   "title": "Starch, cellulose and fat",
+   "parts": [
+    {
+     "q": "Compare and contrast the structures of starch and cellulose.",
+     "marks": 3,
+     "commandTerm": "Compare and contrast",
+     "points": [
+      "Both are polymers of glucose",
+      "Starch is made of alpha-glucose and cellulose of beta-glucose",
+      "Starch coils (and amylopectin branches), while cellulose chains are straight",
+      "Cellulose chains are linked by hydrogen bonds into microfibrils"
+     ],
+     "modelAnswer": "Both are made of glucose. Starch has alpha-glucose and forms coiled, partly branched molecules. Cellulose has beta-glucose, turned round at every second unit, so its chains are straight and held together in bundles by hydrogen bonds."
+    },
+    {
+     "q": "Explain why animals store energy for a long time as triglycerides, not as glycogen.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Lipids release about twice as much energy per gram",
+      "They are insoluble in water, so they don't affect the osmotic balance of the cell",
+      "They are stored without water, so the store is lighter",
+      "Fat also insulates the body"
+     ],
+     "modelAnswer": "A gram of fat releases about twice as much energy as a gram of carbohydrate, and fat is stored without water, so an animal has less to carry. It is insoluble, so it doesn't draw water into cells."
+    },
+    {
+     "q": "Outline how a condensation reaction joins two monosaccharides.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "A bond (glycosidic bond) forms between the two sugars",
+      "A molecule of water is released"
+     ],
+     "modelAnswer": "The –OH groups of the two sugars react. A glycosidic bond forms between them, and one molecule of water is released."
+    }
+   ]
+  },
+  {
+   "topic": "B1.2 Proteins",
+   "title": "From amino acids to a working protein",
+   "parts": [
+    {
+     "q": "Describe what you would draw to show the general structure of an amino acid.",
+     "marks": 2,
+     "commandTerm": "Draw",
+     "points": [
+      "A central carbon with an amine group and a carboxyl group",
+      "A hydrogen atom and an R group (side chain) on the same carbon"
+     ],
+     "modelAnswer": "A central carbon atom joined to an amine group (–NH₂), a carboxyl group (–COOH), a hydrogen atom and an R group."
+    },
+    {
+     "q": "Explain how there can be an almost endless number of different proteins.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "There are 20 amino acids, which can be in any order",
+      "Chains can have any length"
+     ],
+     "modelAnswer": "The 20 amino acids can be arranged in any order, in chains of any length. For only 100 amino acids there are already 20¹⁰⁰ possible sequences."
+    },
+    {
+     "q": "Explain how a high temperature and a change in pH affect the shape of a protein.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Heat makes the molecule vibrate more, which breaks weak bonds between R groups",
+      "A change in pH changes the charges on R groups, so ionic and hydrogen bonds break",
+      "The protein loses its three-dimensional shape (denatures) and usually its function"
+     ],
+     "modelAnswer": "Heat makes the chain vibrate until hydrogen bonds and other weak interactions break. A change in pH alters the charges on the side chains, which breaks ionic bonds. In both cases the protein denatures: it loses its shape and so its function."
+    }
+   ]
+  },
+  {
+   "topic": "B2.2 Organelles and compartmentalization",
+   "title": "Why cells have compartments",
+   "parts": [
+    {
+     "q": "Explain three advantages of having compartments in a eukaryotic cell.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Enzymes and substrates can be concentrated in one place",
+      "Harmful substances are kept apart, such as the enzymes in lysosomes",
+      "Each compartment can have the best conditions, such as pH",
+      "Transcription and translation are separated, so mRNA can be changed first"
+     ],
+     "modelAnswer": "Enzymes and their substrates are close together, so reactions are faster. Digestive enzymes stay inside lysosomes, where they can't harm the cell. Each organelle can keep its own pH."
+    },
+    {
+     "q": "Outline how the structure of a mitochondrion suits its function.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "The inner membrane is folded into cristae, which gives a large surface for the electron transport chain",
+      "The small space between the membranes lets a proton gradient build up quickly",
+      "The matrix holds the enzymes of the link reaction and the Krebs cycle"
+     ],
+     "modelAnswer": "Cristae give a large area for electron carriers and ATP synthase. The narrow intermembrane space lets protons build up fast. The matrix contains the enzymes for the Krebs cycle."
+    },
+    {
+     "q": "Describe how a cell sample is separated into its organelles in a centrifuge.",
+     "marks": 2,
+     "commandTerm": "Describe",
+     "points": [
+      "The cells are broken open in a cold buffer",
+      "The mixture is spun at increasing speeds, and the heaviest parts, such as nuclei, settle first"
+     ],
+     "modelAnswer": "The cells are broken open and spun. Nuclei settle at a low speed, then the liquid is spun faster so that mitochondria settle, and at the highest speeds ribosomes settle."
+    }
+   ]
+  },
+  {
+   "topic": "B2.3 Cell specialization",
+   "title": "Stem cells and size",
+   "parts": [
+    {
+     "q": "State two properties of stem cells.",
+     "marks": 2,
+     "commandTerm": "State",
+     "points": [
+      "They can divide again and again",
+      "They can differentiate into different types of cell"
+     ],
+     "modelAnswer": "Stem cells can keep dividing, and they can differentiate into other types of cell."
+    },
+    {
+     "q": "Calculate the surface area to volume ratio of a cube-shaped cell with sides of 2 μm and of one with sides of 10 μm.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "3 : 1 for 2 μm",
+      "0.6 : 1 for 10 μm"
+     ],
+     "modelAnswer": "2 μm: 24 ÷ 8 = 3. 10 μm: 600 ÷ 1000 = 0.6."
+    },
+    {
+     "q": "Explain why this limits the size of a cell.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The need for materials depends on the volume, but exchange depends on the surface",
+      "In a large cell the surface is too small for its volume, so materials and waste can't move fast enough"
+     ],
+     "modelAnswer": "The volume decides how much the cell needs, and the surface decides how fast it gets it. As a cell grows, its volume rises faster than its surface, so in the end exchange is too slow."
+    },
+    {
+     "q": "Explain one way in which a red blood cell is adapted to its function.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "It has a biconcave shape, or no nucleus",
+      "So it has a larger surface for oxygen to diffuse, or more room for haemoglobin"
+     ],
+     "modelAnswer": "It is biconcave, which gives a large surface area for its volume, so oxygen diffuses in and out quickly."
+    }
+   ]
+  },
+  {
+   "topic": "B3.1 Gas exchange",
+   "title": "Breathing in and gas exchange in a leaf",
+   "parts": [
+    {
+     "q": "Explain how three features of the lungs make gas exchange fast.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Many alveoli give a very large surface area",
+      "The walls of the alveoli and capillaries are one cell thick, so the distance is short",
+      "Blood flow and ventilation keep the concentration gradients steep",
+      "A moist surface lets gases dissolve"
+     ],
+     "modelAnswer": "Millions of alveoli give a large surface area. Oxygen has to cross only two thin cell layers. Blood carries oxygen away and breathing brings fresh air, so the gradient stays steep."
+    },
+    {
+     "q": "Describe what the diaphragm, the ribs and the pressure in the lungs do when a person breathes in.",
+     "marks": 3,
+     "commandTerm": "Describe",
+     "points": [
+      "The diaphragm contracts and moves down",
+      "The external intercostal muscles contract and move the ribs up and out",
+      "The volume of the thorax rises, so the pressure falls below that of the air, and air flows in"
+     ],
+     "modelAnswer": "The diaphragm contracts and flattens. The external intercostal muscles lift the ribs up and out. The volume of the chest rises, the pressure in the lungs drops below the air outside, and air flows in."
+    },
+    {
+     "q": "Explain why a plant loses water when its stomata are open for photosynthesis.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Stomata open to let carbon dioxide in",
+      "Water vapour in the air spaces diffuses out through the same openings, as the air outside is drier"
+     ],
+     "modelAnswer": "Carbon dioxide has to come in through open stomata. The air spaces in the leaf are full of water vapour, which diffuses out through the same openings to the drier air."
+    }
+   ]
+  },
+  {
+   "topic": "B3.2 Transport",
+   "title": "Three kinds of blood vessel",
+   "parts": [
+    {
+     "q": "Explain how the structure of an artery, a capillary and a vein suits its function.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Artery: a thick wall with muscle and elastic fibres withstands and keeps up high pressure",
+      "Capillary: a wall one cell thick lets substances be exchanged",
+      "Vein: a wide lumen and valves return blood at low pressure without backflow"
+     ],
+     "modelAnswer": "Arteries have thick walls with muscle and elastic tissue for blood at high pressure. Capillary walls are one cell thick, so exchange is fast. Veins have a wide lumen and valves that stop blood from flowing back."
+    },
+    {
+     "q": "Outline how a coronary artery becomes blocked, and one effect on the heart.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Fatty deposits (plaque) build up in the wall and narrow the artery, or a clot forms on them",
+      "The heart muscle gets less oxygen, which can cause chest pain or a heart attack"
+     ],
+     "modelAnswer": "Fat builds up in the wall of the artery and makes it narrower. A clot can then block it. The muscle beyond the block gets no oxygen and can die, which is a heart attack."
+    },
+    {
+     "q": "Explain how water moves from the roots to the leaves of a plant during transpiration.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Water evaporates from cell walls in the leaf and leaves through the stomata",
+      "This creates a tension (a pull)",
+      "Water is drawn out of the xylem to replace it",
+      "Cohesion through hydrogen bonds keeps the column of water together"
+     ],
+     "modelAnswer": "Water evaporates from the walls of leaf cells and diffuses out of the stomata. Adhesion draws new water from the xylem into the walls, which puts the xylem under tension. Because water molecules stick together, the whole column is pulled up from the roots."
+    }
+   ]
+  },
+  {
+   "topic": "B4.1 Adaptation to environment",
+   "title": "Living in a hot desert",
+   "parts": [
+    {
+     "q": "Distinguish between an abiotic and a biotic factor, with an example of each.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Abiotic is non-living, such as temperature or the amount of water",
+      "Biotic is living, such as predators or competitors"
+     ],
+     "modelAnswer": "An abiotic factor is non-living, such as temperature. A biotic factor comes from other organisms, such as a predator."
+    },
+    {
+     "q": "Explain two adaptations of a cactus and two of a desert animal to a lack of water.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Cactus: spines in place of leaves cut water loss",
+      "Cactus: a thick stem stores water, or stomata open at night",
+      "Animal: it is active at night or lives in a burrow",
+      "Animal: it makes very concentrated urine, as in a kangaroo rat"
+     ],
+     "modelAnswer": "A cactus has spines, which lose very little water, and a thick stem that stores it. A kangaroo rat stays in its burrow during the hot day and makes very concentrated urine."
+    },
+    {
+     "q": "A plant species lives between 10 °C and 35 °C and grows best at 24 °C. Suggest what happens to the number of plants near 10 °C and 35 °C.",
+     "marks": 2,
+     "commandTerm": "Suggest",
+     "points": [
+      "There are fewer plants near the limits of tolerance",
+      "Growth or reproduction is slower there, because of stress"
+     ],
+     "modelAnswer": "The plants become rare near both limits, because at those temperatures they are under stress and grow and reproduce poorly."
+    }
+   ]
+  },
+  {
+   "topic": "B4.2 Ecological niches",
+   "title": "Sharing a rocky shore",
+   "parts": [
+    {
+     "q": "Distinguish between the fundamental and the realized niche of species P.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Fundamental niche: all the places where it could live, both the upper and lower rocks",
+      "Realized niche: where it lives with its competitor present, only the upper rocks"
+     ],
+     "modelAnswer": "Its fundamental niche covers the upper and the lower rocks, as it can live on both. Its realized niche is only the upper rocks, because Q outcompetes it lower down."
+    },
+    {
+     "q": "Explain what is meant by competitive exclusion.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Two species can't share exactly the same niche for ever",
+      "One outcompetes the other, which dies out there or uses a different part of the niche"
+     ],
+     "modelAnswer": "If two species need the same resources in the same place, one of them will be better at getting them. The other disappears from that place or changes its niche."
+    },
+    {
+     "q": "Outline three modes of nutrition, with an example of each.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Autotrophic, such as a plant that photosynthesizes",
+      "Holozoic: food is taken in and digested inside, as in a human",
+      "Saprotrophic: food is digested outside the body, as in a fungus",
+      "Mixotrophic, such as Euglena"
+     ],
+     "modelAnswer": "A plant is autotrophic and makes its own food. A lion is holozoic: it eats food and digests it inside. A mould is saprotrophic: it releases enzymes and absorbs the products."
+    }
+   ],
+   "context": "Two species of barnacle live on the same shore. Species P lives only on the upper rocks. When species Q is removed from the lower rocks, P spreads down there too."
+  },
+  {
+   "topic": "C1.2 Cell respiration",
+   "title": "With and without oxygen",
+   "parts": [
+    {
+     "q": "Outline why ATP is suited to being the energy currency of a cell.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "It releases a small, useful amount of energy when it is split into ADP and phosphate",
+      "It is soluble and can move easily to where it is needed, and it can be made again"
+     ],
+     "modelAnswer": "ATP moves freely in the cell, and splitting it to ADP and phosphate releases an amount of energy that suits most tasks. It is then remade in respiration."
+    },
+    {
+     "q": "Compare and contrast aerobic and anaerobic respiration in a human muscle cell.",
+     "marks": 3,
+     "commandTerm": "Compare and contrast",
+     "points": [
+      "Both start with glucose and make ATP",
+      "Aerobic needs oxygen and anaerobic doesn't",
+      "Aerobic gives much more ATP per glucose",
+      "Aerobic gives carbon dioxide and water, anaerobic gives lactate",
+      "Aerobic uses mitochondria, anaerobic only the cytoplasm"
+     ],
+     "modelAnswer": "Both break down glucose and make ATP. Aerobic respiration needs oxygen, takes place mostly in mitochondria, gives carbon dioxide and water and makes much more ATP. Anaerobic respiration takes place in the cytoplasm and gives lactate."
+    },
+    {
+     "q": "Describe how you could measure the rate of respiration of germinating seeds with a respirometer.",
+     "marks": 3,
+     "commandTerm": "Describe",
+     "points": [
+      "The seeds are in a closed tube with an alkali (such as potassium hydroxide), which absorbs carbon dioxide",
+      "Oxygen is used, so the volume of gas falls and the liquid in the thin tube moves",
+      "The distance moved is measured over time, at a constant temperature"
+     ],
+     "modelAnswer": "Put the seeds in a closed tube with potassium hydroxide solution, which absorbs the carbon dioxide they give out. As they use oxygen the gas volume falls and a drop of liquid in a capillary tube moves. Measure how far it moves per minute, with the tube in a water bath."
+    }
+   ]
+  },
+  {
+   "topic": "C2.2 Neural signalling",
+   "title": "A nerve impulse",
+   "parts": [
+    {
+     "q": "Describe how the resting potential of a neuron is kept up.",
+     "marks": 3,
+     "commandTerm": "Describe",
+     "points": [
+      "The sodium-potassium pump uses ATP",
+      "It pumps 3 sodium ions out for every 2 potassium ions in",
+      "So the inside is negative compared with the outside, about −70 mV"
+     ],
+     "modelAnswer": "The sodium-potassium pump uses ATP to move three Na⁺ out and two K⁺ in. This, with a membrane that lets some K⁺ leak out, makes the inside negative, at about −70 mV."
+    },
+    {
+     "q": "Explain how a signal crosses a synapse.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "The impulse opens calcium channels and calcium ions diffuse into the presynaptic neuron",
+      "Vesicles release neurotransmitter by exocytosis",
+      "It diffuses across the gap and binds to receptors",
+      "Sodium channels open, which can start a new impulse"
+     ],
+     "modelAnswer": "When the impulse arrives, Ca²⁺ enters the end of the neuron. Vesicles fuse with the membrane and release neurotransmitter. It diffuses across the synaptic cleft and binds to receptors, which opens channels for Na⁺, so a new impulse may start."
+    },
+    {
+     "q": "Explain why impulses travel faster in a myelinated nerve fibre.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Myelin insulates the axon, so ions only move at the nodes of Ranvier",
+      "The impulse jumps from node to node (saltatory conduction)"
+     ],
+     "modelAnswer": "Myelin stops ions from crossing the membrane except at the gaps, the nodes of Ranvier. The impulse jumps from one node to the next."
+    }
+   ]
+  },
+  {
+   "topic": "C3.1 Integration of body systems",
+   "title": "How the body works as one",
+   "parts": [
+    {
+     "q": "Outline two differences between nervous and hormonal communication.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Nerve impulses are electrical and go along neurons, while hormones are chemicals in the blood",
+      "Nerve signals are faster and act for a shorter time",
+      "Nerve signals go to one place, while hormones reach the whole body"
+     ],
+     "modelAnswer": "Nerves carry fast electrical impulses to a certain place, and the effect is short. Hormones are chemicals that travel in the blood, act more slowly and last longer."
+    },
+    {
+     "q": "Outline the reflex when a person touches something hot.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "A receptor in the skin starts an impulse in a sensory neuron",
+      "It passes to an interneuron in the spinal cord",
+      "A motor neuron carries it to a muscle, which pulls the hand away"
+     ],
+     "modelAnswer": "Receptors in the skin detect the heat. A sensory neuron carries the impulse to the spinal cord, an interneuron passes it to a motor neuron, and the muscle in the arm contracts."
+    },
+    {
+     "q": "Explain how the heart rate rises during exercise.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "More carbon dioxide in the blood lowers its pH",
+      "Chemoreceptors detect this",
+      "The medulla sends impulses to the sinoatrial node",
+      "Adrenaline (epinephrine) also raises the heart rate"
+     ],
+     "modelAnswer": "Muscles release more carbon dioxide, so the pH of the blood falls. Chemoreceptors detect this and signal the medulla, which sends impulses along the sympathetic nerve to the sinoatrial node. Epinephrine from the adrenal glands also speeds up the heart."
+    }
+   ]
+  },
+  {
+   "topic": "C4.1 Populations and communities",
+   "title": "Counting snails",
+   "parts": [
+    {
+     "q": "Calculate an estimate of the population with the Lincoln index.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "\\(\\dfrac{60 \\times 50}{12}\\)",
+      "250 snails"
+     ],
+     "modelAnswer": "\\(\\dfrac{60 \\times 50}{12} = 250\\)."
+    },
+    {
+     "q": "State two assumptions of this method.",
+     "marks": 2,
+     "commandTerm": "State",
+     "points": [
+      "The marked snails mix evenly with the others",
+      "No snails arrive, leave, are born or die in between",
+      "The marks don't come off or affect survival"
+     ],
+     "modelAnswer": "The marked snails mix with the rest of the population, and none enter or leave the garden during the week."
+    },
+    {
+     "q": "Explain the shape of a sigmoid (S-shaped) population curve.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Exponential phase: plenty of resources, so births are far above deaths",
+      "Transitional phase: resources become limited, so growth slows",
+      "Plateau: births and deaths balance at the carrying capacity"
+     ],
+     "modelAnswer": "At first resources are plentiful and growth is exponential. As the population grows, food and space run short and disease spreads, so growth slows. At the plateau the carrying capacity is reached, and births balance deaths."
+    },
+    {
+     "q": "Distinguish between top-down and bottom-up control of a population.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Top-down: predators limit the numbers",
+      "Bottom-up: food or nutrients limit the numbers"
+     ],
+     "modelAnswer": "In top-down control the population is limited by its predators. In bottom-up control it is limited by the resources below it, such as food."
+    }
+   ],
+   "context": "Students catch 60 snails in a garden, mark them and let them go. A week later they catch 50 snails, and 12 of them are marked."
+  },
+  {
+   "topic": "D1.1 DNA replication",
+   "title": "Copying DNA in a cell and in a tube",
+   "parts": [
+    {
+     "q": "Describe the roles of helicase and DNA polymerase in replication.",
+     "marks": 3,
+     "commandTerm": "Describe",
+     "points": [
+      "Helicase unwinds the double helix and breaks the hydrogen bonds between bases",
+      "DNA polymerase joins new nucleotides to each strand",
+      "It follows complementary base pairing, A with T and G with C"
+     ],
+     "modelAnswer": "Helicase separates the two strands by breaking the hydrogen bonds. DNA polymerase then adds nucleotides that pair with the bases of each old strand and links them into a new strand."
+    },
+    {
+     "q": "State what is meant by semi-conservative replication.",
+     "marks": 1,
+     "commandTerm": "State",
+     "points": [
+      "Each new molecule has one old strand and one new strand"
+     ],
+     "modelAnswer": "Each new DNA molecule keeps one strand of the original and has one new strand."
+    },
+    {
+     "q": "Outline what happens at the three temperatures of a PCR cycle.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "About 95 °C: the strands separate",
+      "About 55 °C: primers bind to the DNA",
+      "About 72 °C: Taq polymerase makes new strands"
+     ],
+     "modelAnswer": "At about 95 °C the two strands separate. At about 55 °C primers attach. At about 72 °C Taq polymerase builds the new strands."
+    },
+    {
+     "q": "Calculate how many copies can be made from one molecule of DNA in 20 cycles, and state one use of PCR.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "\\(2^{20}\\), about 1 000 000",
+      "Forensic testing, paternity tests or finding a virus"
+     ],
+     "modelAnswer": "\\(2^{20} = 1\\,048\\,576\\) copies. PCR can be used to make enough DNA from a crime scene for a DNA profile."
+    }
+   ]
+  },
+  {
+   "topic": "D1.3 Mutations and gene editing",
+   "title": "A change in one base",
+   "parts": [
+    {
+     "q": "Outline what a base substitution is and why it may have no effect.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "One base is replaced by another",
+      "Several codons code for the same amino acid (the code is degenerate)"
+     ],
+     "modelAnswer": "One base in the DNA is replaced by a different one. As several codons can stand for the same amino acid, the protein may stay the same."
+    },
+    {
+     "q": "Explain why the insertion of one base usually has a larger effect than a substitution.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "It shifts the reading frame",
+      "So every codon after it changes",
+      "Many amino acids are different, or a stop codon appears early"
+     ],
+     "modelAnswer": "An insertion moves the reading frame by one base, so all the codons after it are read differently. Most of the amino acids after that point change, and the protein usually doesn't work."
+    },
+    {
+     "q": "Outline how CRISPR-Cas9 can be used to change a gene, and one concern about its use.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "A guide RNA finds the matching DNA sequence",
+      "Cas9 cuts the DNA there, and the cell repairs it, which can knock out the gene or add a new sequence",
+      "Concern: cuts in the wrong place, or changes that are passed on to children"
+     ],
+     "modelAnswer": "A guide RNA leads the enzyme Cas9 to the matching sequence, where it cuts the DNA. When the cell repairs the cut, the gene can be switched off or changed. One concern is that changes in embryos would be passed on to later generations."
+    }
+   ]
+  },
+  {
+   "topic": "D2.1 Cell and nuclear division",
+   "title": "Two ways to divide",
+   "parts": [
+    {
+     "q": "Compare and contrast mitosis and meiosis.",
+     "marks": 4,
+     "commandTerm": "Compare and contrast",
+     "points": [
+      "In both, DNA is replicated once before division starts",
+      "Mitosis has one division and meiosis two",
+      "Mitosis gives two cells and meiosis four",
+      "Mitosis gives genetically identical cells, meiosis different ones",
+      "Meiosis halves the number of chromosomes"
+     ],
+     "modelAnswer": "Both begin after the DNA has been copied and use a spindle to move chromosomes. Mitosis has one division and gives two identical cells with the same number of chromosomes. Meiosis has two divisions and gives four different cells with half the number."
+    },
+    {
+     "q": "Explain how meiosis creates genetic variation.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Crossing over exchanges alleles between homologous chromosomes in prophase I",
+      "Random orientation of the pairs in metaphase I gives new combinations",
+      "With 23 pairs there are \\(2^{23}\\) combinations"
+     ],
+     "modelAnswer": "In prophase I homologous chromosomes swap pieces. In metaphase I each pair lines up at random, so the mix of maternal and paternal chromosomes is different in every gamete."
+    },
+    {
+     "q": "Explain how non-disjunction can lead to Down syndrome.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Homologous chromosomes or sister chromatids don't separate in meiosis, so a gamete has two copies of chromosome 21",
+      "After fertilization there are three copies (trisomy 21)"
+     ],
+     "modelAnswer": "If the chromosomes 21 don't separate in meiosis, a gamete gets two of them. After fertilization the zygote has three copies of chromosome 21."
+    }
+   ]
+  },
+  {
+   "topic": "D2.3 Water potential",
+   "title": "Plant cells in salt water",
+   "parts": [
+    {
+     "q": "State what happens to an onion cell that is placed in a concentrated salt solution, and name the process.",
+     "marks": 2,
+     "commandTerm": "State",
+     "points": [
+      "Water leaves the cell by osmosis",
+      "The membrane pulls away from the wall (plasmolysis)"
+     ],
+     "modelAnswer": "Water leaves by osmosis, the cytoplasm shrinks and the membrane pulls away from the cell wall. This is plasmolysis."
+    },
+    {
+     "q": "Explain why an animal cell bursts in pure water but a plant cell doesn't.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Water enters both by osmosis",
+      "The plant cell has a wall that resists the pressure, so it becomes turgid",
+      "The animal cell has no wall, so the membrane breaks"
+     ],
+     "modelAnswer": "Water enters both cells. In the plant cell the wall pushes back and turgor pressure stops more water from coming in. The animal cell has only its membrane, which swells and bursts."
+    },
+    {
+     "q": "Explain why organs for transplant are kept in an isotonic solution.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "It has the same solute concentration as the cells",
+      "There is no net movement of water, so the cells aren't damaged"
+     ],
+     "modelAnswer": "In an isotonic solution water moves in and out at the same rate, so the cells neither swell and burst nor shrink."
+    }
+   ]
+  },
+  {
+   "topic": "D3.1 Reproduction",
+   "title": "Hormones and the menstrual cycle",
+   "parts": [
+    {
+     "q": "Outline the roles of FSH, LH, oestradiol and progesterone in the menstrual cycle.",
+     "marks": 4,
+     "commandTerm": "Outline",
+     "points": [
+      "FSH makes follicles develop",
+      "LH causes ovulation",
+      "Oestradiol repairs and thickens the lining of the uterus",
+      "Progesterone keeps the lining thick after ovulation"
+     ],
+     "modelAnswer": "FSH stimulates follicles to grow. Oestradiol from the follicle thickens the endometrium. A peak of LH causes ovulation. Progesterone from the corpus luteum then maintains the endometrium."
+    },
+    {
+     "q": "Outline how IVF is carried out.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Drugs stop the normal cycle, and FSH then makes many follicles develop",
+      "Eggs are taken from the ovaries and mixed with sperm outside the body",
+      "One or more embryos are placed in the uterus"
+     ],
+     "modelAnswer": "The normal cycle is stopped, and high doses of FSH make many eggs ripen. The eggs are collected and fertilized in a dish. One or two healthy embryos are put into the uterus."
+    },
+    {
+     "q": "Explain one advantage of sexual and one of asexual reproduction.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Sexual: offspring vary, so some may survive a change in the environment",
+      "Asexual: only one parent is needed and it is fast, and well-adapted genes are kept"
+     ],
+     "modelAnswer": "Sexual reproduction gives varied offspring, so some may survive when conditions change. Asexual reproduction is quick and needs only one parent."
+    }
+   ]
+  },
+  {
+   "topic": "D3.3 Homeostasis",
+   "title": "Keeping blood glucose steady",
+   "parts": [
+    {
+     "q": "Explain how the body of the healthy person brings blood glucose back to normal.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Beta cells in the pancreas detect the rise",
+      "They release insulin into the blood",
+      "Muscle and other cells take up more glucose",
+      "The liver turns glucose into glycogen, so the level falls and less insulin is released (negative feedback)"
+     ],
+     "modelAnswer": "Beta cells in the pancreas detect the high glucose and release insulin. Insulin makes body cells take up glucose and the liver store it as glycogen. As the level falls, less insulin is released, which is negative feedback."
+    },
+    {
+     "q": "Explain why the level stays high in the person with type 1 diabetes.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "The immune system has destroyed the beta cells",
+      "So little or no insulin is made, and cells take up less glucose"
+     ],
+     "modelAnswer": "The beta cells have been destroyed by the immune system, so there is hardly any insulin and glucose stays in the blood."
+    },
+    {
+     "q": "Outline three responses of the body to cold.",
+     "marks": 3,
+     "commandTerm": "Outline",
+     "points": [
+      "Vasoconstriction: less blood flows to the skin",
+      "Shivering: muscle contractions release heat",
+      "Brown fat is broken down to release heat",
+      "Hairs stand up and trap air"
+     ],
+     "modelAnswer": "Blood vessels in the skin narrow, so less heat is lost. Muscles shiver, which releases heat. Brown adipose tissue uses fat to produce heat."
+    }
+   ],
+   "context": "A healthy person and a person with untreated type 1 diabetes each drink a glucose solution."
+  },
+  {
+   "topic": "D4.2 Stability and change",
+   "title": "A forest close to its limit",
+   "parts": [
+    {
+     "q": "Outline two things that an ecosystem needs to be stable over a long time.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "A supply of energy, usually light",
+      "Recycling of nutrients",
+      "High genetic diversity in its populations",
+      "A climate that stays within limits"
+     ],
+     "modelAnswer": "It needs a steady supply of energy, and its nutrients must be recycled."
+    },
+    {
+     "q": "Explain what is meant by a tipping point, using deforestation in the Amazon rainforest.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Trees release water vapour by transpiration, which falls again as rain",
+      "When too many trees are cut there is less rain, so more trees die",
+      "Past the tipping point this positive feedback goes on by itself, and the forest changes to a drier ecosystem"
+     ],
+     "modelAnswer": "The forest makes much of its own rain through transpiration. If too much is cut down, there is too little rain for the trees that are left. They die too, so there is even less rain, and the change can't easily be stopped."
+    },
+    {
+     "q": "Explain how fertilizer from fields can lead to the death of fish in a lake.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Nitrates and phosphates make algae grow fast (eutrophication)",
+      "The algae die, and decomposers use up oxygen as they respire",
+      "The biochemical oxygen demand rises, so there is too little dissolved oxygen for fish"
+     ],
+     "modelAnswer": "Nutrients wash into the lake and cause an algal bloom. When the algae die, bacteria break them down and use a lot of oxygen. The oxygen level drops and fish suffocate."
+    }
+   ]
+  },
+  {
+   "topic": "D4.3 Climate change",
+   "title": "A warmer world",
+   "parts": [
+    {
+     "q": "Explain how carbon dioxide in the atmosphere raises the temperature of the Earth.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Short-wave radiation from the sun passes through the atmosphere and warms the surface",
+      "The surface gives out long-wave (infrared) radiation",
+      "Carbon dioxide absorbs it and sends part of it back"
+     ],
+     "modelAnswer": "Sunlight passes through the atmosphere and warms the ground. The ground emits long-wave radiation, which carbon dioxide absorbs and re-emits in all directions, so heat stays in the lower atmosphere."
+    },
+    {
+     "q": "Explain one positive feedback in global warming.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Warming melts ice and snow",
+      "Darker sea or land is exposed, which absorbs more sunlight",
+      "So warming increases, and more ice melts"
+     ],
+     "modelAnswer": "Ice reflects sunlight. When it melts, the darker sea absorbs more heat, so the temperature rises further and more ice melts."
+    },
+    {
+     "q": "Outline how warming can upset the timing between a bird and the insects it feeds its chicks.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Insects appear earlier in a warmer spring, as they respond to temperature",
+      "Birds that breed by day length don't change, so the chicks hatch after the peak of food"
+     ],
+     "modelAnswer": "Caterpillars hatch earlier when spring is warm, but birds that use day length as their cue breed at the same time as before. Their chicks then miss the time with the most food."
+    }
+   ]
+  },
+  {
+   "topic": "A3.2 Classification and cladistics (HL)",
+   "title": "Building a cladogram (HL)",
+   "parts": [
+    {
+     "q": "Define the term clade.",
+     "marks": 2,
+     "commandTerm": "Define",
+     "points": [
+      "A group of organisms",
+      "With a common ancestor and all of its descendants"
+     ],
+     "modelAnswer": "A clade is an ancestor and all of the species that have evolved from it."
+    },
+    {
+     "q": "Species A and B differ in 12 bases of a gene, A and C in 25, and B and C in 26. Explain what this suggests about how the three are related.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "A and B share the most recent common ancestor, as they have the fewest differences",
+      "C split off earlier",
+      "Differences build up over time at a roughly steady rate (molecular clock)"
+     ],
+     "modelAnswer": "A and B have the fewest differences, so they split most recently. C is almost equally different from both, so its line split off before A and B did. This assumes that mutations gather at a steady rate."
+    },
+    {
+     "q": "Explain why the figwort family was reclassified.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "It had been grouped by its appearance",
+      "Base sequences of chloroplast genes were compared",
+      "The species didn't share one recent common ancestor, so they were moved into different families"
+     ],
+     "modelAnswer": "Plants in the figwort family were first grouped by how they look. Comparing chloroplast genes showed that they weren't one clade, so many species were moved to other families."
+    }
+   ]
+  },
+  {
+   "topic": "C2.1 Chemical signalling (HL)",
+   "title": "How a cell hears a signal (HL)",
+   "parts": [
+    {
+     "q": "Distinguish between the receptors of adrenaline (epinephrine) and of testosterone.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Epinephrine can't pass the membrane, so its receptor is in the plasma membrane",
+      "Testosterone is a steroid that passes through the membrane, and its receptor is inside the cell"
+     ],
+     "modelAnswer": "Epinephrine is hydrophilic and binds to a receptor in the plasma membrane. Testosterone is hydrophobic, so it enters the cell and binds to a receptor inside."
+    },
+    {
+     "q": "Explain how epinephrine leads to the breakdown of glycogen in a liver cell.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "It binds to a G protein-coupled receptor",
+      "The G protein is activated and switches on adenylyl cyclase",
+      "Cyclic AMP is made, as a second messenger",
+      "A cascade of kinases activates the enzymes that break down glycogen, so the signal is amplified"
+     ],
+     "modelAnswer": "Epinephrine binds to a GPCR. The G protein activates adenylyl cyclase, which makes many molecules of cAMP. These start a cascade of protein kinases that switches on the breakdown of glycogen to glucose. At every step the signal gets larger."
+    },
+    {
+     "q": "Outline how testosterone changes a cell.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "The hormone and its receptor form a complex that binds to DNA",
+      "It starts the transcription of certain genes"
+     ],
+     "modelAnswer": "Testosterone binds to its receptor in the cell. The complex attaches to DNA and starts the transcription of target genes."
+    }
+   ]
+  },
+  {
+   "topic": "D2.2 Gene expression (HL)",
+   "title": "Turning genes on and off (HL)",
+   "parts": [
+    {
+     "q": "Outline the role of transcription factors.",
+     "marks": 2,
+     "commandTerm": "Outline",
+     "points": [
+      "Proteins that bind to DNA near a gene (promoter or enhancer)",
+      "They raise or lower the rate of transcription"
+     ],
+     "modelAnswer": "Transcription factors are proteins that bind to promoters or enhancers and make the transcription of a gene more or less likely."
+    },
+    {
+     "q": "Explain how methylation of DNA can change the features of a cell without changing its base sequence.",
+     "marks": 3,
+     "commandTerm": "Explain",
+     "points": [
+      "Methyl groups are added to cytosine in the promoter",
+      "This stops transcription, so the gene is silenced",
+      "The pattern can be passed on when the cell divides (epigenetic)"
+     ],
+     "modelAnswer": "Methyl groups attached to cytosine in a promoter stop the gene from being transcribed. The bases are the same, but the protein isn't made. Daughter cells can inherit the pattern."
+    },
+    {
+     "q": "Discuss how studies of identical twins help to show the effect of the environment on gene expression.",
+     "marks": 3,
+     "commandTerm": "Discuss",
+     "points": [
+      "Identical twins have the same base sequence",
+      "Differences in their methylation grow as they get older",
+      "So the environment, such as diet or smoking, must cause them",
+      "Twins often share the same environment, so the effects are hard to separate"
+     ],
+     "modelAnswer": "Identical twins start with the same DNA. As they get older, and live in different ways, their methylation patterns differ more, which must come from the environment or chance. As twins often live alike for years, it isn't easy to find the cause."
+    }
+   ]
+  }
+ ]
+}

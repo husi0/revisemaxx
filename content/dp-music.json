@@ -1,0 +1,1876 @@
+{
+  "slug": "dp-music",
+  "name": "Music",
+  "description": "DP Music as set out in the guide first assessed in 2022, where students work as researchers, creators and performers across four areas of inquiry. These notes map each topic to the assessed tasks: the exploration portfolio, the experimentation report, the musical presentation and the HL contemporary music-maker project.",
+  "level": "DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/the-arts/music/",
+  "topics": [
+    {
+      "name": "Areas of inquiry and analysis",
+      "summary": "Exploring music in context: analysing and responding to diverse music across the four areas of inquiry and three contexts, the knowledge that the externally assessed exploration portfolio is built on.",
+      "notes": [
+        "The course has four areas of inquiry: music for sociocultural and political expression; music for listening and performance; music for dramatic impact, movement and entertainment; and music technology in the digital age.",
+        "Music is studied in three contexts: personal (music that matters to you), local (music of your community or region) and global (music from unfamiliar places and cultures).",
+        "Students take three roles throughout: researcher, creator and performer. The processes that link them are exploring, experimenting and presenting.",
+        "Analysis uses the elements of music: pitch (melody, harmony), rhythm and metre, dynamics, timbre and instrumentation, texture, structure and form. Always tie an observation to its effect or purpose.",
+        "Context matters: explain why a musical feature appears, for example how call and response in a work song supports group labour, or how a film cue uses a leitmotif to signal a character.",
+        "Choose a wide range of musical material, from notated art music to oral traditions and electronic genres, because the portfolio expects contrasting examples."
+      ],
+      "definitions": [
+        [
+          "Area of inquiry",
+          "One of four broad lenses for studying music, such as music for dramatic impact, movement and entertainment."
+        ],
+        [
+          "Leitmotif",
+          "A short recurring musical idea linked to a character, place or idea, common in opera and film scores."
+        ],
+        [
+          "Musical context",
+          "The personal, local or global setting in which music is made, used and understood."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which of these is one of the four areas of inquiry in DP Music?",
+          "options": [
+            "Music technology in the digital age",
+            "Music theory and harmony",
+            "Western art music before 1900",
+            "Music for religious worship"
+          ],
+          "answer": 0,
+          "explanation": "The four areas of inquiry include music technology in the digital age. The others are not areas named by the guide."
+        },
+        {
+          "q": "Which three contexts are used to frame musical study in the course?",
+          "options": [
+            "Ancient, modern, contemporary",
+            "Vocal, instrumental, electronic",
+            "Personal, local, global",
+            "Solo, ensemble, orchestral"
+          ],
+          "answer": 2,
+          "explanation": "Music is explored in personal, local and global contexts."
+        },
+        {
+          "q": "A student writes: 'The texture thins to a single flute line, which isolates the character at this point in the film.' What makes this good analysis?",
+          "options": [
+            "It uses the word texture",
+            "It names an instrument",
+            "It links a musical feature to its dramatic effect",
+            "It is short"
+          ],
+          "answer": 2,
+          "explanation": "Strong analysis connects an element of music to its effect or purpose in context."
+        },
+        {
+          "q": "Which three musical roles do students take in DP Music?",
+          "options": [
+            "Listener, critic, teacher",
+            "Composer, conductor, producer",
+            "Researcher, creator, performer",
+            "Analyst, arranger, accompanist"
+          ],
+          "answer": 2,
+          "explanation": "The roles are researcher, creator and performer."
+        }
+      ],
+      "flashcards": [
+        [
+          "The four areas of inquiry",
+          "Sociocultural and political expression; listening and performance; dramatic impact, movement and entertainment; technology in the digital age."
+        ],
+        [
+          "The three contexts",
+          "Personal, local and global."
+        ],
+        [
+          "The three processes",
+          "Exploring, experimenting and presenting."
+        ],
+        [
+          "Call and response",
+          "A pattern in which a leader's phrase is answered by a group or another instrument."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Analyse how one musical element could be used to create dramatic impact in a film or stage work. Use a specific example of a technique.",
+          "marks": 3,
+          "commandTerm": "Analyse",
+          "markScheme": [
+            {
+              "point": "Identifies a musical element (for example dynamics, timbre, texture, harmony, tempo)",
+              "keywords": [
+                "dynamic",
+                "timbre",
+                "texture",
+                "harmon",
+                "tempo",
+                "rhythm",
+                "pitch"
+              ]
+            },
+            {
+              "point": "Describes a specific technique, such as a leitmotif, ostinato, crescendo, dissonance or pedal note",
+              "keywords": [
+                "leitmotif",
+                "ostinato",
+                "crescendo",
+                "dissonan",
+                "pedal",
+                "tremolo",
+                "stinger"
+              ]
+            },
+            {
+              "point": "Explains the dramatic effect on the audience or the narrative",
+              "keywords": [
+                "tension",
+                "suspense",
+                "emotion",
+                "audience",
+                "character",
+                "mood"
+              ]
+            }
+          ],
+          "modelAnswer": "Harmony can build dramatic impact. A repeated low ostinato under sustained dissonant chords keeps the listener waiting for a resolution that does not arrive. This creates tension and suspense, so the audience expects danger before anything appears on screen."
+        }
+      ]
+    },
+    {
+      "name": "Exploration portfolio",
+      "summary": "The exploration portfolio, the externally assessed task for exploring music in context (SL 30%, HL 20%), combining written work with practical creating and performing exercises.",
+      "notes": [
+        "The exploration portfolio has written work of up to 2,400 words, which explores diverse musical material and its contexts.",
+        "It includes one creating exercise: a score of up to 32 bars and/or audio of up to 1 minute, written in response to the music you studied.",
+        "It also includes one performed adaptation of music from a local or global context, played on your own instrument, of up to 2 minutes.",
+        "The written work should show findings from analysis and research and then explain how they informed your practical exercises.",
+        "Choose contrasting material from different areas of inquiry and contexts so the portfolio shows breadth.",
+        "Supporting audio for analysed music can be included to help the examiner, but it is not assessed."
+      ],
+      "definitions": [
+        [
+          "Performed adaptation",
+          "A performance of existing music reworked for the student's own instrument or voice, here drawn from a local or global context."
+        ],
+        [
+          "Creating exercise",
+          "A short original piece or extract written in response to musical findings, here up to 32 bars or 1 minute."
+        ],
+        [
+          "Score",
+          "Written notation of music, which may be staff notation, graphic notation or another clear form."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the maximum length of the written work in the exploration portfolio?",
+          "options": [
+            "1,500 words",
+            "600 words",
+            "2,400 words",
+            "3,000 words"
+          ],
+          "answer": 2,
+          "explanation": "The written part of the exploration portfolio is up to 2,400 words."
+        },
+        {
+          "q": "What limits apply to the creating exercise in the exploration portfolio?",
+          "options": [
+            "Up to 32 bars of score and/or 1 minute of audio",
+            "Up to 6 minutes",
+            "Exactly 16 bars",
+            "Up to 5 minutes for three excerpts"
+          ],
+          "answer": 0,
+          "explanation": "The creating exercise is a score of up to 32 bars and/or audio of up to 1 minute."
+        },
+        {
+          "q": "What is the weighting of the exploration portfolio at HL?",
+          "options": [
+            "30%",
+            "40%",
+            "35%",
+            "20%"
+          ],
+          "answer": 3,
+          "explanation": "The exploration portfolio is 30% at SL and 20% at HL, externally assessed."
+        },
+        {
+          "q": "Which best describes the performed adaptation?",
+          "options": [
+            "A 12 minute recital of any music",
+            "Music from a local or global context adapted for the student's own instrument, up to 2 minutes",
+            "An improvisation on a jazz standard only",
+            "A performance by a professional ensemble that the student analyses"
+          ],
+          "answer": 1,
+          "explanation": "The performed adaptation takes music from a local or global context and adapts it for the student's own instrument, up to 2 minutes."
+        }
+      ],
+      "flashcards": [
+        [
+          "Exploration portfolio: written limit",
+          "Up to 2,400 words."
+        ],
+        [
+          "Exploration portfolio: practical parts",
+          "One creating exercise (32 bars and/or 1 minute) and one performed adaptation (up to 2 minutes)."
+        ],
+        [
+          "Exploration portfolio weighting",
+          "External, SL 30%, HL 20%."
+        ],
+        [
+          "Is supporting audio for analysed music marked?",
+          "No. It is submitted to help the examiner but not assessed."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how the written work and the practical exercises in the exploration portfolio should be connected.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Written work analyses or researches musical material in context",
+              "keywords": [
+                "analys",
+                "research",
+                "context",
+                "finding"
+              ]
+            },
+            {
+              "point": "Findings are applied in the creating exercise or performed adaptation",
+              "keywords": [
+                "creating exercise",
+                "adaptation",
+                "appl",
+                "compos",
+                "perform"
+              ]
+            },
+            {
+              "point": "The student explains how specific features influenced practical choices",
+              "keywords": [
+                "influenc",
+                "inform",
+                "because",
+                "feature",
+                "decision"
+              ]
+            }
+          ],
+          "modelAnswer": "The written work should analyse music in its context, for example the rhythmic patterns of a West African drumming tradition. These findings should then be applied in the creating exercise or performed adaptation, such as building a short piece on interlocking rhythms. The student should explain which specific features informed each practical decision, so the examiner can see a clear link from research to practice."
+        }
+      ]
+    },
+    {
+      "name": "Experimenting with music",
+      "summary": "Experimenting with music, assessed through the internally assessed experimentation report (SL 30%, HL 20%), in which students test creating and performing ideas from two areas of inquiry.",
+      "notes": [
+        "The experimentation report is a written report of up to 1,500 words with a rationale and commentary for each process, plus practical evidence.",
+        "Practical evidence is three related creating excerpts (up to 5 minutes in total) and three related performing excerpts (up to 5 minutes in total).",
+        "The experiments must connect to two areas of inquiry in a local and/or global context, so pick material that you can develop in both creating and performing.",
+        "A rationale explains why you chose the material and what you aim to find out. A commentary explains what you tried, what happened and how it shaped your next decision.",
+        "Experimenting means trying alternatives: different voicings, tempos, instrumentation, production effects or ornamentation, and comparing the results.",
+        "Keep a journal of drafts, recordings and notes so the report can show a clear chain of decisions rather than a finished product only."
+      ],
+      "definitions": [
+        [
+          "Experimentation",
+          "Trying out musical ideas and alternatives in a deliberate way to see their effect and inform decisions."
+        ],
+        [
+          "Rationale",
+          "The reasoned explanation of why particular material and approaches were chosen."
+        ],
+        [
+          "Commentary",
+          "A reflective account of what was tried in each excerpt, the outcome and the decisions that followed."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "How is the experimentation report assessed?",
+          "options": [
+            "Externally, 30% at SL and HL",
+            "Internally, 30% at SL and 20% at HL",
+            "Internally, 40% at both levels",
+            "Externally, 20% at SL only"
+          ],
+          "answer": 1,
+          "explanation": "The experimentation report is internally assessed, worth 30% at SL and 20% at HL."
+        },
+        {
+          "q": "What is the word limit for the written part of the experimentation report?",
+          "options": [
+            "600 words",
+            "2,400 words",
+            "1,500 words",
+            "4,000 words"
+          ],
+          "answer": 2,
+          "explanation": "The written report has a maximum of 1,500 words."
+        },
+        {
+          "q": "How many areas of inquiry must the experimentation report connect to?",
+          "options": [
+            "Two",
+            "One",
+            "Three",
+            "Four"
+          ],
+          "answer": 0,
+          "explanation": "The report draws on two areas of inquiry in a local and/or global context."
+        },
+        {
+          "q": "Which practical evidence goes with the experimentation report?",
+          "options": [
+            "One 12 minute performance",
+            "A 15 minute multimedia presentation",
+            "A single 32 bar composition",
+            "Three creating excerpts and three performing excerpts, each set up to 5 minutes in total"
+          ],
+          "answer": 3,
+          "explanation": "Students submit three related creating excerpts and three related performing excerpts, each set up to 5 minutes in total."
+        }
+      ],
+      "flashcards": [
+        [
+          "Experimentation report: written limit",
+          "Up to 1,500 words with a rationale and commentary."
+        ],
+        [
+          "Experimentation report: practical evidence",
+          "Three creating excerpts (up to 5 minutes total) and three performing excerpts (up to 5 minutes total)."
+        ],
+        [
+          "Rationale vs commentary",
+          "The rationale says why you chose the material; the commentary says what you tried and what you decided as a result."
+        ],
+        [
+          "Experimentation report weighting",
+          "Internal, SL 30%, HL 20%."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how a student could show genuine experimentation when arranging a local folk song for the experimentation report.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Tries more than one alternative for a musical element (for example harmony, instrumentation, tempo)",
+              "keywords": [
+                "alternative",
+                "version",
+                "harmon",
+                "instrument",
+                "tempo",
+                "different"
+              ]
+            },
+            {
+              "point": "Records or documents the excerpts as evidence",
+              "keywords": [
+                "record",
+                "excerpt",
+                "audio",
+                "evidence",
+                "score"
+              ]
+            },
+            {
+              "point": "Evaluates the outcome of each attempt",
+              "keywords": [
+                "effect",
+                "result",
+                "outcome",
+                "worked",
+                "evaluat"
+              ]
+            },
+            {
+              "point": "Links decisions back to the context of the song or the area of inquiry",
+              "keywords": [
+                "context",
+                "area of inquiry",
+                "local",
+                "tradition",
+                "cultur"
+              ]
+            }
+          ],
+          "modelAnswer": "The student could arrange the opening verse in three different versions, for example with a drone, with modern pop chords and with a cappella harmony. Each version is recorded as a short excerpt. In the commentary they judge the effect of each, noting that the pop chords lost the modal colour of the tune. They then explain that they kept the drone because it respects the local tradition of the song while still allowing new texture."
+        }
+      ]
+    },
+    {
+      "name": "Presenting music",
+      "summary": "Presenting music, the externally assessed task (SL 40%, HL 30%) in which students submit programme notes, a composition and/or improvisation, and a solo and/or ensemble performance.",
+      "notes": [
+        "As researcher you write programme notes of up to 600 words; as creator you submit a composition and/or improvisation of up to 6 minutes; as performer you submit a solo and/or ensemble performance of up to 12 minutes.",
+        "The presentation should draw on the areas of inquiry, so the pieces should not all come from the same style or purpose.",
+        "Programme notes are written for an audience: give context and point out what to listen for, rather than a biography copied from a website.",
+        "In a performance, technical accuracy matters, but so do stylistic awareness, phrasing, tone and communication with the listener.",
+        "For an ensemble piece, your own part must be clearly audible and identifiable for the examiner.",
+        "Compositions are judged on how well musical ideas are developed and organised, so show contrast, development and a clear structure, not just a loop repeated."
+      ],
+      "definitions": [
+        [
+          "Programme notes",
+          "Short written notes that introduce music to an audience with context and listening points."
+        ],
+        [
+          "Improvisation",
+          "Creating music spontaneously in performance, often within a style, structure or set of chords."
+        ],
+        [
+          "Stylistic awareness",
+          "Performing or composing with features that are appropriate to the genre, period or tradition of the music."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the maximum length of the performance in the presenting music task?",
+          "options": [
+            "6 minutes",
+            "12 minutes",
+            "15 minutes",
+            "5 minutes"
+          ],
+          "answer": 1,
+          "explanation": "The solo and/or ensemble performance is up to 12 minutes."
+        },
+        {
+          "q": "Which role is shown through the programme notes?",
+          "options": [
+            "Researcher",
+            "Creator",
+            "Performer",
+            "Producer"
+          ],
+          "answer": 0,
+          "explanation": "Programme notes show the researcher role; composition shows creator and performance shows performer."
+        },
+        {
+          "q": "What is the weighting of presenting music at SL?",
+          "options": [
+            "20%",
+            "30%",
+            "35%",
+            "40%"
+          ],
+          "answer": 3,
+          "explanation": "Presenting music is 40% at SL and 30% at HL."
+        },
+        {
+          "q": "Which piece of advice is best for a composition in this task?",
+          "options": [
+            "Repeat one loop for six minutes",
+            "Copy the structure of a famous song exactly",
+            "Develop a clear idea with contrast and structure",
+            "Use as many instruments as possible"
+          ],
+          "answer": 2,
+          "explanation": "Compositions are rewarded for developing and organising musical ideas effectively."
+        }
+      ],
+      "flashcards": [
+        [
+          "Presenting music: three parts",
+          "Programme notes (600 words), composition and/or improvisation (6 minutes), performance (12 minutes)."
+        ],
+        [
+          "Presenting music weighting",
+          "External, SL 40%, HL 30%."
+        ],
+        [
+          "What makes programme notes useful?",
+          "Context and specific things for the audience to listen for."
+        ],
+        [
+          "Ensemble performance tip",
+          "Make sure your own part is clearly audible to the examiner."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe what makes effective programme notes for the presenting music task.",
+          "marks": 3,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Gives relevant context for the music (cultural, historical or personal)",
+              "keywords": [
+                "context",
+                "cultur",
+                "histor",
+                "background"
+              ]
+            },
+            {
+              "point": "Points out musical features for the audience to listen for",
+              "keywords": [
+                "listen for",
+                "feature",
+                "element",
+                "notice",
+                "texture",
+                "melody",
+                "rhythm"
+              ]
+            },
+            {
+              "point": "Written for an audience and within the 600 word limit",
+              "keywords": [
+                "audience",
+                "600",
+                "concise",
+                "reader"
+              ]
+            }
+          ],
+          "modelAnswer": "Effective programme notes give the audience the context they need, such as where a song comes from and why it was written. They point out specific musical features to listen for, like the shift to a minor key in the bridge. They are concise, stay within 600 words and are written for a listener rather than an examiner."
+        }
+      ]
+    },
+    {
+      "name": "Contemporary music-maker (HL)",
+      "summary": "Reflecting on and evaluating musical work, assessed most fully in the HL contemporary music-maker project (internal, 30%), which documents a real-life project from proposal through process to evaluation.",
+      "notes": [
+        "The contemporary music-maker (HL only) is a continuous multimedia presentation of up to 15 minutes about a real-life project.",
+        "It must show the project proposal, the process and its evaluation, and either the realised project or curated selections from it.",
+        "Projects can be collaborative and can involve other art forms or technology, for example scoring a short film, producing an EP or running a community workshop.",
+        "Set clear, realistic goals in the proposal so that the evaluation can measure success against them.",
+        "Reflection also appears at SL in the rationale and commentary of the experimentation report, and in the reflective parts of the exploration portfolio.",
+        "Good evaluation names what worked and what did not, uses evidence such as recordings or audience feedback, and explains what you would change."
+      ],
+      "definitions": [
+        [
+          "Project proposal",
+          "The opening plan for the music-maker project that sets out aims, context, roles and how success will be judged."
+        ],
+        [
+          "Real-life project",
+          "A musical project with a genuine purpose or audience beyond the classroom exercise."
+        ],
+        [
+          "Curated selection",
+          "Chosen extracts that best represent a larger project within the time limit."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the format of the contemporary music-maker submission?",
+          "options": [
+            "A 2,400 word essay",
+            "A multimedia presentation of up to 15 minutes",
+            "A live recital in front of an examiner",
+            "A 12 minute performance only"
+          ],
+          "answer": 1,
+          "explanation": "It is a continuous multimedia presentation of up to 15 minutes."
+        },
+        {
+          "q": "Which level takes the contemporary music-maker component?",
+          "options": [
+            "SL only",
+            "Both SL and HL",
+            "HL only",
+            "Neither; it is optional"
+          ],
+          "answer": 2,
+          "explanation": "The contemporary music-maker is the HL-only component, worth 30%."
+        },
+        {
+          "q": "Why should the project proposal set clear goals?",
+          "options": [
+            "So the evaluation can judge success against them",
+            "Because goals are marked separately",
+            "So the project can be shorter",
+            "It is not necessary"
+          ],
+          "answer": 0,
+          "explanation": "Clear aims give the later evaluation something concrete to measure against."
+        },
+        {
+          "q": "Which is the strongest evaluative sentence?",
+          "options": [
+            "The gig was fun.",
+            "I used Logic Pro.",
+            "There were 40 people there.",
+            "Audience feedback showed the bass masked the vocals in the second song, so next time I would cut low frequencies in the vocal mix less and EQ the bass instead."
+          ],
+          "answer": 3,
+          "explanation": "It uses evidence, identifies a problem and proposes a specific improvement."
+        }
+      ],
+      "flashcards": [
+        [
+          "Contemporary music-maker weighting",
+          "Internal, HL only, 30%."
+        ],
+        [
+          "Three things the music-maker project must show",
+          "The proposal, the process and evaluation, and the realised project or curated selections."
+        ],
+        [
+          "Where reflection appears at SL",
+          "In the rationale and commentary of the experimentation report and in the exploration portfolio."
+        ],
+        [
+          "Contemporary music-maker time limit",
+          "Up to 15 minutes, as one continuous multimedia presentation."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Suggest how an HL student could evaluate a project to score a short student film for the contemporary music-maker task.",
+          "marks": 4,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Compares the outcome with the goals set in the proposal",
+              "keywords": [
+                "goal",
+                "aim",
+                "proposal",
+                "objective"
+              ]
+            },
+            {
+              "point": "Uses evidence such as recordings, the director's comments or audience feedback",
+              "keywords": [
+                "feedback",
+                "evidence",
+                "director",
+                "audience",
+                "recording"
+              ]
+            },
+            {
+              "point": "Identifies strengths and weaknesses of specific musical decisions",
+              "keywords": [
+                "strength",
+                "weakness",
+                "worked",
+                "did not",
+                "cue",
+                "mix",
+                "theme"
+              ]
+            },
+            {
+              "point": "Proposes realistic improvements or next steps",
+              "keywords": [
+                "improve",
+                "next time",
+                "would change",
+                "future"
+              ]
+            }
+          ],
+          "modelAnswer": "The student should return to the aims in the proposal, for example writing a recurring theme for the main character and syncing cues to cuts. They can use evidence such as the director's notes and a screening audience's reactions. They then judge specific decisions, such as the theme working well but the final cue overpowering the dialogue. Finally they suggest a concrete improvement, like rebalancing the mix and thinning the orchestration under speech."
+        }
+      ]
+    },
+    {
+      "name": "E1 Elements of music",
+      "summary": "Pitch, rhythm, harmony, texture, timbre, dynamics and form.",
+      "notes": [
+        "Melody is a line of pitches. Describe its range, shape and movement by step or leap.",
+        "Rhythm is the pattern of long and short sounds. Metre groups beats, for example in 2, 3 or 4. Tempo is speed.",
+        "Harmony is notes sounding together. Consonance sounds stable, dissonance sounds tense.",
+        "Texture: monophonic (one line), homophonic (melody with chords), polyphonic (several equal lines), heterophonic (versions of one melody at once).",
+        "Timbre is the colour of a sound, and dynamics is how loud it is.",
+        "Form is the plan: binary AB, ternary ABA, rondo ABACA, verse and chorus, theme and variations.",
+        "Use exact words, with a time in the recording or a bar number."
+      ],
+      "definitions": [
+        [
+          "Timbre",
+          "The quality or colour of a sound."
+        ],
+        [
+          "Texture",
+          "How many layers there are and how they relate."
+        ],
+        [
+          "Metre",
+          "The regular grouping of beats."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "One singer sings alone. Which texture is it?",
+          "options": [
+            "Monophonic",
+            "Homophonic",
+            "Polyphonic",
+            "Heterophonic"
+          ],
+          "answer": 0,
+          "explanation": "There is a single line."
+        },
+        {
+          "q": "Which form is ABACA?",
+          "options": [
+            "Binary",
+            "Ternary",
+            "Strophic",
+            "Rondo"
+          ],
+          "answer": 3,
+          "explanation": "The first section returns."
+        },
+        {
+          "q": "A waltz is usually in which metre?",
+          "options": [
+            "Three",
+            "Two",
+            "Four",
+            "Seven"
+          ],
+          "answer": 0,
+          "explanation": "It is counted 1, 2, 3."
+        },
+        {
+          "q": "What does crescendo mean?",
+          "options": [
+            "Getting faster",
+            "Getting softer",
+            "Getting louder",
+            "Stopping"
+          ],
+          "answer": 2,
+          "explanation": "It is a change of dynamics."
+        },
+        {
+          "q": "Two instruments play the same note at the same loudness. What makes them sound different?",
+          "options": [
+            "Pitch",
+            "Timbre",
+            "Metre",
+            "Form"
+          ],
+          "answer": 1,
+          "explanation": "A flute and a violin differ in colour."
+        },
+        {
+          "q": "Which phrase is exact analysis?",
+          "options": [
+            "The music is nice",
+            "It sounds sad",
+            "At 0:42 the texture changes from homophonic to monophonic",
+            "It is old"
+          ],
+          "answer": 2,
+          "explanation": "It gives a place and a technical term."
+        }
+      ],
+      "flashcards": [
+        [
+          "Four textures",
+          "Monophonic, homophonic, polyphonic and heterophonic."
+        ],
+        [
+          "Ostinato",
+          "A short pattern that is repeated."
+        ],
+        [
+          "Syncopation",
+          "Accents on weak beats or between beats."
+        ],
+        [
+          "Consonance and dissonance",
+          "Stable and tense combinations of notes."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain the difference between homophonic and polyphonic texture.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Homophonic",
+              "keywords": [
+                "chord",
+                "accompan"
+              ]
+            },
+            {
+              "point": "Polyphonic",
+              "keywords": [
+                "independent",
+                "equal"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "fugue",
+                "hymn",
+                "pop"
+              ]
+            }
+          ],
+          "modelAnswer": "In homophonic texture one melody is supported by chords, as in most pop songs. In polyphonic texture several independent lines are equal, as in a fugue by Bach."
+        },
+        {
+          "q": "Describe how a composer can create tension using three elements.",
+          "marks": 3,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Harmony",
+              "keywords": [
+                "dissonan"
+              ]
+            },
+            {
+              "point": "Dynamics",
+              "keywords": [
+                "loud",
+                "crescendo"
+              ]
+            },
+            {
+              "point": "Rhythm or tempo",
+              "keywords": [
+                "faster",
+                "rhythm"
+              ]
+            }
+          ],
+          "modelAnswer": "Dissonant chords that do not resolve make listeners wait. A slow crescendo adds pressure. The rhythm can become faster or lose its regular beat."
+        },
+        {
+          "q": "Outline the form of a typical pop song.",
+          "marks": 2,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Verse and chorus",
+              "keywords": [
+                "verse"
+              ]
+            },
+            {
+              "point": "Bridge",
+              "keywords": [
+                "bridge"
+              ]
+            }
+          ],
+          "modelAnswer": "It often has an intro, verse, chorus, verse, chorus, a contrasting bridge and a last chorus."
+        }
+      ],
+      "syllabus": "The basic language used in all tasks."
+    },
+    {
+      "name": "A1 Music for social and political expression",
+      "summary": "Songs of protest, faith, nation and identity.",
+      "notes": [
+        "The course uses four areas of inquiry, three contexts (personal, local, global) and three roles (researcher, creator, performer).",
+        "Area 1 is about music that expresses beliefs, identity, protest or celebration.",
+        "Examples: protest songs, national anthems, spirituals, gospel, reggae, hip-hop and ritual music.",
+        "Features that help a crowd to join in: simple melody, repetition, call and response, clear beat.",
+        "Lyrics, language and place carry meaning as well as sound.",
+        "Bob Marley's reggae joined off-beat rhythm with messages of freedom and faith.",
+        "Azerbaijani mugham is linked with identity and poetry. It is on a UNESCO heritage list."
+      ],
+      "definitions": [
+        [
+          "Call and response",
+          "A pattern in which a group answers a leader."
+        ],
+        [
+          "Protest song",
+          "A song that speaks against injustice."
+        ],
+        [
+          "Mugham",
+          "An Azerbaijani art music based on modes, improvisation and poetry."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Why do many protest songs repeat a simple chorus?",
+          "options": [
+            "So that a crowd can join in",
+            "To save paper",
+            "To hide the message",
+            "To make it hard"
+          ],
+          "answer": 0,
+          "explanation": "Taking part builds unity."
+        },
+        {
+          "q": "Which rhythm is typical of reggae?",
+          "options": [
+            "A waltz in three",
+            "No pulse at all",
+            "Only long notes",
+            "Accents on the off-beat"
+          ],
+          "answer": 3,
+          "explanation": "Guitar or keyboard often plays them."
+        },
+        {
+          "q": "What are the three roles in the music course?",
+          "options": [
+            "Listener, buyer and seller",
+            "Teacher, student and judge",
+            "Researcher, creator and performer",
+            "Singer, dancer and actor"
+          ],
+          "answer": 2,
+          "explanation": "Students take all three."
+        },
+        {
+          "q": "What is mugham based on?",
+          "options": [
+            "Electronic loops",
+            "Modes, improvisation and poetry",
+            "Marching drums",
+            "Four-part hymns"
+          ],
+          "answer": 1,
+          "explanation": "A singer often plays the frame drum."
+        },
+        {
+          "q": "A national anthem mainly has which function?",
+          "options": [
+            "To express shared identity",
+            "To make people dance",
+            "To sell goods",
+            "To accompany a film"
+          ],
+          "answer": 0,
+          "explanation": "Its style is often solemn."
+        },
+        {
+          "q": "What are the three contexts?",
+          "options": [
+            "Past, present and future",
+            "Home, school and work",
+            "Easy, medium and hard",
+            "Personal, local and global"
+          ],
+          "answer": 3,
+          "explanation": "A context is defined by the student's own background."
+        }
+      ],
+      "flashcards": [
+        [
+          "Four areas of inquiry",
+          "Social and political expression; listening and performance; drama, movement and entertainment; technology."
+        ],
+        [
+          "Spiritual",
+          "A religious song from enslaved African Americans."
+        ],
+        [
+          "Personal context",
+          "Music that matters to you or your own background."
+        ],
+        [
+          "Function of music",
+          "What it is used for, such as worship, protest or dance."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how musical features can support a message of protest.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Feature",
+              "keywords": [
+                "repet",
+                "beat",
+                "call and response"
+              ]
+            },
+            {
+              "point": "Effect",
+              "keywords": [
+                "join",
+                "unity"
+              ]
+            },
+            {
+              "point": "Words",
+              "keywords": [
+                "lyrics"
+              ]
+            }
+          ],
+          "modelAnswer": "A repeated chorus with a steady beat lets a crowd join in at once. Call and response between a leader and the group gives a feeling of unity. The lyrics can name the injustice in simple words."
+        },
+        {
+          "q": "Compare the function of an anthem and a hip-hop protest song.",
+          "marks": 3,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Anthem",
+              "keywords": [
+                "nation"
+              ]
+            },
+            {
+              "point": "Hip-hop",
+              "keywords": [
+                "critic"
+              ]
+            },
+            {
+              "point": "Musical",
+              "keywords": [
+                "rhythm",
+                "melody"
+              ]
+            }
+          ],
+          "modelAnswer": "An anthem honours the nation, with a slow, broad melody that all can sing. A hip-hop protest song may criticize the state, with spoken rhythm, samples and a strong beat."
+        },
+        {
+          "q": "Suggest a personal, a local and a global example for this area of inquiry.",
+          "marks": 3,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Personal",
+              "keywords": [
+                "family",
+                "my"
+              ]
+            },
+            {
+              "point": "Local",
+              "keywords": [
+                "mugham",
+                "city"
+              ]
+            },
+            {
+              "point": "Global",
+              "keywords": [
+                "reggae",
+                "gospel"
+              ]
+            }
+          ],
+          "modelAnswer": "Personal: a lullaby that my family sings. Local: a mugham performance at a city festival. Global: a reggae song from Jamaica."
+        }
+      ],
+      "syllabus": "Area of inquiry 1: sociocultural and political expression."
+    },
+    {
+      "name": "A2 Music for listening and performance",
+      "summary": "Art music from different traditions.",
+      "notes": [
+        "Area 2 is about music made to be heard for its own sake, often in a concert.",
+        "Western styles: Baroque (about 1600 to 1750), Classical (1750 to 1820), Romantic (1800s) and modern.",
+        "Forms: fugue, sonata, symphony, string quartet, concerto and song cycle.",
+        "Sonata form has exposition, development and recapitulation.",
+        "Hindustani and Carnatic music of India use raga (a melodic framework) and tala (a cycle of beats).",
+        "Jazz mixes composed heads with improvised solos over a chord pattern.",
+        "Performance choices, such as tempo, phrasing and ornament, shape the listener's experience."
+      ],
+      "definitions": [
+        [
+          "Raga",
+          "A melodic framework in Indian classical music."
+        ],
+        [
+          "Sonata form",
+          "A form with exposition, development and recapitulation."
+        ],
+        [
+          "Improvisation",
+          "Making up music while performing."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which section of sonata form brings back the main themes in the home key?",
+          "options": [
+            "Development",
+            "Exposition",
+            "Recapitulation",
+            "Bridge"
+          ],
+          "answer": 2,
+          "explanation": "It gives a feeling of return."
+        },
+        {
+          "q": "What is tala?",
+          "options": [
+            "A long flute",
+            "A cycle of beats in Indian music",
+            "A type of scale in jazz",
+            "A dance hall"
+          ],
+          "answer": 1,
+          "explanation": "Teental has 16 beats."
+        },
+        {
+          "q": "In which order did these styles come?",
+          "options": [
+            "Baroque, Classical, Romantic",
+            "Romantic, Baroque, Classical",
+            "Classical, Romantic, Baroque",
+            "Romantic, Classical, Baroque"
+          ],
+          "answer": 0,
+          "explanation": "Bach, then Mozart, then Chopin."
+        },
+        {
+          "q": "What usually happens after the head in a jazz tune?",
+          "options": [
+            "A fugue",
+            "Silence",
+            "A spoken text",
+            "Improvised solos over the chords"
+          ],
+          "answer": 3,
+          "explanation": "The head often returns at the end."
+        },
+        {
+          "q": "Which group plays a string quartet?",
+          "options": [
+            "Four violins",
+            "Two guitars, bass and drums",
+            "Two violins, a viola and a cello",
+            "Four singers"
+          ],
+          "answer": 2,
+          "explanation": "Haydn wrote many."
+        },
+        {
+          "q": "What is ornamentation?",
+          "options": [
+            "Tuning an instrument",
+            "Decorating a melody with extra notes",
+            "Writing lyrics",
+            "Clapping in time"
+          ],
+          "answer": 1,
+          "explanation": "Trills are an example."
+        }
+      ],
+      "flashcards": [
+        [
+          "Fugue",
+          "A polyphonic piece in which one theme enters in each voice."
+        ],
+        [
+          "Three parts of sonata form",
+          "Exposition, development and recapitulation."
+        ],
+        [
+          "Concerto",
+          "A work for a soloist and orchestra."
+        ],
+        [
+          "Twelve-bar blues",
+          "A chord pattern of twelve bars used in blues and jazz."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how improvisation works in two musical traditions.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Jazz",
+              "keywords": [
+                "chord"
+              ]
+            },
+            {
+              "point": "Indian or mugham",
+              "keywords": [
+                "raga",
+                "mugham"
+              ]
+            },
+            {
+              "point": "Rules",
+              "keywords": [
+                "framework",
+                "rules"
+              ]
+            }
+          ],
+          "modelAnswer": "In jazz a player improvises over a repeated chord pattern. In Indian music a performer explores a raga within a cycle of beats. In both, freedom works inside a framework that players and listeners know."
+        },
+        {
+          "q": "Compare Baroque and Romantic music.",
+          "marks": 3,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Baroque",
+              "keywords": [
+                "polyphon",
+                "steady"
+              ]
+            },
+            {
+              "point": "Romantic",
+              "keywords": [
+                "emotion",
+                "wide"
+              ]
+            },
+            {
+              "point": "Orchestra",
+              "keywords": [
+                "orchestra"
+              ]
+            }
+          ],
+          "modelAnswer": "Baroque music often has polyphonic texture, a steady beat and sudden changes of loudness. Romantic music has wide dynamics, richer harmony and a strong focus on emotion. The Romantic orchestra is also much larger."
+        },
+        {
+          "q": "Describe two decisions a performer makes that are not fully written in the score.",
+          "marks": 2,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Tempo",
+              "keywords": [
+                "tempo"
+              ]
+            },
+            {
+              "point": "Phrasing or tone",
+              "keywords": [
+                "phras",
+                "tone"
+              ]
+            }
+          ],
+          "modelAnswer": "The performer decides small changes of tempo, such as slowing at the end of a line. The performer also shapes phrasing and tone, for example where to breathe or which notes to stress."
+        }
+      ],
+      "syllabus": "Area of inquiry 2."
+    },
+    {
+      "name": "A3 Music for drama, movement and entertainment",
+      "summary": "Film, theatre, dance, games and pop.",
+      "notes": [
+        "Area 3 is about music that works with story, image or movement.",
+        "Film music may be diegetic (characters can hear it) or non-diegetic (only the audience hears it).",
+        "A leitmotif is a short theme for a person, place or idea.",
+        "Musicals mix song, speech and dance. Opera is mostly sung.",
+        "Dance music depends on metre, tempo and accents, as in tango, salsa and ballet.",
+        "Game music must loop and react to the player.",
+        "Foley and sound design also shape the scene. Silence can be the strongest effect."
+      ],
+      "definitions": [
+        [
+          "Leitmotif",
+          "A short musical idea linked with a character, place or idea."
+        ],
+        [
+          "Diegetic music",
+          "Music that comes from inside the story."
+        ],
+        [
+          "Underscore",
+          "Music played under speech or action."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A character turns on a radio in a film. Which music is it?",
+          "options": [
+            "Non-diegetic",
+            "Atonal",
+            "Diegetic",
+            "Live"
+          ],
+          "answer": 2,
+          "explanation": "The character can hear it."
+        },
+        {
+          "q": "What do two repeated low notes that get faster suggest in a thriller?",
+          "options": [
+            "A happy wedding",
+            "Danger coming closer",
+            "A calm sea",
+            "The end of a song"
+          ],
+          "answer": 1,
+          "explanation": "The film Jaws is famous for this."
+        },
+        {
+          "q": "Why must game music be flexible?",
+          "options": [
+            "Nobody knows how long a player will stay in a scene",
+            "Games have no story",
+            "Players are deaf",
+            "It must be short"
+          ],
+          "answer": 0,
+          "explanation": "Loops and layers solve this."
+        },
+        {
+          "q": "Which feature is most important in music for dancers?",
+          "options": [
+            "Long silence",
+            "Difficult words",
+            "A high price",
+            "A clear metre and accents"
+          ],
+          "answer": 3,
+          "explanation": "Steps follow the beat."
+        },
+        {
+          "q": "What is the difference between opera and a musical?",
+          "options": [
+            "Opera has no story",
+            "Musicals have no songs",
+            "Opera is mostly sung, and a musical has much speech",
+            "They are the same"
+          ],
+          "answer": 2,
+          "explanation": "There are mixed cases."
+        },
+        {
+          "q": "How can silence work in a film?",
+          "options": [
+            "It is always an error",
+            "It makes the audience focus and wait",
+            "It ends the film",
+            "It lowers the picture quality"
+          ],
+          "answer": 1,
+          "explanation": "Horror films use it."
+        }
+      ],
+      "flashcards": [
+        [
+          "Non-diegetic music",
+          "Music that only the audience hears."
+        ],
+        [
+          "Mickey-mousing",
+          "Music that copies each movement on screen."
+        ],
+        [
+          "Functions of film music",
+          "Mood, place, character, tension and unity."
+        ],
+        [
+          "Foley",
+          "Everyday sounds recorded for film, such as footsteps."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how a leitmotif can tell a story without words.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Link",
+              "keywords": [
+                "character"
+              ]
+            },
+            {
+              "point": "Change",
+              "keywords": [
+                "minor",
+                "slow",
+                "change"
+              ]
+            },
+            {
+              "point": "Meaning",
+              "keywords": [
+                "audience"
+              ]
+            }
+          ],
+          "modelAnswer": "The theme is played each time a character appears, so the audience learns the link. If it returns slow and in a minor key, listeners understand that something has gone wrong, even if the character is not on screen."
+        },
+        {
+          "q": "Suggest music for a chase scene and justify your choices.",
+          "marks": 3,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Tempo",
+              "keywords": [
+                "fast"
+              ]
+            },
+            {
+              "point": "Rhythm",
+              "keywords": [
+                "ostinato",
+                "syncop"
+              ]
+            },
+            {
+              "point": "Dynamics or harmony",
+              "keywords": [
+                "crescendo",
+                "dissonan"
+              ]
+            }
+          ],
+          "modelAnswer": "Use a fast tempo and a repeated low ostinato to suggest running. Add layers with a crescendo as the danger comes closer. Dissonant brass at each turn keeps the audience tense."
+        },
+        {
+          "q": "Compare diegetic and non-diegetic music.",
+          "marks": 2,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Diegetic",
+              "keywords": [
+                "inside"
+              ]
+            },
+            {
+              "point": "Non-diegetic",
+              "keywords": [
+                "audience"
+              ]
+            }
+          ],
+          "modelAnswer": "Diegetic music comes from inside the story, such as a band in a bar. Non-diegetic music is added for the audience and sets the mood."
+        }
+      ],
+      "syllabus": "Area of inquiry 3."
+    },
+    {
+      "name": "A4 Music technology",
+      "summary": "Recording, sampling, synthesis and production.",
+      "notes": [
+        "Technology changes how music is made, played, shared and heard.",
+        "A digital audio workstation (DAW) records, edits and mixes tracks.",
+        "Audio is recorded sound. MIDI is data on which notes to play and how.",
+        "Synthesis builds sound from waves with filters and envelopes (attack, decay, sustain, release).",
+        "Sampling uses parts of recordings. It needs permission in most cases.",
+        "Effects: equalizer, compression, reverb, delay and distortion.",
+        "Mixing balances level, position from left to right (panning) and depth. Mastering prepares the final track."
+      ],
+      "definitions": [
+        [
+          "DAW",
+          "Software for recording, editing and mixing music."
+        ],
+        [
+          "MIDI",
+          "Data that tells instruments which notes to play and how."
+        ],
+        [
+          "Sampling",
+          "Using part of a recording in a new work."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What does MIDI contain?",
+          "options": [
+            "Recorded voices",
+            "Video",
+            "Printed scores only",
+            "Note data and not sound"
+          ],
+          "answer": 3,
+          "explanation": "The sound can be changed later."
+        },
+        {
+          "q": "Which effect makes a voice sound as if it is in a large hall?",
+          "options": [
+            "Compression",
+            "Panning",
+            "Reverb",
+            "Equalizer"
+          ],
+          "answer": 2,
+          "explanation": "It imitates reflections."
+        },
+        {
+          "q": "What does panning control?",
+          "options": [
+            "Pitch",
+            "Position between left and right",
+            "Speed",
+            "Lyrics"
+          ],
+          "answer": 1,
+          "explanation": "It gives width to a mix."
+        },
+        {
+          "q": "What does attack mean in a sound envelope?",
+          "options": [
+            "How fast a sound reaches full level",
+            "How it ends",
+            "How high it is",
+            "Who plays it"
+          ],
+          "answer": 0,
+          "explanation": "A drum has a fast attack."
+        },
+        {
+          "q": "A producer wants to use two bars of an old hit. What is needed?",
+          "options": [
+            "Nothing",
+            "A louder mix",
+            "A longer sample",
+            "Permission from the owners of the rights"
+          ],
+          "answer": 3,
+          "explanation": "Copyright covers the song and the recording."
+        },
+        {
+          "q": "What does a compressor do?",
+          "options": [
+            "Makes a file smaller only",
+            "Changes the key",
+            "Reduces the difference between loud and quiet",
+            "Adds an echo"
+          ],
+          "answer": 2,
+          "explanation": "It evens out a voice."
+        }
+      ],
+      "flashcards": [
+        [
+          "ADSR",
+          "Attack, decay, sustain and release."
+        ],
+        [
+          "Loop",
+          "A section of sound that repeats."
+        ],
+        [
+          "Musique concrète",
+          "Music made from recorded sounds, begun in France in the 1940s."
+        ],
+        [
+          "Mixing and mastering",
+          "Balancing tracks, and preparing the final version."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain the difference between audio and MIDI.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Audio",
+              "keywords": [
+                "recorded"
+              ]
+            },
+            {
+              "point": "MIDI",
+              "keywords": [
+                "data"
+              ]
+            },
+            {
+              "point": "Use",
+              "keywords": [
+                "change",
+                "edit"
+              ]
+            }
+          ],
+          "modelAnswer": "Audio is recorded sound, such as a voice. MIDI is data about notes, length and force. With MIDI you can change the instrument or edit one note after playing."
+        },
+        {
+          "q": "Describe steps to mix a simple song with voice, guitar and drums.",
+          "marks": 3,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Level",
+              "keywords": [
+                "level"
+              ]
+            },
+            {
+              "point": "Pan",
+              "keywords": [
+                "pan",
+                "left"
+              ]
+            },
+            {
+              "point": "Effects",
+              "keywords": [
+                "reverb",
+                "equal"
+              ]
+            }
+          ],
+          "modelAnswer": "Set the level of the voice first and balance the others around it. Pan the guitar a little to the left and keep voice and kick drum in the centre. Use an equalizer to make room for the voice, and a little reverb to join the parts."
+        },
+        {
+          "q": "Discuss whether sampling is creative.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "For",
+              "keywords": [
+                "new"
+              ]
+            },
+            {
+              "point": "Against",
+              "keywords": [
+                "copy",
+                "rights"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "conclu"
+              ]
+            }
+          ],
+          "modelAnswer": "Sampling can turn a few seconds into something new, as in hip-hop. Critics say that it copies the work of others and may ignore their rights. I conclude that it is creative when the sample is changed and given new meaning, and fair when owners agree."
+        }
+      ],
+      "syllabus": "Area of inquiry 4: the electronic and digital age."
+    },
+    {
+      "name": "S1 The assessed portfolios",
+      "summary": "Exploring, experimenting and presenting.",
+      "notes": [
+        "Exploring music in context (SL 30 per cent, HL 20): written work of up to 2,400 words, with short creating and performing exercises, on at least two areas of inquiry.",
+        "Experimenting with music (internal, SL 30, HL 20): a report of up to 1,500 words with excerpts of creating and performing.",
+        "Presenting music (SL 40, HL 30): programme notes of up to 600 words, plus finished creations and performances.",
+        "HL only: the contemporary music-maker (internal, 30 per cent), a project with others shown in a video.",
+        "Choose diverse music: not only styles that you know.",
+        "In reports, explain why: what I tried, what I heard, what I changed.",
+        "Check details with your teacher, because rules can change by exam year."
+      ],
+      "definitions": [
+        [
+          "Programme notes",
+          "A short text for an audience about the music."
+        ],
+        [
+          "Stimulus",
+          "A piece or idea that starts new work."
+        ],
+        [
+          "Excerpt",
+          "A short part of a longer piece."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which component is only for HL?",
+          "options": [
+            "Exploring music in context",
+            "Experimenting with music",
+            "The contemporary music-maker",
+            "Presenting music"
+          ],
+          "answer": 2,
+          "explanation": "It is a project with others."
+        },
+        {
+          "q": "How much does presenting music count at SL?",
+          "options": [
+            "10 per cent",
+            "40 per cent",
+            "20 per cent",
+            "70 per cent"
+          ],
+          "answer": 1,
+          "explanation": "At HL it is 30 per cent."
+        },
+        {
+          "q": "Which sentence belongs in an experimentation report?",
+          "options": [
+            "I moved the melody down an octave because it clashed with the voice",
+            "I played on Tuesday",
+            "It was fun",
+            "The song is famous"
+          ],
+          "answer": 0,
+          "explanation": "It explains a musical decision."
+        },
+        {
+          "q": "What should programme notes tell the audience?",
+          "options": [
+            "Every mistake",
+            "Your exam marks",
+            "Ticket prices",
+            "Context and intentions of the pieces"
+          ],
+          "answer": 3,
+          "explanation": "They must be short and clear."
+        },
+        {
+          "q": "Why choose unfamiliar music?",
+          "options": [
+            "It is easier",
+            "It is shorter",
+            "The course asks for breadth across cultures",
+            "It needs no research"
+          ],
+          "answer": 2,
+          "explanation": "Diverse material is required."
+        },
+        {
+          "q": "What supports a claim about a piece best?",
+          "options": [
+            "A strong opinion",
+            "A time in the recording and a technical term",
+            "A photo of the band",
+            "Its number of views"
+          ],
+          "answer": 1,
+          "explanation": "Evidence should be musical."
+        }
+      ],
+      "flashcards": [
+        [
+          "Three shared components",
+          "Exploring, experimenting and presenting."
+        ],
+        [
+          "Internal components",
+          "Experimenting, and at HL the contemporary music-maker."
+        ],
+        [
+          "Good report sentence",
+          "What I tried, what I heard and what I changed."
+        ],
+        [
+          "First assessment of the guide",
+          "2022."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a short programme note for a piece you might perform.",
+          "marks": 3,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Piece",
+              "keywords": [
+                "by"
+              ]
+            },
+            {
+              "point": "Context",
+              "keywords": [
+                "written",
+                "tradition"
+              ]
+            },
+            {
+              "point": "Intention",
+              "keywords": [
+                "listen",
+                "i play"
+              ]
+            }
+          ],
+          "modelAnswer": "This lullaby by an unknown maker comes from an old village tradition. It was sung at night with no instruments. I play it slowly on the cello, so that you can listen to the silence between the lines."
+        },
+        {
+          "q": "Explain how to turn an experiment into good evidence.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Record",
+              "keywords": [
+                "record"
+              ]
+            },
+            {
+              "point": "Compare",
+              "keywords": [
+                "compare"
+              ]
+            },
+            {
+              "point": "Decision",
+              "keywords": [
+                "decision",
+                "chose"
+              ]
+            }
+          ],
+          "modelAnswer": "Record short versions before and after the change. Compare them with exact terms, such as texture or rhythm. Explain the decision that followed."
+        },
+        {
+          "q": "Outline a plan for an HL project with two other musicians.",
+          "marks": 4,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Goal",
+              "keywords": [
+                "goal"
+              ]
+            },
+            {
+              "point": "Roles",
+              "keywords": [
+                "role"
+              ]
+            },
+            {
+              "point": "Record",
+              "keywords": [
+                "video"
+              ]
+            },
+            {
+              "point": "Reflect",
+              "keywords": [
+                "feedback"
+              ]
+            }
+          ],
+          "modelAnswer": "Agree on a goal, such as a ten-minute score for a short film. Give each person a role: composer, player and sound engineer. Keep a video diary of each stage. Show the work, collect feedback and explain what you learned."
+        }
+      ],
+      "syllabus": "Assessment, from the guide first assessed in 2022."
+    }
+  ]
+}

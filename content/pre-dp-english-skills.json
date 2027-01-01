@@ -1,0 +1,303 @@
+{
+  "slug": "pre-dp-english-skills",
+  "name": "English skills",
+  "description": "The essay writing, close reading, grammar, vocabulary and analysis skills that DP Language A, TOK and the Extended Essay expect you to bring with you.",
+  "level": "Pre-DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/",
+  "topics": [
+    {
+      "name": "Essay writing",
+      "summary": "Planning and structuring a clear argumentative essay with a focused thesis, well-built body paragraphs and a conclusion that answers the question.",
+      "syllabus": "Extra foundation topic. It isn't one of the school units, but DP courses build on it.",
+      "notes": [
+        "Spend the first few minutes unpacking the question: underline the command term and key words, then decide what your answer actually is before you start writing.",
+        "A thesis is a debatable claim that answers the question directly, usually placed at the end of the introduction, and every body paragraph should prove part of it.",
+        "Open each body paragraph with a topic sentence that makes one point, support it with evidence, explain how the evidence proves the point, and link back to the thesis.",
+        "Deal with the strongest opposing view fairly, then rebut it by showing why your position still holds, which makes your argument more convincing.",
+        "Signpost the logic with connectives such as however, consequently, by contrast and similarly, so the reader can see how each idea relates to the last.",
+        "A conclusion restates the thesis in fresh words and draws the argument together, perhaps with its wider significance, but it never introduces new evidence."
+      ],
+      "definitions": [
+        ["Thesis statement", "One or two sentences that state the essay's main arguable claim and directly answer the question."],
+        ["Topic sentence", "The opening sentence of a body paragraph that states the single point that paragraph will develop and prove."],
+        ["Rebuttal", "A response to a counter-argument that explains why it is weaker than, or does not overturn, your own position."]
+      ],
+      "formulas": [
+        "PEEL paragraph: Point → Evidence → Explanation → Link back to the thesis",
+        "Introduction: context → key terms defined → thesis (with a brief outline of the argument)",
+        "Conclusion: thesis restated → main lines of argument drawn together → wider significance (no new evidence)"
+      ],
+      "mcq": [
+        { "q": "Which is the strongest thesis for the question \"To what extent should schools ban mobile phones?\"", "options": ["Mobile phones are used by most teenagers today.", "This essay will discuss mobile phones in schools.", "Schools should ban phones during lessons but not at break, because the main harm is distraction from learning rather than phone use itself.", "Mobile phones have good and bad sides."], "answer": 2, "explanation": "It takes a clear, debatable position that answers \"to what extent\" and gives a reason. The others are a fact, an announcement or a vague statement that commits to nothing." },
+        { "q": "What is the main job of a topic sentence?", "options": ["To state the one point the paragraph will prove", "To give a quotation from a source", "To summarise the whole essay", "To introduce a counter-argument for the first time in the conclusion"], "answer": 0, "explanation": "A topic sentence tells the reader what this paragraph argues, so the evidence and explanation that follow have a clear purpose." },
+        { "q": "Which connective best introduces a point that contrasts with the one before?", "options": ["Furthermore", "Consequently", "Nevertheless", "For example"], "answer": 2, "explanation": "Nevertheless signals contrast. Furthermore adds a similar point, consequently shows a result and for example introduces evidence." },
+        { "q": "Which of these should NOT appear in a conclusion?", "options": ["The thesis restated in different words", "A new piece of evidence not discussed earlier", "A short synthesis of the main arguments", "A comment on the wider significance of the issue"], "answer": 1, "explanation": "New evidence belongs in a body paragraph where it can be explained. A conclusion should only draw together what has already been argued." }
+      ],
+      "flashcards": [
+        ["What makes a thesis arguable?", "A reasonable person could disagree with it, so it needs evidence and reasoning to prove."],
+        ["What does PEEL stand for?", "Point, Evidence, Explanation, Link."],
+        ["Where does the thesis usually go?", "At the end of the introduction, after any context and definitions."],
+        ["Why include a counter-argument?", "Answering the strongest opposing view shows balance and makes your own position more convincing."]
+      ],
+      "free": [
+        {
+          "q": "Explain why a thesis statement should be arguable rather than a statement of fact.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "States that a thesis takes a position or claim that a reader could disagree with", "keywords": ["disagree", "debatable", "arguable", "position", "stance", "claim", "opinion"] },
+            { "point": "Explains that a fact needs no proof, so it leaves nothing to argue or develop", "keywords": ["nothing to prove", "no need to prove", "does not need", "doesn't need", "cannot be argued", "can't be argued", "nothing to argue", "already true", "no argument"] },
+            { "point": "Links the thesis to the structure of the essay, giving each paragraph something to prove", "keywords": ["paragraph", "structure", "direction", "focus", "organis", "organiz"] }
+          ],
+          "modelAnswer": "A thesis has to take a position that a reasonable reader could disagree with, because the essay exists to prove that claim. A statement of fact, such as \"many students own phones\", is already accepted, so there is nothing to argue and the essay turns into a list of information. An arguable thesis also gives the essay direction, since each body paragraph can prove one part of it."
+        },
+        {
+          "q": "Outline the structure of an effective body paragraph in an argumentative essay.",
+          "marks": 4,
+          "commandTerm": "Outline",
+          "markScheme": [
+            { "point": "Opens with a topic sentence that states a single point", "keywords": ["topic sentence", "point", "claim"] },
+            { "point": "Provides supporting evidence such as an example, quotation or data", "keywords": ["evidence", "example", "quotation", "quote", "data", "statistic"] },
+            { "point": "Explains or analyses how the evidence supports the point", "keywords": ["explain", "explanation", "analys", "analyz", "how the evidence", "why the evidence"] },
+            { "point": "Links back to the thesis or the question", "keywords": ["link", "thesis", "the question", "main argument"] }
+          ],
+          "modelAnswer": "The paragraph begins with a topic sentence that makes one clear point in support of the thesis. It then gives evidence, such as a statistic, an example or a short quotation. Next it explains how that evidence proves the point, rather than leaving the reader to work it out. Finally it links back to the thesis so the reader sees how the paragraph answers the question."
+        }
+      ]
+    },
+    {
+      "name": "Reading comprehension",
+      "summary": "Reading a text closely to retrieve explicit information, infer implicit meaning, identify purpose and audience, and support answers with precise evidence.",
+      "syllabus": "Extra foundation topic. It isn't one of the school units, but DP courses build on it.",
+      "notes": [
+        "Skim the whole text first for its gist and structure, scan for specific details the questions ask about, then read the relevant sections closely.",
+        "Explicit information is stated directly in the text; implicit meaning has to be inferred from clues such as word choice, tone and what the writer leaves out.",
+        "Every inference must be anchored in the text: if you cannot point to a word or phrase that suggests it, it is a guess, not an inference.",
+        "Identify the writer's purpose (to inform, persuade, argue, advise or entertain) and the intended audience, because these explain many of the writer's choices.",
+        "Match your answer to the marks: a 3-mark question usually needs three distinct, supported points, and \"in your own words\" means you must not copy phrases.",
+        "Short quotations embedded in your sentence are more precise than long copied passages and show that you have chosen the key evidence."
+      ],
+      "definitions": [
+        ["Inference", "A conclusion you reach from clues in the text about something the writer suggests but does not state directly."],
+        ["Tone", "The writer's attitude towards the subject or reader, shown through word choice, for example ironic, angry, nostalgic or detached."],
+        ["Scanning", "Moving your eyes quickly over a text to find one specific piece of information, such as a name, date or number."]
+      ],
+      "formulas": [
+        "Point → short quotation → inference: \"The writer suggests … because the word '…' implies …\"",
+        "Marks guide: one valid, supported point per mark"
+      ],
+      "mcq": [
+        { "q": "\"Mara checked her phone for the fifth time, then stared at the door as the clock ticked past eight.\" What can most reasonably be inferred?", "options": ["Mara is bored of her phone", "Mara is anxiously waiting for someone who is late", "Mara has lost her phone", "Mara is about to leave the room"], "answer": 1, "explanation": "Checking her phone repeatedly, watching the door and the time passing eight together suggest she is waiting for someone who has not arrived." },
+        { "q": "You need to find the year a company was founded in a long news article. Which strategy is most efficient?", "options": ["Reading every sentence closely", "Skimming only the conclusion", "Annotating the article for tone", "Scanning for a four-digit number or the word \"founded\""], "answer": 3, "explanation": "Scanning targets one specific detail quickly. Close reading every line wastes time when you only need one fact." },
+        { "q": "A charity leaflet says: \"Every hour you wait, another child goes hungry.\" What is the main purpose of this sentence?", "options": ["To persuade readers to act urgently", "To entertain readers with a story", "To describe a child's daily routine", "To give a balanced view of global hunger"], "answer": 0, "explanation": "Addressing the reader as \"you\" and linking delay to harm creates urgency and guilt, which pushes the reader to donate now." },
+        { "q": "\"The bridge, built in 1932, was closed last year after engineers found cracks in two of its supports.\" Which statement is explicit information?", "options": ["The bridge is dangerous to cross today", "The bridge was poorly built", "Engineers found cracks in two supports", "The bridge will be demolished"], "answer": 2, "explanation": "Only the cracks are stated directly. The other options are inferences or guesses that the sentence does not confirm." }
+      ],
+      "flashcards": [
+        ["Skimming vs scanning?", "Skimming reads quickly for the overall gist; scanning searches for one specific detail."],
+        ["What must every inference have?", "Evidence from the text, such as a word or phrase that suggests it."],
+        ["Name four common purposes of a text.", "To inform, persuade, argue, advise or entertain (any four)."],
+        ["What does \"in your own words\" require?", "Rephrasing the ideas without copying the writer's phrases."]
+      ],
+      "free": [
+        {
+          "q": "Read this extract: \"The old market had changed. Where stallholders once shouted prices over each other, a single coffee chain now hummed with quiet music, and the cobbles had been paved smooth.\" Explain what impression the writer creates of the change to the market. Support your answer with evidence.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "Identifies the impression that the market has lost its liveliness, variety or character (a sense of loss or regret)", "keywords": ["lost", "loss", "less lively", "lifeless", "quieter", "character", "uniform", "bland", "sad", "regret", "nostalg"] },
+            { "point": "Supports the impression with a relevant quotation from the extract", "keywords": ["shouted", "single coffee chain", "hummed", "quiet music", "paved smooth", "once"] },
+            { "point": "Explains how the language creates the impression, for example the contrast between noisy shouting and quiet humming, or one chain replacing many stallholders", "keywords": ["contrast", "replaced", "replacing", "many", "one business", "single", "uniform", "smooth"] }
+          ],
+          "modelAnswer": "The writer suggests that the market has lost its energy and individuality. In the past, stallholders \"shouted prices over each other\", which creates a busy, noisy picture of many competing traders. This contrasts with \"a single coffee chain\" that \"hummed with quiet music\": the word \"single\" shows one business has replaced many, and even the cobbles are \"paved smooth\", implying that the market's rough, distinctive character has been erased."
+        },
+        {
+          "q": "Explain the difference between explicit and implicit information in a text, using an example.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "Explicit information is stated directly or openly in the text", "keywords": ["stated", "directly", "openly", "clearly said", "literal", "on the surface"] },
+            { "point": "Implicit information is suggested and has to be inferred by the reader", "keywords": ["infer", "suggest", "implied", "imply", "hint", "read between"] },
+            { "point": "Gives a valid example that illustrates the difference", "keywords": ["for example", "e.g", "for instance", "such as"] }
+          ],
+          "modelAnswer": "Explicit information is stated directly, so the reader can find it in the words on the page. Implicit information is only suggested, so the reader has to infer it from clues. For example, \"He slammed the door\" explicitly tells us what he did, but it implicitly suggests that he was angry."
+        }
+      ]
+    },
+    {
+      "name": "Grammar",
+      "summary": "Using sentence structure, punctuation and agreement accurately so that formal academic writing is clear and precise.",
+      "syllabus": "Extra foundation topic. It isn't one of the school units, but DP courses build on it.",
+      "notes": [
+        "A complete sentence needs a subject and a finite verb and must make sense on its own; \"Because the results were unclear.\" is a fragment with no main clause.",
+        "A comma splice joins two main clauses with only a comma; fix it with a full stop, a semicolon, or a conjunction such as and, but or so.",
+        "A verb must agree with its subject even when a phrase comes between them: \"The list of results is long\", because the subject is \"list\", not \"results\".",
+        "Use a semicolon to join two closely related main clauses, and a colon after a complete clause to introduce an explanation, a list or a quotation.",
+        "\"Its\" is possessive and \"it's\" means \"it is\"; apostrophes show possession (the student's essay, the students' essays) or omission, never plurals.",
+        "Keep tense consistent: write about texts in the present tense (\"Orwell shows\") and report completed experiments in the past tense (\"the solution turned blue\")."
+      ],
+      "definitions": [
+        ["Main clause", "A group of words with a subject and a finite verb that makes complete sense on its own, also called an independent clause."],
+        ["Subordinate clause", "A clause that depends on a main clause to make sense, often beginning with words such as because, although, when or which."],
+        ["Comma splice", "The error of joining two main clauses with only a comma, as in \"It rained, we stayed inside.\""]
+      ],
+      "formulas": [
+        "Main clause; main clause.",
+        "Main clause, + conjunction (and, but, or, so, yet) + main clause.",
+        "Subordinate clause, + main clause. (Although it rained, we played.)",
+        "Complete clause: explanation, list or quotation."
+      ],
+      "mcq": [
+        { "q": "Which sentence is correctly punctuated?", "options": ["The experiment failed, we repeated it.", "The experiment failed; we repeated it.", "The experiment failed we repeated it.", "The experiment failed: and we repeated it."], "answer": 1, "explanation": "A semicolon can join two related main clauses. The first is a comma splice, the third is a run-on sentence, and a colon should not be followed by \"and\" here." },
+        { "q": "Choose the correct verb for formal writing: \"Neither of the essays ___ a clear thesis.\"", "options": ["have", "are having", "were having", "has"], "answer": 3, "explanation": "The subject is \"neither\", which means \"not either one\" and is singular in formal writing, so it takes \"has\"." },
+        { "q": "Which sentence uses an apostrophe correctly?", "options": ["The two teams' coaches met after the match.", "The dog wagged it's tail.", "Fresh apple's for sale.", "The citys' streets were empty."], "answer": 0, "explanation": "\"Teams'\" shows possession by more than one team. \"It's\" should be \"its\", plurals like \"apples\" take no apostrophe, and one city is \"city's\"." },
+        { "q": "Which of these is a sentence fragment?", "options": ["The data seemed reliable.", "The data seemed reliable, so we kept it.", "Although the data seemed reliable.", "We kept the data because it seemed reliable."], "answer": 2, "explanation": "\"Although the data seemed reliable\" is a subordinate clause with no main clause to complete it, so it cannot stand alone." }
+      ],
+      "flashcards": [
+        ["Three ways to fix a comma splice?", "Use a full stop, use a semicolon, or add a conjunction such as and, but or so."],
+        ["its or it's: \"The cell divides when ___ nucleus is ready.\"", "its (possessive). It's only ever means \"it is\" or \"it has\"."],
+        ["What must come before a colon?", "A complete main clause."],
+        ["Which tense do you use to analyse a novel?", "The present tense, for example \"the narrator reveals\"."]
+      ],
+      "free": [
+        {
+          "q": "The following sentence contains three grammatical errors: \"The results of the survey shows that most students prefers online lessons, however teachers disagree.\" Identify each error and rewrite the sentence correctly.",
+          "marks": 3,
+          "commandTerm": "Identify",
+          "markScheme": [
+            { "point": "Corrects \"shows\" to \"show\" because the subject \"results\" is plural", "keywords": ["show that", "results show", "plural"] },
+            { "point": "Corrects \"prefers\" to \"prefer\" to agree with \"students\"", "keywords": ["prefer online", "students prefer "] },
+            { "point": "Fixes the comma splice before \"however\" with a semicolon or full stop (and a comma after however)", "keywords": ["; however", ". however", "comma splice", "but teachers", "while teachers", "whereas teachers"] }
+          ],
+          "modelAnswer": "First, \"shows\" should be \"show\" because the subject is the plural \"results\", not \"survey\". Second, \"prefers\" should be \"prefer\" to agree with \"students\". Third, \"however\" cannot join two main clauses after a comma, so this is a comma splice. Corrected: \"The results of the survey show that most students prefer online lessons; however, teachers disagree.\""
+        },
+        {
+          "q": "Explain the difference between the uses of a semicolon and a colon, giving an example of each.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "A semicolon joins two closely related main clauses that could each stand alone", "keywords": ["main clause", "independent clause", "complete sentence", "stand alone", "stand on its own", "two clauses", "complete clause"] },
+            { "point": "A colon follows a complete clause and introduces an explanation, list or quotation", "keywords": ["introduce", "list", "explanation", "explains", "expand", "quotation"] },
+            { "point": "Gives a correct example of each", "keywords": ["for example", "e.g", "for instance", "such as"] }
+          ],
+          "modelAnswer": "A semicolon joins two closely related main clauses, each of which could be a sentence on its own. A colon comes after a complete clause and introduces something that explains or expands it, such as a list or a quotation. For example: \"The trial was stopped; the results were unsafe.\" and \"The lab needed three things: goggles, gloves and a fume cupboard.\""
+        }
+      ]
+    },
+    {
+      "name": "Vocabulary",
+      "summary": "Building precise academic and subject-specific vocabulary, working out word meanings from roots and context, and choosing a suitable register.",
+      "syllabus": "Extra foundation topic. It isn't one of the school units, but DP courses build on it.",
+      "notes": [
+        "Academic writing rewards precise words over vague ones: \"sales rose by 20%\" is stronger than \"sales got really big\".",
+        "Work out unfamiliar words from context clues, such as a nearby definition, example or contrast, and from roots and affixes like bio- (life), -logy (study of), trans- (across) and -ous (full of).",
+        "Each DP subject has its own technical vocabulary, and IB command terms such as describe, explain, compare and evaluate tell you exactly what kind of answer is expected.",
+        "Use a formal register in essays: avoid contractions, slang and loose phrasal verbs where one precise verb exists (\"investigate\" rather than \"look into\").",
+        "Words have connotations as well as dictionary meanings: \"slim\", \"skinny\" and \"scrawny\" describe similar bodies but carry very different feelings.",
+        "Learn words actively: record the word, its meaning, an example sentence and its related forms (analyse, analysis, analytical), then use it in your own writing."
+      ],
+      "definitions": [
+        ["Connotation", "The feelings or associations a word carries in addition to its literal dictionary meaning (its denotation)."],
+        ["Register", "The level of formality of language, chosen to suit the audience, purpose and situation."],
+        ["Affix", "A prefix or suffix added to a root word to change its meaning or word class, such as un- or -able."]
+      ],
+      "formulas": [
+        "Word = prefix + root + suffix, for example un + predict + able",
+        "Common roots: bene = good, mal = bad, chron = time, graph = write, port = carry, spect = look"
+      ],
+      "mcq": [
+        { "q": "Which word has the most negative connotation?", "options": ["thrifty", "economical", "careful with money", "stingy"], "answer": 3, "explanation": "All four describe not spending much, but \"stingy\" suggests meanness, while the others sound sensible or neutral." },
+        { "q": "Using word roots, what does \"chronology\" most likely mean?", "options": ["The study of living things", "The arrangement of events in time order", "A written account of a person's life", "A fear of open spaces"], "answer": 1, "explanation": "\"Chron\" means time and \"-logy\" relates to study or ordered account, so chronology is the order of events in time." },
+        { "q": "Which sentence is most appropriate for a formal essay?", "options": ["The government's response was inadequate.", "The government kind of messed up the response.", "The government totally dropped the ball.", "The government's response was pretty bad, to be honest."], "answer": 0, "explanation": "It uses a precise, formal adjective. The others use slang, idioms or conversational fillers." },
+        { "q": "What does the command term \"evaluate\" ask you to do?", "options": ["Give a brief account without reasons", "List the main features", "Judge the value of something by weighing its strengths against its limitations", "Give the precise meaning of a word"], "answer": 2, "explanation": "Evaluate needs a judgement backed by both strengths and limitations, so a one-sided answer cannot reach full marks." }
+      ],
+      "flashcards": [
+        ["What does the prefix mal- mean?", "Bad or badly, as in malfunction or malnutrition."],
+        ["Denotation vs connotation?", "Denotation is the literal meaning; connotation is the feeling or association the word carries."],
+        ["A more precise verb for \"find out\" in a science report?", "Determine, establish or measure, depending on the context."],
+        ["What does the command term \"outline\" ask for?", "A brief account or summary of the main points."]
+      ],
+      "free": [
+        {
+          "q": "Using the context, explain what the word \"ephemeral\" means in this sentence: \"The fame of most viral videos is ephemeral; within a week, few people remember them.\"",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "Gives the meaning: lasting only a very short time", "keywords": ["short", "brief", "temporary", "fleeting", "does not last", "doesn't last", "not last"] },
+            { "point": "Uses the context clue that few people remember the videos after a week", "keywords": ["within a week", "few people remember", "remember", "week", "forgotten"] }
+          ],
+          "modelAnswer": "\"Ephemeral\" means lasting only a very short time. The context makes this clear: the second clause explains that \"within a week, few people remember them\", so the fame quickly disappears."
+        },
+        {
+          "q": "Rewrite this informal sentence in a formal academic register: \"Loads of kids don't get enough sleep, which is a big problem.\" Explain the changes you made.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "Replaces the informal \"loads of kids\" with a precise, formal noun phrase", "keywords": ["many", "a large number", "significant number", "significant proportion", "majority", "proportion", "adolescents", "teenagers", "young people", "students", "children"] },
+            { "point": "Removes the contraction \"don't\"", "keywords": ["do not", "contraction"] },
+            { "point": "Replaces the vague \"big problem\" with more precise or formal wording", "keywords": ["significant concern", "serious", "concern", "issue", "consequences", "harmful", "detrimental"] }
+          ],
+          "modelAnswer": "Formal version: \"A significant proportion of adolescents do not get sufficient sleep, which is a serious concern for their health and learning.\" I replaced the slang \"loads of kids\" with the precise phrase \"a significant proportion of adolescents\", expanded the contraction \"don't\" to \"do not\", and replaced the vague \"big problem\" with \"a serious concern\", adding what it affects."
+        }
+      ]
+    },
+    {
+      "name": "Analytical writing",
+      "summary": "Explaining how writers use language, structure and form to create meaning and effects, in focused paragraphs built on precise evidence, the core skill behind DP Language A.",
+      "syllabus": "Extra foundation topic. It isn't one of the school units, but DP courses build on it.",
+      "notes": [
+        "Analysis explains how and why a text creates an effect, while summary only says what happens, so keep asking \"how does the writer do this, and why?\"",
+        "Name the technique precisely (metaphor, juxtaposition, rhetorical question, first-person narration), quote briefly, then explain its effect and link it to the writer's purpose or a theme.",
+        "Embed short quotations inside your own sentences rather than dropping in long quotations that stand on their own.",
+        "Analyse single word choices and their connotations, and also structure: how the text opens and ends, shifts in focus, sentence length and paragraphing.",
+        "Use tentative language such as \"suggests\", \"could imply\" and \"perhaps\", and offer more than one interpretation when the text allows it.",
+        "Write about the writer's choices in the present tense and refer to the writer or speaker by role, for example \"the poet presents\" rather than \"the text is saying\"."
+      ],
+      "definitions": [
+        ["Juxtaposition", "Placing two contrasting ideas, images or characters side by side so that the difference between them stands out."],
+        ["Embedded quotation", "A short quotation woven into the grammar of your own sentence, for example: the fog \"crept\" like \"a thief\"."],
+        ["Form", "The type of text, such as a sonnet, speech, advertisement or diary, and the conventions that come with it."]
+      ],
+      "formulas": [
+        "What (technique) → How (short quoted evidence) → Why (effect on the reader + link to purpose or theme)",
+        "Sentence stem: \"By describing X as '…', the writer suggests …, which makes the reader …\""
+      ],
+      "mcq": [
+        { "q": "Which sentence is analysis rather than summary?", "options": ["The poem is about a soldier returning home.", "The speaker then describes his mother crying at the station.", "The repeated word \"silence\" suggests that the soldier cannot speak about what he has seen.", "In the final stanza, the soldier goes to bed."], "answer": 2, "explanation": "It picks out a specific language feature and explains what it suggests. The others only retell events." },
+        { "q": "\"The city was a beast that never slept.\" Which technique is used?", "options": ["Simile", "Metaphor", "Alliteration", "Onomatopoeia"], "answer": 1, "explanation": "The city is said to be a beast, not like one, so it is a metaphor (which also personifies the city as alive and restless)." },
+        { "q": "Which sentence uses evidence most effectively?", "options": ["The fog \"crept\" like \"a thief\", suggesting a silent, threatening presence that invades the town.", "The writer uses a quote. \"The fog crept over the harbour like a thief.\" This shows the fog.", "\"The fog crept over the harbour like a thief\" is a simile.", "The writer says the fog is like a thief, which is good description."], "answer": 0, "explanation": "It embeds short quotations and explains their effect. The others drop in a whole quotation, only label a technique or give a vague judgement." },
+        { "q": "A writer describes a luxury yacht and, in the very next sentence, a homeless man sleeping on the quay beside it. Which technique is this?", "options": ["Hyperbole", "Pathetic fallacy", "Foreshadowing", "Juxtaposition"], "answer": 3, "explanation": "Placing two contrasting images side by side highlights the gap between wealth and poverty, which is juxtaposition." }
+      ],
+      "flashcards": [
+        ["Summary vs analysis?", "Summary says what happens; analysis explains how the writer creates meaning and why."],
+        ["Three steps of an analytical point?", "Name the technique, quote briefly, explain the effect and link it to purpose or theme."],
+        ["Name two features of structure you can analyse.", "Opening and ending, shifts in focus, sentence length, paragraphing or repetition (any two)."],
+        ["Why use words like \"suggests\" or \"perhaps\"?", "They show you are interpreting, and they leave room for more than one reading."]
+      ],
+      "free": [
+        {
+          "q": "Analyse how the writer creates tension in this extract: \"The footsteps stopped. Silence. Then, slowly, the handle began to turn.\"",
+          "marks": 4,
+          "commandTerm": "Analyse",
+          "markScheme": [
+            { "point": "Identifies the short sentences or the one-word minor sentence", "keywords": ["short sentence", "short", "fragment", "minor sentence", "one-word", "one word"] },
+            { "point": "Supports the point with relevant quotation", "keywords": ["silence", "footsteps stopped", "handle"] },
+            { "point": "Explains the effect of slowing the pace and building suspense", "keywords": ["suspense", "tension", "pace", "anticipat", "hold their breath", "pause"] },
+            { "point": "Comments on \"slowly\" or on withholding who is at the door, which delays the reveal", "keywords": ["slowly", "withh", "unknown", "do not know", "don't know", "delay", "who is"] }
+          ],
+          "modelAnswer": "The writer uses very short sentences, including the one-word sentence \"Silence.\", which forces the reader to pause and makes the moment feel frozen. This slows the pace and builds suspense, as if the reader is holding their breath along with the character. The adverb \"slowly\" stretches out the action of the handle turning, delaying the reveal, and because the writer never says who is outside, the unknown figure makes the scene more threatening."
+        },
+        {
+          "q": "Explain the difference between summarising a text and analysing it.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "Summary retells what happens or what the text is about", "keywords": ["what happens", "retell", "content", "what the text says", "plot", "main points"] },
+            { "point": "Analysis examines the writer's techniques or language choices and their effects", "keywords": ["technique", "effect", "language choice", "writer's choices", "method", "device"] },
+            { "point": "Analysis also explains why the writer made these choices, linking to purpose or meaning", "keywords": ["why", "purpose", "intended", "meaning", "theme"] }
+          ],
+          "modelAnswer": "A summary retells what happens or restates the main points of a text in fewer words. Analysis instead examines the writer's choices, such as imagery, structure or tone, and explains their effect on the reader. It also asks why the writer made those choices, linking them to the text's purpose or themes."
+        }
+      ]
+    }
+  ]
+}

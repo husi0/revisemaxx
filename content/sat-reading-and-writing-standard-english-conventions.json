@@ -1,0 +1,207 @@
+{
+  "slug": "sat-reading-and-writing-standard-english-conventions",
+  "name": "SAT Reading and Writing: Standard English Conventions",
+  "description": "The Digital SAT Reading and Writing domain that tests sentence boundaries, punctuation within a sentence, verb forms, agreement, pronouns, plurals and possessives, and modifier placement. It makes up about 26% of the Reading and Writing questions.",
+  "level": "SAT",
+  "officialUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test",
+  "topics": [
+    {
+      "name": "Boundaries",
+      "summary": "Punctuating the joins in a sentence correctly: where one independent clause ends and another begins, and how extra information is separated from the main clause.",
+      "notes": [
+        "Start every boundaries question by finding the subject and verb on each side of the blank, then ask whether each side could stand alone as a sentence.",
+        "Two independent clauses may be joined by a full stop, a semicolon, a colon when the second explains the first, or a comma plus one of and, but, or, so, for, nor, yet; a comma alone is a splice and is always wrong.",
+        "A colon needs a complete sentence before it, after which it may introduce an explanation, a list or a quotation.",
+        "Non-essential information takes a matching pair of punctuation marks, so a comma opening a non-essential phrase needs a comma closing it; mixing one comma with a parenthesis is wrong.",
+        "A word such as however, therefore or moreover cannot join two clauses on its own, so it needs a semicolon or a full stop before it and a comma after it.",
+        "Do not put a comma between a subject and its verb, or between a verb and its object, however long the subject is."
+      ],
+      "definitions": [
+        ["Independent clause", "A group of words with a subject and a finite verb that can stand alone as a sentence."],
+        ["Comma splice", "The error of joining two independent clauses with only a comma, as in \"The rain stopped, we went out.\""],
+        ["Non-essential element", "Information that can be removed without changing the core meaning of the sentence, and which therefore needs a pair of commas or a pair of parentheses around it."]
+      ],
+      "formulas": [
+        "Independent clause + . / ; / , and (but, or, so, for, nor, yet) + independent clause",
+        "Complete sentence : explanation, list or quotation",
+        "Independent clause ; however , independent clause",
+        "Pair rule: open a non-essential element and close it with the same kind of mark"
+      ],
+      "mcq": [
+        {
+          "q": "Fossil footprints are much rarer than fossil ______ form only where soft sediment is buried quickly and then left undisturbed for thousands of years.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+          "options": [
+            "bones, they",
+            "bones they",
+            "bones: they",
+            "bones, which they"
+          ],
+          "answer": 2,
+          "explanation": "Both halves are complete sentences, and the second explains the first, so a colon works. A comma alone makes a splice, no punctuation makes a run-on, and \"which they\" leaves the sentence with no main verb for the second clause."
+        },
+        {
+          "q": "The painter Hilma af Klint, whose large abstract canvases were finished years before those of her better-known ______ most of her work private and asked that it not be shown until long after her death.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+          "options": [
+            "contemporaries kept",
+            "contemporaries, kept",
+            "contemporaries; kept",
+            "contemporaries: kept"
+          ],
+          "answer": 1,
+          "explanation": "The clause beginning \"whose\" is non-essential and opens with a comma, so it has to close with one. A semicolon or a colon needs a complete sentence on each side, and leaving the mark out strands the opening comma without a partner."
+        },
+        {
+          "q": "The monsoon arrived almost three weeks late that ______ rice crop failed across most of the district.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+          "options": [
+            "year, the",
+            "year the",
+            "year: and the",
+            "year, so the"
+          ],
+          "answer": 3,
+          "explanation": "Two independent clauses can be joined by a comma plus a coordinating conjunction, and \"so\" also fits the causal link. A comma alone is a splice, no punctuation makes a run-on, and a colon cannot be followed by a conjunction here."
+        },
+        {
+          "q": "The expedition carried only what two people could pull on a ______ tent, a stove, enough fuel for six weeks and forty days of food.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+          "options": [
+            "sledge: a",
+            "sledge a",
+            "sledge, a",
+            "sledge; a"
+          ],
+          "answer": 0,
+          "explanation": "A complete sentence comes before the blank and a list follows it, which is exactly what a colon introduces. A semicolon needs a second independent clause, a comma is not standard before a list introduced this way, and omitting punctuation runs the list into the clause."
+        }
+      ],
+      "flashcards": [
+        ["What is the first check on any boundaries question?", "Decide whether the words on each side of the blank form a complete sentence."],
+        ["Four correct ways to join two independent clauses?", "A full stop, a semicolon, a colon when the second explains the first, or a comma plus and, but, or, so, for, nor or yet."],
+        ["What must come before a colon?", "A complete sentence, which the colon then explains, lists or quotes from."],
+        ["What punctuation does \"however\" need between two clauses?", "A semicolon or full stop before it and a comma after it."]
+      ],
+      "free": [
+        {
+          "q": "Identify the error in this sentence and explain two different ways of correcting it: \"The survey was repeated in June, the second set of results matched the first.\"",
+          "marks": 3,
+          "commandTerm": "Identify",
+          "markScheme": [
+            { "point": "Identifies the error as a comma splice between two independent clauses", "keywords": ["comma splice", "splice", "two independent", "two complete", "two main clause", "run-on", "comma join"] },
+            { "point": "Gives a first valid correction, such as a semicolon or a full stop", "keywords": ["semicolon", "semi-colon", "full stop", "period", ";", "two sentences"] },
+            { "point": "Gives a second valid correction, such as a comma plus a coordinating conjunction or a colon", "keywords": ["and ", "but ", ", and", "conjunction", "colon", "coordinat"] }
+          ],
+          "modelAnswer": "The sentence is a comma splice: \"The survey was repeated in June\" and \"the second set of results matched the first\" are both complete sentences, and a comma on its own cannot join them. One correction is to use a semicolon: \"The survey was repeated in June; the second set of results matched the first.\" Another is to add a coordinating conjunction after the comma: \"The survey was repeated in June, and the second set of results matched the first.\""
+        },
+        {
+          "q": "Explain the rule for punctuating non-essential information in a sentence, and give an example of a sentence that breaks it.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "States that non-essential information can be removed without changing the core meaning", "keywords": ["remove", "without changing", "extra", "non-essential", "nonessential", "not needed", "still make sense"] },
+            { "point": "States that it must be enclosed by a matching pair of punctuation marks", "keywords": ["pair", "both", "two comma", "matching", "open and close", "either side", "both ends"] },
+            { "point": "Gives an example where one of the pair is missing or mismatched", "keywords": ["for example", "for instance", "such as", "missing", "only one", "e.g"] }
+          ],
+          "modelAnswer": "Non-essential information is anything the sentence can lose without changing its core meaning, such as a descriptive clause beginning with which or whose. Because it interrupts the main clause, it has to be enclosed by a matching pair of marks, two commas or two parentheses, not one of each. For example, \"The ledger, which survived the fire was rebound in 1890\" is wrong, because the clause opens with a comma and never closes; it should read \"The ledger, which survived the fire, was rebound in 1890.\""
+        }
+      ]
+    },
+    {
+      "name": "Form, structure and sense",
+      "summary": "Choosing verb forms, tenses, agreement, pronouns, plurals and possessives, and sentence openings that make the sentence both grammatical and logical.",
+      "notes": [
+        "For agreement, strip out any phrase between the subject and the verb, because a plural noun inside a prepositional phrase does not change a singular subject.",
+        "Choose a tense by looking for a time marker elsewhere in the sentence, such as a date, by the time, since or already; a tense is only correct relative to the other events described.",
+        "Use the past perfect (had done) for the earlier of two past events, and the present perfect (has done) for something that began in the past and continues or matters now.",
+        "A pronoun must match its antecedent in number, so look back and find the exact noun the pronoun stands for before choosing between it and they.",
+        "Keep plurals and possessives apart: cats is more than one, cat's belongs to one, and cats' belongs to more than one, so decide how many owners there are from the rest of the sentence.",
+        "When a sentence opens with a descriptive phrase, the noun that follows the comma has to be the thing that phrase describes, or the modifier dangles."
+      ],
+      "definitions": [
+        ["Subject-verb agreement", "The rule that a singular subject takes a singular verb and a plural subject a plural verb, regardless of words that come between them."],
+        ["Past perfect", "The verb form had plus a past participle, used for an action completed before another past action."],
+        ["Dangling modifier", "An opening descriptive phrase whose subject is not the noun that follows it, as in \"Having finished the report, the printer jammed.\""]
+      ],
+      "formulas": [
+        "Agreement: subject (ignore the phrase in between) + matching verb",
+        "Two past events: earlier = had + past participle; later = simple past",
+        "Possessives: one owner = 's, more than one owner ending in s = s'",
+        "Opening phrase, + the noun it describes"
+      ],
+      "mcq": [
+        {
+          "q": "The collection of letters discovered in the attic of the old rectory ______ the only surviving record of the family's years abroad.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+          "options": [
+            "are",
+            "is",
+            "have been",
+            "were"
+          ],
+          "answer": 1,
+          "explanation": "The subject is \"collection\", which is singular; \"of letters\" and the rest are modifying phrases that do not change it. All three other choices are plural forms."
+        },
+        {
+          "q": "By the time a second survey team reached the glacier in 2019, its ice front ______ back more than a kilometre from the position the first team had mapped in 1974.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+          "options": [
+            "retreats",
+            "has retreated",
+            "had retreated",
+            "will retreat"
+          ],
+          "answer": 2,
+          "explanation": "The retreat happened before the 2019 visit, and both are in the past, so the earlier event takes the past perfect. The present, present perfect and future forms all clash with \"by the time\" and the dates given."
+        },
+        {
+          "q": "Archaeologists still disagree about the purpose of the ______ carvings, which run along all four walls of the single chamber at the centre of the mound.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+          "options": [
+            "chamber's",
+            "chambers",
+            "chambers'",
+            "chambers's"
+          ],
+          "answer": 0,
+          "explanation": "The sentence says there is a single chamber, and the carvings belong to it, so the singular possessive is needed. The second choice is a plural with no possessive, and the last two are possessives of a plural that does not exist here."
+        },
+        {
+          "q": "Rewritten three times and finally published in 1958, ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+          "options": [
+            "the novel's reception surprised its author.",
+            "readers received the novel far more warmly than expected.",
+            "its author had long since stopped expecting an audience for it.",
+            "the novel found an audience its author had stopped expecting."
+          ],
+          "answer": 3,
+          "explanation": "The opening phrase describes the novel, so the noun after the comma must be the novel. In the other three choices the first noun is the reception, the readers or the author, which leaves the modifier dangling."
+        }
+      ],
+      "flashcards": [
+        ["How do you check subject-verb agreement in a long sentence?", "Cross out the phrases between the subject and the verb, then match the verb to the bare subject."],
+        ["When do you use the past perfect?", "For the earlier of two past events, such as what had happened before a later past action."],
+        ["cat's or cats'?", "cat's belongs to one cat; cats' belongs to more than one, so count the owners from the sentence."],
+        ["What must follow an opening descriptive phrase?", "The noun that the phrase actually describes, otherwise the modifier dangles."]
+      ],
+      "free": [
+        {
+          "q": "Explain why the verb in \"The list of approved suppliers ___ out of date\" must be singular, and describe the general check this illustrates.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            { "point": "Identifies the subject as \"list\", which is singular", "keywords": ["list", "singular subject", "the subject is"] },
+            { "point": "Explains that \"of approved suppliers\" is a modifying phrase whose noun is not the subject", "keywords": ["prepositional", "phrase", "of approved", "modif", "not the subject", "in between", "between"] },
+            { "point": "States the general check of removing the intervening phrase before matching the verb", "keywords": ["remove", "cross out", "ignore", "cover", "strip", "take out"] }
+          ],
+          "modelAnswer": "The subject of the sentence is \"list\", which is singular, so the verb has to be \"is\". The words \"of approved suppliers\" form a prepositional phrase that describes the list, and the plural noun inside it is not the subject of the verb. The general check is to cross out any phrase sitting between the subject and the verb, then read the bare subject with the verb to hear whether they match."
+        },
+        {
+          "q": "Identify the error in this sentence and rewrite it correctly: \"Having waited two hours for the ferry, the announcement that it was cancelled came as no surprise.\"",
+          "marks": 3,
+          "commandTerm": "Identify",
+          "markScheme": [
+            { "point": "Identifies the error as a dangling or misplaced modifier", "keywords": ["dangl", "misplaced", "modifier", "does not describe", "wrong subject", "illogical"] },
+            { "point": "Explains that the opening phrase appears to describe the announcement rather than a person", "keywords": ["announcement", "did not wait", "the phrase describes", "subject after the comma", "seems to", "appears to"] },
+            { "point": "Rewrites the sentence so that the noun after the comma is the one who waited", "keywords": ["we had", "we were", "the passengers", "i had", "after waiting", "we "] }
+          ],
+          "modelAnswer": "The sentence contains a dangling modifier. \"Having waited two hours for the ferry\" has to describe whoever did the waiting, but the noun after the comma is \"the announcement\", which did not wait for anything. One correct rewrite is: \"Having waited two hours for the ferry, the passengers were not surprised by the announcement that it was cancelled.\""
+        }
+      ]
+    }
+  ]
+}

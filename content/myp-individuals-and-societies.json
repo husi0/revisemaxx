@@ -1,0 +1,4192 @@
+{
+  "slug": "myp-individuals-and-societies",
+  "name": "MYP Individuals and Societies",
+  "description": "MYP individuals and societies from MYP 1 to MYP 5: history, geography, economics and civics taught through the key concepts change, global interactions, systems, and time, place and space. It also covers the four assessment criteria and what each achievement band looks like.",
+  "level": "MYP",
+  "officialUrl": "https://www.ibo.org/programmes/middle-years-programme/curriculum/individuals-and-societies/",
+  "topics": [
+    {
+      "name": "MYP 1: Unit overview",
+      "summary": "A typical MYP 1 individuals and societies year (age 11 to 12) builds the basic tools of history and geography, from timelines and sources to maps and the first civilizations; schools write their own units, so this is a typical example.",
+      "notes": [
+        "History skills start with chronology: ordering events on a timeline, using BCE and CE, and working out which of two dates comes first.",
+        "Students learn the difference between a primary source, made at the time, and a secondary source, made later, and begin asking who made a source and why.",
+        "Geography skills cover continents, oceans, compass directions, map symbols, scale and four-figure and six-figure grid references.",
+        "Content often covers the first river civilizations of Mesopotamia, Egypt, the Indus Valley and China, and why settlements grew where they did.",
+        "Simple economics appears as needs and wants, goods and services, and how people trade what they produce.",
+        "A typical unit might be 'The first cities', with key concept time, place and space, related concepts civilization and resources, and global context orientation in space and time; the four key concepts for the subject group are change, global interactions, systems, and time, place and space."
+      ],
+      "definitions": [
+        [
+          "Primary source",
+          "A source created at the time being studied, such as a letter, a tool or a wall painting."
+        ],
+        [
+          "Secondary source",
+          "An account made later by someone who was not there, such as a textbook or a documentary."
+        ],
+        [
+          "Chronology",
+          "The order in which events happened, usually shown on a timeline."
+        ]
+      ],
+      "formulas": [
+        "Years between two CE dates = later year − earlier year",
+        "Map scale: on a 1:50 000 map, 1 cm on the map represents 500 m on the ground",
+        "Four-figure grid reference gives a square; six figures locate a point inside that square"
+      ],
+      "mcq": [
+        {
+          "q": "Which of these is a primary source for the study of Ancient Egypt?",
+          "options": [
+            "A textbook chapter published in 2010",
+            "A television documentary made last year",
+            "A painting made on a tomb wall at the time",
+            "An encyclopedia article about the pharaohs"
+          ],
+          "answer": 2,
+          "explanation": "The tomb painting was made during the period being studied. The other three were produced long afterwards, so they are secondary sources."
+        },
+        {
+          "q": "What does a six-figure grid reference do that a four-figure one does not?",
+          "options": [
+            "It locates a point inside a grid square more precisely",
+            "It gives the height of the land",
+            "It tells you the scale of the map",
+            "It names the country shown"
+          ],
+          "answer": 0,
+          "explanation": "Four figures name a whole square; the extra digits divide that square into tenths so a single feature can be pinpointed."
+        },
+        {
+          "q": "Which river made early settlement and farming possible in Ancient Egypt?",
+          "options": [
+            "The Tigris",
+            "The Indus",
+            "The Yellow River",
+            "The Nile"
+          ],
+          "answer": 3,
+          "explanation": "Yearly flooding of the Nile left fertile silt on the banks. The Tigris served Mesopotamia, the Indus the Indus Valley and the Yellow River early China."
+        },
+        {
+          "q": "Which of these dates is the earliest?",
+          "options": [
+            "100 CE",
+            "200 BCE",
+            "100 BCE",
+            "200 CE"
+          ],
+          "answer": 1,
+          "explanation": "BCE dates count backwards, so 200 BCE is earlier than 100 BCE, and both come before any CE date."
+        }
+      ],
+      "flashcards": [
+        [
+          "What are the four key concepts of MYP individuals and societies?",
+          "Change, global interactions, systems, and time, place and space."
+        ],
+        [
+          "Primary or secondary: a soldier's diary from a battle he fought in?",
+          "Primary, because it was made at the time by someone who was there."
+        ],
+        [
+          "What do BCE and CE mean?",
+          "Before the Common Era and Common Era; BCE years count backwards towards the year 1 CE."
+        ],
+        [
+          "Why did early civilizations grow beside rivers?",
+          "Rivers gave water for drinking and crops, fertile soil from flooding, and a route for transport and trade."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain why historians use both primary and secondary sources when studying Ancient Egypt.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States that primary sources give direct evidence from the time",
+              "keywords": [
+                "primary",
+                "at the time",
+                "first hand",
+                "direct"
+              ]
+            },
+            {
+              "point": "States that secondary sources give a wider overview and the work of specialists",
+              "keywords": [
+                "secondary",
+                "overview",
+                "later",
+                "historian",
+                "expert"
+              ]
+            },
+            {
+              "point": "Explains that using both allows cross-checking, since each type has limitations",
+              "keywords": [
+                "cross-check",
+                "compare",
+                "check",
+                "limitation",
+                "bias"
+              ]
+            }
+          ],
+          "modelAnswer": "Primary sources such as tomb paintings, tools and inscriptions give direct evidence from the time, so they show what Egyptians themselves recorded. Secondary sources such as textbooks and museum guides pull together the work of archaeologists and give the wider picture, including findings a single object cannot show. Historians use both so they can cross-check: primary sources may be incomplete or made to flatter a pharaoh, while secondary sources depend on how the later writer interpreted the evidence."
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: Timelines, sources and evidence",
+      "summary": "How historians put events in order and find out about the past.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "BCE years count down to year 1, and CE years count up. There is no year 0, so 1 BCE is followed by 1 CE.",
+        "A century is 100 years. The 1700s are the 18th century.",
+        "A primary source comes from the time being studied, such as a letter, coin or photo. A secondary source is made later by someone who has studied it.",
+        "Archaeologists learn from objects called artefacts, especially where there is no writing.",
+        "Ask of every source: who made it, when, why, and what might it leave out?"
+      ],
+      "definitions": [
+        [
+          "Primary source",
+          "Evidence made at the time of the events, or by someone who was there."
+        ],
+        [
+          "Secondary source",
+          "An account made later, using other evidence."
+        ],
+        [
+          "Chronology",
+          "The order in which events happened."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which event came first?",
+          "options": [
+            "200 BCE",
+            "500 BCE",
+            "1 CE",
+            "300 CE"
+          ],
+          "answer": 1,
+          "explanation": "BCE years count down, so 500 BCE is earlier than 200 BCE."
+        },
+        {
+          "q": "Which century is the year 1789 in?",
+          "options": [
+            "17th",
+            "19th",
+            "16th",
+            "18th"
+          ],
+          "answer": 3,
+          "explanation": "The 18th century runs from 1701 to 1800."
+        },
+        {
+          "q": "Which is a primary source for ancient Egypt?",
+          "options": [
+            "A letter written on papyrus at the time",
+            "A modern textbook",
+            "A film made last year",
+            "A website about pyramids"
+          ],
+          "answer": 0,
+          "explanation": "It was made in the period being studied."
+        },
+        {
+          "q": "How many years are there from 50 BCE to 50 CE?",
+          "options": [
+            "100",
+            "99",
+            "101",
+            "50"
+          ],
+          "answer": 1,
+          "explanation": "Add 50 and 50, then take away 1, because there is no year 0."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does CE stand for?",
+          "Common Era"
+        ],
+        [
+          "What is an artefact?",
+          "An object made or used by people in the past."
+        ],
+        [
+          "Is a history textbook usually primary or secondary?",
+          "Secondary"
+        ],
+        [
+          "What is a decade?",
+          "Ten years."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain why a historian should use more than one source to study a battle.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Sources have different viewpoints",
+              "keywords": [
+                "side",
+                "point of view"
+              ]
+            },
+            {
+              "point": "Sources can be wrong or incomplete",
+              "keywords": [
+                "leave out",
+                "mistake"
+              ]
+            },
+            {
+              "point": "Comparing makes the account stronger",
+              "keywords": [
+                "compar"
+              ]
+            }
+          ],
+          "modelAnswer": "A soldier's letter shows only one side, and the writer may leave out defeats or make a mistake. By comparing it with letters from the other army and with objects found at the site, the historian can see which details agree and build a more reliable account."
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: Map skills",
+      "summary": "Direction, scale, symbols, grid references, and latitude and longitude.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "The main compass points are north, east, south and west. North is usually at the top of a map, but check the arrow.",
+        "Scale links the map to real distance. On a 1:50 000 map, 1 cm shows 50 000 cm, which is 500 m.",
+        "A key explains the symbols.",
+        "In a four-figure grid reference, give the easting (along) first and then the northing (up).",
+        "Lines of latitude run east to west and measure how far north or south of the Equator a place is. Lines of longitude run from pole to pole and are measured from the Prime Meridian.",
+        "Contour lines join places of equal height. Lines that are close together show a steep slope."
+      ],
+      "definitions": [
+        [
+          "Scale",
+          "The relationship between distance on a map and distance on the ground."
+        ],
+        [
+          "Latitude",
+          "How far north or south of the Equator a place is, in degrees."
+        ],
+        [
+          "Contour line",
+          "A line on a map that joins points of equal height."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "On a 1:50 000 map, two villages are 6 cm apart. How far apart are they really?",
+          "options": [
+            "6 km",
+            "300 m",
+            "30 km",
+            "3 km"
+          ],
+          "answer": 3,
+          "explanation": "6 × 500 m = 3000 m = 3 km."
+        },
+        {
+          "q": "What do contour lines that are close together show?",
+          "options": [
+            "Flat land",
+            "A river",
+            "A border",
+            "A steep slope"
+          ],
+          "answer": 3,
+          "explanation": "Height changes quickly over a short distance."
+        },
+        {
+          "q": "Which line has a latitude of 0 degrees?",
+          "options": [
+            "The Prime Meridian",
+            "The Tropic of Cancer",
+            "The Equator",
+            "The Arctic Circle"
+          ],
+          "answer": 2,
+          "explanation": "Latitude is measured from the Equator."
+        },
+        {
+          "q": "Which direction is opposite to north-east?",
+          "options": [
+            "south-west",
+            "north-west",
+            "south-east",
+            "west"
+          ],
+          "answer": 0,
+          "explanation": "Turn half a circle, or 180 degrees."
+        }
+      ],
+      "flashcards": [
+        [
+          "What do you read first in a grid reference?",
+          "The easting, along the bottom."
+        ],
+        [
+          "What is the Prime Meridian?",
+          "The line of 0 degrees longitude, through Greenwich in London."
+        ],
+        [
+          "What does a map key do?",
+          "Explains the symbols."
+        ],
+        [
+          "What is relief?",
+          "The shape and height of the land."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A walk measures 9 cm on a 1:25 000 map. Calculate the real distance in kilometres.",
+          "marks": 3,
+          "commandTerm": "Calculate",
+          "markScheme": [
+            {
+              "point": "1 cm is 250 m",
+              "keywords": [
+                "250 m"
+              ]
+            },
+            {
+              "point": "Multiplies by 9",
+              "keywords": [
+                "2250"
+              ]
+            },
+            {
+              "point": "Converts to km",
+              "keywords": [
+                "2.25"
+              ]
+            }
+          ],
+          "modelAnswer": "At 1:25 000, 1 cm on the map is 25 000 cm on the ground, which is 250 m. So 9 cm is 9 × 250 m = 2250 m, which is 2.25 km."
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: The first civilizations",
+      "summary": "Why early cities grew beside rivers, and what they had in common.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Farming began over 10 000 years ago in places such as the Fertile Crescent. A food surplus let some people do other jobs.",
+        "Early civilizations grew near rivers: Mesopotamia by the Tigris and Euphrates, Egypt by the Nile, the Indus Valley by the Indus, and early China by the Yellow River.",
+        "Rivers gave water, fertile soil and transport, but floods could also destroy.",
+        "Civilizations usually have cities, a government, social classes, specialised jobs, religion and often writing.",
+        "Writing began in Mesopotamia with cuneiform. Egypt used hieroglyphs. Records helped with trade, tax and law."
+      ],
+      "definitions": [
+        [
+          "Civilization",
+          "A complex society with cities, government, specialised jobs and often writing."
+        ],
+        [
+          "Surplus",
+          "More of something, such as food, than is needed."
+        ],
+        [
+          "Irrigation",
+          "Bringing water to fields through channels."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which river did ancient Egypt depend on?",
+          "options": [
+            "Indus",
+            "Tigris",
+            "Nile",
+            "Yellow River"
+          ],
+          "answer": 2,
+          "explanation": "Its yearly flood left fertile soil."
+        },
+        {
+          "q": "Why was a food surplus important?",
+          "options": [
+            "Everyone had to farm more",
+            "Cities became smaller",
+            "Some people could do jobs other than farming",
+            "Trade stopped"
+          ],
+          "answer": 2,
+          "explanation": "Extra food fed craftworkers, priests and rulers."
+        },
+        {
+          "q": "What was cuneiform?",
+          "options": [
+            "A type of boat",
+            "A king",
+            "A kind of wheat",
+            "A system of writing"
+          ],
+          "answer": 3,
+          "explanation": "It was made by pressing a reed into wet clay."
+        },
+        {
+          "q": "Which two rivers did Mesopotamia lie between?",
+          "options": [
+            "Tigris and Euphrates",
+            "Nile and Congo",
+            "Indus and Ganges",
+            "Rhine and Danube"
+          ],
+          "answer": 0,
+          "explanation": "The name means 'land between rivers'."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is a hierarchy?",
+          "A system of ranks from most to least powerful."
+        ],
+        [
+          "Who ruled ancient Egypt?",
+          "A pharaoh"
+        ],
+        [
+          "Name a feature of Indus Valley cities.",
+          "Planned streets and drains"
+        ],
+        [
+          "What is a specialised worker?",
+          "Someone who does one main job, such as a potter."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain two reasons why early civilizations developed near rivers.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Water for crops",
+              "keywords": [
+                "crops",
+                "irrigat"
+              ]
+            },
+            {
+              "point": "Fertile soil",
+              "keywords": [
+                "fertile"
+              ]
+            },
+            {
+              "point": "Transport or trade",
+              "keywords": [
+                "trade",
+                "transport"
+              ]
+            }
+          ],
+          "modelAnswer": "Rivers gave a steady supply of water, so farmers could irrigate their fields. When rivers flooded they left fertile soil, which gave a surplus of food. Boats also made it easier to trade goods between cities."
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: Needs, wants and trade",
+      "summary": "Why people must choose, and how trade and money help.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A need is something we must have to live, such as food, water and shelter. A want is something we would like.",
+        "Resources are limited but wants are not. This problem is called scarcity, and it means that people must choose.",
+        "When you choose one thing, the next best thing you give up is the opportunity cost.",
+        "In barter, people swap goods directly. It works only if each has what the other wants.",
+        "Money solves this problem. It is a way to pay, to compare values and to save.",
+        "Goods are things you can touch. Services are things that people do for you."
+      ],
+      "definitions": [
+        [
+          "Scarcity",
+          "The problem of limited resources and unlimited wants."
+        ],
+        [
+          "Opportunity cost",
+          "The next best choice that you give up when you decide."
+        ],
+        [
+          "Barter",
+          "Swapping goods or services without using money."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which of these is a service?",
+          "options": [
+            "A pair of scissors",
+            "A haircut",
+            "A chair",
+            "A bottle of shampoo"
+          ],
+          "answer": 1,
+          "explanation": "It is something done for you."
+        },
+        {
+          "q": "Ali has $10. He chooses a book instead of a cinema ticket, his second choice. What is his opportunity cost?",
+          "options": [
+            "The book",
+            "$10 and the book",
+            "Nothing",
+            "The cinema ticket"
+          ],
+          "answer": 3,
+          "explanation": "It is the next best choice that he gave up."
+        },
+        {
+          "q": "What is the main problem with barter?",
+          "options": [
+            "Both people must want what the other has",
+            "It needs coins",
+            "It is always unfair",
+            "It works only online"
+          ],
+          "answer": 0,
+          "explanation": "Without this match, no swap is possible."
+        },
+        {
+          "q": "Which is a need?",
+          "options": [
+            "a new phone",
+            "a video game",
+            "clean water",
+            "a gold ring"
+          ],
+          "answer": 2,
+          "explanation": "People cannot live without it."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name three jobs that money does.",
+          "It pays for things, measures value and stores value."
+        ],
+        [
+          "What is an import?",
+          "A good or service bought from another country."
+        ],
+        [
+          "What is an export?",
+          "A good or service sold to another country."
+        ],
+        [
+          "Why do people trade?",
+          "To get things they cannot make, or cannot make as well."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A town has land for either a park or a car park. Explain how this shows scarcity and opportunity cost.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Land is limited",
+              "keywords": [
+                "limited"
+              ]
+            },
+            {
+              "point": "A choice must be made",
+              "keywords": [
+                "choose",
+                "choice"
+              ]
+            },
+            {
+              "point": "Gives the opportunity cost",
+              "keywords": [
+                "opportunity cost"
+              ]
+            }
+          ],
+          "modelAnswer": "The land is limited, so the town cannot have both, and this is scarcity. It must choose one. If it builds the park, the opportunity cost is the car park that it has given up."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Unit overview",
+      "summary": "A typical MYP 2 individuals and societies year (age 12 to 13) covers medieval empires and trade, physical geography such as rivers and tectonics, and the first real work on the origin and purpose of sources; schools write their own units, so this is a typical example.",
+      "notes": [
+        "History often covers medieval empires and trade networks, for example the Silk Roads, the empire of Mali, the Islamic world and later European exploration.",
+        "Source work moves on from naming source types to asking about origin, purpose and content, and to noticing when two sources disagree.",
+        "Physical geography covers the water cycle, river processes of erosion, transport and deposition, plate boundaries, earthquakes and volcanoes.",
+        "Human geography covers settlement site and situation, population distribution and density, and simple fieldwork such as a land-use survey of the local area.",
+        "Students begin using data: reading a climate graph, a population pyramid and a choropleth map, and describing a trend with figures from the data.",
+        "A typical unit might be 'Trade across continents', with key concept global interactions, related concepts trade and interdependence, and global context globalization and sustainability."
+      ],
+      "definitions": [
+        [
+          "Origin of a source",
+          "Who made the source, when and where, which affects what they could know."
+        ],
+        [
+          "Purpose of a source",
+          "Why the source was made and for whom, for example to persuade, to record or to sell something."
+        ],
+        [
+          "Population density",
+          "The average number of people living in each square kilometre of an area."
+        ]
+      ],
+      "formulas": [
+        "Population density = total population ÷ land area, in people per km²",
+        "Percentage of a total = (part ÷ whole) × 100%",
+        "Range of a data set = largest value − smallest value"
+      ],
+      "mcq": [
+        {
+          "q": "What were the Silk Roads?",
+          "options": [
+            "A single paved road from China to Rome",
+            "A network of overland and sea routes linking China, Central Asia, India, the Middle East and Europe",
+            "A sea route around the south of Africa",
+            "A system of Roman military roads"
+          ],
+          "answer": 1,
+          "explanation": "The Silk Roads were many connected routes carrying goods, people, ideas and disease, not one road."
+        },
+        {
+          "q": "When you ask about the purpose of a source, what are you asking?",
+          "options": [
+            "Who wrote it",
+            "When it was written",
+            "Where it was published",
+            "Why it was produced and who it was meant for"
+          ],
+          "answer": 3,
+          "explanation": "Purpose is the reason behind the source. Who and when are part of its origin."
+        },
+        {
+          "q": "Which pair of processes wears away a river's bed and banks and carries the material downstream?",
+          "options": [
+            "Erosion and transport",
+            "Deposition and evaporation",
+            "Condensation and infiltration",
+            "Weathering and freezing only"
+          ],
+          "answer": 0,
+          "explanation": "Erosion loosens material and transport moves it. Deposition is the dropping of material when the river slows."
+        },
+        {
+          "q": "A town grew where two rivers meet. Which explanation best fits this site?",
+          "options": [
+            "It was far from all other settlements",
+            "The land there is the highest in the region",
+            "Two rivers gave water, a defensive position and routes for trade",
+            "There were no resources nearby"
+          ],
+          "answer": 2,
+          "explanation": "A confluence gives water supply, some natural defence and transport links along both rivers, all of which attract settlement."
+        }
+      ],
+      "flashcards": [
+        [
+          "Three questions to ask of any source?",
+          "Origin (who, when, where), purpose (why and for whom) and content (what it actually says)."
+        ],
+        [
+          "Difference between site and situation?",
+          "Site is the land a settlement is built on; situation is where it sits in relation to other places."
+        ],
+        [
+          "What does a population pyramid show?",
+          "The age and sex structure of a population, which hints at birth rates, life expectancy and future needs."
+        ],
+        [
+          "How is population density calculated?",
+          "Total population divided by land area, giving people per km²."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A desert region has a population of 1 200 000 and an area of 30 000 km². Calculate its population density, and describe one reason why densities are low in desert regions.",
+          "marks": 3,
+          "commandTerm": "Calculate",
+          "markScheme": [
+            {
+              "point": "Divides population by area: 1 200 000 ÷ 30 000",
+              "keywords": [
+                "1 200 000 ÷",
+                "1200000 ÷",
+                "divide",
+                "÷ 30"
+              ]
+            },
+            {
+              "point": "States the answer as 40 people per km²",
+              "keywords": [
+                "40"
+              ]
+            },
+            {
+              "point": "Gives a reason such as lack of water, poor soils or extreme temperatures limiting farming",
+              "keywords": [
+                "water",
+                "rainfall",
+                "soil",
+                "temperature",
+                "farming",
+                "crops"
+              ]
+            }
+          ],
+          "modelAnswer": "Population density = total population ÷ land area = 1 200 000 ÷ 30 000 = 40 people per km². Densities are low in deserts mainly because there is very little rainfall and few reliable sources of fresh water, so it is hard to grow crops or keep large herds. People therefore cluster at oases or along rivers, leaving most of the area almost empty."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Trade routes and medieval empires",
+      "summary": "How the Silk Roads and Saharan trade linked people, goods and ideas.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "The Silk Roads were a network of land and sea routes linking China, Central Asia, the Middle East and Europe.",
+        "Merchants carried silk, spices, glass and horses. Ideas travelled too, including Buddhism, Islam and papermaking.",
+        "In West Africa, Ghana, Mali and Songhai grew rich from trade in gold and salt across the Sahara. Mansa Musa of Mali made a famous pilgrimage to Mecca in 1324.",
+        "The Mongol Empire made travel across Asia safer for a time in the 13th and 14th centuries.",
+        "Disease also travelled. The Black Death reached Europe in 1347 and killed about a third or more of its people."
+      ],
+      "definitions": [
+        [
+          "Merchant",
+          "A person who buys and sells goods, often over long distances."
+        ],
+        [
+          "Empire",
+          "A large area with many peoples under one ruler or state."
+        ],
+        [
+          "Cultural diffusion",
+          "The spread of ideas, beliefs and customs from one place to another."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which two goods were at the centre of trans-Saharan trade?",
+          "options": [
+            "Silk and tea",
+            "Coal and iron",
+            "Gold and salt",
+            "Cotton and sugar"
+          ],
+          "answer": 2,
+          "explanation": "Salt came mostly from the desert, and gold came from West Africa."
+        },
+        {
+          "q": "What is an example of cultural diffusion?",
+          "options": [
+            "Papermaking spreading west from China",
+            "A king raising taxes",
+            "A river flooding",
+            "A wall being built"
+          ],
+          "answer": 0,
+          "explanation": "A skill moved from one culture to others."
+        },
+        {
+          "q": "Who was Mansa Musa?",
+          "options": [
+            "A Mongol general",
+            "A ruler of Mali",
+            "A Chinese emperor",
+            "A merchant from Venice"
+          ],
+          "answer": 1,
+          "explanation": "He was known for his great wealth."
+        },
+        {
+          "q": "In which century did the Black Death reach Europe?",
+          "options": [
+            "12th",
+            "16th",
+            "10th",
+            "14th"
+          ],
+          "answer": 3,
+          "explanation": "It arrived in 1347."
+        }
+      ],
+      "flashcards": [
+        [
+          "What were caravanserais?",
+          "Inns where merchants and animals could rest."
+        ],
+        [
+          "Name a religion that spread along the Silk Roads.",
+          "Buddhism or Islam"
+        ],
+        [
+          "Why was salt valuable?",
+          "It preserved food and people needed it to live."
+        ],
+        [
+          "Who founded the Mongol Empire?",
+          "Genghis Khan"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain one positive and one negative effect of the Silk Roads.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Positive effect",
+              "keywords": [
+                "ideas",
+                "goods"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "paper",
+                "silk",
+                "religion"
+              ]
+            },
+            {
+              "point": "Negative effect",
+              "keywords": [
+                "disease",
+                "plague"
+              ]
+            }
+          ],
+          "modelAnswer": "The Silk Roads spread goods and ideas. For example, papermaking moved west from China and made it easier to keep records and copy books. However, disease could travel along the same routes, and trade helped the plague to spread in the 14th century."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Rivers and the water cycle",
+      "summary": "How water moves round the Earth and how rivers shape the land.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "In the water cycle, water evaporates, condenses into clouds, falls as precipitation and returns to the sea as runoff or through the ground.",
+        "A river starts at its source and ends at its mouth. Smaller rivers that join it are tributaries. The land it drains is its drainage basin.",
+        "In the upper course a river cuts down and makes V-shaped valleys and waterfalls. In the middle and lower course it cuts sideways and makes meanders.",
+        "Where a river slows down it deposits material. This makes floodplains and sometimes a delta.",
+        "Floods are more likely after heavy rain, on steep or frozen land, and where trees have been cut down or towns built."
+      ],
+      "definitions": [
+        [
+          "Erosion",
+          "The wearing away and removal of rock and soil by water, wind or ice."
+        ],
+        [
+          "Deposition",
+          "The dropping of material when a river loses energy."
+        ],
+        [
+          "Drainage basin",
+          "The area of land drained by a river and its tributaries."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is condensation?",
+          "options": [
+            "Water soaking into soil",
+            "Liquid water becoming vapour",
+            "Water vapour cooling into liquid water",
+            "Rain running into a river"
+          ],
+          "answer": 2,
+          "explanation": "It forms clouds."
+        },
+        {
+          "q": "Where does a river deposit most on a meander?",
+          "options": [
+            "On the outside bend",
+            "On the inside bend",
+            "In the middle",
+            "At the source"
+          ],
+          "answer": 1,
+          "explanation": "The water is slower there. The outside is eroded."
+        },
+        {
+          "q": "Which change makes flooding more likely?",
+          "options": [
+            "Planting trees",
+            "Making a wetland",
+            "Building a reservoir",
+            "Covering fields with concrete"
+          ],
+          "answer": 3,
+          "explanation": "Water cannot soak in, so it runs off quickly."
+        },
+        {
+          "q": "What is a tributary?",
+          "options": [
+            "The end of a river",
+            "A type of flood",
+            "A small river that joins a larger one",
+            "A man-made lake"
+          ],
+          "answer": 2,
+          "explanation": "It adds water to the main river."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is the start of a river called?",
+          "The source"
+        ],
+        [
+          "What is transpiration?",
+          "Water vapour given off by plants."
+        ],
+        [
+          "What is an oxbow lake?",
+          "A curved lake left when a meander is cut off."
+        ],
+        [
+          "What is infiltration?",
+          "Water soaking into the soil."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how a waterfall forms.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Hard rock over soft rock",
+              "keywords": [
+                "hard rock"
+              ]
+            },
+            {
+              "point": "Soft rock erodes faster",
+              "keywords": [
+                "soft rock"
+              ]
+            },
+            {
+              "point": "Overhang collapses",
+              "keywords": [
+                "collapse"
+              ]
+            },
+            {
+              "point": "Waterfall moves back",
+              "keywords": [
+                "upstream",
+                "back"
+              ]
+            }
+          ],
+          "modelAnswer": "A river flows over hard rock that lies on top of soft rock. The soft rock erodes faster, and this leaves an overhang. When the overhang can no longer be supported it collapses. The process repeats, so the waterfall slowly moves back upstream."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Earthquakes and volcanoes",
+      "summary": "Plate tectonics, plate boundaries and how people live with the risks.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "The Earth has a crust, mantle, outer core and inner core. The outer shell is broken into tectonic plates that move a few centimetres a year.",
+        "At constructive boundaries plates move apart and new crust forms. At destructive boundaries one plate sinks under another. At conservative boundaries plates slide past each other.",
+        "Volcanoes form mainly at constructive and destructive boundaries. Earthquakes happen at all three.",
+        "An earthquake starts at the focus underground. The epicentre is the point on the surface directly above.",
+        "The effects depend on strength, depth, how many people live there, the quality of buildings and how ready people are.",
+        "People live near volcanoes for fertile soil, jobs, tourism and heat energy."
+      ],
+      "definitions": [
+        [
+          "Tectonic plate",
+          "A large piece of the Earth's outer shell that moves slowly."
+        ],
+        [
+          "Epicentre",
+          "The point on the surface directly above where an earthquake starts."
+        ],
+        [
+          "Magma",
+          "Melted rock below the Earth's surface."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What happens at a conservative boundary?",
+          "options": [
+            "Plates slide past each other",
+            "Plates move apart",
+            "One plate sinks and melts",
+            "New ocean crust forms"
+          ],
+          "answer": 0,
+          "explanation": "Friction builds up and is released as earthquakes."
+        },
+        {
+          "q": "What is melted rock called once it reaches the surface?",
+          "options": [
+            "magma",
+            "mantle",
+            "lava",
+            "ash"
+          ],
+          "answer": 2,
+          "explanation": "It is called magma while it is underground."
+        },
+        {
+          "q": "Two earthquakes have the same strength. Why might one kill more people?",
+          "options": [
+            "It had a different name",
+            "Its buildings were weaker",
+            "It was at a plate boundary",
+            "It happened on a Monday"
+          ],
+          "answer": 1,
+          "explanation": "Falling buildings cause many deaths."
+        },
+        {
+          "q": "How fast do plates usually move?",
+          "options": [
+            "A few metres a day",
+            "A few centimetres a year",
+            "A few kilometres a year",
+            "They do not move"
+          ],
+          "answer": 1,
+          "explanation": "This is about as fast as fingernails grow."
+        }
+      ],
+      "flashcards": [
+        [
+          "What instrument records earthquakes?",
+          "A seismometer"
+        ],
+        [
+          "What is a tsunami?",
+          "A series of large sea waves, often caused by an earthquake under the sea."
+        ],
+        [
+          "What is the Ring of Fire?",
+          "A zone of volcanoes and earthquakes around the Pacific Ocean."
+        ],
+        [
+          "What is subduction?",
+          "One plate sinking below another."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Suggest two ways a city can reduce the damage from earthquakes, and explain how each helps.",
+          "marks": 4,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Stronger buildings",
+              "keywords": [
+                "buildings"
+              ]
+            },
+            {
+              "point": "Explains how",
+              "keywords": [
+                "sway",
+                "absorb"
+              ]
+            },
+            {
+              "point": "Drills or warning",
+              "keywords": [
+                "drill",
+                "warning"
+              ]
+            },
+            {
+              "point": "Explains how",
+              "keywords": [
+                "know what to do"
+              ]
+            }
+          ],
+          "modelAnswer": "The city can make rules for buildings, such as flexible frames that sway and absorb shaking, so fewer collapse. It can also hold regular drills in schools and offices, so that people know what to do and act quickly."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Population and settlement",
+      "summary": "Where people live and why, and how populations change.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Population density is the number of people for each square kilometre: population divided by area.",
+        "People tend to live where there is flat land, fresh water, a mild climate and work. Deserts, high mountains and polar areas have few people.",
+        "A settlement's site is the land it is built on. Its function is its main purpose, such as a port or market town.",
+        "Population grows naturally when the birth rate is higher than the death rate. Migration also changes it.",
+        "A population pyramid shows age and sex. A wide base means a high birth rate, and a wide top means many older people."
+      ],
+      "definitions": [
+        [
+          "Population density",
+          "The average number of people living in each square kilometre."
+        ],
+        [
+          "Birth rate",
+          "The number of live births for every 1000 people in a year."
+        ],
+        [
+          "Settlement",
+          "A place where people live, from a farm to a huge city."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A region has 60 000 people and an area of 200 km². What is its population density?",
+          "options": [
+            "300 people per km²",
+            "12 000 people per km²",
+            "30 people per km²",
+            "3000 people per km²"
+          ],
+          "answer": 0,
+          "explanation": "60 000 ÷ 200 = 300."
+        },
+        {
+          "q": "Which place is likely to be sparsely populated?",
+          "options": [
+            "A river plain",
+            "A coastal city",
+            "A mild farming valley",
+            "A cold desert"
+          ],
+          "answer": 3,
+          "explanation": "Little water and few crops make life hard."
+        },
+        {
+          "q": "A pyramid has a very wide base. What does it show?",
+          "options": [
+            "Many older people",
+            "A falling population",
+            "A high birth rate",
+            "More men than women"
+          ],
+          "answer": 2,
+          "explanation": "There are many young children."
+        },
+        {
+          "q": "The birth rate is 20 and the death rate is 8 per 1000. What is the natural increase per 1000?",
+          "options": [
+            "28",
+            "12",
+            "2.5",
+            "160"
+          ],
+          "answer": 1,
+          "explanation": "20 − 8 = 12."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does 'densely populated' mean?",
+          "Many people live in each square kilometre."
+        ],
+        [
+          "What is a pull factor for a settlement?",
+          "Something that attracts people, such as jobs."
+        ],
+        [
+          "What is life expectancy?",
+          "The average number of years that a person can expect to live."
+        ],
+        [
+          "What is urban?",
+          "To do with towns and cities."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain two problems that a country may have if its share of older people is growing.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Cost of pensions or health care",
+              "keywords": [
+                "pension",
+                "health"
+              ]
+            },
+            {
+              "point": "Fewer workers",
+              "keywords": [
+                "workers"
+              ]
+            },
+            {
+              "point": "Links to tax or growth",
+              "keywords": [
+                "tax"
+              ]
+            }
+          ],
+          "modelAnswer": "More older people means that the country spends more on pensions and health care. At the same time there are fewer workers, so the government collects less tax to pay for these services."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Unit overview",
+      "summary": "A typical MYP 3 individuals and societies year (age 13 to 14) studies industrialisation, empire and the slave trade alongside development and urbanisation, with longer written work and proper referencing; schools write their own units, so this is a typical example.",
+      "notes": [
+        "History often covers the Industrial Revolution, the transatlantic slave trade and abolition, revolutions, and the growth and effects of European empires.",
+        "Causation becomes central: separating long-term, short-term and trigger causes, and judging which mattered most rather than listing them all.",
+        "Geography covers urbanisation, rural to urban migration with push and pull factors, informal settlements, and measuring development with indicators.",
+        "Economics covers production, how markets set prices in simple terms, and why wealth is spread unevenly between and within countries.",
+        "Skills work focuses on structured paragraphs with evidence, on cross-checking at least two sources, and on citing sources in a single recognised style.",
+        "A typical unit might be 'Machines, mills and migration', with key concept change, related concepts innovation and revolution and disparity, and global context fairness and development."
+      ],
+      "definitions": [
+        [
+          "Push factor",
+          "Something that drives people away from where they live, such as drought, poverty or conflict."
+        ],
+        [
+          "Pull factor",
+          "Something that attracts people to a new place, such as jobs, schools or safety."
+        ],
+        [
+          "Urbanisation",
+          "The rise in the share of a country's population living in towns and cities."
+        ]
+      ],
+      "formulas": [
+        "Percentage change = (change ÷ original value) × 100%",
+        "Natural increase = birth rate − death rate, per 1000 people per year",
+        "Net migration = number of immigrants − number of emigrants"
+      ],
+      "mcq": [
+        {
+          "q": "Which change is most closely associated with the Industrial Revolution in Britain?",
+          "options": [
+            "A fall in the urban population",
+            "An end to international trade",
+            "A return to farming by most workers",
+            "Rapid growth of factory towns as people moved from the countryside"
+          ],
+          "answer": 3,
+          "explanation": "Factories concentrated work in towns, so cities such as Manchester grew quickly while the share of people working on the land fell."
+        },
+        {
+          "q": "A town's population rises from 20 000 to 25 000. What is the percentage increase?",
+          "options": [
+            "5%",
+            "25%",
+            "20%",
+            "125%"
+          ],
+          "answer": 1,
+          "explanation": "The change is 5000. Percentage change = (5000 ÷ 20 000) × 100 = 25%."
+        },
+        {
+          "q": "Which of these is a push factor for migration?",
+          "options": [
+            "Higher wages in the destination city",
+            "Relatives already settled abroad",
+            "A long drought that ruins local harvests",
+            "An advertising campaign by an employer"
+          ],
+          "answer": 2,
+          "explanation": "A drought drives people away from home, so it pushes. Wages, family links and recruitment adverts pull people towards a destination."
+        },
+        {
+          "q": "Why should a student use more than one source when researching the same event?",
+          "options": [
+            "To cross-check facts and compare different perspectives",
+            "To make the bibliography look longer",
+            "Because every task requires exactly five sources",
+            "To avoid having to use primary sources"
+          ],
+          "answer": 0,
+          "explanation": "Comparing sources exposes errors and shows how viewpoints differ, which is what the higher bands of Criterion D reward."
+        }
+      ],
+      "flashcards": [
+        [
+          "Long-term compared with trigger cause?",
+          "A long-term cause builds up over years, such as poverty; a trigger is the immediate event that sets things off, such as a single protest."
+        ],
+        [
+          "Name two development indicators.",
+          "GDP per capita and life expectancy; others include literacy rate and infant mortality."
+        ],
+        [
+          "Why did the transatlantic slave trade grow?",
+          "Plantation economies in the Americas demanded forced labour for sugar, cotton and tobacco, and merchants and investors profited from the trade."
+        ],
+        [
+          "What makes a paragraph count as evidence-based?",
+          "A clear point, specific evidence such as a figure, date or quotation, and an explanation linking the two back to the question."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain two reasons why people moved from the countryside to industrial towns in nineteenth-century Britain.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Identifies a push factor such as changes in farming, enclosure or rural poverty",
+              "keywords": [
+                "enclosure",
+                "farm",
+                "machinery",
+                "poverty",
+                "no work",
+                "rural"
+              ]
+            },
+            {
+              "point": "Explains how that push factor reduced work or income in the countryside",
+              "keywords": [
+                "fewer jobs",
+                "lost",
+                "could not",
+                "wages fell",
+                "unemploy"
+              ]
+            },
+            {
+              "point": "Identifies a pull factor such as factory jobs or regular wages in towns",
+              "keywords": [
+                "factory",
+                "jobs",
+                "wages",
+                "work in town",
+                "mill"
+              ]
+            },
+            {
+              "point": "Explains how that pull factor attracted families, for example steadier pay or the chance of housing",
+              "keywords": [
+                "steady",
+                "regular",
+                "higher pay",
+                "housing",
+                "better"
+              ]
+            }
+          ],
+          "modelAnswer": "One reason was the push from the countryside: new farm machinery and the enclosure of common land meant that fewer labourers were needed, so many families lost their work and had no land of their own to fall back on. The second reason was the pull of the towns: mills and factories needed large numbers of workers and paid a regular weekly wage, which was more reliable than seasonal farm work. Together these forces moved millions of people into towns such as Manchester and Leeds, even though housing there was crowded and unhealthy."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: The Industrial Revolution",
+      "summary": "Why it began in Britain, what changed, and who gained or lost.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "The Industrial Revolution began in Britain in the second half of the 18th century and then spread.",
+        "Causes include coal and iron, new inventions, money to invest, trade with colonies, and farming changes that freed workers.",
+        "Machines moved work from homes to factories. James Watt's improved steam engine powered mills, mines and later trains.",
+        "Cities such as Manchester grew very quickly, with crowded housing and disease.",
+        "Many workers, including children, worked long hours in danger. Over time, new laws and trade unions improved conditions.",
+        "Living standards rose for many people in the long run, but historians disagree about how soon and for whom."
+      ],
+      "definitions": [
+        [
+          "Industrialisation",
+          "The change from farming and handmade goods to factories and machines."
+        ],
+        [
+          "Factory system",
+          "Making goods with machines and many workers in one place."
+        ],
+        [
+          "Trade union",
+          "An organisation of workers that acts together for better pay and conditions."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Where did the Industrial Revolution begin?",
+          "options": [
+            "Britain",
+            "Russia",
+            "Japan",
+            "Spain"
+          ],
+          "answer": 0,
+          "explanation": "It spread to other countries in the 19th century."
+        },
+        {
+          "q": "What did James Watt do?",
+          "options": [
+            "Invented the telephone",
+            "Built the first factory in Asia",
+            "Discovered coal",
+            "Improved the steam engine"
+          ],
+          "answer": 3,
+          "explanation": "Earlier engines existed. His used much less fuel."
+        },
+        {
+          "q": "Why did cities grow so fast?",
+          "options": [
+            "Farming ended",
+            "Railways were banned",
+            "People moved to work in factories",
+            "Birth rates fell to zero"
+          ],
+          "answer": 2,
+          "explanation": "Jobs pulled people from the countryside."
+        },
+        {
+          "q": "Which was a short-term effect on many workers?",
+          "options": [
+            "Paid holidays",
+            "Long hours in dangerous conditions",
+            "Free health care",
+            "A shorter working day"
+          ],
+          "answer": 1,
+          "explanation": "Protection came later, through new laws."
+        }
+      ],
+      "flashcards": [
+        [
+          "What was the main fuel?",
+          "Coal"
+        ],
+        [
+          "What is a cottage industry?",
+          "Making goods by hand at home."
+        ],
+        [
+          "What did the Factory Acts do?",
+          "Limited working hours and improved safety, especially for children."
+        ],
+        [
+          "What is mass production?",
+          "Making large numbers of the same product."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Evaluate this claim: 'The Industrial Revolution improved people's lives.'",
+          "marks": 3,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Evidence for",
+              "keywords": [
+                "cheaper",
+                "railways"
+              ]
+            },
+            {
+              "point": "Evidence against",
+              "keywords": [
+                "children",
+                "disease"
+              ]
+            },
+            {
+              "point": "Judgement about time or group",
+              "keywords": [
+                "long run",
+                "in the long term"
+              ]
+            }
+          ],
+          "modelAnswer": "In some ways lives improved, because goods became cheaper and railways made travel faster. However, many workers and children worked long hours, and disease spread in crowded cities. I partly agree: in the long run living standards rose, but for the first generations of factory workers life was often worse."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: The slave trade and abolition",
+      "summary": "The transatlantic slave trade, its effects, resistance and how it was ended.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Between the 16th and 19th centuries, about 12.5 million Africans were forced onto ships to the Americas. Almost 2 million died on the way.",
+        "The 'triangular trade' took goods from Europe to Africa, enslaved people to the Americas, and sugar, cotton and tobacco to Europe.",
+        "The voyage across the Atlantic, called the Middle Passage, was cruel and deadly.",
+        "Enslaved people resisted by running away, keeping their cultures alive and rebelling. The Haitian Revolution (1791 to 1804) ended slavery there and created an independent state.",
+        "Abolition came through resistance, campaigners such as Olaudah Equiano, and economic and political change. Britain banned the trade in 1807 and slavery in most of its empire by an act of 1833. The USA ended slavery in 1865.",
+        "The effects are still felt in racism and inequality."
+      ],
+      "definitions": [
+        [
+          "Transatlantic slave trade",
+          "The forced transport of millions of African people to the Americas between the 16th and 19th centuries."
+        ],
+        [
+          "Middle Passage",
+          "The voyage across the Atlantic on which enslaved Africans were transported."
+        ],
+        [
+          "Abolition",
+          "The ending of the slave trade and slavery."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "About how many Africans were forced onto ships across the Atlantic?",
+          "options": [
+            "12.5 million",
+            "125 000",
+            "1 million",
+            "100 million"
+          ],
+          "answer": 0,
+          "explanation": "This is the estimate that historians have made from shipping records."
+        },
+        {
+          "q": "What did the Haitian Revolution achieve?",
+          "options": [
+            "The start of the slave trade",
+            "British rule",
+            "A new sugar tax",
+            "An independent state without slavery"
+          ],
+          "answer": 3,
+          "explanation": "Haiti became independent in 1804."
+        },
+        {
+          "q": "What did Britain ban in 1807?",
+          "options": [
+            "Slavery in all its colonies",
+            "Sugar",
+            "The slave trade",
+            "Trade with Africa"
+          ],
+          "answer": 2,
+          "explanation": "Slavery itself continued in its colonies until the act of 1833 took effect."
+        },
+        {
+          "q": "Who was Olaudah Equiano?",
+          "options": [
+            "A slave trader",
+            "A formerly enslaved writer and campaigner",
+            "A British king",
+            "The president of the USA"
+          ],
+          "answer": 1,
+          "explanation": "His life story, published in 1789, helped the campaign."
+        }
+      ],
+      "flashcards": [
+        [
+          "Which crops in the Americas used enslaved labour?",
+          "Sugar, cotton and tobacco"
+        ],
+        [
+          "What is a plantation?",
+          "A large farm growing one crop for sale."
+        ],
+        [
+          "When did the USA end slavery?",
+          "1865, with the 13th Amendment."
+        ],
+        [
+          "Give one form of resistance.",
+          "Rebellion, escape, or keeping language and beliefs alive."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain two reasons why Britain ended its slave trade.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Campaigners or public opinion",
+              "keywords": [
+                "campaign"
+              ]
+            },
+            {
+              "point": "Resistance",
+              "keywords": [
+                "resistance",
+                "rebellion"
+              ]
+            },
+            {
+              "point": "Economic or political reason",
+              "keywords": [
+                "econom",
+                "parliament"
+              ]
+            }
+          ],
+          "modelAnswer": "Campaigners such as Equiano and Thomas Clarkson showed the public how cruel the trade was, and many people signed petitions to Parliament. Resistance by enslaved people, including the rebellion in Haiti, also made slavery seem dangerous and costly to keep. Historians still debate how far economic change mattered."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Revolutions and empires",
+      "summary": "The American and French Revolutions, nationalism and imperialism.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "The American colonies declared independence from Britain in 1776, protesting against taxes without representation.",
+        "The French Revolution began in 1789. Its causes included debt, food prices, unfair taxes on the Third Estate and Enlightenment ideas about rights.",
+        "France became a republic in 1792 and Louis XVI was executed in 1793. During the Terror, thousands were killed. Napoleon took power in 1799.",
+        "Nationalism, the idea that a people should have their own state, led to the unification of Italy and Germany by 1871.",
+        "In the 19th century European powers built overseas empires. At the Berlin Conference of 1884 to 1885 they set rules for dividing Africa, with no African leaders present."
+      ],
+      "definitions": [
+        [
+          "Revolution",
+          "A fast and major change in how a country is ruled or organised."
+        ],
+        [
+          "Nationalism",
+          "Loyalty to a nation, and the belief that it should govern itself."
+        ],
+        [
+          "Imperialism",
+          "The policy of one country taking control over others."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which group paid most of the taxes in France before 1789?",
+          "options": [
+            "The clergy",
+            "The nobility",
+            "The king",
+            "The Third Estate"
+          ],
+          "answer": 3,
+          "explanation": "It was made up of everyone who was not a noble or in the clergy."
+        },
+        {
+          "q": "Which slogan is linked with the American Revolution?",
+          "options": [
+            "Peace, land and bread",
+            "No taxation without representation",
+            "Workers of the world, unite",
+            "Blood and iron"
+          ],
+          "answer": 1,
+          "explanation": "Colonists had no members in the British Parliament."
+        },
+        {
+          "q": "What was missing from the Berlin Conference?",
+          "options": [
+            "African representatives",
+            "European powers",
+            "A discussion of trade",
+            "Rules for claiming land"
+          ],
+          "answer": 0,
+          "explanation": "Decisions about Africa were made without Africans."
+        },
+        {
+          "q": "Which event happened first?",
+          "options": [
+            "Execution of Louis XVI",
+            "Napoleon takes power",
+            "American Declaration of Independence",
+            "Unification of Germany"
+          ],
+          "answer": 2,
+          "explanation": "1776, 1793, 1799 and 1871."
+        }
+      ],
+      "flashcards": [
+        [
+          "When did the French Revolution begin?",
+          "1789"
+        ],
+        [
+          "What was the Enlightenment?",
+          "A movement of ideas about reason, rights and government in the 17th and 18th centuries."
+        ],
+        [
+          "What is a colony?",
+          "A land ruled by another country."
+        ],
+        [
+          "Name one reason for empire building.",
+          "Raw materials, markets, power or a belief in superiority."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain one long-term and one short-term cause of the French Revolution.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Long-term cause",
+              "keywords": [
+                "long-term"
+              ]
+            },
+            {
+              "point": "Detail",
+              "keywords": [
+                "tax",
+                "enlightenment"
+              ]
+            },
+            {
+              "point": "Short-term cause",
+              "keywords": [
+                "short-term"
+              ]
+            },
+            {
+              "point": "Detail",
+              "keywords": [
+                "bread",
+                "harvest"
+              ]
+            }
+          ],
+          "modelAnswer": "A long-term cause was the unfair tax system, in which the Third Estate paid the most while nobles had many privileges. A short-term cause was the bad harvest of 1788, which pushed up the price of bread. Hungry people became angry just as the king was calling for new taxes."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Urbanisation and living in cities",
+      "summary": "Why cities grow, the problems they face and how to plan better ones.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Urbanisation is the growing share of people who live in towns and cities. More than half of the world's people now do.",
+        "Push factors drive people out of rural areas, such as few jobs or drought. Pull factors attract them to cities, such as work, schools and hospitals.",
+        "A megacity has more than 10 million people.",
+        "Fast growth can lead to informal settlements, traffic, air pollution and pressure on water and housing.",
+        "Solutions include public transport, affordable housing, improving informal settlements with the people who live there, and green spaces.",
+        "Many land-use models show a central business district (CBD) with different zones around it, but real cities are more complex."
+      ],
+      "definitions": [
+        [
+          "Urbanisation",
+          "The growing proportion of people living in towns and cities."
+        ],
+        [
+          "Push factor",
+          "A reason that makes people want to leave a place."
+        ],
+        [
+          "Megacity",
+          "A city with more than 10 million people."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is a pull factor?",
+          "options": [
+            "Drought",
+            "War",
+            "Crop failure",
+            "Better hospitals"
+          ],
+          "answer": 3,
+          "explanation": "It attracts people to a place."
+        },
+        {
+          "q": "A country has 40 million people, and 26 million live in cities. What percentage is urban?",
+          "options": [
+            "65%",
+            "26%",
+            "35%",
+            "40%"
+          ],
+          "answer": 0,
+          "explanation": "26 ÷ 40 × 100 = 65."
+        },
+        {
+          "q": "What does CBD stand for?",
+          "options": [
+            "City building department",
+            "Central bus depot",
+            "Central business district",
+            "Coastal border district"
+          ],
+          "answer": 2,
+          "explanation": "It is the main area of shops and offices."
+        },
+        {
+          "q": "Which plan improves an informal settlement most fairly?",
+          "options": [
+            "Adding clean water and roads with residents' help",
+            "Moving everyone away without notice",
+            "Ignoring it",
+            "Building a wall around it"
+          ],
+          "answer": 0,
+          "explanation": "It improves lives without breaking up the community."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does 'rural' mean?",
+          "To do with the countryside."
+        ],
+        [
+          "What is urban sprawl?",
+          "A city spreading out over the land around it."
+        ],
+        [
+          "What is counter-urbanisation?",
+          "People moving from cities to rural areas."
+        ],
+        [
+          "Give one way to cut traffic.",
+          "Better public transport or cycle lanes."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain one social and one environmental problem of rapid urban growth, and suggest a solution to one.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Social problem",
+              "keywords": [
+                "housing",
+                "crowd"
+              ]
+            },
+            {
+              "point": "Environmental problem",
+              "keywords": [
+                "pollution",
+                "waste"
+              ]
+            },
+            {
+              "point": "Solution linked to a problem",
+              "keywords": [
+                "bus",
+                "metro",
+                "transport"
+              ]
+            }
+          ],
+          "modelAnswer": "When a city grows quickly there may not be enough housing, so families live in crowded homes. More cars also cause air pollution. A reliable metro or bus network would take cars off the road and cut the pollution."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Economic systems and prices",
+      "summary": "How different economies answer the basic questions, and what makes a price.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Every economy must answer three questions: what to produce, how to produce it, and who gets it.",
+        "In a market economy, buyers and sellers decide through prices. In a command economy, the government decides. Most countries have a mixed economy.",
+        "The factors of production are land, labour, capital and enterprise.",
+        "If something becomes scarce and people still want it, the price tends to rise. If there is too much of it, the price tends to fall.",
+        "Governments use taxes to pay for public services such as schools and roads, and may set rules to protect people.",
+        "Profit is revenue minus costs."
+      ],
+      "definitions": [
+        [
+          "Market economy",
+          "A system in which buyers and sellers make most economic decisions."
+        ],
+        [
+          "Mixed economy",
+          "A system in which both private business and government play a part."
+        ],
+        [
+          "Profit",
+          "The money left after costs are taken away from revenue."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A shop sells 80 cups at $3 each. Its total costs are $150. What is the profit?",
+          "options": [
+            "$90",
+            "$240",
+            "$390",
+            "$70"
+          ],
+          "answer": 0,
+          "explanation": "Revenue is 80 × 3 = $240, and 240 − 150 = $90."
+        },
+        {
+          "q": "Frost destroys half the orange crop. What is likely to happen to the price of oranges?",
+          "options": [
+            "It falls",
+            "It becomes zero",
+            "It cannot change",
+            "It rises"
+          ],
+          "answer": 3,
+          "explanation": "Fewer oranges are for sale while people still want them."
+        },
+        {
+          "q": "Who makes most decisions in a command economy?",
+          "options": [
+            "Shoppers",
+            "Private firms",
+            "The government",
+            "Banks in other countries"
+          ],
+          "answer": 2,
+          "explanation": "It plans what is produced."
+        },
+        {
+          "q": "Which is an example of capital as a factor of production?",
+          "options": [
+            "A baker's oven",
+            "A baker",
+            "Farmland",
+            "Rainwater"
+          ],
+          "answer": 0,
+          "explanation": "Capital means tools, machines and buildings used to produce."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name the four factors of production.",
+          "Land, labour, capital, enterprise"
+        ],
+        [
+          "What is revenue?",
+          "The money a business receives from sales."
+        ],
+        [
+          "What is competition?",
+          "Several sellers trying to win the same customers."
+        ],
+        [
+          "Give a public service paid for by tax.",
+          "Roads, schools, police or hospitals"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain one advantage and one disadvantage of a market economy.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Advantage",
+              "keywords": [
+                "choice",
+                "competition"
+              ]
+            },
+            {
+              "point": "Reason",
+              "keywords": [
+                "lower prices",
+                "better"
+              ]
+            },
+            {
+              "point": "Disadvantage",
+              "keywords": [
+                "poor",
+                "afford"
+              ]
+            }
+          ],
+          "modelAnswer": "One advantage is competition. Firms try to win customers with better products or lower prices, so people have more choice. One disadvantage is that people who are poor may not be able to afford basic needs such as health care, because goods go to those who can pay."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Unit overview",
+      "summary": "A typical MYP 4 individuals and societies year (age 14 to 15) studies the twentieth century and global development with much tighter source evaluation and essay structure; schools write their own units, so this is a typical example.",
+      "notes": [
+        "History usually covers the causes and consequences of the First World War, the interwar years and the rise of dictatorships, the Second World War and the start of the Cold War.",
+        "Many schools now let students specialise, so a class may take history, geography, economics or civics as a named discipline inside the subject group.",
+        "Geography and economics cover development indicators such as GDP per capita and the Human Development Index, trade, aid, and the reasons for inequality between countries.",
+        "Source evaluation becomes formal: value and limitations judged from origin and purpose, with cross-referencing between sources rather than a general comment on bias.",
+        "Written work follows a clear structure: a focused introduction with a line of argument, paragraphs with evidence and explanation, and a conclusion that answers the question directly.",
+        "A typical unit might be 'Why do alliances fail?', with key concept global interactions, related concepts conflict and perspective, and global context identities and relationships."
+      ],
+      "definitions": [
+        [
+          "Human Development Index (HDI)",
+          "A measure combining life expectancy, years of schooling and income per person into a score between 0 and 1."
+        ],
+        [
+          "Value of a source",
+          "What a source can usefully tell a historian, given who made it, when and why."
+        ],
+        [
+          "Limitation of a source",
+          "What a source cannot reliably show, for example because it is one viewpoint, incomplete or meant to persuade."
+        ]
+      ],
+      "formulas": [
+        "GDP per capita = gross domestic product ÷ total population",
+        "Percentage change = (change ÷ original value) × 100%",
+        "Dependency ratio = (people under 15 + people over 64) ÷ people aged 15 to 64, often written as a percentage"
+      ],
+      "mcq": [
+        {
+          "q": "The long-term causes of the First World War are often summarised by the letters MAIN. What do they stand for?",
+          "options": [
+            "Markets, agriculture, industry and navy",
+            "Monarchy, armies, income and nationalism",
+            "Militarism, alliances, imperialism and nationalism",
+            "Migration, aid, inflation and neutrality"
+          ],
+          "answer": 2,
+          "explanation": "MAIN stands for militarism, alliances, imperialism and nationalism, the four long-term pressures usually studied before the assassination in Sarajevo."
+        },
+        {
+          "q": "What does the Human Development Index measure?",
+          "options": [
+            "Life expectancy, education and income combined",
+            "National income only",
+            "Adult literacy only",
+            "Life expectancy only"
+          ],
+          "answer": 0,
+          "explanation": "HDI combines health, education and income, which is why it can rank countries differently from GDP per capita alone."
+        },
+        {
+          "q": "Which of these is the clearest example of a quantitative source in a geography investigation?",
+          "options": [
+            "An interview transcript",
+            "A newspaper editorial",
+            "A politician's speech",
+            "A table of census population figures"
+          ],
+          "answer": 3,
+          "explanation": "Census figures are numerical data. The other three are qualitative, giving opinions and descriptions rather than measurements."
+        },
+        {
+          "q": "What is the main limitation of a wartime government propaganda poster as evidence about public opinion?",
+          "options": [
+            "It was produced at the time of the war",
+            "It was designed to persuade rather than to inform, so it shows what the government wanted people to think",
+            "It is written in the language of the country",
+            "It has survived to the present day"
+          ],
+          "answer": 1,
+          "explanation": "Its purpose limits it: it reveals official messages, not what the public actually believed, which would need diaries, letters or surveys to check."
+        }
+      ],
+      "flashcards": [
+        [
+          "How do you judge the value of a source?",
+          "Use its origin and purpose: what someone in that position, at that time, writing for that audience, could usefully reveal."
+        ],
+        [
+          "Why can GDP per capita mislead?",
+          "It is a mean, so it hides inequality, unpaid work and differences in health and education between people in the same country."
+        ],
+        [
+          "What is cross-referencing?",
+          "Comparing two or more sources to see where they agree or disagree, then explaining why."
+        ],
+        [
+          "What should a conclusion do?",
+          "Answer the question directly with a judgment, supported by the strongest evidence already used, and not introduce new material."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Country X has a higher GDP per capita than Country Y, but a lower Human Development Index. Explain what this suggests about the two countries.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States that HDI combines health and education with income, so it measures more than wealth",
+              "keywords": [
+                "health",
+                "education",
+                "life expectancy",
+                "schooling",
+                "combines"
+              ]
+            },
+            {
+              "point": "Explains that Country X's income may be unevenly shared or not spent on services",
+              "keywords": [
+                "unequal",
+                "uneven",
+                "inequality",
+                "not spent",
+                "few people",
+                "elite"
+              ]
+            },
+            {
+              "point": "Explains that Country Y must do better on health or education for its income level",
+              "keywords": [
+                "better health",
+                "better education",
+                "longer life",
+                "schooling",
+                "invest"
+              ]
+            }
+          ],
+          "modelAnswer": "GDP per capita measures only average income, while HDI also includes life expectancy and years of schooling, so the two can point in different directions. A high GDP per capita with a lower HDI suggests that income in Country X is shared very unevenly, or that it comes from something such as oil without being spent on hospitals and schools. Country Y, with less income per person but a higher HDI, is getting more human development out of what it has, which usually means stronger public health and education services."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Causes and course of the First World War",
+      "summary": "Why a crisis in 1914 became a world war, and what the fighting was like.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Long-term causes are often grouped as militarism, alliances, imperialism and nationalism.",
+        "The trigger was the murder of Archduke Franz Ferdinand in Sarajevo on 28 June 1914. Austria-Hungary declared war on Serbia a month later, and alliances drew in other powers.",
+        "On the Western Front both sides dug trenches. Machine guns and artillery made attack very costly, so there was a stalemate.",
+        "It was a total war, in which governments controlled economies and civilians worked for the war effort.",
+        "In 1917 the USA joined the war, and revolutions took Russia out of it. The armistice was signed on 11 November 1918.",
+        "Historians still debate who was most responsible."
+      ],
+      "definitions": [
+        [
+          "Militarism",
+          "The belief that a country should have strong armed forces and be ready to use them."
+        ],
+        [
+          "Alliance",
+          "An agreement between countries to help each other, often in war."
+        ],
+        [
+          "Stalemate",
+          "A situation in which neither side can win."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which event triggered the crisis of July 1914?",
+          "options": [
+            "The sinking of the Lusitania",
+            "The murder of Franz Ferdinand",
+            "The Russian Revolution",
+            "The Treaty of Versailles"
+          ],
+          "answer": 1,
+          "explanation": "He was heir to the throne of Austria-Hungary."
+        },
+        {
+          "q": "Which countries formed the Triple Entente?",
+          "options": [
+            "France, Russia and Britain",
+            "Germany, Austria-Hungary and Italy",
+            "USA, Japan and China",
+            "Germany, Russia and Britain"
+          ],
+          "answer": 0,
+          "explanation": "Germany, Austria-Hungary and Italy formed the Triple Alliance."
+        },
+        {
+          "q": "Why was there a stalemate on the Western Front?",
+          "options": [
+            "Defence was stronger than attack",
+            "Soldiers had no weapons",
+            "It was fought at sea",
+            "There were no trenches"
+          ],
+          "answer": 0,
+          "explanation": "Trenches, wire and machine guns stopped advances."
+        },
+        {
+          "q": "Which event of 1917 helped the Allies?",
+          "options": [
+            "Italy surrendered",
+            "Russia sent more troops",
+            "The USA joined the war",
+            "Germany left Belgium"
+          ],
+          "answer": 2,
+          "explanation": "It brought fresh soldiers, money and supplies."
+        }
+      ],
+      "flashcards": [
+        [
+          "When did fighting stop on the Western Front?",
+          "11 November 1918"
+        ],
+        [
+          "What was no man's land?",
+          "The area between enemy trenches."
+        ],
+        [
+          "What is conscription?",
+          "A law that makes people join the armed forces."
+        ],
+        [
+          "What do the letters MAIN stand for?",
+          "Militarism, alliances, imperialism, nationalism"
+        ]
+      ],
+      "free": [
+        {
+          "q": "To what extent were alliances the main cause of the First World War?",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "How alliances spread the war",
+              "keywords": [
+                "alliance"
+              ]
+            },
+            {
+              "point": "Another cause",
+              "keywords": [
+                "nationalism",
+                "militarism",
+                "imperialism"
+              ]
+            },
+            {
+              "point": "A judgement",
+              "keywords": [
+                "main",
+                "most important"
+              ]
+            }
+          ],
+          "modelAnswer": "The alliance system turned a local conflict into a wider war, because an attack on one country drew in its partners. However, nationalism in the Balkans started the crisis, and militarism meant that army plans were ready to be used quickly. I would argue that alliances explain why the war spread, but they were not the main reason why it began."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Between the wars and the rise of dictators",
+      "summary": "The peace treaties, the Great Depression and why some democracies collapsed.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "The Treaty of Versailles (1919) made Germany accept blame for the war, pay reparations, lose land and cut its army.",
+        "The League of Nations was set up to keep peace, but the USA never joined and it had no army of its own.",
+        "The Wall Street Crash of 1929 led to the Great Depression, with mass unemployment in many countries.",
+        "Mussolini became Italy's prime minister in 1922. Hitler became Chancellor of Germany in January 1933 and soon removed other parties and freedoms.",
+        "Dictators used propaganda, secret police, terror and the control of education and media.",
+        "In the USSR, Stalin ruled through five-year plans, forced collective farming and purges, which led to millions of deaths."
+      ],
+      "definitions": [
+        [
+          "Reparations",
+          "Payments made by a defeated country for war damage."
+        ],
+        [
+          "Dictatorship",
+          "Rule by one person or group with almost total power."
+        ],
+        [
+          "Propaganda",
+          "Information, often one-sided or false, used to shape what people think."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which was a term of the Treaty of Versailles?",
+          "options": [
+            "Germany gained Poland",
+            "Germany joined the USSR",
+            "Germany's army was limited to 100 000 men",
+            "France paid Germany"
+          ],
+          "answer": 2,
+          "explanation": "The treaty also took land and demanded reparations."
+        },
+        {
+          "q": "How did the Depression help Hitler?",
+          "options": [
+            "It made Germany rich",
+            "It ended all political parties",
+            "It made the League stronger",
+            "Unemployed people wanted a radical change"
+          ],
+          "answer": 3,
+          "explanation": "Nazi votes rose sharply after 1929."
+        },
+        {
+          "q": "When did Hitler become Chancellor?",
+          "options": [
+            "1919",
+            "1933",
+            "1929",
+            "1939"
+          ],
+          "answer": 1,
+          "explanation": "He was appointed in January 1933."
+        },
+        {
+          "q": "What was a weakness of the League of Nations?",
+          "options": [
+            "It had too many soldiers",
+            "It was led by the USA",
+            "It met in secret",
+            "It had no army of its own"
+          ],
+          "answer": 3,
+          "explanation": "It depended on members to act."
+        }
+      ],
+      "flashcards": [
+        [
+          "What was the 'war guilt' clause?",
+          "The article that made Germany accept responsibility for the war."
+        ],
+        [
+          "What was hyperinflation?",
+          "Prices rising so fast that money loses its value, as in Germany in 1923."
+        ],
+        [
+          "Who led Italy from 1922?",
+          "Benito Mussolini"
+        ],
+        [
+          "What was collectivisation?",
+          "Stalin's policy of forcing small farms into large state-controlled ones."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain two reasons why Hitler was able to come to power in Germany.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Economic reason",
+              "keywords": [
+                "unemploy",
+                "depression"
+              ]
+            },
+            {
+              "point": "Treaty or weakness of government",
+              "keywords": [
+                "versailles",
+                "weimar"
+              ]
+            },
+            {
+              "point": "How the Nazis used it",
+              "keywords": [
+                "promised",
+                "propaganda"
+              ]
+            }
+          ],
+          "modelAnswer": "The Great Depression left about six million Germans unemployed, and many lost trust in the Weimar government. Many people were also angry about the Treaty of Versailles. Hitler promised jobs and a strong Germany, and Nazi propaganda spread this message widely."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: The Second World War and the Holocaust",
+      "summary": "The main turning points of the war, genocide and the creation of the UN.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "The war in Europe began when Germany invaded Poland on 1 September 1939. Policies of appeasement had failed to stop Hitler.",
+        "In 1941 Germany invaded the USSR, and Japan attacked Pearl Harbor, which brought the USA into the war.",
+        "Turning points include Midway (1942), Stalingrad (1942 to 1943) and the Normandy landings (6 June 1944).",
+        "In the Holocaust, the Nazis and their collaborators murdered six million Jews. They also killed millions of others, including Roma, disabled people and Soviet prisoners of war.",
+        "Germany surrendered in May 1945. Japan surrendered in August, after atomic bombs were dropped on Hiroshima and Nagasaki and the USSR declared war on Japan.",
+        "The United Nations was founded in 1945 to protect peace. The Genocide Convention followed in 1948."
+      ],
+      "definitions": [
+        [
+          "Appeasement",
+          "Giving in to some demands of an aggressive country in the hope of avoiding war."
+        ],
+        [
+          "Holocaust",
+          "The murder of six million Jews by Nazi Germany and its collaborators."
+        ],
+        [
+          "Genocide",
+          "Acts intended to destroy a national, ethnic, racial or religious group."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which event began the war in Europe?",
+          "options": [
+            "Pearl Harbor",
+            "The invasion of Poland",
+            "The Battle of Britain",
+            "The fall of Berlin"
+          ],
+          "answer": 1,
+          "explanation": "Britain and France declared war two days later."
+        },
+        {
+          "q": "Why was Stalingrad a turning point?",
+          "options": [
+            "Japan surrendered",
+            "The USA joined the war",
+            "France was defeated",
+            "Germany lost an army and began to retreat in the east"
+          ],
+          "answer": 3,
+          "explanation": "After it the Soviet army mostly advanced."
+        },
+        {
+          "q": "How many Jews were murdered in the Holocaust?",
+          "options": [
+            "six million",
+            "six hundred thousand",
+            "sixty thousand",
+            "one million"
+          ],
+          "answer": 0,
+          "explanation": "This figure is supported by Nazi records, census data and other evidence."
+        },
+        {
+          "q": "Which organisation was founded in 1945?",
+          "options": [
+            "The League of Nations",
+            "The United Nations",
+            "NATO",
+            "The European Union"
+          ],
+          "answer": 1,
+          "explanation": "It replaced the League of Nations."
+        }
+      ],
+      "flashcards": [
+        [
+          "When was D-Day?",
+          "6 June 1944"
+        ],
+        [
+          "What was the Munich Agreement of 1938?",
+          "A deal that let Germany take the Sudetenland from Czechoslovakia."
+        ],
+        [
+          "What were the Nuremberg Trials?",
+          "Trials of leading Nazis for war crimes and crimes against humanity."
+        ],
+        [
+          "What is antisemitism?",
+          "Hatred of or prejudice against Jews."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain why the policy of appeasement is criticised, and one reason why leaders chose it.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Let Hitler grow stronger",
+              "keywords": [
+                "stronger"
+              ]
+            },
+            {
+              "point": "Example",
+              "keywords": [
+                "sudetenland",
+                "rhineland",
+                "austria"
+              ]
+            },
+            {
+              "point": "Reason for choosing it",
+              "keywords": [
+                "avoid",
+                "first world war"
+              ]
+            }
+          ],
+          "modelAnswer": "Appeasement is criticised because it let Hitler grow stronger. For example, he took the Sudetenland in 1938 without a fight, and then the rest of Czech lands. However, leaders remembered the First World War, and they and many voters wanted to avoid another one. Britain also needed time to rearm."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: The Cold War",
+      "summary": "The rivalry between the USA and the USSR from the 1940s to 1991.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "After 1945 the USA and USSR disagreed about politics, economics and the future of Europe. The USA supported capitalism and democracy. The USSR was a communist one-party state.",
+        "It was called 'cold' because the two never fought each other directly in open war. They used alliances (NATO and the Warsaw Pact), spying, propaganda, an arms race and a space race.",
+        "They supported different sides in wars elsewhere, such as Korea, Vietnam and Afghanistan.",
+        "The Cuban Missile Crisis of October 1962 brought the world close to nuclear war.",
+        "The Berlin Wall stood from 1961 to 1989. The USSR broke up in December 1991, and 15 states became independent, including Azerbaijan."
+      ],
+      "definitions": [
+        [
+          "Cold War",
+          "The rivalry between the USA and USSR and their allies from the 1940s to 1991."
+        ],
+        [
+          "Containment",
+          "The US policy of stopping communism from spreading."
+        ],
+        [
+          "Proxy war",
+          "A war in which larger powers support opposing sides without fighting each other directly."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What was NATO?",
+          "options": [
+            "A Soviet spy agency",
+            "A trade company",
+            "A space mission",
+            "A military alliance of the USA and its allies"
+          ],
+          "answer": 3,
+          "explanation": "It was founded in 1949."
+        },
+        {
+          "q": "When did the Berlin Wall fall?",
+          "options": [
+            "1961",
+            "1975",
+            "1989",
+            "1991"
+          ],
+          "answer": 2,
+          "explanation": "It was opened on 9 November 1989."
+        },
+        {
+          "q": "Which event brought the superpowers closest to nuclear war?",
+          "options": [
+            "The Moon landing",
+            "The Cuban Missile Crisis",
+            "The Marshall Plan",
+            "The Korean armistice"
+          ],
+          "answer": 1,
+          "explanation": "Soviet missiles in Cuba led to a 13-day crisis in 1962."
+        },
+        {
+          "q": "Why is the Vietnam War often called a proxy war?",
+          "options": [
+            "The superpowers backed opposite sides",
+            "Nobody took part",
+            "It was fought with computers",
+            "It lasted one day"
+          ],
+          "answer": 0,
+          "explanation": "The USSR and China supported the North, and the USA fought for the South."
+        }
+      ],
+      "flashcards": [
+        [
+          "What was the Marshall Plan?",
+          "US economic aid to rebuild Western Europe."
+        ],
+        [
+          "What was the 'Iron Curtain'?",
+          "The division between communist Eastern Europe and the West."
+        ],
+        [
+          "Who led the USSR from 1985 to 1991?",
+          "Mikhail Gorbachev"
+        ],
+        [
+          "What does glasnost mean?",
+          "Openness."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain two reasons why the Cold War ended.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Soviet economic problems",
+              "keywords": [
+                "econom"
+              ]
+            },
+            {
+              "point": "Gorbachev's reforms",
+              "keywords": [
+                "gorbachev"
+              ]
+            },
+            {
+              "point": "Protest in Eastern Europe",
+              "keywords": [
+                "eastern europe",
+                "protest"
+              ]
+            }
+          ],
+          "modelAnswer": "The Soviet economy was weak, and the arms race and the war in Afghanistan cost too much. Gorbachev introduced reforms and chose not to use force to keep control. Mass protest then ended communist rule across Eastern Europe in 1989, and the USSR itself broke up in 1991."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Development and inequality",
+      "summary": "Measuring how well people live, and why some places are poorer than others.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "GDP per capita is the value of goods and services produced divided by population. It says nothing about how income is shared.",
+        "The Human Development Index (HDI) combines life expectancy, education and income. It runs from 0 to 1.",
+        "Other measures include infant mortality, literacy and access to clean water.",
+        "Causes of uneven development include colonial history, conflict, debt, climate, trade rules and poor government.",
+        "Ways to reduce the gap include fair trade, aid, investment, debt relief, microfinance and educating girls.",
+        "The UN set 17 Sustainable Development Goals in 2015, to be met by 2030."
+      ],
+      "definitions": [
+        [
+          "HDI",
+          "A measure of development that combines life expectancy, education and income."
+        ],
+        [
+          "GDP per capita",
+          "The total value of a country's output in a year divided by its population."
+        ],
+        [
+          "Fair trade",
+          "Trade that gives producers a better and more stable price."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What three things does HDI combine?",
+          "options": [
+            "Life expectancy, education and income",
+            "Area, climate and population",
+            "Exports, imports and debt",
+            "Army, police and courts"
+          ],
+          "answer": 0,
+          "explanation": "It is broader than income alone."
+        },
+        {
+          "q": "A country has a GDP of $90 billion and 15 million people. What is its GDP per capita?",
+          "options": [
+            "$600",
+            "$6000",
+            "$60 000",
+            "$1350"
+          ],
+          "answer": 1,
+          "explanation": "90 000 million ÷ 15 million = 6000."
+        },
+        {
+          "q": "Why can GDP per capita mislead?",
+          "options": [
+            "It counts people",
+            "It is measured each year",
+            "It hides how income is shared",
+            "It uses money"
+          ],
+          "answer": 2,
+          "explanation": "A few rich people can raise the average."
+        },
+        {
+          "q": "How many Sustainable Development Goals are there?",
+          "options": [
+            "8",
+            "10",
+            "30",
+            "17"
+          ],
+          "answer": 3,
+          "explanation": "They were agreed by UN members in 2015."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is infant mortality?",
+          "The number of babies who die before age one for every 1000 live births."
+        ],
+        [
+          "What is microfinance?",
+          "Small loans to people who cannot use ordinary banks."
+        ],
+        [
+          "What is bilateral aid?",
+          "Aid from one government to another."
+        ],
+        [
+          "Highest possible HDI value?",
+          "The highest value is 1."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain why HDI may give a better picture of development than GDP per capita. Give one limit of HDI.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Includes health and education",
+              "keywords": [
+                "health",
+                "life expectancy"
+              ]
+            },
+            {
+              "point": "Includes education",
+              "keywords": [
+                "education"
+              ]
+            },
+            {
+              "point": "Limit",
+              "keywords": [
+                "average",
+                "inequality",
+                "does not show"
+              ]
+            }
+          ],
+          "modelAnswer": "HDI looks at life expectancy and education as well as income, so it shows whether money is improving people's lives. However, it is still an average, so it does not show inequality between regions, or between men and women."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Evaluating sources with OPVL",
+      "summary": "Judging how useful and reliable a source is for a certain question.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "OPVL stands for origin, purpose, value and limitations.",
+        "Origin: who made it, when, where and what type of source is it? Purpose: why was it made and for whom?",
+        "Value: what can it tell us about this question because of its origin and purpose?",
+        "Limitation: what does it leave out or distort because of its origin and purpose?",
+        "A biased source can still be very useful, because it shows what its maker wanted people to believe.",
+        "Always link the value and the limits to the question you are studying."
+      ],
+      "definitions": [
+        [
+          "Origin",
+          "Who created a source, and when and where."
+        ],
+        [
+          "Limitation",
+          "A reason why a source cannot fully answer a question."
+        ],
+        [
+          "Reliability",
+          "How far a source can be trusted to be accurate."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What does the P in OPVL stand for?",
+          "options": [
+            "Place",
+            "Purpose",
+            "Period",
+            "Proof"
+          ],
+          "answer": 1,
+          "explanation": "It asks why the source was made."
+        },
+        {
+          "q": "A 1936 Nazi poster shows happy workers. What is it most useful for?",
+          "options": [
+            "How all workers felt",
+            "What the Nazis wanted people to believe",
+            "Exact wage levels",
+            "Life in Britain"
+          ],
+          "answer": 1,
+          "explanation": "It is propaganda, so it shows a message and not the facts."
+        },
+        {
+          "q": "Which statement is a strong limitation?",
+          "options": [
+            "The diary covers only one soldier's view of one day",
+            "It is old",
+            "It is biased",
+            "It is a diary"
+          ],
+          "answer": 0,
+          "explanation": "It explains exactly what is missing."
+        },
+        {
+          "q": "Is a primary source always more reliable than a secondary one?",
+          "options": [
+            "Yes, always",
+            "No, primary sources are always false",
+            "No, it depends on the source and question",
+            "Yes, if it is a photo"
+          ],
+          "answer": 2,
+          "explanation": "Someone who was there may be mistaken or lying."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does the V stand for?",
+          "Value"
+        ],
+        [
+          "What is corroboration?",
+          "Checking whether other sources agree."
+        ],
+        [
+          "Why does the date of a source matter?",
+          "It shows how close to the event it is and what its maker could have known."
+        ],
+        [
+          "Can biased sources be useful?",
+          "Yes. They show attitudes and aims."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A general writes his memoirs 20 years after a war. Evaluate their value and limitations for a study of a battle that he led.",
+          "marks": 4,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Value from origin",
+              "keywords": [
+                "took part",
+                "led"
+              ]
+            },
+            {
+              "point": "Purpose may distort",
+              "keywords": [
+                "reputation"
+              ]
+            },
+            {
+              "point": "Memory or hindsight",
+              "keywords": [
+                "memory",
+                "20 years"
+              ]
+            },
+            {
+              "point": "What is missing",
+              "keywords": [
+                "ordinary soldiers"
+              ]
+            }
+          ],
+          "modelAnswer": "The memoirs are valuable because he led the battle and can explain the decisions behind it. However, he may want to protect his reputation and blame others for failures. After 20 years his memory may also be wrong. The book is unlikely to show what ordinary soldiers went through, so I would compare it with their letters and with army records."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Unit overview",
+      "summary": "A typical MYP 5 individuals and societies year (age 15 to 16) works at a level close to early DP, combining global issues such as migration, conflict and sustainability with a full independent investigation; schools write their own units, so this is a typical example.",
+      "notes": [
+        "Content usually centres on global issues: conflict and cooperation, migration, human rights, governance, climate change and sustainable development.",
+        "Economics strands cover demand and supply, markets, government intervention and the trade-offs behind decisions, often with real data from one country.",
+        "Students plan and carry out a full investigation for Criterion B, including a focused research question, an action plan, varied research methods and an evaluation of the process.",
+        "Source analysis now expects a range of sources judged for origin, purpose, values and limitations, with different perspectives and their implications interpreted rather than just named.",
+        "Some schools enter students for the optional MYP eAssessment on-screen examination in individuals and societies, which is based on unseen sources and marked against the same four criteria.",
+        "A typical unit might be 'Who pays for climate change?', with key concept systems, related concepts sustainability and disparity, and global context globalization and sustainability."
+      ],
+      "definitions": [
+        [
+          "Sustainable development",
+          "Meeting the needs of people today without preventing future generations from meeting their own needs."
+        ],
+        [
+          "Globalization",
+          "The growing connection of economies, cultures and politics through trade, technology, travel and migration."
+        ],
+        [
+          "Perspective",
+          "The viewpoint of a person or group, shaped by their interests, position and experience."
+        ]
+      ],
+      "formulas": [
+        "GDP per capita = gross domestic product ÷ total population",
+        "Net migration rate = (immigrants − emigrants) ÷ total population × 1000",
+        "Real change = nominal change adjusted for inflation"
+      ],
+      "mcq": [
+        {
+          "q": "In a market for a normal good, what usually happens to the quantity demanded when the price rises and nothing else changes?",
+          "options": [
+            "It rises",
+            "It falls",
+            "It stays exactly the same",
+            "It falls to zero immediately"
+          ],
+          "answer": 1,
+          "explanation": "The law of demand says quantity demanded falls as price rises, because the good is now dearer compared with alternatives."
+        },
+        {
+          "q": "Which definition of sustainable development matches the one used in MYP units?",
+          "options": [
+            "Economic growth at any cost",
+            "Development that stops all use of natural resources",
+            "Development that meets present needs without preventing future generations from meeting theirs",
+            "Development planned only by national governments"
+          ],
+          "answer": 2,
+          "explanation": "The standard definition balances present needs against the needs of future generations, covering social, economic and environmental dimensions."
+        },
+        {
+          "q": "Which of these is the clearest research question for a Criterion B investigation?",
+          "options": [
+            "To what extent has tourism changed employment in one Alpine town since 2000?",
+            "Why is tourism good?",
+            "Tourism in Europe",
+            "Should people travel?"
+          ],
+          "answer": 0,
+          "explanation": "It names a place, a time frame and a measurable focus. The others are too broad, too vague or simply a topic rather than a question."
+        },
+        {
+          "q": "Which statement best describes globalization?",
+          "options": [
+            "All countries becoming culturally identical",
+            "The end of national governments",
+            "The movement of people and nothing else",
+            "Economies, cultures and politics becoming more interconnected through trade, technology and migration"
+          ],
+          "answer": 3,
+          "explanation": "Globalization is about rising interconnection. It does not remove governments, and local cultures persist and adapt rather than disappearing."
+        }
+      ],
+      "flashcards": [
+        [
+          "Three dimensions of sustainability?",
+          "Environmental, economic and social, and a sustainable plan has to work for all three."
+        ],
+        [
+          "What makes a research question focused?",
+          "It names the place, the time frame and the specific thing being measured or judged, so the answer can be evidenced."
+        ],
+        [
+          "What does 'to what extent' ask you to do?",
+          "Weigh evidence on both sides and reach a judgment about how far something is true, not just describe it."
+        ],
+        [
+          "Why interpret implications of a perspective?",
+          "Because the top band of Criterion D needs you to say what follows from a viewpoint, for example what it leads that group to argue for or leave out."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Discuss one benefit and one drawback of globalization for a low-income country.",
+          "marks": 4,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Identifies a benefit such as foreign investment, export markets or technology transfer",
+              "keywords": [
+                "investment",
+                "export",
+                "jobs",
+                "technology",
+                "trade"
+              ]
+            },
+            {
+              "point": "Explains how that benefit works, for example jobs and income from factories supplying global firms",
+              "keywords": [
+                "income",
+                "employ",
+                "wages",
+                "grow",
+                "infrastructure"
+              ]
+            },
+            {
+              "point": "Identifies a drawback such as low wages, poor conditions, dependence on one export or environmental damage",
+              "keywords": [
+                "low wages",
+                "conditions",
+                "dependen",
+                "environment",
+                "pollution",
+                "exploit"
+              ]
+            },
+            {
+              "point": "Explains the drawback with a consequence for the country or a named group",
+              "keywords": [
+                "vulnerable",
+                "price falls",
+                "workers",
+                "harm",
+                "damage",
+                "unstable"
+              ]
+            }
+          ],
+          "modelAnswer": "One benefit is foreign investment: global firms build factories where wages are lower, which creates paid work, brings in tax revenue and can transfer skills and technology to local suppliers. That income can fund roads, schools and electricity, so growth spreads beyond the factory gate. One drawback is dependence. If much of the economy rests on one export or on a handful of foreign firms, a fall in world prices or a decision to move production elsewhere can cut jobs very quickly, and governments competing for investment may hold wages down or relax environmental rules. On balance globalization can raise incomes, but the gains are uneven and depend on how much bargaining power the country and its workers have."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Demand, supply and elasticity",
+      "summary": "How markets find a price and why it changes.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "The law of demand says that when price rises, the quantity demanded falls, if everything else stays the same.",
+        "The law of supply says that when price rises, the quantity supplied rises.",
+        "Equilibrium is the price at which the quantity demanded equals the quantity supplied. Above it there is a surplus. Below it there is a shortage.",
+        "A change in price moves you along a curve. Other changes, such as income, tastes, the price of other goods or costs, shift the whole curve.",
+        "Price elasticity of demand (PED) = % change in quantity demanded ÷ % change in price. If its size is above 1, demand is elastic.",
+        "Governments may step in with taxes, subsidies, or maximum and minimum prices."
+      ],
+      "definitions": [
+        [
+          "Equilibrium price",
+          "The price at which quantity demanded equals quantity supplied."
+        ],
+        [
+          "Price elasticity of demand",
+          "How strongly quantity demanded responds to a change in price."
+        ],
+        [
+          "Subsidy",
+          "Money paid by a government to lower costs and encourage production."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "The price of coffee rises. What is likely to happen to demand for tea, a substitute?",
+          "options": [
+            "It increases",
+            "It decreases",
+            "It does not change",
+            "It becomes zero"
+          ],
+          "answer": 0,
+          "explanation": "Some coffee drinkers switch to tea."
+        },
+        {
+          "q": "Price rises by 10% and quantity demanded falls by 5%. What is the size of PED?",
+          "options": [
+            "2",
+            "5",
+            "15",
+            "0.5"
+          ],
+          "answer": 3,
+          "explanation": "5 ÷ 10 = 0.5, so demand is inelastic."
+        },
+        {
+          "q": "What happens if the price is set below equilibrium?",
+          "options": [
+            "A surplus",
+            "No change",
+            "A shortage",
+            "Supply rises"
+          ],
+          "answer": 2,
+          "explanation": "Buyers want more than sellers offer."
+        },
+        {
+          "q": "Which change shifts the supply curve for bread to the right?",
+          "options": [
+            "A higher price of bread",
+            "Cheaper flour",
+            "Higher wages for bakers",
+            "A new tax on bread"
+          ],
+          "answer": 1,
+          "explanation": "Lower costs mean that more is supplied at each price."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does 'ceteris paribus' mean?",
+          "All other things staying the same."
+        ],
+        [
+          "Give an example of complements.",
+          "Printers and ink"
+        ],
+        [
+          "Is demand for basic medicine usually elastic?",
+          "No, it is usually inelastic."
+        ],
+        [
+          "What is a surplus in a market?",
+          "When quantity supplied is greater than quantity demanded."
+        ]
+      ],
+      "free": [
+        {
+          "q": "The government taxes sugary drinks. Explain the likely effect on price and quantity, and why the size of the effect depends on elasticity.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Supply shifts left",
+              "keywords": [
+                "left",
+                "costs"
+              ]
+            },
+            {
+              "point": "Price up, quantity down",
+              "keywords": [
+                "price rises"
+              ]
+            },
+            {
+              "point": "Elasticity",
+              "keywords": [
+                "elastic"
+              ]
+            }
+          ],
+          "modelAnswer": "The tax raises firms' costs, so the supply curve shifts left. The price rises and the quantity bought falls. If demand is elastic, people switch easily to water or juice and the quantity falls a lot. If demand is inelastic, people keep buying, so the tax raises money but changes habits less."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Government, rights and global organisations",
+      "summary": "Types of government, human rights and the work of the UN.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "In a democracy people choose their leaders in free and fair elections, and the law limits what leaders can do. In an authoritarian state power is held by a few, and opposition is limited.",
+        "Separation of powers divides government into the legislature (makes laws), the executive (carries them out) and the judiciary (judges).",
+        "The Universal Declaration of Human Rights was adopted by the UN General Assembly on 10 December 1948. It has 30 articles.",
+        "Rights can conflict. Free speech, for example, may be limited to protect people from harm.",
+        "The UN Security Council has 15 members. Five are permanent and have a veto: China, France, Russia, the UK and the USA.",
+        "Non-governmental organisations (NGOs), such as Amnesty International, watch and report on rights."
+      ],
+      "definitions": [
+        [
+          "Sovereignty",
+          "The right of a state to govern itself without outside control."
+        ],
+        [
+          "Separation of powers",
+          "Dividing government into branches that check each other."
+        ],
+        [
+          "Veto",
+          "The power to block a decision alone."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which branch makes laws?",
+          "options": [
+            "The judiciary",
+            "The executive",
+            "The legislature",
+            "The police"
+          ],
+          "answer": 2,
+          "explanation": "A parliament is a legislature."
+        },
+        {
+          "q": "How many permanent members does the UN Security Council have?",
+          "options": [
+            "10",
+            "5",
+            "15",
+            "193"
+          ],
+          "answer": 1,
+          "explanation": "Each of them has a veto."
+        },
+        {
+          "q": "When was the Universal Declaration of Human Rights adopted?",
+          "options": [
+            "1948",
+            "1919",
+            "1945",
+            "1989"
+          ],
+          "answer": 0,
+          "explanation": "It was a response to the horrors of the Second World War."
+        },
+        {
+          "q": "What is an NGO?",
+          "options": [
+            "A type of election",
+            "A national army",
+            "A branch of the UN Security Council",
+            "An organisation independent of government"
+          ],
+          "answer": 3,
+          "explanation": "Examples are Amnesty International and Médecins Sans Frontières."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does 'rule of law' mean?",
+          "Everyone, including leaders, must obey the law."
+        ],
+        [
+          "How many articles does the UDHR have?",
+          "30 articles"
+        ],
+        [
+          "What is a sanction?",
+          "A penalty, such as a trade ban, used to put pressure on a state."
+        ],
+        [
+          "What is civil society?",
+          "Groups outside government and business, such as charities and unions."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Discuss one strength and one weakness of the UN in protecting human rights.",
+          "marks": 3,
+          "commandTerm": "Discuss",
+          "markScheme": [
+            {
+              "point": "Strength",
+              "keywords": [
+                "standards",
+                "aid",
+                "peacekeep"
+              ]
+            },
+            {
+              "point": "Weakness",
+              "keywords": [
+                "veto",
+                "sovereign"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "overall"
+              ]
+            }
+          ],
+          "modelAnswer": "The UN sets shared standards such as the Universal Declaration, and it sends aid and peacekeepers. However, one permanent member can use its veto to block action, and states can say that criticism breaks their sovereignty. Overall, the UN is important for setting rules, but it is weak when powerful states disagree."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Migration in a connected world",
+      "summary": "Why people move, the effects on both countries, and the difference between migrants and refugees.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Migration can be voluntary or forced, internal or international, temporary or permanent.",
+        "Causes can be economic, social, political or environmental. Obstacles between the two places include cost, distance, language and visa rules.",
+        "The host country may gain workers, skills, taxes and culture. It may also face pressure on housing and services.",
+        "The country of origin may receive remittances, but it can lose skilled workers, which is called brain drain.",
+        "A refugee has crossed a border because of a well-founded fear of persecution. The 1951 Refugee Convention protects refugees from being sent back to danger.",
+        "Look at the data. Most refugees live in countries near their own, and not in the richest countries."
+      ],
+      "definitions": [
+        [
+          "Remittances",
+          "Money sent home by people working abroad."
+        ],
+        [
+          "Brain drain",
+          "The loss of skilled workers who move to another country."
+        ],
+        [
+          "Refugee",
+          "A person who has left their country because of a well-founded fear of persecution."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is forced migration?",
+          "options": [
+            "Moving for a better job",
+            "Retiring to the coast",
+            "Studying abroad",
+            "Fleeing a civil war"
+          ],
+          "answer": 3,
+          "explanation": "The person has little choice."
+        },
+        {
+          "q": "Which effect helps the country of origin?",
+          "options": [
+            "Brain drain",
+            "Remittances",
+            "Fewer young workers",
+            "Separated families"
+          ],
+          "answer": 1,
+          "explanation": "Money sent home supports families and local shops."
+        },
+        {
+          "q": "What must a person have done to be a refugee under the 1951 Convention?",
+          "options": [
+            "Found a job",
+            "Learned a new language",
+            "Crossed an international border",
+            "Moved within a city"
+          ],
+          "answer": 2,
+          "explanation": "People who flee inside their own country are internally displaced."
+        },
+        {
+          "q": "Net migration is −20 000 in a year. What does this mean?",
+          "options": [
+            "More people arrived than left",
+            "Nobody moved",
+            "More people left than arrived",
+            "The birth rate fell"
+          ],
+          "answer": 2,
+          "explanation": "Net migration is arrivals minus departures."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is an internally displaced person?",
+          "Someone forced to flee their home who stays inside their country."
+        ],
+        [
+          "What is an asylum seeker?",
+          "Someone who has asked for protection and is waiting for a decision."
+        ],
+        [
+          "What is a diaspora?",
+          "A community living outside its homeland."
+        ],
+        [
+          "Give an environmental push factor.",
+          "Drought, flooding or rising seas"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Evaluate the effects of the emigration of young workers on their country of origin.",
+          "marks": 3,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Benefit",
+              "keywords": [
+                "remittances"
+              ]
+            },
+            {
+              "point": "Cost",
+              "keywords": [
+                "brain drain",
+                "skilled"
+              ]
+            },
+            {
+              "point": "Judgement",
+              "keywords": [
+                "overall",
+                "depends"
+              ]
+            }
+          ],
+          "modelAnswer": "Remittances can pay for food, school and small businesses, and there may be less competition for jobs. However, the country loses skilled people such as nurses whom it paid to train. Overall, the effect depends on who leaves and whether they come back or invest at home."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Climate change and sustainable development",
+      "summary": "Causes, effects and responses, and why agreement is hard.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Burning fossil fuels, clearing forests and some farming add greenhouse gases, which trap more heat.",
+        "The global average temperature is already more than 1 °C above the level of 1850 to 1900.",
+        "Effects include melting ice, rising seas, stronger heatwaves and changes to rain. Poorer countries often emit less but suffer more.",
+        "Mitigation cuts the causes, for example with renewable energy. Adaptation prepares for the effects, for example with sea walls.",
+        "Under the Paris Agreement of 2015 countries aim to keep warming well below 2 °C and to try to limit it to 1.5 °C.",
+        "Sustainable development meets the needs of today without stopping future generations from meeting theirs. It balances environment, society and economy."
+      ],
+      "definitions": [
+        [
+          "Mitigation",
+          "Action to reduce the causes of climate change."
+        ],
+        [
+          "Adaptation",
+          "Changing how we live to cope with the effects of climate change."
+        ],
+        [
+          "Carbon footprint",
+          "The greenhouse gases that a person, product or country is responsible for."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is an example of adaptation?",
+          "options": [
+            "Closing a coal power station",
+            "Planting crops that survive drought",
+            "Taxing petrol",
+            "Building wind farms"
+          ],
+          "answer": 1,
+          "explanation": "It copes with an effect. The others reduce the cause."
+        },
+        {
+          "q": "What was agreed in Paris in 2015?",
+          "options": [
+            "To keep warming well below 2 °C",
+            "To ban all cars",
+            "To end world trade",
+            "To move coastal cities"
+          ],
+          "answer": 0,
+          "explanation": "Countries also agreed to try for 1.5 °C."
+        },
+        {
+          "q": "Why is climate change called a question of fairness?",
+          "options": [
+            "Every country emits the same",
+            "It affects only rich countries",
+            "It is not caused by people",
+            "Those who caused least are often hit hardest"
+          ],
+          "answer": 3,
+          "explanation": "This is often called climate justice."
+        },
+        {
+          "q": "What are the three parts of sustainability?",
+          "options": [
+            "Water, air, land",
+            "Past, present, future",
+            "Environment, society, economy",
+            "Local, national, global"
+          ],
+          "answer": 2,
+          "explanation": "A good plan has to balance all three."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name two greenhouse gases.",
+          "Carbon dioxide and methane"
+        ],
+        [
+          "What does 'net zero' mean?",
+          "Greenhouse gases added are balanced by those removed."
+        ],
+        [
+          "What is a carbon tax?",
+          "A charge on fuels or activities that release carbon dioxide."
+        ],
+        [
+          "Give one example of mitigation.",
+          "Replacing coal with solar power"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Compare mitigation and adaptation, and explain why countries need both.",
+          "marks": 3,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Mitigation reduces causes",
+              "keywords": [
+                "mitigation"
+              ]
+            },
+            {
+              "point": "Adaptation deals with effects",
+              "keywords": [
+                "adaptation"
+              ]
+            },
+            {
+              "point": "Why both",
+              "keywords": [
+                "both"
+              ]
+            }
+          ],
+          "modelAnswer": "Mitigation cuts greenhouse gases, for example by replacing coal with wind power. Adaptation reduces harm from changes that are already happening, for example with flood defences. Countries need both, because some warming has already happened, but without mitigation the effects would in time become too severe to adapt to."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Running your own investigation",
+      "summary": "From a focused research question to a conclusion supported by evidence.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A good research question is focused, arguable and possible to answer in the time you have. It names a place, a time or a group.",
+        "Make an action plan with tasks, dates and the sources you need.",
+        "Use both qualitative data (words, opinions) and quantitative data (numbers).",
+        "A sample should represent the whole group. Random, systematic and stratified sampling help to avoid bias.",
+        "Ethics matter. Ask for consent, protect privacy and do no harm.",
+        "Finish by answering the question, saying how strong the evidence is, and explaining what you would improve. Reference every source."
+      ],
+      "definitions": [
+        [
+          "Research question",
+          "A focused question that guides an investigation."
+        ],
+        [
+          "Qualitative data",
+          "Information in words or images that describes qualities or opinions."
+        ],
+        [
+          "Sampling",
+          "Choosing part of a group to represent the whole group."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is the best research question?",
+          "options": [
+            "What is tourism?",
+            "How did tourism change jobs in Sheki between 2010 and 2020?",
+            "Is tourism good?",
+            "Tell me about Sheki"
+          ],
+          "answer": 1,
+          "explanation": "It names a topic, a place and a time, and it can be answered with evidence."
+        },
+        {
+          "q": "Which data is quantitative?",
+          "options": [
+            "Visitors felt welcome",
+            "The square looked busy",
+            "A shopkeeper told a story",
+            "42% of visitors came by bus"
+          ],
+          "answer": 3,
+          "explanation": "It is a number."
+        },
+        {
+          "q": "You survey only your friends about school food. What is the main problem?",
+          "options": [
+            "The sample may not represent the school",
+            "There is too much data",
+            "It is unethical to ask friends",
+            "Surveys can't be used at school"
+          ],
+          "answer": 0,
+          "explanation": "Friends may have similar views."
+        },
+        {
+          "q": "What must you do before you interview someone?",
+          "options": [
+            "Get their consent",
+            "Write the conclusion",
+            "Publish their address",
+            "Tell them what to say"
+          ],
+          "answer": 0,
+          "explanation": "This is a basic rule of ethics."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is a hypothesis?",
+          "A prediction that can be tested with evidence."
+        ],
+        [
+          "What is stratified sampling?",
+          "Choosing people in proportion to the groups in the population."
+        ],
+        [
+          "What is a bibliography?",
+          "A list of all the sources you have used."
+        ],
+        [
+          "What does 'triangulate' mean?",
+          "To check a finding with different kinds of evidence."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Improve the question 'Is social media bad?' and outline how you would investigate it.",
+          "marks": 4,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Focused question",
+              "keywords": [
+                "how"
+              ]
+            },
+            {
+              "point": "Method",
+              "keywords": [
+                "survey",
+                "interview"
+              ]
+            },
+            {
+              "point": "Sampling",
+              "keywords": [
+                "sample"
+              ]
+            },
+            {
+              "point": "Ethics or limits",
+              "keywords": [
+                "consent",
+                "anonymous"
+              ]
+            }
+          ],
+          "modelAnswer": "A better question is: how does daily time on social media affect the sleep of MYP 5 students at one school? I would give an anonymous survey to a random sample of 40 students and interview five of them. I would ask for consent first. I would compare hours online with hours of sleep on a scatter graph, and I would point out that a link does not prove a cause."
+        }
+      ]
+    },
+    {
+      "name": "Criterion A",
+      "summary": "Criterion A, Knowing and understanding, assesses how well you use subject terminology and show knowledge and understanding of content and concepts through developed descriptions, explanations and examples.",
+      "notes": [
+        "The two strands in MYP year 5 are: use a wide range of terminology in context; and demonstrate knowledge and understanding of subject-specific content and concepts through developed descriptions, explanations and examples.",
+        "Band 1 to 2: limited relevant terminology and basic knowledge shown through minimal descriptions or examples. Band 3 to 4: some terminology used accurately and satisfactory descriptions, explanations and examples.",
+        "Band 5 to 6: considerable relevant terminology used accurately and appropriately, with substantial knowledge shown through accurate descriptions, explanations and examples.",
+        "Band 7 to 8: a wide range of terminology used consistently and effectively, and excellent knowledge shown through thorough, accurate descriptions, explanations and examples.",
+        "Criterion A is often assessed by tests, structured questions or written responses rather than by the full investigation, which is Criterion B.",
+        "To score highly, use the right technical terms in your own sentences rather than defining them separately, and support every explanation with a specific example, including a place, date or figure."
+      ],
+      "definitions": [
+        [
+          "Terminology",
+          "The subject's technical vocabulary, such as urbanisation, inflation, sovereignty or causation, used correctly in context."
+        ],
+        [
+          "Developed explanation",
+          "An answer that gives reasons and links them to the question, not just a statement of what happened."
+        ],
+        [
+          "Specific example",
+          "Evidence tied to a named place, person, date or figure rather than a general claim."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the title of Criterion A in MYP individuals and societies?",
+          "options": [
+            "Investigating",
+            "Knowing and understanding",
+            "Communicating",
+            "Thinking critically"
+          ],
+          "answer": 1,
+          "explanation": "A is Knowing and understanding, B is Investigating, C is Communicating and D is Thinking critically."
+        },
+        {
+          "q": "How many strands does Criterion A have in MYP year 5?",
+          "options": [
+            "Four",
+            "Three",
+            "Five",
+            "Two"
+          ],
+          "answer": 3,
+          "explanation": "Criterion A has two strands: the use of terminology, and knowledge and understanding of content and concepts."
+        },
+        {
+          "q": "Which answer best shows band 7 to 8 work in Criterion A?",
+          "options": [
+            "A thorough, accurate explanation that uses subject terms correctly and is supported by specific examples",
+            "A list of names and dates with no detail",
+            "A general description with one vague example",
+            "A definition copied from the glossary"
+          ],
+          "answer": 0,
+          "explanation": "The top band needs thorough, accurate explanation with a wide range of terminology used effectively and precise examples."
+        },
+        {
+          "q": "A student uses some terminology accurately and gives satisfactory descriptions with a few examples. Which band fits best?",
+          "options": [
+            "1 to 2",
+            "7 to 8",
+            "3 to 4",
+            "5 to 6"
+          ],
+          "answer": 2,
+          "explanation": "Some accurate terminology and satisfactory descriptions sit in band 3 to 4. Band 5 to 6 needs considerable terminology and accurate explanations."
+        }
+      ],
+      "flashcards": [
+        [
+          "Two strands of Criterion A?",
+          "Use a wide range of terminology in context, and show knowledge and understanding through developed descriptions, explanations and examples."
+        ],
+        [
+          "Quickest way to move from band 3 to 4 up to 5 to 6?",
+          "Add accurate, specific examples and use more of the subject's own vocabulary correctly inside your sentences."
+        ],
+        [
+          "Describe compared with explain?",
+          "Describe says what something is like; explain gives the reasons or causes behind it."
+        ],
+        [
+          "What counts as a concept in this subject group?",
+          "Ideas such as change, causality, globalization, power or sustainability, which units are built around."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A student regularly reaches band 3 to 4 in Criterion A. Explain what the student should change to reach band 7 to 8.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States that a wider range of subject terminology must be used accurately and in context",
+              "keywords": [
+                "terminology",
+                "vocabulary",
+                "terms"
+              ]
+            },
+            {
+              "point": "States that descriptions must become thorough explanations with reasons",
+              "keywords": [
+                "explain",
+                "reason",
+                "because",
+                "thorough",
+                "detail"
+              ]
+            },
+            {
+              "point": "States that specific, accurate examples must support each point",
+              "keywords": [
+                "example",
+                "specific",
+                "named",
+                "date",
+                "figure",
+                "evidence"
+              ]
+            }
+          ],
+          "modelAnswer": "At band 3 to 4 the student uses only some terminology, so the first change is to use the subject's vocabulary consistently and correctly inside their own sentences, not in a separate glossary. Second, descriptions need to become explanations: each point should give the reason behind it, using because or as a result, so the answer is thorough rather than general. Third, every claim should be anchored to a specific example with a named place, date or figure, since the top band asks for thorough and accurate examples as well as accurate content."
+        }
+      ]
+    },
+    {
+      "name": "Criterion B",
+      "summary": "Criterion B, Investigating, assesses how well you formulate and justify a research question, make and follow an action plan, collect varied and relevant information with suitable methods, and evaluate the process and results.",
+      "notes": [
+        "The four strands in MYP year 5 are: formulate a clear and focused research question and justify its relevance; formulate and effectively follow an action plan; use research methods to collect and record appropriate, varied and relevant information; and evaluate the process and results of the investigation.",
+        "Band 1 to 2: the question is unclear, the plan is limited or not followed, information is limited and the evaluation is minimal. Band 3 to 4: an adequate question with its relevance described, a partial plan and some relevant information.",
+        "Band 5 to 6: a clear and focused question with relevance described, a plan mostly followed, methods that collect often relevant information, and an evaluation of the process and results.",
+        "Band 7 to 8: a clear and focused question whose relevance is justified, a comprehensive action plan followed effectively, appropriate, varied and relevant information, and a thorough evaluation.",
+        "An action plan needs dates, tasks and methods, and it must be revisited: marks come from showing you followed it and from recording changes you made along the way.",
+        "To score highly, keep the question narrow enough to answer with your own data, use at least three different kinds of source, record findings as you go in a research log, and evaluate both the process and the results, not only the final answer."
+      ],
+      "definitions": [
+        [
+          "Research question",
+          "A single focused question, usually naming a place, a time frame and what is being measured or judged."
+        ],
+        [
+          "Action plan",
+          "A dated list of the tasks, methods and sources you will use, written before the research starts and updated as it goes."
+        ],
+        [
+          "Research method",
+          "The way information is gathered, for example a questionnaire, an interview, fieldwork, or the use of statistics and documents."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which of these belongs to Criterion B?",
+          "options": [
+            "Documenting sources using a recognised convention",
+            "Analysing the origin and purpose of sources",
+            "Formulating a clear and focused research question",
+            "Interpreting different perspectives and their implications"
+          ],
+          "answer": 2,
+          "explanation": "The research question is strand i of Criterion B. Documenting sources is Criterion C, while source analysis and perspectives are Criterion D."
+        },
+        {
+          "q": "What does justifying the relevance of a research question mean?",
+          "options": [
+            "Explaining why the question is worth investigating and how it links to the unit's concepts or a real issue",
+            "Saying how long the investigation will take",
+            "Listing the sources you plan to use",
+            "Describing the format of the final product"
+          ],
+          "answer": 0,
+          "explanation": "Justification means giving reasons why the question matters, which is what separates band 7 to 8 from the lower bands that only describe relevance."
+        },
+        {
+          "q": "Which set of sources would best count as varied information?",
+          "options": [
+            "Two websites about the same event",
+            "Two textbooks by the same author",
+            "Three news articles from one newspaper",
+            "A questionnaire, census data and a news report"
+          ],
+          "answer": 3,
+          "explanation": "Varied means different types of source and different methods, which also lets you cross-check what each one claims."
+        },
+        {
+          "q": "When and how should the process of the investigation be evaluated?",
+          "options": [
+            "Only if the results turned out wrong",
+            "At the end, commenting on what worked, what did not and what you would change next time",
+            "Before the research question is written",
+            "Never, because it is covered by Criterion C"
+          ],
+          "answer": 1,
+          "explanation": "Strand iv asks for an evaluation of both the process and the results, so you reflect on the method as well as on what you found."
+        }
+      ],
+      "flashcards": [
+        [
+          "Four strands of Criterion B?",
+          "Formulate and justify a research question; formulate and follow an action plan; collect varied, relevant information; evaluate the process and results."
+        ],
+        [
+          "What makes an action plan 'comprehensive'?",
+          "Dated tasks, named methods and sources, and space to record changes, so a reader can see how the research actually ran."
+        ],
+        [
+          "Why keep a research log?",
+          "It records what you found and when, which is the evidence that you followed the plan and lets you evaluate the process honestly."
+        ],
+        [
+          "Common reason students lose marks in Criterion B?",
+          "A question that is too broad to answer with their own evidence, or a plan written at the end instead of followed during the work."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Formulate a clear and focused research question for an investigation into tourism in a local area, and justify its relevance.",
+          "marks": 3,
+          "commandTerm": "Formulate",
+          "markScheme": [
+            {
+              "point": "Gives a question that names a place and a measurable focus",
+              "keywords": [
+                "to what extent",
+                "how has",
+                "how far",
+                "in [place]",
+                "since"
+              ]
+            },
+            {
+              "point": "Includes a time frame or comparison that makes the question answerable",
+              "keywords": [
+                "since",
+                "between",
+                "compared",
+                "over the last",
+                "20"
+              ]
+            },
+            {
+              "point": "Justifies relevance by linking the question to a real issue or a key concept",
+              "keywords": [
+                "because",
+                "matters",
+                "concept",
+                "issue",
+                "decision",
+                "local people"
+              ]
+            }
+          ],
+          "modelAnswer": "Research question: to what extent has the growth of short-stay holiday rentals since 2015 affected housing costs for residents in my town? It names one place, one measurable factor and a clear time frame, so it can be answered with local rental data and a questionnaire. The question is relevant because the council is currently deciding whether to limit holiday lets, and it links directly to the key concept of change and the related concept of disparity, since the costs and benefits of tourism fall on different groups."
+        }
+      ]
+    },
+    {
+      "name": "Criterion C",
+      "summary": "Criterion C, Communicating, assesses how well you communicate information and ideas in a style suited to the audience and purpose, structure your work for the required format, and document sources using a recognised convention.",
+      "notes": [
+        "The three strands in MYP year 5 are: communicate information and ideas effectively using an appropriate style for the audience and purpose; structure information and ideas in a way appropriate to the specified format; and document sources of information using a recognised convention.",
+        "Band 1 to 2: limited communication, limited structure and limited documentation of sources. Band 3 to 4: somewhat effective communication, some structure and sources sometimes documented.",
+        "Band 5 to 6: accurate communication in a mostly appropriate style, work mostly structured for the format, and sources often documented using a recognised convention.",
+        "Band 7 to 8: effective and accurate communication in a completely appropriate style, a structure that fits the format exactly, and sources documented consistently using a recognised convention.",
+        "The specified format matters: a report needs headings, an essay needs linked paragraphs and a presentation needs a spoken register, and marks are lost for using the wrong shape of answer.",
+        "To score highly, pick one referencing style and use it for every source both in the text and in the list at the end, keep to the word or time limit, and label every map, graph and table with a title and source."
+      ],
+      "definitions": [
+        [
+          "Audience",
+          "The person or group the work is written or spoken for, which sets how formal and how technical the language should be."
+        ],
+        [
+          "Recognised convention",
+          "An established referencing style such as MLA, APA, Chicago or Harvard, used consistently throughout."
+        ],
+        [
+          "In-text citation",
+          "A short reference in the body of the work pointing to the full entry in the reference list."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which of these tasks is assessed under Criterion C?",
+          "options": [
+            "Evaluating the origin of a source",
+            "Following an action plan",
+            "Explaining a concept with examples",
+            "Documenting sources using a recognised convention"
+          ],
+          "answer": 3,
+          "explanation": "Documenting sources is strand iii of Criterion C. Source evaluation is D, action plans are B and explaining concepts is A."
+        },
+        {
+          "q": "What does an appropriate style mean in Criterion C?",
+          "options": [
+            "Writing as much as possible",
+            "Matching language and tone to the audience and purpose, for example a formal report or a spoken presentation",
+            "Using as many technical terms as you can fit in",
+            "Always writing in the first person"
+          ],
+          "answer": 1,
+          "explanation": "Style is about fit: the register, vocabulary and layout should suit who the work is for and what it is for."
+        },
+        {
+          "q": "Which structure best suits a formal research report?",
+          "options": [
+            "An introduction, clearly organised sections with headings, a conclusion and a reference list",
+            "One long unbroken paragraph",
+            "Bullet points only, with no introduction",
+            "A list of sources followed by unlabelled notes"
+          ],
+          "answer": 0,
+          "explanation": "A report is expected to be signposted with headings and to end with a conclusion and references, which is what 'appropriate to the specified format' means."
+        },
+        {
+          "q": "A student writes accurately in a mostly suitable style, organises the work mostly appropriately and often references sources correctly. Which band fits best?",
+          "options": [
+            "1 to 2",
+            "3 to 4",
+            "5 to 6",
+            "7 to 8"
+          ],
+          "answer": 2,
+          "explanation": "The words mostly and often match band 5 to 6. Band 7 to 8 needs a completely appropriate style and consistent referencing."
+        }
+      ],
+      "flashcards": [
+        [
+          "Three strands of Criterion C?",
+          "Communicate effectively in an appropriate style; structure the work for the specified format; document sources using a recognised convention."
+        ],
+        [
+          "Which word lifts documentation to band 7 to 8?",
+          "Consistently: every source referenced in the same recognised style, in the text and in the list."
+        ],
+        [
+          "What must go with every graph or map?",
+          "A title, labelled axes or a key, units, and the source of the data."
+        ],
+        [
+          "Why does format matter for the mark?",
+          "The strand asks for a structure appropriate to the specified format, so an essay submitted as bullet points loses marks even if the content is right."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain why documenting sources is assessed in Criterion C, and describe two things a student must do to document sources well.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Explains that referencing shows academic honesty and lets a reader check the evidence",
+              "keywords": [
+                "honest",
+                "plagiar",
+                "check",
+                "trace",
+                "credit"
+              ]
+            },
+            {
+              "point": "States that one recognised style must be used consistently",
+              "keywords": [
+                "MLA",
+                "APA",
+                "Harvard",
+                "Chicago",
+                "consistent",
+                "same style"
+              ]
+            },
+            {
+              "point": "States that sources must appear both in the text and in a full reference list",
+              "keywords": [
+                "in-text",
+                "in the text",
+                "reference list",
+                "bibliography",
+                "both"
+              ]
+            }
+          ],
+          "modelAnswer": "Documenting sources is part of Criterion C because communicating well includes showing where ideas came from: it credits the original writer, keeps the work academically honest and lets a reader trace and check the evidence. First, the student must choose one recognised convention, such as MLA or APA, and use it for every source rather than mixing formats. Second, each source must appear twice: as a short in-text citation at the point it is used, and in full in the reference list at the end, so nothing used in the work is left unrecorded."
+        }
+      ]
+    },
+    {
+      "name": "Criterion D",
+      "summary": "Criterion D, Thinking critically, assesses how well you discuss concepts and issues, synthesize information into well-supported arguments, analyse and evaluate sources for origin, purpose, values and limitations, and interpret different perspectives and their implications.",
+      "notes": [
+        "The four strands in MYP year 5 are: discuss concepts, issues, models, visual representation and theories; synthesize information to make valid, well-supported arguments; analyse and evaluate a range of sources or data in terms of origin and purpose, recognising values and limitations; and interpret different perspectives and their implications.",
+        "Band 1 to 2: discussion barely begins, information is summarised rather than combined, origin and purpose are identified for few sources and few perspectives are named.",
+        "Band 3 to 4: discussion with limited detail, some adequate arguments, source analysis that recognises some values and limitations, and interpretation of some implications of different perspectives.",
+        "Band 5 to 6: detailed discussion, valid arguments built by synthesizing information, effective analysis of a range of sources that usually recognises values and limitations, and interpretation of perspectives and their implications.",
+        "Band 7 to 8: a completed detailed discussion, valid and well-supported arguments, effective analysis of a range of sources that consistently recognises values and limitations, and thorough interpretation of a range of perspectives and their implications.",
+        "To score highly, judge values and limitations from the origin and purpose rather than calling a source biased, weave evidence from several sources into one argument instead of listing them in turn, and say what each perspective leads its holder to argue for."
+      ],
+      "definitions": [
+        [
+          "Synthesize",
+          "To combine evidence from several sources into a single supported argument rather than summarising each in turn."
+        ],
+        [
+          "Origin and purpose",
+          "Who made a source, when and where, and why it was made and for whom; both are used to judge values and limitations."
+        ],
+        [
+          "Implication",
+          "What follows from a perspective or a finding, for example the policy a group would support or the evidence they would downplay."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the title of Criterion D in MYP individuals and societies?",
+          "options": [
+            "Thinking critically",
+            "Reflecting on the impacts of science",
+            "Investigating",
+            "Knowing and understanding"
+          ],
+          "answer": 0,
+          "explanation": "Criterion D here is Thinking critically. Reflecting on the impacts of science is the sciences Criterion D."
+        },
+        {
+          "q": "What does analysing a source's origin and purpose involve?",
+          "options": [
+            "Counting how many sources agree with each other",
+            "Summarising what the source says",
+            "Asking who produced it, when and why, then judging what that makes it useful for and what it cannot show",
+            "Checking the spelling and grammar of the source"
+          ],
+          "answer": 2,
+          "explanation": "Values and limitations follow from origin and purpose, which is why a label such as 'biased' on its own earns little credit."
+        },
+        {
+          "q": "What does synthesize mean in Criterion D?",
+          "options": [
+            "Repeat what each source says one after another",
+            "Combine evidence from several sources into one supported argument",
+            "Pick the single best source and use only that",
+            "Rewrite a source in simpler words"
+          ],
+          "answer": 1,
+          "explanation": "Synthesis means weaving sources together to support a claim, which is what turns summary into argument."
+        },
+        {
+          "q": "Which sentence shows interpretation of a perspective and its implications?",
+          "options": [
+            "Source A was written in 1945",
+            "Many people disagreed with the policy",
+            "The author of Source B is a journalist",
+            "A factory owner would stress profits and jobs, which suggests the report understates the harm to workers"
+          ],
+          "answer": 3,
+          "explanation": "It names the viewpoint, explains what that viewpoint leads the writer to emphasise, and draws out what this means for the reliability of the account."
+        }
+      ],
+      "flashcards": [
+        [
+          "Four strands of Criterion D?",
+          "Discuss concepts and issues; synthesize information into valid arguments; analyse and evaluate sources for origin, purpose, values and limitations; interpret perspectives and their implications."
+        ],
+        [
+          "Why is calling a source 'biased' not enough?",
+          "The strand asks for values and limitations drawn from origin and purpose, so you must say what the source is still useful for, not only what is wrong with it."
+        ],
+        [
+          "Summary compared with synthesis?",
+          "Summary retells each source separately; synthesis uses several sources together to support one argument."
+        ],
+        [
+          "Which word lifts source analysis to band 7 to 8?",
+          "Consistently: values and limitations recognised for a range of sources, not just for one or two."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A national leader's public speech explaining why their country went to war is used as a source. Analyse the values and limitations of this source, referring to its origin and purpose.",
+          "marks": 4,
+          "commandTerm": "Analyse",
+          "markScheme": [
+            {
+              "point": "Identifies the origin, a speech by the leader at the time, made in public",
+              "keywords": [
+                "origin",
+                "leader",
+                "at the time",
+                "public",
+                "speech"
+              ]
+            },
+            {
+              "point": "Identifies the purpose as justifying the war and winning support",
+              "keywords": [
+                "purpose",
+                "justify",
+                "persuade",
+                "support",
+                "rally"
+              ]
+            },
+            {
+              "point": "Gives a value, such as showing the official reasons given and how the government wanted the war understood",
+              "keywords": [
+                "official",
+                "value",
+                "reasons given",
+                "useful",
+                "government view"
+              ]
+            },
+            {
+              "point": "Gives a limitation, such as the omission of real motives or the need to cross-check with other sources",
+              "keywords": [
+                "limitation",
+                "omit",
+                "leave out",
+                "one-sided",
+                "cross-check",
+                "other sources"
+              ]
+            }
+          ],
+          "modelAnswer": "The source originates from the leader of the country at the moment war began, and it was delivered in public, so it reflects what the government chose to say at the time. Its purpose was to justify the decision and to win the support of citizens and allies, which shapes everything in it. Its value is that it shows the official case for the war and the language the government used to make that case persuasive, which is strong evidence about state propaganda and public messaging. Its limitation is that a speech intended to persuade will leave out motives such as economic interest or military calculation, so claims about the real causes of the war would need checking against cabinet records, diplomatic documents and accounts written by opponents."
+        }
+      ]
+    }
+  ]
+}

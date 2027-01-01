@@ -1,0 +1,458 @@
+{
+ "also": [],
+ "questions": [
+  {
+   "topic": "2.4 Motivation and demotivation",
+   "title": "Staff who leave a call centre",
+   "context": "Ringway is a call centre with 200 staff, and 90 of them left last year. Staff read from a fixed script, their breaks are timed, pay hasn't changed for three years and nobody has been promoted to team leader.",
+   "parts": [
+    {
+     "q": "Define the term labour turnover.",
+     "marks": 2,
+     "commandTerm": "Define",
+     "points": [
+      "The rate at which staff leave a business",
+      "In a given time, usually as a percentage of the average number of staff"
+     ],
+     "modelAnswer": "The percentage of a business's staff who leave in a given time, usually a year."
+    },
+    {
+     "q": "Explain, using one motivation theory, two reasons why staff at Ringway may be demotivated.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Names a theory and uses it correctly",
+      "First reason from the text, such as low pay or the timer on breaks",
+      "Second reason from the text, such as repetitive calls or no chance of promotion",
+      "Links both reasons to the theory, for example hygiene factors and motivators"
+     ],
+     "modelAnswer": "In Herzberg's theory, poor hygiene factors make people dissatisfied. At Ringway breaks are timed and pay hasn't changed in three years, and both are hygiene factors. The theory also says that people are motivated by achievement, responsibility and growth. The calls follow a fixed script and nobody has been promoted, so these motivators are missing."
+    },
+    {
+     "q": "Discuss whether Ringway should bring in performance-related pay.",
+     "marks": 6,
+     "commandTerm": "Discuss",
+     "points": [
+      "Explains performance-related pay",
+      "For: rewards effort, and may raise the number of problems solved",
+      "Against: staff may rush calls, so quality falls",
+      "Against: doesn't change the boring work or the lack of promotion",
+      "Refers to the information about Ringway, not only to theory",
+      "A judgement, perhaps with a better or an extra method such as job enrichment"
+     ],
+     "modelAnswer": "Performance-related pay links part of a person's pay to their results. It could raise effort at Ringway, where pay hasn't changed for three years, and it would reward the best staff. But if it's based on the number of calls, staff may rush customers and quality will fall. It also doesn't deal with the fixed script or the lack of promotion. Ringway would probably gain more from a normal pay rise together with job enrichment, such as letting experienced staff solve problems without a script, and could later add a bonus based on how satisfied customers are."
+    }
+   ]
+  },
+  {
+   "topic": "3.5 Profitability and liquidity ratio analysis",
+   "title": "Two years at a furniture shop",
+   "table": {
+    "head": [
+     "This year (thousand dollars)",
+     "Amount"
+    ],
+    "rows": [
+     [
+      "Sales revenue",
+      "600"
+     ],
+     [
+      "Gross profit",
+      "150"
+     ],
+     [
+      "Profit before interest and tax",
+      "60"
+     ],
+     [
+      "Current assets",
+      "90"
+     ],
+     [
+      "of which stock",
+      "40"
+     ],
+     [
+      "Current liabilities",
+      "60"
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "q": "Calculate for this year (i) the gross profit margin, (ii) the profit margin and (iii) the current ratio.",
+     "marks": 3,
+     "commandTerm": "Calculate",
+     "points": [
+      "(i) 25%",
+      "(ii) 10%",
+      "(iii) 1.5"
+     ],
+     "modelAnswer": "(i) 150 ÷ 600 × 100 = 25%. (ii) 60 ÷ 600 × 100 = 10%. (iii) 90 ÷ 60 = 1.5."
+    },
+    {
+     "q": "Calculate the acid test (quick) ratio for this year.",
+     "marks": 1,
+     "commandTerm": "Calculate",
+     "points": [
+      "0.83"
+     ],
+     "modelAnswer": "(90 − 40) ÷ 60 = 0.83."
+    },
+    {
+     "q": "Last year the gross profit margin was 32% and the profit margin was 10%. Comment on what may have happened.",
+     "marks": 3,
+     "commandTerm": "Comment",
+     "points": [
+      "Gross profit margin fell, so the cost of sales rose or prices fell",
+      "The profit margin didn't change, so expenses must have fallen compared with sales",
+      "Suggests a sensible cause, such as a discount or a dearer supplier, with lower rent or fewer staff"
+     ],
+     "modelAnswer": "The gross profit margin fell from 32% to 25%, so the goods cost more to buy or the shop cut its prices. The profit margin stayed at 10%, so other expenses must have fallen as a share of sales, for example because of lower rent or fewer staff."
+    },
+    {
+     "q": "Explain two ways in which the shop could improve its liquidity.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "A method, such as selling old stock at a discount",
+      "How it raises cash or lowers current liabilities",
+      "A second method, such as asking suppliers for more time or using a long-term loan",
+      "How it improves liquidity"
+     ],
+     "modelAnswer": "The shop could sell slow-moving stock at a discount. Stock isn't counted in the acid test, so turning it into cash raises that ratio. It could also replace its overdraft with a long-term loan, which lowers current liabilities, so both ratios rise."
+    }
+   ]
+  },
+  {
+   "topic": "3.7 Cash flow",
+   "title": "An ice cream business in spring",
+   "table": {
+    "head": [
+     "Thousand dollars",
+     "March",
+     "April",
+     "May"
+    ],
+    "rows": [
+     [
+      "Cash inflow",
+      "20",
+      "25",
+      "40"
+     ],
+     [
+      "Cash outflow",
+      "30",
+      "30",
+      "32"
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "q": "The opening balance in March is 5 thousand dollars. Calculate the closing balance for March, April and May.",
+     "marks": 3,
+     "commandTerm": "Calculate",
+     "points": [
+      "March: −5",
+      "April: −10",
+      "May: −2 (thousand dollars)"
+     ],
+     "modelAnswer": "March: 5 + 20 − 30 = −5. April: −5 + 25 − 30 = −10. May: −10 + 40 − 32 = −2. All are in thousands of dollars."
+    },
+    {
+     "q": "Explain how a profitable business can run out of cash.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Profit counts sales when they are made, not when the cash arrives",
+      "Cash can be tied up in stock or equipment, or bills may be due before customers pay"
+     ],
+     "modelAnswer": "Sales count towards profit when they are made, but customers may pay later. If wages and suppliers must be paid first, the business can run out of cash although it makes a profit."
+    },
+    {
+     "q": "Explain two ways in which the business could deal with the negative balances.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "A suitable method, such as an overdraft",
+      "Why it suits a short, seasonal problem, or its cost",
+      "A second method, such as delaying payments or leasing the new freezer",
+      "How it changes the cash flow in these months"
+     ],
+     "modelAnswer": "It could agree an overdraft of at least 10 thousand dollars. That suits a shortage of a few months, although interest is charged. It could also ask suppliers for 60 days to pay, which moves some outflows from March and April to the summer, when more cash comes in."
+    },
+    {
+     "q": "Comment on how useful this forecast is.",
+     "marks": 2,
+     "commandTerm": "Comment",
+     "points": [
+      "It warns the owner early, so finance can be arranged",
+      "It's only an estimate: weather or prices could change the numbers"
+     ],
+     "modelAnswer": "It shows the shortage before it happens, so the owner has time to arrange finance. But it's based on estimates, and a cold spring could make sales much lower."
+    }
+   ]
+  },
+  {
+   "topic": "3.8 Investment appraisal",
+   "title": "A new oven for a bakery",
+   "context": "A bakery may buy an oven for 120 thousand dollars, with a bank loan at 6% interest. The oven would last 5 years and have no value at the end.",
+   "table": {
+    "head": [
+     "Year",
+     "Net cash flow (thousand dollars)"
+    ],
+    "rows": [
+     [
+      "1",
+      "30"
+     ],
+     [
+      "2",
+      "30"
+     ],
+     [
+      "3",
+      "40"
+     ],
+     [
+      "4",
+      "40"
+     ],
+     [
+      "5",
+      "40"
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "q": "Calculate the payback period.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "100 thousand dollars is paid back after 3 years, so 20 is left",
+      "3 years and 6 months"
+     ],
+     "modelAnswer": "After three years 30 + 30 + 40 = 100 thousand dollars has been paid back. The other 20 takes 20 ÷ 40 of year 4, which is 6 months. The payback period is 3 years and 6 months."
+    },
+    {
+     "q": "Calculate the average rate of return (ARR).",
+     "marks": 3,
+     "commandTerm": "Calculate",
+     "points": [
+      "Total profit = 180 − 120 = 60 thousand dollars",
+      "Average per year = 12 thousand dollars",
+      "10%"
+     ],
+     "modelAnswer": "Total net cash flow is 180, so the total profit is 180 − 120 = 60 thousand dollars. That is 60 ÷ 5 = 12 a year. ARR = 12 ÷ 120 × 100 = 10%."
+    },
+    {
+     "q": "Explain one advantage and one disadvantage of using the payback period.",
+     "marks": 2,
+     "commandTerm": "Explain",
+     "points": [
+      "Advantage: simple, or shows how soon the cash is back",
+      "Disadvantage: ignores the cash after payback, or the total profit"
+     ],
+     "modelAnswer": "It's quick to work out and shows how long the cash is at risk. But it ignores everything that happens after payback, so it says nothing about total profit."
+    },
+    {
+     "q": "Discuss whether the bakery should buy the oven.",
+     "marks": 5,
+     "commandTerm": "Discuss",
+     "points": [
+      "Uses the payback period and compares it with the life of the oven or the loan",
+      "Uses the ARR and compares it with another rate, such as the 6% interest on the loan",
+      "Considers how certain the forecasts are",
+      "Considers something that isn't a number, such as quality, training or the environment",
+      "A judgement"
+     ],
+     "modelAnswer": "The ARR of 10% is above the 6% the bakery pays on its loan, so the oven looks worth buying. It pays for itself in 3 years and 6 months, within its life of 5 years. But most of the profit comes in the last years, when forecasts are least certain, and a new competitor could lower sales. The oven also uses less energy and bakes more evenly, which could bring in customers. The bakery should buy it if it has enough cash to manage the first three years."
+    }
+   ]
+  },
+  {
+   "topic": "4.5 The seven Ps of the marketing mix",
+   "title": "A gym that wants students",
+   "context": "FitBox is a small gym near a university. It's nearly empty between 10 am and 4 pm, and only 5% of its members are students.",
+   "parts": [
+    {
+     "q": "List the three Ps that are added to the first four for a service.",
+     "marks": 3,
+     "commandTerm": "List",
+     "points": [
+      "People",
+      "Processes",
+      "Physical evidence"
+     ],
+     "modelAnswer": "People, processes and physical evidence."
+    },
+    {
+     "q": "Explain two pricing methods the gym could use to attract students.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "A suitable method, such as penetration pricing",
+      "How it would work for this gym",
+      "A second method, such as price discrimination with a student price",
+      "How it would work for this gym"
+     ],
+     "modelAnswer": "It could use penetration pricing, with a low price for the first three months to win members quickly, and raise it later. It could also use price discrimination: a student price for the empty hours between 10 am and 4 pm, which fills the gym without lowering the price for people with jobs."
+    },
+    {
+     "q": "Recommend a promotion plan for the gym with a small budget.",
+     "marks": 6,
+     "commandTerm": "Recommend",
+     "points": [
+      "Suggests suitable below the line or social media promotion",
+      "Explains why it fits students",
+      "Suggests a second method, such as a deal with a university or bringing a friend for free",
+      "Takes the small budget into account",
+      "Considers a limit or a risk",
+      "A clear recommendation that is explained"
+     ],
+     "modelAnswer": "The gym should put most of its budget into short videos on social media, because students use it every day and it costs far less than television. Members could bring a friend for free one day a week, as friends' advice is trusted and the cost is small when the gym is quiet. A stand at the university in the first week of term would reach many students at once. Videos need new ideas each week, so someone on the staff needs time for them. I recommend the free friend day first, because it costs least and shows people the gym itself."
+    }
+   ]
+  },
+  {
+   "topic": "5.4 Location",
+   "title": "Moving a toy factory",
+   "context": "A toy company employs 150 people in a small town and sells its toys as safe and made at home. Rivals with lower prices are taking its customers. It may move to a country where wages are a third of those at home and where sales of toys are growing fast.",
+   "parts": [
+    {
+     "q": "Define the term offshoring.",
+     "marks": 2,
+     "commandTerm": "Define",
+     "points": [
+      "Moving part of a business's activity to another country",
+      "Done by the business itself or by another firm there"
+     ],
+     "modelAnswer": "Moving some of a business's activities, such as production, to another country, either in its own site or through another firm."
+    },
+    {
+     "q": "Explain two advantages for the toy company of moving production to the country with lower wages.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Lower wages reduce the cost of each toy",
+      "So prices can fall or the profit margin can rise",
+      "Closer to new customers or raw materials there, or help from the government",
+      "Linked to a clear benefit for the company"
+     ],
+     "modelAnswer": "Wages there are a third of those at home, so each toy costs less to make and the company can cut its price or raise its margin. The new factory is also near a fast-growing market, so delivery to those customers is faster and cheaper."
+    },
+    {
+     "q": "Discuss whether the company should move its production.",
+     "marks": 6,
+     "commandTerm": "Discuss",
+     "points": [
+      "Benefit: lower costs, with a use of the information",
+      "Drawback: job losses at home, or harm to its image",
+      "Drawback: quality is harder to control, or delivery takes longer",
+      "Effects on different stakeholders",
+      "Another choice, such as reshoring part of the work, or machines at home",
+      "A judgement based on the company's aims"
+     ],
+     "modelAnswer": "Lower wages would cut costs a lot, which matters because cheaper rivals are taking its customers. But the company sells its toys as safe and made at home. Moving could damage that image and make quality harder to check, and 150 people would lose their jobs in a small town. It could keep its best-known toys at home and make only the simplest ones abroad. That keeps the brand and still lowers average costs, so it's a better choice than moving everything."
+    }
+   ]
+  },
+  {
+   "topic": "5.5 Break-even analysis",
+   "title": "Selling printed T-shirts",
+   "context": "A business prints T-shirts. Each one sells for 10 dollars and has a variable cost of 4 dollars. Fixed costs are 12 000 dollars a month.",
+   "parts": [
+    {
+     "q": "Calculate the break-even quantity for one month.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "12 000 ÷ (10 − 4)",
+      "2 000 T-shirts"
+     ],
+     "modelAnswer": "The contribution of each T-shirt is 10 − 4 = 6 dollars. 12 000 ÷ 6 = 2 000 T-shirts."
+    },
+    {
+     "q": "The business sells 3 000 T-shirts a month. Calculate its margin of safety and its profit.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "1 000 T-shirts",
+      "6 000 dollars"
+     ],
+     "modelAnswer": "Margin of safety: 3 000 − 2 000 = 1 000 T-shirts. Profit: 3 000 × 6 − 12 000 = 6 000 dollars."
+    },
+    {
+     "q": "The owner may cut the price to 9 dollars. Calculate the quantity needed to make the same profit as before.",
+     "marks": 2,
+     "commandTerm": "Calculate",
+     "points": [
+      "(12 000 + 6 000) ÷ (9 − 4)",
+      "3 600 T-shirts"
+     ],
+     "modelAnswer": "The contribution falls to 5 dollars. (12 000 + 6 000) ÷ 5 = 3 600 T-shirts."
+    },
+    {
+     "q": "Explain two limits of break-even analysis for this business.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "It assumes that every T-shirt made is sold",
+      "Unsold T-shirts would lower the profit",
+      "It assumes that price and variable cost stay the same",
+      "In fact a big order of plain T-shirts may be cheaper, or large customers may ask for a discount"
+     ],
+     "modelAnswer": "It assumes that all T-shirts made are sold. If a design isn't popular, some stay in stock and the real profit is lower. It also assumes that the price and the variable cost for each T-shirt never change, but a large order of plain T-shirts may be cheaper and big customers may ask for a discount."
+    }
+   ]
+  },
+  {
+   "topic": "1.5 Growth and evolution",
+   "title": "A coffee chain wants to grow",
+   "context": "Bean There is a chain of 20 coffee shops known for its quality and friendly service. It has large bank loans. A rival with 20 self-service shops is for sale.",
+   "parts": [
+    {
+     "q": "Distinguish between internal (organic) and external growth.",
+     "marks": 2,
+     "commandTerm": "Distinguish",
+     "points": [
+      "Internal: the business grows by itself, for example by opening more shops",
+      "External: it grows by joining with or buying another business"
+     ],
+     "modelAnswer": "Internal growth means a business grows with its own activities, such as opening shops. External growth means it joins with or takes over another business."
+    },
+    {
+     "q": "Explain two economies of scale that the chain could gain as it grows.",
+     "marks": 4,
+     "commandTerm": "Explain",
+     "points": [
+      "Purchasing: discounts for buying more coffee",
+      "Lowers the cost of each cup",
+      "A second one, such as marketing, financial, managerial or technical",
+      "Explained for a coffee chain"
+     ],
+     "modelAnswer": "A bigger chain buys more coffee beans, so suppliers give it discounts and each cup costs less. It can also spread the cost of one advertising campaign over 40 shops instead of 20, so the marketing cost for each shop is lower."
+    },
+    {
+     "q": "Discuss whether the chain should grow by franchising or by buying its rival.",
+     "marks": 6,
+     "commandTerm": "Discuss",
+     "points": [
+      "Franchising: grows fast with other people's money",
+      "Franchising: less control, and one bad shop can harm the brand",
+      "Buying the rival: quick gain of shops and customers, with one competitor fewer",
+      "Buying the rival: expensive, and two cultures may clash",
+      "Refers to the information about the chain",
+      "A judgement"
+     ],
+     "modelAnswer": "Franchising would let the chain grow with little money of its own, which matters because it already has large loans, and owners who invest their own money work hard. But it loses some control, and one badly run shop could harm its name for quality. Buying the rival would double its size at once and remove a competitor, but it needs more borrowing, and the rival's staff are used to a self-service style. With its present debt, franchising is the safer choice, as long as the chain trains and checks its franchisees."
+    }
+   ]
+  }
+ ]
+}

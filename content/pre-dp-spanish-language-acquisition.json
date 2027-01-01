@@ -1,0 +1,846 @@
+{
+  "slug": "pre-dp-spanish-language-acquisition",
+  "name": "Spanish (Language Acquisition)",
+  "description": "The four units of the school's Pre-DP Spanish course. The notes are in English with Spanish examples, and the writing tasks are in Spanish.",
+  "level": "Pre-DP",
+  "officialUrl": "https://www.ibo.org/programmes/diploma-programme/curriculum/language-acquisition/",
+  "topics": [
+    {
+      "name": "1. Identities",
+      "summary": "Saying who you are in Spanish: nationality, family, personality, looks and daily routine, with agreement, articles, reflexive verbs and object pronouns.",
+      "syllabus": "School plan: unit 1. Starts week 4 of August, 9 weeks.",
+      "notes": [
+        "Use ser for identity, origin, profession and character: Soy Leyla, soy azerbaiyana, soy simpática. Use tener for age: tengo quince años (literally 'I have fifteen years').",
+        "Nouns are masculine or feminine. The definite articles are el, la, los, las, and the indefinite articles are un, una, unos, unas. Some nouns break the pattern: el problema, la mano.",
+        "Adjectives agree with the noun in gender and number: un chico alto, una chica alta, unos chicos altos, unas chicas altas. Adjectives ending in -e or most consonants change only for the plural: inteligente, inteligentes.",
+        "Nationalities start with a small letter. Those that end in a consonant add -a in the feminine: español, española; inglés, inglesa.",
+        "Reflexive verbs describe routines: me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan. Some change their stem: me despierto, me acuesto, me visto.",
+        "Direct object pronouns are me, te, lo, la, nos, os, los, las: ¿Ves a María? Sí, la veo. Indirect object pronouns are me, te, le, nos, os, les: Le escribo a mi abuela.",
+        "When both pronouns come together, the indirect one goes first, and le or les becomes se: Le doy el libro a Ana becomes Se lo doy.",
+        "In many Spanish-speaking countries people use two surnames, usually the first surname of each parent. Compare this with how names work in your own culture.",
+        "Say how things are alike or different with más... que, menos... que and tan... como: Mi hermano es más alto que yo."
+      ],
+      "definitions": [
+        [
+          "Concordancia",
+          "Agreement: articles and adjectives match the noun in gender and number."
+        ],
+        [
+          "Reflexive verb",
+          "A verb used with me, te, se, nos or os because the action comes back to the subject, such as levantarse."
+        ],
+        [
+          "Direct object pronoun",
+          "A word that replaces the person or thing that receives the action: lo, la, los, las."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Choose the correct sentence.",
+          "options": [
+            "Soy quince años.",
+            "Tengo quince años.",
+            "Estoy quince años.",
+            "Hago quince años viejo."
+          ],
+          "answer": 1,
+          "explanation": "Spanish uses tener for age."
+        },
+        {
+          "q": "Complete: 'Mis hermanas son muy ___.'",
+          "options": [
+            "simpáticas",
+            "simpático",
+            "simpática",
+            "simpáticos"
+          ],
+          "answer": 0,
+          "explanation": "Hermanas is feminine plural, so the adjective is simpáticas."
+        },
+        {
+          "q": "Complete: 'Nosotros ___ a las siete.'",
+          "options": [
+            "se levantan",
+            "levantamos nos",
+            "me levanto",
+            "nos levantamos"
+          ],
+          "answer": 3,
+          "explanation": "The reflexive pronoun for nosotros is nos, and it goes before the verb."
+        },
+        {
+          "q": "Replace the object: 'Leo el libro.'",
+          "options": [
+            "La leo.",
+            "Le leo.",
+            "Lo leo.",
+            "Leo lo."
+          ],
+          "answer": 2,
+          "explanation": "El libro is masculine singular and a direct object, so use lo before the verb."
+        },
+        {
+          "q": "Which is the correct way to say 'I give it (el libro) to Ana'?",
+          "options": [
+            "Le lo doy.",
+            "Se lo doy.",
+            "Lo le doy.",
+            "La se doy."
+          ],
+          "answer": 1,
+          "explanation": "The indirect pronoun comes first, and le changes to se before lo."
+        },
+        {
+          "q": "Which article goes with 'problema'?",
+          "options": [
+            "el",
+            "la",
+            "una",
+            "las"
+          ],
+          "answer": 0,
+          "explanation": "Problema ends in -a but is masculine: el problema, un problema."
+        }
+      ],
+      "flashcards": [
+        [
+          "How do you say 'I get up'?",
+          "Me levanto"
+        ],
+        [
+          "Feminine of inglés?",
+          "Inglesa (no accent)"
+        ],
+        [
+          "Which verb gives origin: ser or estar?",
+          "Ser: Soy de Bakú."
+        ],
+        [
+          "What are the indirect object pronouns?",
+          "Me, te, le, nos, os, les."
+        ],
+        [
+          "How do you say 'as tall as'?",
+          "Tan alto como, or tan alta como for a feminine noun."
+        ],
+        [
+          "How many surnames do many Spanish speakers use?",
+          "Two, usually one from each parent."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a short text in Spanish to introduce yourself. Include your name, age, nationality and two adjectives.",
+          "marks": 4,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Gives a name",
+              "keywords": [
+                "me llamo",
+                "soy "
+              ]
+            },
+            {
+              "point": "Gives an age with tener",
+              "keywords": [
+                "tengo"
+              ]
+            },
+            {
+              "point": "Gives nationality or origin",
+              "keywords": [
+                "soy de",
+                "azerbaiyan",
+                "nacionalidad"
+              ]
+            },
+            {
+              "point": "Uses adjectives of character or appearance",
+              "keywords": [
+                "alto",
+                "alta",
+                "simpátic",
+                "inteligente",
+                "trabajador",
+                "divertid",
+                "tranquil"
+              ]
+            }
+          ],
+          "modelAnswer": "Hola, me llamo Leyla y tengo quince años. Soy de Bakú y soy azerbaiyana. Soy alta, simpática y un poco tímida."
+        },
+        {
+          "q": "Describe your morning routine in Spanish with at least three reflexive verbs.",
+          "marks": 4,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Uses me despierto or me levanto",
+              "keywords": [
+                "me despierto",
+                "me levanto"
+              ]
+            },
+            {
+              "point": "Uses a second reflexive verb",
+              "keywords": [
+                "me ducho",
+                "me lavo",
+                "me visto"
+              ]
+            },
+            {
+              "point": "Gives a time",
+              "keywords": [
+                "a las",
+                "a la una"
+              ]
+            },
+            {
+              "point": "Puts the actions in order",
+              "keywords": [
+                "primero",
+                "luego",
+                "después",
+                "por último"
+              ]
+            }
+          ],
+          "modelAnswer": "Primero me despierto a las siete y me levanto enseguida. Luego me ducho y me visto. Después desayuno con mi familia y, por último, voy al colegio a las ocho."
+        }
+      ]
+    },
+    {
+      "name": "2. Experience",
+      "summary": "Talking about yourself, your interests and your plans, using the present tense, key verbs, gustar and ir a, and turning it into profiles and interviews.",
+      "syllabus": "School plan: unit 2. Starts week 1 of November, 12 weeks.",
+      "notes": [
+        "Regular present endings: hablar gives hablo, hablas, habla, hablamos, habláis, hablan. Comer gives como, comes, come, comemos, coméis, comen. Vivir gives vivo, vives, vive, vivimos, vivís, viven.",
+        "Ser is for what something is: identity, origin, character. Estar is for place and for how someone is at the moment: Estoy en casa, estoy cansado. An exception is events, which use ser: La fiesta es en mi casa.",
+        "Learn these irregular forms: soy, estoy, tengo, voy, hago, salgo. Tener also appears in fixed phrases: tengo hambre, tengo sed, tengo sueño, tengo frío.",
+        "Gustar works backwards: the thing you like is the subject. Me gusta el cine (one thing), me gustan los deportes (several), me gusta bailar (a verb).",
+        "Tener que + infinitive says what you have to do: Tengo que estudiar. Ir a + infinitive talks about plans: Voy a viajar en verano.",
+        "Llamarse is reflexive: me llamo, te llamas, se llama. In an interview use ¿Cómo te llamas?, ¿De dónde eres?, ¿Dónde vives? and ¿Qué te gusta hacer?",
+        "Question words carry an accent: qué, quién, cómo, dónde, cuándo, cuánto, por qué. Spanish questions open with ¿ and close with ?",
+        "For an identity profile, group your information (who I am, what I like, what I do, what I plan) and join it with también, pero, porque and además.",
+        "For peer feedback, name one thing that works, one mistake with its correction, and one question that would add detail."
+      ],
+      "definitions": [
+        [
+          "Ir a + infinitive",
+          "A way to talk about plans: voy a estudiar means 'I am going to study'."
+        ],
+        [
+          "Tener que + infinitive",
+          "A way to say what someone must do: tengo que salir means 'I have to leave'."
+        ],
+        [
+          "Infinitive",
+          "The basic form of a verb, ending in -ar, -er or -ir."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Complete: 'Me ___ las películas de aventuras.'",
+          "options": [
+            "gusta",
+            "gustan",
+            "gusto",
+            "gustamos"
+          ],
+          "answer": 1,
+          "explanation": "Las películas is plural, so the verb is gustan."
+        },
+        {
+          "q": "Choose the correct sentence: 'I am tired.'",
+          "options": [
+            "Estoy cansada.",
+            "Soy cansada.",
+            "Tengo cansada.",
+            "Hago cansada."
+          ],
+          "answer": 0,
+          "explanation": "Tiredness is how you feel at the moment, so use estar."
+        },
+        {
+          "q": "How do you say 'We are going to travel'?",
+          "options": [
+            "Vamos viajar.",
+            "Vamos a viajamos.",
+            "Somos a viajar.",
+            "Vamos a viajar."
+          ],
+          "answer": 3,
+          "explanation": "Use ir + a + infinitive. The second verb does not change."
+        },
+        {
+          "q": "Which question asks where someone lives?",
+          "options": [
+            "¿De dónde eres?",
+            "¿Cómo te llamas?",
+            "¿Dónde vives?",
+            "¿Cuántos años tienes?"
+          ],
+          "answer": 2,
+          "explanation": "¿De dónde eres? asks where someone is from, which can be a different place."
+        },
+        {
+          "q": "Complete: 'Hoy no salgo porque ___ estudiar.'",
+          "options": [
+            "tengo",
+            "tengo que",
+            "voy",
+            "tengo de"
+          ],
+          "answer": 1,
+          "explanation": "Tener que + infinitive says what you have to do."
+        },
+        {
+          "q": "Which is the correct form: 'you (tú) live'?",
+          "options": [
+            "vives",
+            "vivo",
+            "vive",
+            "vivís"
+          ],
+          "answer": 0,
+          "explanation": "The tú form of an -ir verb ends in -es. Vivís is the vosotros form."
+        }
+      ],
+      "flashcards": [
+        [
+          "Ser or estar: 'La biblioteca ___ cerca'?",
+          "Está, because it gives a place."
+        ],
+        [
+          "How do you say 'I am hungry'?",
+          "Tengo hambre."
+        ],
+        [
+          "Me gusta or me gustan: 'los perros'?",
+          "Me gustan los perros."
+        ],
+        [
+          "What is the yo form of hacer?",
+          "Hago"
+        ],
+        [
+          "How do you say 'I have to leave'?",
+          "Tengo que salir."
+        ],
+        [
+          "What is the difference between 'porque' and '¿por qué?'",
+          "Porque means because. ¿Por qué? means why."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write four questions in Spanish to interview a new classmate about who they are and what they like.",
+          "marks": 4,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Asks for the name",
+              "keywords": [
+                "cómo te llamas"
+              ]
+            },
+            {
+              "point": "Asks about origin or home",
+              "keywords": [
+                "de dónde eres",
+                "dónde vives"
+              ]
+            },
+            {
+              "point": "Asks about likes",
+              "keywords": [
+                "qué te gusta",
+                "te gusta"
+              ]
+            },
+            {
+              "point": "Uses opening question marks",
+              "keywords": [
+                "¿"
+              ]
+            }
+          ],
+          "modelAnswer": "¿Cómo te llamas? ¿De dónde eres? ¿Qué te gusta hacer los fines de semana? ¿Qué vas a hacer en verano?"
+        },
+        {
+          "q": "Write a short profile in Spanish about your interests, one thing you have to do this week and one plan.",
+          "marks": 4,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Uses gustar",
+              "keywords": [
+                "me gusta",
+                "me encanta"
+              ]
+            },
+            {
+              "point": "Uses tener que",
+              "keywords": [
+                "tengo que"
+              ]
+            },
+            {
+              "point": "Uses ir a + infinitive",
+              "keywords": [
+                "voy a",
+                "vamos a"
+              ]
+            },
+            {
+              "point": "Joins ideas with a linker",
+              "keywords": [
+                "porque",
+                "pero",
+                "también",
+                "además"
+              ]
+            }
+          ],
+          "modelAnswer": "Me gusta mucho la música y también me gustan los deportes. Esta semana tengo que estudiar para un examen, pero el sábado voy a tocar la guitarra con mis amigos porque tenemos un concierto."
+        }
+      ]
+    },
+    {
+      "name": "3. Social Organization",
+      "summary": "The Inca, Maya and Aztec civilizations: family, leadership, classes, work and beliefs, told with the Spanish past tenses.",
+      "syllabus": "School plan: unit 3. Starts week 1 of February, 9 weeks.",
+      "notes": [
+        "Los mayas lived in what is now southern Mexico and Central America, in many separate city-states. They had an advanced writing system, studied the sky and used the number zero.",
+        "Los aztecas, or mexicas, built their capital, Tenochtitlan, on a lake where Mexico City stands today. Their leader was the tlatoani. It fell to the Spanish and their local allies in 1521.",
+        "Los incas ruled a long empire in the Andes from their capital, Cusco. Their leader was the Sapa Inca. They built thousands of kilometres of roads and kept records on knotted cords called quipus.",
+        "All three societies had clear classes: rulers and nobles, priests, warriors, craftspeople and merchants, farmers, and people who were not free. In the Inca empire people owed work to the state, called mita.",
+        "Family was the base of society. Children learned work from their parents. Aztec boys went to schools: the calmécac, mainly for nobles, and the telpochcalli for others. Religion linked farming, the sun, rain and maize.",
+        "Pretérito imperfecto describes how things were or what people used to do: Los incas vivían en los Andes y cultivaban patatas. Endings are -aba for -ar verbs and -ía for -er and -ir verbs.",
+        "Pretérito indefinido tells finished events: Los aztecas fundaron Tenochtitlan en 1325. Regular endings are -é, -aste, -ó, -amos, -asteis, -aron and -í, -iste, -ió, -imos, -isteis, -ieron.",
+        "Pretérito perfecto uses haber + participle for a past linked to now: He leído un texto sobre los mayas. Some participles are irregular: visto, hecho, escrito, dicho.",
+        "To support an answer, use Según el texto, ... or El texto dice que ..., then give the detail and explain what it shows."
+      ],
+      "definitions": [
+        [
+          "Pretérito imperfecto",
+          "A past tense for descriptions and habits: vivían, cultivaban."
+        ],
+        [
+          "Pretérito indefinido",
+          "A past tense for finished events at a definite time: fundaron, llegó."
+        ],
+        [
+          "Quipu",
+          "A set of knotted cords that the Incas used to keep records."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which civilization had its capital in Cusco?",
+          "options": [
+            "Los mayas",
+            "Los aztecas",
+            "Los incas",
+            "None of them"
+          ],
+          "answer": 2,
+          "explanation": "Cusco, in today's Peru, was the Inca capital. The Aztec capital was Tenochtitlan."
+        },
+        {
+          "q": "Complete: 'Cada año los mayas ___ maíz.' (habit in the past)",
+          "options": [
+            "cultivaron",
+            "cultivaban",
+            "han cultivado",
+            "cultivan"
+          ],
+          "answer": 1,
+          "explanation": "A repeated action in the past takes the imperfecto."
+        },
+        {
+          "q": "Complete: 'En 1521 Tenochtitlan ___.'",
+          "options": [
+            "cayó",
+            "caía",
+            "ha caído",
+            "cae"
+          ],
+          "answer": 0,
+          "explanation": "A finished event with a date takes the indefinido."
+        },
+        {
+          "q": "Which sentence uses the pretérito perfecto?",
+          "options": [
+            "Los incas construían caminos.",
+            "Los incas construyeron caminos.",
+            "Los incas construyen caminos.",
+            "Esta semana hemos estudiado a los incas."
+          ],
+          "answer": 3,
+          "explanation": "Hemos estudiado is haber + participle and is linked to the present by 'esta semana'."
+        },
+        {
+          "q": "What was the mita?",
+          "options": [
+            "A Maya temple",
+            "An Aztec school",
+            "Work that people owed to the Inca state",
+            "A kind of maize"
+          ],
+          "answer": 2,
+          "explanation": "People gave labour, for example on roads, farms or buildings."
+        },
+        {
+          "q": "Which phrase introduces evidence from a text?",
+          "options": [
+            "Hace mucho tiempo",
+            "Según el texto",
+            "Por ejemplo yo",
+            "Hasta luego"
+          ],
+          "answer": 1,
+          "explanation": "Según el texto means 'according to the text'."
+        }
+      ],
+      "flashcards": [
+        [
+          "What was the Aztec leader called?",
+          "Tlatoani"
+        ],
+        [
+          "What did the Incas use quipus for?",
+          "Keeping records."
+        ],
+        [
+          "Participle of hacer?",
+          "Hecho"
+        ],
+        [
+          "Imperfecto or indefinido: 'Había muchos templos'?",
+          "Imperfecto, because it describes how things were."
+        ],
+        [
+          "Imperfecto of ser, for ellos?",
+          "Eran"
+        ],
+        [
+          "How do you say 'according to'?",
+          "Según"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a short text in Spanish about daily life in one of the three civilizations. Use the imperfecto at least three times.",
+          "marks": 4,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Names the civilization",
+              "keywords": [
+                "incas",
+                "mayas",
+                "aztecas",
+                "mexicas"
+              ]
+            },
+            {
+              "point": "Uses the imperfecto",
+              "keywords": [
+                "vivían",
+                "cultivaban",
+                "trabajaban",
+                "eran",
+                "tenían",
+                "comían"
+              ]
+            },
+            {
+              "point": "Describes work, family or beliefs",
+              "keywords": [
+                "familia",
+                "campo",
+                "dios",
+                "maíz",
+                "patatas",
+                "niños"
+              ]
+            },
+            {
+              "point": "Mentions class or leadership",
+              "keywords": [
+                "nobles",
+                "sapa inca",
+                "tlatoani",
+                "sacerdotes",
+                "clase"
+              ]
+            }
+          ],
+          "modelAnswer": "Los incas vivían en los Andes. Las familias trabajaban en el campo y cultivaban patatas y maíz. Los niños aprendían de sus padres. El Sapa Inca era el líder, y los nobles y los sacerdotes tenían mucho poder."
+        },
+        {
+          "q": "Explain in English when to use the imperfecto and when to use the indefinido, with an example of each in Spanish.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Says that the imperfecto is for descriptions or habits",
+              "keywords": [
+                "habit",
+                "descri",
+                "used to"
+              ]
+            },
+            {
+              "point": "Says that the indefinido is for finished events",
+              "keywords": [
+                "finished",
+                "completed"
+              ]
+            },
+            {
+              "point": "Gives an imperfecto example",
+              "keywords": [
+                "vivían",
+                "cultivaban",
+                "era",
+                "eran",
+                "había",
+                "trabajaban"
+              ]
+            },
+            {
+              "point": "Gives an indefinido example",
+              "keywords": [
+                "fundaron",
+                "construyeron",
+                "llegó",
+                "cayó",
+                "llegaron"
+              ]
+            }
+          ],
+          "modelAnswer": "The imperfecto is for descriptions and habits in the past, such as Los mayas cultivaban maíz. The indefinido is for finished events, often with a date, such as Los aztecas fundaron Tenochtitlan en 1325. In a story, the imperfecto gives the background and the indefinido moves the action forward."
+        }
+      ]
+    },
+    {
+      "name": "4. Sharing the Planet",
+      "summary": "Talking about the environment in Spanish: recycling, energy, water and student projects, with three past tenses and evidence from texts.",
+      "syllabus": "School plan: unit 4. Starts week 3 of April, 9 weeks.",
+      "notes": [
+        "Key words: el medio ambiente, la contaminación, los residuos or la basura, la energía renovable, el agua, el cambio climático, sostenible.",
+        "Key verbs: reciclar, reutilizar, reducir, ahorrar (to save), proteger, apagar (to switch off), desperdiciar (to waste), plantar.",
+        "Give advice with hay que or deber + infinitive: Hay que ahorrar agua. Debemos apagar las luces. Podemos reutilizar las bolsas.",
+        "The word agua is feminine but takes el in the singular: el agua limpia, las aguas limpias.",
+        "Choose the tense by meaning. Perfecto for a past linked to now: Este año hemos plantado veinte árboles. Indefinido for a finished event: El lunes recogimos basura. Imperfecto for how things were: Antes tirábamos todo.",
+        "Time words help you choose: hoy, esta semana, ya, todavía no (perfecto, especially in Spain); ayer, el año pasado, en 2020 (indefinido); antes, siempre, cada día (imperfecto). In much of Latin America the indefinido is also used for recent events.",
+        "When you read about a student project, look for who (quién), what (qué), why (por qué), how (cómo) and the result (el resultado).",
+        "When you write, give your opinion (creo que, en mi opinión), a reason (porque), evidence (según el texto, por ejemplo) and a suggestion (deberíamos)."
+      ],
+      "definitions": [
+        [
+          "El medio ambiente",
+          "The environment."
+        ],
+        [
+          "Ahorrar",
+          "To save or use less of something, such as water, energy or money."
+        ],
+        [
+          "Hay que + infinitive",
+          "A way to say what people in general must do: hay que reciclar."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What does 'ahorrar agua' mean?",
+          "options": [
+            "To waste water",
+            "To save water",
+            "To drink water",
+            "To heat water"
+          ],
+          "answer": 1,
+          "explanation": "Ahorrar means to save. To waste is desperdiciar."
+        },
+        {
+          "q": "Complete: 'El año pasado ___ un jardín en el colegio.'",
+          "options": [
+            "creamos",
+            "hemos creado",
+            "creábamos",
+            "creamos a"
+          ],
+          "answer": 0,
+          "explanation": "'El año pasado' is a finished time, so use the indefinido. For nosotros, creamos is the same form in the present and the indefinido."
+        },
+        {
+          "q": "Complete: 'Antes no ___, pero ahora sí.'",
+          "options": [
+            "reciclamos ayer",
+            "hemos reciclado mañana",
+            "reciclar",
+            "reciclábamos"
+          ],
+          "answer": 3,
+          "explanation": "Antes describes how things used to be, so use the imperfecto."
+        },
+        {
+          "q": "Which sentence gives general advice?",
+          "options": [
+            "Apagué las luces ayer.",
+            "Las luces eran azules.",
+            "Hay que apagar las luces.",
+            "He visto las luces."
+          ],
+          "answer": 2,
+          "explanation": "Hay que + infinitive tells people in general what must be done."
+        },
+        {
+          "q": "Which phrase is correct?",
+          "options": [
+            "la agua limpia",
+            "el agua limpia",
+            "el agua limpio",
+            "los agua limpios"
+          ],
+          "answer": 1,
+          "explanation": "Agua is feminine, so the adjective is limpia, but the singular article is el because the word begins with a stressed a sound."
+        },
+        {
+          "q": "Which verb means 'to use again'?",
+          "options": [
+            "reutilizar",
+            "reducir",
+            "tirar",
+            "apagar"
+          ],
+          "answer": 0,
+          "explanation": "Reutilizar is to reuse. Reducir is to reduce, tirar is to throw away and apagar is to switch off."
+        }
+      ],
+      "flashcards": [
+        [
+          "How do you say 'renewable energy'?",
+          "La energía renovable"
+        ],
+        [
+          "How do you say 'we should'?",
+          "Deberíamos"
+        ],
+        [
+          "Which tense often goes with 'esta semana' in Spain?",
+          "Pretérito perfecto"
+        ],
+        [
+          "What does 'desperdiciar' mean?",
+          "To waste"
+        ],
+        [
+          "Indefinido of recoger, for nosotros?",
+          "Recogimos"
+        ],
+        [
+          "Plural of 'el agua'?",
+          "Las aguas"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a short text in Spanish about an environmental project at your school. Say what you did and what people should do now.",
+          "marks": 4,
+          "commandTerm": "Construct",
+          "markScheme": [
+            {
+              "point": "Uses a past tense",
+              "keywords": [
+                "hemos",
+                "recogimos",
+                "plantamos",
+                "creamos",
+                "organizamos",
+                "empezamos"
+              ]
+            },
+            {
+              "point": "Mentions an environmental action",
+              "keywords": [
+                "recicl",
+                "plant",
+                "ahorr",
+                "basura",
+                "reutiliz"
+              ]
+            },
+            {
+              "point": "Gives a reason or result",
+              "keywords": [
+                "porque",
+                "ahora",
+                "resultado",
+                "por eso"
+              ]
+            },
+            {
+              "point": "Gives advice",
+              "keywords": [
+                "hay que",
+                "debemos",
+                "deberíamos",
+                "podemos"
+              ]
+            }
+          ],
+          "modelAnswer": "Este año hemos creado un club del medio ambiente en el colegio. En marzo recogimos basura en el parque y plantamos diez árboles. Antes tirábamos mucho papel, pero ahora hay menos residuos porque reciclamos. Deberíamos ahorrar agua también."
+        },
+        {
+          "q": "Give your opinion in Spanish: what is the most important thing that young people can do for the planet? Support it with a reason and an example.",
+          "marks": 4,
+          "commandTerm": "Justify",
+          "markScheme": [
+            {
+              "point": "Gives an opinion",
+              "keywords": [
+                "creo que",
+                "en mi opinión",
+                "pienso que"
+              ]
+            },
+            {
+              "point": "Names an action",
+              "keywords": [
+                "recicl",
+                "reduc",
+                "ahorr",
+                "reutiliz",
+                "protege"
+              ]
+            },
+            {
+              "point": "Gives a reason",
+              "keywords": [
+                "porque",
+                "ya que"
+              ]
+            },
+            {
+              "point": "Gives an example",
+              "keywords": [
+                "por ejemplo"
+              ]
+            }
+          ],
+          "modelAnswer": "En mi opinión, lo más importante es reducir los residuos, porque reciclar no es suficiente. Por ejemplo, podemos llevar una botella reutilizable al colegio y no comprar botellas de plástico."
+        }
+      ]
+    }
+  ]
+}

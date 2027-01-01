@@ -1,0 +1,3642 @@
+{
+  "slug": "myp-arts",
+  "name": "MYP Arts",
+  "description": "MYP arts from MYP 1 to MYP 5, covering visual and performing arts (art, music, drama and dance) and the skills, concepts and art forms studied each year. It also covers the four assessment criteria from the current arts guide: investigating, developing, creating or performing, and evaluating.",
+  "level": "MYP",
+  "officialUrl": "https://www.ibo.org/programmes/middle-years-programme/curriculum/arts/",
+  "topics": [
+    {
+      "name": "MYP 1: Unit overview",
+      "summary": "A typical MYP 1 arts year (age 11 to 12) introduces the basic elements of visual art, music and drama and the habit of keeping a process journal; schools set their own units, so this is a typical example.",
+      "notes": [
+        "Visual art starts with the formal elements: line, shape, form, colour, tone, texture and space, practised through observational drawing and simple colour mixing.",
+        "Music starts with pulse, rhythm, pitch, dynamics and tempo, simple rhythm notation (crotchets, quavers, minims) and performing as part of a group.",
+        "Drama starts with voice, movement, facial expression, freeze frames and simple improvisation.",
+        "Students keep a process journal (sketchbook, blog or digital portfolio) to record research, ideas, experiments and reflections, which is the main evidence for assessment.",
+        "A typical unit might be 'Who am I?', making a self-portrait or a short piece of music about yourself, with key concept identity, related concepts expression and representation, and global context identities and relationships.",
+        "The MYP arts key concepts are aesthetics, change, communication and identity."
+      ],
+      "definitions": [
+        [
+          "Formal elements",
+          "The basic building blocks of visual art: line, shape, form, colour, tone, texture and space."
+        ],
+        [
+          "Pulse",
+          "The steady beat that runs underneath a piece of music."
+        ],
+        [
+          "Process journal",
+          "A record (paper or digital) of your research, ideas, experiments and reflections throughout an arts unit."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which are the traditional primary colours used in painting?",
+          "options": [
+            "Red, green and blue",
+            "Red, yellow and blue",
+            "Orange, green and purple",
+            "Black, white and grey"
+          ],
+          "answer": 1,
+          "explanation": "In traditional colour mixing the primaries are red, yellow and blue. Red, green and blue are the primaries for light."
+        },
+        {
+          "q": "In music, what does 'tempo' describe?",
+          "options": [
+            "How loud the music is",
+            "How high or low a note is",
+            "How fast or slow the music is",
+            "Which instruments play"
+          ],
+          "answer": 2,
+          "explanation": "Tempo is speed. Loudness is dynamics and highness or lowness is pitch."
+        },
+        {
+          "q": "Which of these is a key concept of MYP arts?",
+          "options": [
+            "Aesthetics",
+            "Logic",
+            "Systems",
+            "Form"
+          ],
+          "answer": 0,
+          "explanation": "The arts key concepts are aesthetics, change, communication and identity."
+        },
+        {
+          "q": "What is a freeze frame in drama?",
+          "options": [
+            "A long spoken speech",
+            "A change of lighting",
+            "A song sung by the whole cast",
+            "A still image made by actors' bodies to show a moment"
+          ],
+          "answer": 3,
+          "explanation": "A freeze frame (or tableau) is a frozen picture made by the performers that captures one moment."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is tone in visual art?",
+          "How light or dark a colour or area is."
+        ],
+        [
+          "How many crotchet beats does a minim last?",
+          "Two."
+        ],
+        [
+          "What goes in a process journal?",
+          "Research, ideas, sketches or recordings, experiments, annotations and reflections."
+        ],
+        [
+          "Name the four MYP arts key concepts.",
+          "Aesthetics, change, communication and identity."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe how a student could use their process journal during a self-portrait unit.",
+          "marks": 3,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Records research on artists or portrait styles",
+              "keywords": [
+                "research",
+                "artist"
+              ]
+            },
+            {
+              "point": "Shows experiments or practice with materials and techniques",
+              "keywords": [
+                "experiment",
+                "practi",
+                "sketch",
+                "trial",
+                "test"
+              ]
+            },
+            {
+              "point": "Includes reflections or annotations on progress",
+              "keywords": [
+                "reflect",
+                "annotat",
+                "evaluat"
+              ]
+            }
+          ],
+          "modelAnswer": "The student would collect research on portrait artists such as Frida Kahlo, noting how they show identity. They would add sketches and experiments with pencil tone and colour mixing to practise techniques. They would annotate these and write short reflections on what worked and what to change in the final portrait."
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: The elements of art",
+      "summary": "Line, shape, form, tone, texture, space and colour.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "The elements of art are line, shape, form, tone (or value), texture, space and colour.",
+        "A shape is flat and has two dimensions. A form has three: height, width and depth.",
+        "Tone is how light or dark something is. Shading from light to dark can make a circle look like a sphere.",
+        "Texture can be real, so that you can feel it, or implied, so that it only looks rough or smooth.",
+        "Positive space is the subject. Negative space is the area around it."
+      ],
+      "definitions": [
+        [
+          "Tone (value)",
+          "How light or dark a colour or area is."
+        ],
+        [
+          "Form",
+          "An object with height, width and depth, or the look of it."
+        ],
+        [
+          "Negative space",
+          "The empty area around and between the subjects."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which of these is a form and not a shape?",
+          "options": [
+            "square",
+            "circle",
+            "triangle",
+            "cube"
+          ],
+          "answer": 3,
+          "explanation": "It has three dimensions."
+        },
+        {
+          "q": "How can you make a circle look like a ball?",
+          "options": [
+            "Add shading from light to dark",
+            "Make it bigger",
+            "Draw a thicker outline",
+            "Colour it red"
+          ],
+          "answer": 0,
+          "explanation": "Changes in tone show how light falls on a round surface."
+        },
+        {
+          "q": "A painted tree looks rough, but the paper is smooth. What is this?",
+          "options": [
+            "Real texture",
+            "Negative space",
+            "Implied texture",
+            "Form"
+          ],
+          "answer": 2,
+          "explanation": "You see the texture but cannot feel it."
+        },
+        {
+          "q": "What are hatched lines used for?",
+          "options": [
+            "To measure",
+            "To sign a work",
+            "To mix paint",
+            "To show tone"
+          ],
+          "answer": 3,
+          "explanation": "Lines placed closer together look darker."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name the seven elements of art.",
+          "Line, shape, form, tone, texture, space, colour"
+        ],
+        [
+          "What is cross-hatching?",
+          "Layers of lines that cross to build up tone."
+        ],
+        [
+          "What are the primary colours in paint?",
+          "Red, yellow and blue"
+        ],
+        [
+          "What is a geometric shape?",
+          "A regular shape such as a square or triangle."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe how an artist could use three elements of art to make a stormy sea look powerful.",
+          "marks": 3,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Line",
+              "keywords": [
+                "line"
+              ]
+            },
+            {
+              "point": "Tone",
+              "keywords": [
+                "tone",
+                "dark"
+              ]
+            },
+            {
+              "point": "Texture or colour",
+              "keywords": [
+                "texture",
+                "colour"
+              ]
+            }
+          ],
+          "modelAnswer": "The artist could use thick, curved lines to show the movement of the waves. Strong contrast between dark and light tones would make the sky feel heavy. Rough brush marks would add texture, so that the water seems wild."
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: Pulse, rhythm, pitch and dynamics",
+      "summary": "The basic building blocks of music.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "The pulse, or beat, is the steady throb that you tap your foot to. Rhythm is the pattern of long and short sounds over it.",
+        "Tempo is the speed. Allegro is fast and adagio is slow.",
+        "Pitch is how high or low a sound is. A melody is a line of pitches in order.",
+        "Dynamics are how loud or quiet the music is: p (piano) is quiet and f (forte) is loud. A crescendo gets louder.",
+        "Timbre is the special sound of an instrument or voice.",
+        "In 4/4 time a semibreve lasts four beats, a minim two, a crotchet one and a quaver half."
+      ],
+      "definitions": [
+        [
+          "Pulse",
+          "The steady beat in music."
+        ],
+        [
+          "Pitch",
+          "How high or low a sound is."
+        ],
+        [
+          "Timbre",
+          "The quality of a sound that lets you tell one instrument from another."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What does 'forte' mean?",
+          "options": [
+            "quiet",
+            "fast",
+            "slow",
+            "loud"
+          ],
+          "answer": 3,
+          "explanation": "It is marked f."
+        },
+        {
+          "q": "How many beats is a minim worth in 4/4?",
+          "options": [
+            "1",
+            "4",
+            "2",
+            "0.5"
+          ],
+          "answer": 2,
+          "explanation": "It is half of a semibreve."
+        },
+        {
+          "q": "A flute and a violin play the same note. What is different?",
+          "options": [
+            "Pitch",
+            "Timbre",
+            "Pulse",
+            "Time signature"
+          ],
+          "answer": 1,
+          "explanation": "Each instrument has its own kind of sound."
+        },
+        {
+          "q": "What is a crescendo?",
+          "options": [
+            "Gradually getting slower",
+            "Gradually getting louder",
+            "A sudden stop",
+            "A very high note"
+          ],
+          "answer": 1,
+          "explanation": "The opposite is a diminuendo."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does 'piano' mean as a dynamic?",
+          "Quiet"
+        ],
+        [
+          "What does tempo mean?",
+          "The speed of the music."
+        ],
+        [
+          "How many quavers equal one crotchet?",
+          "Two"
+        ],
+        [
+          "What is an ostinato?",
+          "A short pattern that repeats."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Fill one bar of 4/4 with a mixture of at least three notes, and show that it adds up.",
+          "marks": 3,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Uses different note values",
+              "keywords": [
+                "minim"
+              ]
+            },
+            {
+              "point": "Uses another note value",
+              "keywords": [
+                "crotchet",
+                "quaver"
+              ]
+            },
+            {
+              "point": "Total of 4 beats",
+              "keywords": [
+                "4 beats"
+              ]
+            }
+          ],
+          "modelAnswer": "I would use one minim (2 beats), one crotchet (1 beat) and two quavers (half a beat each). That is 2 + 1 + 0.5 + 0.5 = 4 beats, so the bar is full."
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: Voice and movement in drama",
+      "summary": "How actors use their bodies and voices to show a character.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Voice skills include volume, pitch, pace, pause, tone and accent.",
+        "Movement skills include posture, gesture, facial expression, gait (way of walking) and use of space.",
+        "A freeze frame, or tableau, is a still picture made by actors to show a moment.",
+        "Mime tells a story with no words.",
+        "Projection means sending your voice clearly to the back of the room without shouting.",
+        "Good groups listen, accept ideas and build on them."
+      ],
+      "definitions": [
+        [
+          "Tableau",
+          "A frozen picture made by actors to show a moment."
+        ],
+        [
+          "Gesture",
+          "A movement of the hand or body that has meaning."
+        ],
+        [
+          "Projection",
+          "Using the voice so that it carries clearly to the audience."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A character walks slowly with bent shoulders and eyes down. What might this show?",
+          "options": [
+            "Pride",
+            "Excitement",
+            "Anger at a crowd",
+            "Sadness or defeat"
+          ],
+          "answer": 3,
+          "explanation": "Posture and gait tell us how someone feels."
+        },
+        {
+          "q": "Which of these is a voice skill?",
+          "options": [
+            "gait",
+            "pace",
+            "posture",
+            "gesture"
+          ],
+          "answer": 1,
+          "explanation": "It is how fast you speak."
+        },
+        {
+          "q": "What is a tableau?",
+          "options": [
+            "A long speech",
+            "A type of costume",
+            "A frozen picture",
+            "A sound effect"
+          ],
+          "answer": 2,
+          "explanation": "Actors hold still to show a moment."
+        },
+        {
+          "q": "How can you project your voice?",
+          "options": [
+            "Shout from the throat",
+            "Whisper",
+            "Breathe deeply and speak clearly",
+            "Turn your back"
+          ],
+          "answer": 2,
+          "explanation": "Breath supports the sound without strain."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is mime?",
+          "Acting without words."
+        ],
+        [
+          "What does 'in role' mean?",
+          "Staying as the character."
+        ],
+        [
+          "Give two uses of a pause.",
+          "To build tension, or to show that a character is thinking."
+        ],
+        [
+          "What is improvisation in drama?",
+          "Making up a scene without a script."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how you would use voice and movement to play a nervous person who is waiting for results.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Movement skill",
+              "keywords": [
+                "hands",
+                "pace",
+                "posture"
+              ]
+            },
+            {
+              "point": "Voice skill",
+              "keywords": [
+                "voice"
+              ]
+            },
+            {
+              "point": "Effect on audience",
+              "keywords": [
+                "audience"
+              ]
+            }
+          ],
+          "modelAnswer": "I would keep twisting my hands and look at the clock again and again, with a tight posture. My voice would be quiet and quick, with sudden pauses. The audience would see that the character is trying to stay calm but cannot."
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: Your arts process journal",
+      "summary": "Recording ideas, trials and reflections so that others can see how your work grew.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "An arts process journal records how your work develops: ideas, research, sketches, experiments, photos, plans and reflections.",
+        "It does not have to be tidy. It should be honest, dated and explained.",
+        "Write notes on what you tried, what happened and what you will change.",
+        "When you use another artist's work, name the artist and say what you learned.",
+        "A useful reflection gives a reason: 'I changed the background to dark blue, because the figure got lost.'"
+      ],
+      "definitions": [
+        [
+          "Process journal",
+          "A record of ideas, research, experiments and reflection in arts."
+        ],
+        [
+          "Annotation",
+          "A short written note that explains an image or idea."
+        ],
+        [
+          "Reflection",
+          "Thinking about what worked, what did not and what to do next."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which entry is the most useful?",
+          "options": [
+            "I drew today",
+            "This is nice",
+            "Finished!",
+            "The charcoal smudged, so next time I will use fixative"
+          ],
+          "answer": 3,
+          "explanation": "It says what happened and what comes next."
+        },
+        {
+          "q": "What should you do with an experiment that failed?",
+          "options": [
+            "Tear it out",
+            "Keep it and explain what you learned",
+            "Hide it",
+            "Pretend that it worked"
+          ],
+          "answer": 1,
+          "explanation": "It shows how your thinking developed."
+        },
+        {
+          "q": "What must you add when you use a photo from a website?",
+          "options": [
+            "The source",
+            "Nothing",
+            "A frame",
+            "Your own name as the maker"
+          ],
+          "answer": 0,
+          "explanation": "Always credit work that is not yours."
+        },
+        {
+          "q": "When should you write in the journal?",
+          "options": [
+            "Only on the last day",
+            "Only when the work is perfect",
+            "All the way through the project",
+            "Only before the project"
+          ],
+          "answer": 2,
+          "explanation": "It records a process."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name four things to put in a process journal.",
+          "Ideas, research, experiments, reflections"
+        ],
+        [
+          "Why put a date on entries?",
+          "To show how ideas changed over time."
+        ],
+        [
+          "What is a mind map good for?",
+          "Collecting many ideas quickly."
+        ],
+        [
+          "What is a thumbnail sketch?",
+          "A small, quick drawing to test a layout."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a journal entry of three sentences about a clay pot that cracked.",
+          "marks": 3,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "What happened",
+              "keywords": [
+                "cracked"
+              ]
+            },
+            {
+              "point": "Why",
+              "keywords": [
+                "because"
+              ]
+            },
+            {
+              "point": "Next step",
+              "keywords": [
+                "next time",
+                "I will"
+              ]
+            }
+          ],
+          "modelAnswer": "My pot cracked along one side while it was drying. I think this happened because the walls were uneven, and the thin part dried first. Next time I will roll the clay to one thickness and cover the pot so that it dries slowly."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Unit overview",
+      "summary": "A typical MYP 2 arts year (age 12 to 13) builds on the elements with principles of design, colour theory, music notation and characterisation; schools set their own units, so this is a typical example.",
+      "notes": [
+        "Visual art adds the principles of design (balance, contrast, emphasis, movement, pattern, rhythm and unity) and colour theory using the colour wheel.",
+        "Music adds reading notes on the treble clef, time signatures, the major scale, and composing short melodies.",
+        "Drama adds characterisation, using voice, gesture and posture to build a believable character, and simple scripted scenes.",
+        "Students begin researching artists and works and using arts vocabulary to describe what they see or hear.",
+        "A typical unit might be 'Telling stories', creating a comic strip, a soundtrack or a short scene, with key concept communication, related concepts narrative and audience, and global context personal and cultural expression."
+      ],
+      "definitions": [
+        [
+          "Complementary colours",
+          "Colours opposite each other on the colour wheel, such as blue and orange, which create strong contrast."
+        ],
+        [
+          "Time signature",
+          "The two numbers at the start of music: the top shows beats per bar and the bottom shows the type of beat."
+        ],
+        [
+          "Characterisation",
+          "How an actor builds and shows a character through voice, movement, gesture and motivation."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which pair of colours is complementary?",
+          "options": [
+            "Red and orange",
+            "Yellow and green",
+            "Blue and purple",
+            "Blue and orange"
+          ],
+          "answer": 3,
+          "explanation": "Blue and orange sit opposite each other on the colour wheel. The others are next to each other (analogous)."
+        },
+        {
+          "q": "What does a 3/4 time signature mean?",
+          "options": [
+            "Three crotchet beats in each bar",
+            "Four beats in each bar",
+            "Three bars in each line",
+            "The piece lasts three to four minutes"
+          ],
+          "answer": 0,
+          "explanation": "The top number is the beats per bar (3) and the bottom 4 means each beat is a crotchet."
+        },
+        {
+          "q": "Which principle of design describes where the viewer's eye is drawn first?",
+          "options": [
+            "Unity",
+            "Emphasis",
+            "Pattern",
+            "Balance"
+          ],
+          "answer": 1,
+          "explanation": "Emphasis, or a focal point, is the area that stands out and attracts attention first."
+        },
+        {
+          "q": "How many notes, including both ends, are in a major scale from C to the next C?",
+          "options": [
+            "5",
+            "7",
+            "8",
+            "12"
+          ],
+          "answer": 2,
+          "explanation": "C D E F G A B C is 8 notes, which is why the span is called an octave."
+        }
+      ],
+      "flashcards": [
+        [
+          "What are secondary colours?",
+          "Orange, green and purple, made by mixing two primary colours."
+        ],
+        [
+          "What does 'forte' (f) mean?",
+          "Loud."
+        ],
+        [
+          "What is the pattern of tones (T) and semitones (S) in a major scale?",
+          "T T S T T T S"
+        ],
+        [
+          "What is the difference between narrative and audience as related concepts?",
+          "Narrative is the story being told; audience is who receives it and how they respond."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how a drama student could show that their character is nervous without using any words.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Uses posture or body language, such as a hunched or tense body",
+              "keywords": [
+                "posture",
+                "body",
+                "hunch",
+                "tense"
+              ]
+            },
+            {
+              "point": "Uses gesture, such as fidgeting or wringing hands",
+              "keywords": [
+                "gesture",
+                "fidget",
+                "hand"
+              ]
+            },
+            {
+              "point": "Uses facial expression or eye contact to show the emotion to the audience",
+              "keywords": [
+                "facial",
+                "face",
+                "eye"
+              ]
+            }
+          ],
+          "modelAnswer": "The actor could use a hunched, tense posture to make the character look small and uncomfortable. Gestures such as fidgeting with their sleeves or wringing their hands would suggest anxiety. Their facial expression, with darting eyes that avoid eye contact, would make the nervousness clear to the audience."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Colour theory and principles of design",
+      "summary": "How colours work together, and how to arrange a composition.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "With paint, mixing two primary colours gives a secondary colour: red and yellow make orange, blue and yellow make green, red and blue make purple.",
+        "Complementary colours are opposite each other on the colour wheel, such as red and green. Side by side they look brighter.",
+        "Analogous colours sit next to each other and feel calm together.",
+        "A tint has white added and a shade has black added.",
+        "The principles of design include balance, contrast, emphasis, movement, pattern, rhythm and unity.",
+        "The rule of thirds places the main subject away from the centre, on one of the lines that divide the picture into thirds."
+      ],
+      "definitions": [
+        [
+          "Complementary colours",
+          "Colours opposite each other on the colour wheel."
+        ],
+        [
+          "Composition",
+          "The way that parts of an artwork are arranged."
+        ],
+        [
+          "Emphasis",
+          "Making one part of a work stand out as most important."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the complementary colour of blue in the paint colour wheel?",
+          "options": [
+            "orange",
+            "green",
+            "purple",
+            "yellow"
+          ],
+          "answer": 0,
+          "explanation": "Orange is mixed from the other two primaries, red and yellow."
+        },
+        {
+          "q": "What do you get by adding white to red?",
+          "options": [
+            "A shade",
+            "A secondary colour",
+            "A complementary colour",
+            "A tint"
+          ],
+          "answer": 3,
+          "explanation": "Tints are lighter."
+        },
+        {
+          "q": "One red umbrella is seen in a grey crowd. Which principle is this?",
+          "options": [
+            "Pattern",
+            "Emphasis",
+            "Unity",
+            "Rhythm"
+          ],
+          "answer": 1,
+          "explanation": "Contrast draws the eye to one point."
+        },
+        {
+          "q": "Which set is analogous?",
+          "options": [
+            "Red, green, blue",
+            "Blue, blue-green, green",
+            "Yellow, purple, orange",
+            "Black, white, red"
+          ],
+          "answer": 1,
+          "explanation": "They sit next to each other on the wheel."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is a shade?",
+          "A colour with black added."
+        ],
+        [
+          "What is symmetrical balance?",
+          "Both halves look the same or very similar."
+        ],
+        [
+          "Which colours are called warm?",
+          "Reds, oranges and yellows"
+        ],
+        [
+          "What is a focal point?",
+          "The place that the eye goes to first."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain two choices of colour or layout that you would make for a poster about calm.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Colour choice",
+              "keywords": [
+                "blue",
+                "green"
+              ]
+            },
+            {
+              "point": "Reason",
+              "keywords": [
+                "calm",
+                "quiet"
+              ]
+            },
+            {
+              "point": "Layout choice",
+              "keywords": [
+                "space",
+                "balance"
+              ]
+            }
+          ],
+          "modelAnswer": "I would use analogous blues and greens, because colours that sit close together feel calm. I would leave plenty of empty space and use a balanced layout, so that nothing competes for attention."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Reading music and scales",
+      "summary": "The staff, clefs, time signatures and the major scale.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Music is written on a staff of five lines and four spaces. In the treble clef the spaces from bottom to top spell F A C E, and the lines are E G B D F.",
+        "The top number of a time signature gives the beats in a bar. The lower number gives the type of note, so 3/4 means three crotchet beats.",
+        "A sharp raises a note by a semitone, and a flat lowers it by a semitone.",
+        "A major scale follows the pattern tone, tone, semitone, tone, tone, tone, semitone. C major uses only the white notes.",
+        "Major keys often sound bright and minor keys often sound darker, although this depends on the music and culture."
+      ],
+      "definitions": [
+        [
+          "Semitone",
+          "The smallest step between two notes on a piano keyboard."
+        ],
+        [
+          "Time signature",
+          "Two numbers that show how many beats are in a bar and of what type."
+        ],
+        [
+          "Scale",
+          "A set of notes arranged in order of pitch."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which notes are on the spaces of the treble clef, from the bottom?",
+          "options": [
+            "E G B D",
+            "F A C E",
+            "A C E G",
+            "G B D F"
+          ],
+          "answer": 1,
+          "explanation": "They spell the word FACE."
+        },
+        {
+          "q": "How many crotchet beats are in a bar of 3/4?",
+          "options": [
+            "4",
+            "7",
+            "3",
+            "6"
+          ],
+          "answer": 2,
+          "explanation": "The top number gives the number of beats."
+        },
+        {
+          "q": "Which pattern makes a major scale?",
+          "options": [
+            "T S T T S T T",
+            "S T T S T T T",
+            "T T T S T T S",
+            "T T S T T T S"
+          ],
+          "answer": 3,
+          "explanation": "T is a tone and S is a semitone."
+        },
+        {
+          "q": "What does a flat do?",
+          "options": [
+            "Lowers a note by a semitone",
+            "Raises a note by a semitone",
+            "Makes it louder",
+            "Makes it longer"
+          ],
+          "answer": 0,
+          "explanation": "The sign looks like a small b."
+        }
+      ],
+      "flashcards": [
+        [
+          "Notes on the lines of the treble clef?",
+          "E G B D F"
+        ],
+        [
+          "What is a bar line?",
+          "A line that divides the staff into bars."
+        ],
+        [
+          "What does a natural sign do?",
+          "Cancels a sharp or flat."
+        ],
+        [
+          "How many semitones are in one octave?",
+          "12 semitones"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write the notes of the G major scale and explain which note needs a sharp.",
+          "marks": 3,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Correct notes",
+              "keywords": [
+                "G, A, B, C, D, E, F sharp, G"
+              ]
+            },
+            {
+              "point": "F sharp",
+              "keywords": [
+                "f sharp"
+              ]
+            },
+            {
+              "point": "Reason from pattern",
+              "keywords": [
+                "semitone"
+              ]
+            }
+          ],
+          "modelAnswer": "The scale is G, A, B, C, D, E, F sharp, G. The pattern needs a tone from E to the seventh note and then a semitone up to G. F is only a semitone above E, so it has to become F sharp."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Building a character",
+      "summary": "Questions, hot seating and status, from first idea to performance.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Start with facts: who, where, when, what they want and what is in their way.",
+        "An objective is what a character wants in a scene. Playing an objective makes acting active.",
+        "In hot seating, an actor answers questions in role. It helps you to invent a history.",
+        "Status is how much power a character has. It shows in eye contact, height, speed and space.",
+        "Subtext is what a character means but does not say.",
+        "Costume and one well-chosen prop can say a lot."
+      ],
+      "definitions": [
+        [
+          "Objective",
+          "What a character wants in a scene."
+        ],
+        [
+          "Status",
+          "The level of power that a character has over others."
+        ],
+        [
+          "Subtext",
+          "The meaning under the words that a character says."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Someone says 'I'm fine' and slams a door. What is this an example of?",
+          "options": [
+            "Subtext",
+            "Mime",
+            "Hot seating",
+            "A tableau"
+          ],
+          "answer": 0,
+          "explanation": "The action shows a different meaning from the words."
+        },
+        {
+          "q": "Which behaviour shows high status?",
+          "options": [
+            "Slow movement and steady eye contact",
+            "Fidgeting",
+            "Looking at the floor",
+            "Speaking in a rush"
+          ],
+          "answer": 0,
+          "explanation": "The person feels no need to hurry."
+        },
+        {
+          "q": "What happens in hot seating?",
+          "options": [
+            "Actors sit in the audience",
+            "An actor answers questions as the character",
+            "The lights are tested",
+            "The script is cut"
+          ],
+          "answer": 1,
+          "explanation": "It builds a deeper picture of the character."
+        },
+        {
+          "q": "Which is a clear objective?",
+          "options": [
+            "To be sad",
+            "To stand on the left",
+            "To be old",
+            "To make her brother stay"
+          ],
+          "answer": 3,
+          "explanation": "It is something the character can try to do."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is a character's backstory?",
+          "The events of their life before the play begins."
+        ],
+        [
+          "What is a prop?",
+          "An object used on stage."
+        ],
+        [
+          "What does 'motivation' mean?",
+          "Why a character wants something."
+        ],
+        [
+          "How can two actors show a change in status?",
+          "One rises or moves forward as the other shrinks back."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Choose a character who is hiding a secret. Give an objective, and explain how you would show the subtext.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Objective",
+              "keywords": [
+                "wants"
+              ]
+            },
+            {
+              "point": "Physical sign",
+              "keywords": [
+                "eye",
+                "hand"
+              ]
+            },
+            {
+              "point": "Subtext explained",
+              "keywords": [
+                "secret",
+                "really"
+              ]
+            }
+          ],
+          "modelAnswer": "The character is a boy who has broken his father's watch. He wants to leave the room before anyone notices. I would have him talk cheerfully but keep one hand in his pocket and avoid eye contact, so the audience can see that there is a secret behind his jokes."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Dance basics: action, space, time and energy",
+      "summary": "The parts of dance and how to build a short phrase.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Dance uses the body, action, space, time and energy.",
+        "Actions include travel, turn, jump, gesture, stillness and transfer of weight.",
+        "Space covers level (high, middle, low), direction, pathway and size.",
+        "Time covers speed, rhythm and stillness. Energy covers how you move: sharp, smooth, heavy or light.",
+        "A motif is a short movement idea that can be repeated and changed.",
+        "Groups can dance in unison, in canon (one after another), or mirror each other."
+      ],
+      "definitions": [
+        [
+          "Motif",
+          "A short movement idea that is repeated and developed."
+        ],
+        [
+          "Canon",
+          "When dancers do the same movement one after another."
+        ],
+        [
+          "Unison",
+          "When dancers do the same movement at the same time."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Dancers do the same wave movement one after another. What is this called?",
+          "options": [
+            "Canon",
+            "Unison",
+            "Mirroring",
+            "Stillness"
+          ],
+          "answer": 0,
+          "explanation": "The movement overlaps like a sung round."
+        },
+        {
+          "q": "Which of these describes energy?",
+          "options": [
+            "high",
+            "backwards",
+            "sharp",
+            "fast"
+          ],
+          "answer": 2,
+          "explanation": "The others describe level, direction and speed."
+        },
+        {
+          "q": "How could you develop a motif?",
+          "options": [
+            "Leave it out",
+            "Stop the music",
+            "Change your costume",
+            "Do it at a lower level and more slowly"
+          ],
+          "answer": 3,
+          "explanation": "You keep the idea but change one part of it."
+        },
+        {
+          "q": "Which is an example of using space?",
+          "options": [
+            "Counting to eight",
+            "Moving softly",
+            "Holding your breath",
+            "Travelling in a curved pathway"
+          ],
+          "answer": 3,
+          "explanation": "Pathway is part of space."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name the three levels in dance.",
+          "High, middle, low"
+        ],
+        [
+          "What is a pathway?",
+          "The pattern that you travel along the floor."
+        ],
+        [
+          "What is a phrase in dance?",
+          "A short series of movements, like a sentence."
+        ],
+        [
+          "Why warm up before dancing?",
+          "To prepare muscles and joints and lower the risk of injury."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe a short group phrase about waves, using level, energy and canon.",
+          "marks": 3,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Level",
+              "keywords": [
+                "low",
+                "high"
+              ]
+            },
+            {
+              "point": "Energy",
+              "keywords": [
+                "smooth",
+                "sharp"
+              ]
+            },
+            {
+              "point": "Canon",
+              "keywords": [
+                "canon"
+              ]
+            }
+          ],
+          "modelAnswer": "Four dancers begin low on the floor. They rise in canon with smooth arm movements, so a wave seems to travel along the line. When the last dancer is high, all four fall together with sharp energy, like a wave that breaks."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Unit overview",
+      "summary": "A typical MYP 3 arts year (age 13 to 14) links practical skills to art movements and genres, such as perspective drawing, printmaking, chords and musical structure, and devised theatre; schools set their own units, so this is a typical example.",
+      "notes": [
+        "Visual art adds one-point and two-point perspective, printmaking (lino or mono printing) and studying movements such as Impressionism, Cubism and Pop Art.",
+        "Music adds triads and simple chord progressions, structures such as binary (AB), ternary (ABA) and rondo (ABACA), and genres such as reggae or film music.",
+        "Drama adds devising, where the group creates a piece from a stimulus, and staging choices such as proscenium, thrust and in-the-round.",
+        "Students now research a movement or genre and analyse a work from it, which feeds directly into Criterion A.",
+        "A typical unit might be 'Art and protest', creating a poster or song in the style of a protest movement, with key concept change, related concepts style and genre, and global context fairness and development."
+      ],
+      "definitions": [
+        [
+          "Vanishing point",
+          "The point on the horizon line where parallel lines going away from the viewer appear to meet in a perspective drawing."
+        ],
+        [
+          "Triad",
+          "A three-note chord built from a root, a third and a fifth, such as C, E and G."
+        ],
+        [
+          "Devising",
+          "Creating an original piece of theatre as a group, starting from a stimulus rather than a script."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "In one-point perspective, where do lines going away from the viewer meet?",
+          "options": [
+            "At the edge of the paper",
+            "At the vanishing point",
+            "At the focal point",
+            "They never meet"
+          ],
+          "answer": 1,
+          "explanation": "Receding parallel lines converge at a single vanishing point on the horizon line."
+        },
+        {
+          "q": "A piece has the structure A B A. What is this called?",
+          "options": [
+            "Binary form",
+            "Rondo form",
+            "Theme and variations",
+            "Ternary form"
+          ],
+          "answer": 3,
+          "explanation": "Ternary form is ABA, with the opening section returning. Binary is AB and rondo is ABACA."
+        },
+        {
+          "q": "Which notes make up the C major triad?",
+          "options": [
+            "C, E and G",
+            "C, D and E",
+            "C, F and A",
+            "C, E♭ and G"
+          ],
+          "answer": 0,
+          "explanation": "A major triad is the root, major third and fifth: C, E, G. C, E♭, G is C minor."
+        },
+        {
+          "q": "Which art movement is known for bold colours, comic-book imagery and everyday consumer products?",
+          "options": [
+            "Impressionism",
+            "Cubism",
+            "Pop Art",
+            "Renaissance"
+          ],
+          "answer": 2,
+          "explanation": "Pop Art, with artists such as Andy Warhol and Roy Lichtenstein, used popular and commercial imagery."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is 'in-the-round' staging?",
+          "The audience sits on all sides of the acting area."
+        ],
+        [
+          "What is a rondo structure?",
+          "A main theme (A) that keeps returning between contrasting sections: A B A C A."
+        ],
+        [
+          "Name one feature of Impressionism.",
+          "Visible brushstrokes, light and colour captured quickly, often painted outdoors."
+        ],
+        [
+          "What is a stimulus in devising?",
+          "A starting point, such as a photo, poem, object or news story, that inspires the piece."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline how a student would investigate an art movement before creating a piece in its style.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Researches the context: when, where and why the movement happened",
+              "keywords": [
+                "context",
+                "history",
+                "when",
+                "why"
+              ]
+            },
+            {
+              "point": "Identifies key features, techniques or artists of the movement",
+              "keywords": [
+                "feature",
+                "technique",
+                "artist",
+                "characteristic"
+              ]
+            },
+            {
+              "point": "Analyses a specific artwork from the movement",
+              "keywords": [
+                "analys",
+                "artwork",
+                "specific"
+              ]
+            }
+          ],
+          "modelAnswer": "The student would research the context of the movement, such as why Pop Art grew in 1950s and 1960s consumer culture. They would identify its key artists and techniques, like Warhol's screen printing and bold flat colour. Then they would analyse one specific artwork in detail, explaining how its features communicate meaning, and record all of this in their process journal."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Perspective, printmaking and technique",
+      "summary": "Showing depth on a flat surface, and making more than one copy of an image.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "In linear perspective, parallel lines that go away from you seem to meet at a vanishing point on the horizon line.",
+        "One-point perspective suits a corridor or straight road. Two-point perspective suits the corner of a building.",
+        "Depth also comes from overlap, smaller size, paler colour and less detail in the distance.",
+        "In relief printing, such as lino or woodcut, you cut away what should stay white, and the raised part prints.",
+        "Prints come out as a mirror image, so letters must be cut back to front.",
+        "An edition is a set of prints from one design, often numbered: 3/20 is the third of twenty."
+      ],
+      "definitions": [
+        [
+          "Vanishing point",
+          "The point on the horizon where parallel lines seem to meet."
+        ],
+        [
+          "Relief print",
+          "A print made from the raised surface of a block."
+        ],
+        [
+          "Edition",
+          "A set of prints made from the same design."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which view suits one-point perspective?",
+          "options": [
+            "The corner of a house",
+            "Looking straight down a railway line",
+            "A bird from below",
+            "A flat map"
+          ],
+          "answer": 1,
+          "explanation": "The rails seem to meet at one point."
+        },
+        {
+          "q": "In a lino print, which areas print with ink?",
+          "options": [
+            "The raised areas",
+            "The areas cut away",
+            "The edges only",
+            "The back of the lino"
+          ],
+          "answer": 0,
+          "explanation": "Ink sits on the surface that is left."
+        },
+        {
+          "q": "What does 5/30 on a print mean?",
+          "options": [
+            "It costs 5 dollars",
+            "It took 5 days",
+            "It is 5 cm by 30 cm",
+            "The fifth print out of thirty"
+          ],
+          "answer": 3,
+          "explanation": "It is the number in the edition."
+        },
+        {
+          "q": "How can colour show distance in a landscape?",
+          "options": [
+            "Far hills are the brightest",
+            "Everything is one colour",
+            "Far hills are paler and bluer",
+            "Near hills have no detail"
+          ],
+          "answer": 2,
+          "explanation": "This is called atmospheric perspective."
+        }
+      ],
+      "flashcards": [
+        [
+          "Where is the horizon line?",
+          "At the eye level of the viewer."
+        ],
+        [
+          "Why must letters be cut backwards for a print?",
+          "The print is a mirror image."
+        ],
+        [
+          "What is monoprinting?",
+          "A method that makes only one print."
+        ],
+        [
+          "What is foreshortening?",
+          "Drawing something shorter because it points towards the viewer."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain the steps for making a two-colour lino print by the reduction method.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Cut white areas and print the lighter colour",
+              "keywords": [
+                "lighter"
+              ]
+            },
+            {
+              "point": "Cut more away",
+              "keywords": [
+                "cut away more"
+              ]
+            },
+            {
+              "point": "Print the darker colour in line",
+              "keywords": [
+                "darker"
+              ]
+            }
+          ],
+          "modelAnswer": "First, cut away the areas that will stay white, and print the whole edition in the lighter colour. Then cut away more lino where you want the lighter colour to stay. Clean the block, line it up with the first print and print the darker colour on top. You cannot go back, because the first layer of the block is gone."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Art movements and their context",
+      "summary": "Renaissance, Impressionism, Cubism, Surrealism and Pop Art in the world that produced them.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Renaissance artists (about 1400 to 1600) used perspective and the study of anatomy to make realistic scenes.",
+        "Impressionists such as Monet painted light and modern life with loose brush marks, often outdoors, in the 1870s and 1880s.",
+        "Cubists such as Picasso and Braque showed objects from several viewpoints at once, from about 1907.",
+        "Surrealists such as Dalí and Magritte used dreams and the unconscious, from the 1920s.",
+        "Pop artists such as Warhol used adverts and everyday products in the 1950s and 1960s.",
+        "Art outside Europe influenced these movements. Japanese prints shaped Impressionism, and African sculpture influenced Cubism."
+      ],
+      "definitions": [
+        [
+          "Art movement",
+          "A group of artists with shared ideas or style in a certain period."
+        ],
+        [
+          "Cubism",
+          "A movement that broke objects into shapes and showed many viewpoints."
+        ],
+        [
+          "Surrealism",
+          "A movement that explored dreams and the unconscious mind."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Loose brush marks and changing light outdoors suggest which movement?",
+          "options": [
+            "Pop Art",
+            "Cubism",
+            "Renaissance",
+            "Impressionism"
+          ],
+          "answer": 3,
+          "explanation": "Monet painted the same place at different times of day."
+        },
+        {
+          "q": "Which artist is linked with Pop Art?",
+          "options": [
+            "Claude Monet",
+            "Andy Warhol",
+            "Leonardo da Vinci",
+            "Salvador Dalí"
+          ],
+          "answer": 1,
+          "explanation": "He is known for images of soup cans."
+        },
+        {
+          "q": "Melting clocks in an empty landscape belong to which movement?",
+          "options": [
+            "Impressionism",
+            "Renaissance",
+            "Surrealism",
+            "Cubism"
+          ],
+          "answer": 2,
+          "explanation": "Dalí painted them in The Persistence of Memory."
+        },
+        {
+          "q": "Which came first?",
+          "options": [
+            "Renaissance",
+            "Cubism",
+            "Impressionism",
+            "Pop Art"
+          ],
+          "answer": 0,
+          "explanation": "It began in Italy in about 1400."
+        }
+      ],
+      "flashcards": [
+        [
+          "Who made Cubism with Picasso?",
+          "Georges Braque"
+        ],
+        [
+          "What did the invention of photography change for painters?",
+          "They no longer had to copy reality, so many explored new ways of seeing."
+        ],
+        [
+          "What is a manifesto?",
+          "A public statement of a group's aims."
+        ],
+        [
+          "Which prints influenced the Impressionists?",
+          "Japanese woodblock prints"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how one art movement was shaped by its time.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Names movement and time",
+              "keywords": [
+                "th century",
+                "century",
+                "1800",
+                "1810",
+                "1820",
+                "1830",
+                "1840",
+                "1850",
+                "1860",
+                "1870",
+                "1880",
+                "1890",
+                "1900",
+                "1910",
+                "1920",
+                "1930",
+                "1940",
+                "1950",
+                "1960",
+                "1970",
+                "1980",
+                "1990"
+              ]
+            },
+            {
+              "point": "Links to an event or change",
+              "keywords": [
+                "advert",
+                "war",
+                "photograph"
+              ]
+            },
+            {
+              "point": "Links to a feature of the art",
+              "keywords": [
+                "bright",
+                "repeated",
+                "dream"
+              ]
+            }
+          ],
+          "modelAnswer": "Pop Art grew in the 1950s and 1960s, when television and advertising filled daily life. Artists such as Warhol took images of products and stars and repeated them in bright colours, like goods on a shelf. This made people ask whether art was also something to buy."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Chords and song structure",
+      "summary": "Triads, common progressions and the parts of a song.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A chord is two or more notes played together, and usually three or more. A triad has a root, a third and a fifth.",
+        "A major triad has 4 semitones and then 3. A minor triad has 3 and then 4. C major is C, E, G.",
+        "Chords are numbered in a key. In C major, I is C, IV is F, V is G and vi is A minor.",
+        "Many songs use I, V, vi, IV in some order.",
+        "A typical song has an intro, verses, choruses, a bridge and an outro. The verse tells the story, and the chorus repeats the main idea.",
+        "The hook is the part that stays in your head. Texture can be thin or thick depending on how many parts play."
+      ],
+      "definitions": [
+        [
+          "Triad",
+          "A chord of three notes: root, third and fifth."
+        ],
+        [
+          "Chorus",
+          "The repeated section of a song that carries its main idea."
+        ],
+        [
+          "Bridge",
+          "A contrasting section, often near the end of a song."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which notes make a C major triad?",
+          "options": [
+            "C E G",
+            "C D E",
+            "C F A",
+            "C G B"
+          ],
+          "answer": 0,
+          "explanation": "The root, third and fifth of the scale."
+        },
+        {
+          "q": "What is chord V in C major?",
+          "options": [
+            "F major",
+            "A minor",
+            "D minor",
+            "G major"
+          ],
+          "answer": 3,
+          "explanation": "G is the fifth note of the scale."
+        },
+        {
+          "q": "How is a minor triad different from a major one?",
+          "options": [
+            "Its root is higher",
+            "It has four notes",
+            "Its third is a semitone lower",
+            "Its fifth is missing"
+          ],
+          "answer": 2,
+          "explanation": "C, E, G becomes C, E flat, G."
+        },
+        {
+          "q": "What usually changes from verse to verse?",
+          "options": [
+            "The key every time",
+            "The words",
+            "The song title",
+            "The time signature"
+          ],
+          "answer": 1,
+          "explanation": "The tune is mostly the same but the story moves on."
+        }
+      ],
+      "flashcards": [
+        [
+          "What notes make A minor?",
+          "A C E"
+        ],
+        [
+          "What is a chord progression?",
+          "A series of chords in order."
+        ],
+        [
+          "What is texture in music?",
+          "How many layers of sound there are and how they fit together."
+        ],
+        [
+          "What does a pre-chorus do?",
+          "Builds up to the chorus."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Plan a simple song structure in C major. Give the sections in order and a four-chord progression.",
+          "marks": 3,
+          "commandTerm": "Plan",
+          "markScheme": [
+            {
+              "point": "Sections",
+              "keywords": [
+                "verse",
+                "chorus"
+              ]
+            },
+            {
+              "point": "Contrast",
+              "keywords": [
+                "bridge"
+              ]
+            },
+            {
+              "point": "Progression in key",
+              "keywords": [
+                "C, G, A minor, F"
+              ]
+            }
+          ],
+          "modelAnswer": "Intro, verse, chorus, verse, chorus, bridge, chorus. The verse and chorus use C, G, A minor, F, one bar each. The bridge starts on A minor and has fewer instruments, so that the last chorus feels bigger."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Devising and staging a scene",
+      "summary": "Making original drama from a stimulus, and choosing a stage layout.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Devising means creating a play as a group without a finished script. It often starts from a stimulus such as a photo, song or news story.",
+        "Try ideas quickly on your feet, keep the best ones and record your choices.",
+        "Stage types: proscenium (audience on one side), thrust (three sides), in the round (all sides) and traverse (two opposite sides).",
+        "Stage directions are from the actor's point of view when facing the audience, so stage left is the audience's right. Upstage is away from the audience.",
+        "Give the scene a shape: a clear start, a change and an ending with impact.",
+        "Check sightlines so that everyone can see the important moments."
+      ],
+      "definitions": [
+        [
+          "Devising",
+          "Creating original drama as a group without a finished script."
+        ],
+        [
+          "Stimulus",
+          "A starting point for creative work, such as an image or song."
+        ],
+        [
+          "Blocking",
+          "Planning where actors stand and move."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "The audience sits on all sides. What is this stage called?",
+          "options": [
+            "Proscenium",
+            "In the round",
+            "Thrust",
+            "Traverse"
+          ],
+          "answer": 1,
+          "explanation": "There is no back wall to hide behind."
+        },
+        {
+          "q": "You are an actor facing the audience and move to your left. Where are you going, from the audience's view?",
+          "options": [
+            "To their right",
+            "To their left",
+            "Towards them",
+            "Upstage"
+          ],
+          "answer": 0,
+          "explanation": "Stage left is the audience's right."
+        },
+        {
+          "q": "What does 'upstage' mean?",
+          "options": [
+            "The front of the stage",
+            "Above the lights",
+            "The area furthest from the audience",
+            "The side rooms"
+          ],
+          "answer": 2,
+          "explanation": "Older stages sloped up towards the back."
+        },
+        {
+          "q": "Which is a stimulus?",
+          "options": [
+            "An old photo of a railway station",
+            "The final applause",
+            "A lighting desk",
+            "The curtain call"
+          ],
+          "answer": 0,
+          "explanation": "It gives a group a starting point."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is a sightline?",
+          "What a person in the audience can see from their seat."
+        ],
+        [
+          "What is thought tracking?",
+          "A frozen character speaks their thoughts aloud."
+        ],
+        [
+          "What is a monologue?",
+          "A long speech by one character."
+        ],
+        [
+          "What is the problem of acting in the round?",
+          "You always have your back to someone, so you need to keep moving."
+        ]
+      ],
+      "free": [
+        {
+          "q": "You are given a photo of an empty chair at a dinner table. Outline a short devised scene and choose a stage type, with a reason.",
+          "marks": 4,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Idea from the stimulus",
+              "keywords": [
+                "chair"
+              ]
+            },
+            {
+              "point": "A change in the scene",
+              "keywords": [
+                "then",
+                "until"
+              ]
+            },
+            {
+              "point": "Stage type",
+              "keywords": [
+                "round",
+                "thrust",
+                "traverse",
+                "proscenium"
+              ]
+            },
+            {
+              "point": "Reason",
+              "keywords": [
+                "because"
+              ]
+            }
+          ],
+          "modelAnswer": "A family eats in silence and passes plates over the empty chair. Nobody speaks about it until the youngest child sets a place there. Then the mother tells the truth about her son who has left. I would use a stage in the round, because the audience would feel that they are sitting at the same table."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Unit overview",
+      "summary": "A typical MYP 4 arts year (age 14 to 15) asks students to analyse works in depth, explore cultural contexts and make more independent artistic choices; schools set their own units, so this is a typical example.",
+      "notes": [
+        "Visual art uses mixed media, photography or digital art, and formal analysis of artworks through content, form, process and mood.",
+        "Music adds chord progressions such as I, IV, V, I, the 12-bar blues, improvisation and composing for a specific purpose or audience.",
+        "Drama explores theatre practitioners and styles, such as Stanislavski's naturalism and Brecht's epic theatre, and how they affect the audience.",
+        "Students write an artistic intention: a clear statement of what they want their work to communicate and how.",
+        "A typical unit might be 'Culture and identity', creating work inspired by a cultural tradition, with key concept identity, related concepts genre, style and interpretation, and global context personal and cultural expression."
+      ],
+      "definitions": [
+        [
+          "Artistic intention",
+          "A statement of what an artist wants their work to communicate and the choices they will make to achieve it."
+        ],
+        [
+          "12-bar blues",
+          "A repeating 12-bar chord pattern based on chords I, IV and V, used in blues, rock and jazz."
+        ],
+        [
+          "Alienation effect (Verfremdungseffekt)",
+          "Brecht's techniques, such as placards or breaking the fourth wall, that stop the audience getting emotionally lost so they think critically."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "In the key of C major, which chords are I, IV and V?",
+          "options": [
+            "C, F and G",
+            "C, E and G",
+            "C, D and E",
+            "C, G and A"
+          ],
+          "answer": 0,
+          "explanation": "Counting up the scale C D E F G, chord I is C, chord IV is F and chord V is G."
+        },
+        {
+          "q": "Which practitioner wanted audiences to think critically rather than lose themselves in the story?",
+          "options": [
+            "Stanislavski",
+            "Shakespeare",
+            "Brecht",
+            "Sophocles"
+          ],
+          "answer": 2,
+          "explanation": "Brecht's epic theatre used alienation techniques so that audiences would reflect on social issues."
+        },
+        {
+          "q": "In a formal analysis of a painting, what does 'process' refer to?",
+          "options": [
+            "What the painting is about",
+            "The feeling it creates",
+            "Where it is displayed",
+            "The materials and techniques used to make it"
+          ],
+          "answer": 3,
+          "explanation": "Process is how the work was made. Content is subject matter and mood is feeling."
+        },
+        {
+          "q": "How many bars long is one cycle of a 12-bar blues?",
+          "options": [
+            "8",
+            "12",
+            "16",
+            "24"
+          ],
+          "answer": 1,
+          "explanation": "As the name says, the chord pattern repeats every 12 bars."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does Stanislavski's method aim for?",
+          "Realistic, believable acting based on the character's emotions and motivation."
+        ],
+        [
+          "Four headings for formal analysis of an artwork?",
+          "Content, form, process and mood."
+        ],
+        [
+          "What should an artistic intention include?",
+          "What you want to communicate, to whom, and the techniques and choices you will use."
+        ],
+        [
+          "What is improvisation in music?",
+          "Creating music on the spot, often over a chord pattern such as the blues."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write an example of a clear artistic intention for a piece of music about city life, and explain why it is clear.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "States what the piece will communicate (the message or feeling)",
+              "keywords": [
+                "communicat",
+                "feeling",
+                "message",
+                "show",
+                "express"
+              ]
+            },
+            {
+              "point": "Names specific musical techniques or elements to be used",
+              "keywords": [
+                "tempo",
+                "rhythm",
+                "dynamic",
+                "instrument",
+                "chord",
+                "texture"
+              ]
+            },
+            {
+              "point": "Identifies the audience or purpose",
+              "keywords": [
+                "audience",
+                "listener",
+                "purpose"
+              ]
+            }
+          ],
+          "modelAnswer": "Intention: 'I want my piece to communicate the rush and stress of a city morning to a teenage audience, using a fast tempo, layered repeating rhythms and sudden loud dynamics, then a calm ending to show evening.' This is clear because it says what feeling will be expressed, names the specific musical elements that will create it, and identifies who the piece is for."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Analysing an artwork",
+      "summary": "A clear method for looking at and writing about art, and the use of mixed media.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A useful order is: describe what you see, analyse how it is made, interpret what it may mean, and judge how well it works.",
+        "Description is about facts. Interpretation needs evidence from the work.",
+        "Use subject words: composition, focal point, contrast, scale, medium.",
+        "Formal qualities are elements such as line and colour. Context includes the artist's life, the time and the place.",
+        "Mixed media combines materials, such as paint, print, fabric and found objects. Each material brings its own meaning.",
+        "Appropriation reuses an existing image to give it a new meaning. Copyright rules still apply."
+      ],
+      "definitions": [
+        [
+          "Medium",
+          "The material or method used to make an artwork."
+        ],
+        [
+          "Interpretation",
+          "An explanation of what an artwork may mean, supported by evidence."
+        ],
+        [
+          "Mixed media",
+          "Artwork that combines more than one material or technique."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which statement is description and not interpretation?",
+          "options": [
+            "She is lonely",
+            "A woman in a red coat stands on the left",
+            "The artist hates cities",
+            "The red stands for danger"
+          ],
+          "answer": 1,
+          "explanation": "Anyone can check it by looking."
+        },
+        {
+          "q": "Which step comes before you judge a work?",
+          "options": [
+            "Giving it a mark",
+            "Buying it",
+            "Signing it",
+            "Interpreting its meaning"
+          ],
+          "answer": 3,
+          "explanation": "Judging needs understanding first."
+        },
+        {
+          "q": "What is appropriation in art?",
+          "options": [
+            "Buying art supplies",
+            "Repairing old paintings",
+            "Reusing an existing image to make new meaning",
+            "Copying secretly"
+          ],
+          "answer": 2,
+          "explanation": "It is done openly and changes the meaning."
+        },
+        {
+          "q": "Why might an artist use old newspapers in a collage?",
+          "options": [
+            "To link the work with real events",
+            "Because newspapers last for ever",
+            "To hide the picture",
+            "To avoid colour"
+          ],
+          "answer": 0,
+          "explanation": "The material carries meaning of its own."
+        }
+      ],
+      "flashcards": [
+        [
+          "What are the four steps for analysing art?",
+          "Describe, analyse, interpret, judge"
+        ],
+        [
+          "What is scale in art?",
+          "The size of something compared with something else."
+        ],
+        [
+          "What is symbolism?",
+          "Using an object or colour to stand for an idea."
+        ],
+        [
+          "What is an installation?",
+          "An artwork that fills or changes a space."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Analyse how an artist could use scale and material to comment on waste.",
+          "marks": 3,
+          "commandTerm": "Analyse",
+          "markScheme": [
+            {
+              "point": "Scale",
+              "keywords": [
+                "huge",
+                "large"
+              ]
+            },
+            {
+              "point": "Material",
+              "keywords": [
+                "plastic",
+                "rubbish"
+              ]
+            },
+            {
+              "point": "Effect on the viewer",
+              "keywords": [
+                "viewer"
+              ]
+            }
+          ],
+          "modelAnswer": "An artist could build a huge fish out of plastic rubbish from a beach. Because it is so large, the viewer feels small beside it and cannot ignore the problem. Real plastic makes the message direct, since the material is the subject."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: The 12-bar blues and improvisation",
+      "summary": "A musical form that shaped jazz, rock and pop.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Blues grew out of the music of African American communities in the southern USA in the late 19th century.",
+        "The basic 12-bar pattern is I I I I, IV IV I I, V IV I I. In C, I is C, IV is F and V is G.",
+        "Blue notes are slightly lowered notes, usually the 3rd, 5th or 7th of the scale.",
+        "The minor blues scale on C is C, E flat, F, G flat, G, B flat.",
+        "Lyrics often follow an AAB pattern: a line, the line again, and then an answer.",
+        "To improvise, start with a few notes and a clear rhythm, leave gaps, and answer your own phrases (call and response)."
+      ],
+      "definitions": [
+        [
+          "12-bar blues",
+          "A repeating pattern of 12 bars using chords I, IV and V."
+        ],
+        [
+          "Improvisation",
+          "Making up music as you play."
+        ],
+        [
+          "Call and response",
+          "One musical phrase answered by another."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "In C, which chord is played in bar 5 of a basic 12-bar blues?",
+          "options": [
+            "C",
+            "G",
+            "F",
+            "A minor"
+          ],
+          "answer": 2,
+          "explanation": "Bars 5 and 6 use chord IV."
+        },
+        {
+          "q": "Which three chords does a basic blues use?",
+          "options": [
+            "I, II and III",
+            "II, V and VII",
+            "I, IV and V",
+            "I, VI and VII"
+          ],
+          "answer": 2,
+          "explanation": "They are the main chords of the key."
+        },
+        {
+          "q": "What is a blue note?",
+          "options": [
+            "A very loud note",
+            "The first note of a song",
+            "A silent beat",
+            "A slightly lowered note that adds tension"
+          ],
+          "answer": 3,
+          "explanation": "It gives the blues its special sound."
+        },
+        {
+          "q": "What does AAB describe?",
+          "options": [
+            "A chord",
+            "The pattern of lines in many blues verses",
+            "A drum kit",
+            "A time signature"
+          ],
+          "answer": 1,
+          "explanation": "The first line is repeated and then answered."
+        }
+      ],
+      "flashcards": [
+        [
+          "How many bars does chord I last at the start?",
+          "Four"
+        ],
+        [
+          "What is swing rhythm?",
+          "Quavers played long and short instead of even."
+        ],
+        [
+          "What is a riff?",
+          "A short, repeated musical phrase."
+        ],
+        [
+          "Name a style influenced by the blues.",
+          "Rock and roll, jazz or R&B"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write out a 12-bar blues in G, bar by bar.",
+          "marks": 3,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Bars 1 to 4",
+              "keywords": [
+                "G G G G"
+              ]
+            },
+            {
+              "point": "Bars 5 to 8",
+              "keywords": [
+                "C C G G"
+              ]
+            },
+            {
+              "point": "Bars 9 to 12",
+              "keywords": [
+                "D C G G"
+              ]
+            }
+          ],
+          "modelAnswer": "In G, chord I is G, IV is C and V is D. The pattern is: G G G G, then C C G G, then D C G G."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Stanislavski and Brecht",
+      "summary": "Two ways of making theatre: believing in the character, or thinking about the message.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Konstantin Stanislavski (1863 to 1938) wanted truthful, realistic acting.",
+        "His tools include given circumstances, objectives, the 'magic if' and emotion memory.",
+        "Bertolt Brecht (1898 to 1956) wanted the audience to think about society and not get lost in the story. He called his approach epic theatre.",
+        "Brecht's methods include placards, songs, narration, visible lights, actors playing many parts and speaking directly to the audience.",
+        "The effect of making familiar things strange is called Verfremdungseffekt, or the distancing effect.",
+        "The fourth wall is the imaginary wall between actors and audience. Brecht's theatre often breaks it."
+      ],
+      "definitions": [
+        [
+          "Magic if",
+          "Asking 'What would I do if I were in this situation?' to act truthfully."
+        ],
+        [
+          "Distancing effect",
+          "Techniques that remind the audience that they are watching a play, so that they think critically."
+        ],
+        [
+          "Fourth wall",
+          "The imaginary wall between the actors and the audience."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "An actor steps out of the scene and explains the plot to the audience. Whose method is this closest to?",
+          "options": [
+            "Stanislavski",
+            "Shakespeare's Globe builders",
+            "Brecht",
+            "Mime artists"
+          ],
+          "answer": 2,
+          "explanation": "It breaks the fourth wall and makes us think."
+        },
+        {
+          "q": "What does an actor ask with the 'magic if'?",
+          "options": [
+            "What if I forget my lines?",
+            "What would I do if I were this person here?",
+            "What if the lights fail?",
+            "What if nobody comes?"
+          ],
+          "answer": 1,
+          "explanation": "It helps to find truthful reactions."
+        },
+        {
+          "q": "What did Brecht want the audience to do?",
+          "options": [
+            "Think and question society",
+            "Cry with the hero",
+            "Fall asleep",
+            "Forget it was a play"
+          ],
+          "answer": 0,
+          "explanation": "He wanted theatre to lead to change."
+        },
+        {
+          "q": "What are given circumstances?",
+          "options": [
+            "The ticket prices",
+            "The actor's own life",
+            "The weather on the day",
+            "The facts about a character and situation in the play"
+          ],
+          "answer": 3,
+          "explanation": "They include who, where, when and what has just happened."
+        }
+      ],
+      "flashcards": [
+        [
+          "Who wrote Mother Courage and Her Children?",
+          "Bertolt Brecht"
+        ],
+        [
+          "What is naturalism?",
+          "A style that tries to look and sound like real life."
+        ],
+        [
+          "What is multi-role?",
+          "One actor playing several characters."
+        ],
+        [
+          "Which practitioner used emotion memory?",
+          "Stanislavski"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how you would stage a scene about hunger in the style of Brecht.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Technique",
+              "keywords": [
+                "placard",
+                "song",
+                "audience"
+              ]
+            },
+            {
+              "point": "Another technique",
+              "keywords": [
+                "lights",
+                "narrat"
+              ]
+            },
+            {
+              "point": "Intended effect",
+              "keywords": [
+                "think",
+                "question"
+              ]
+            }
+          ],
+          "modelAnswer": "I would begin with a placard that gives the number of hungry people in the city. The lights would stay on and the actors would change costume in full view. In the middle, one actor would turn and ask the audience what they had thrown away that day. This would make people think about causes and not only feel pity."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Developing an artistic intention",
+      "summary": "Turning an idea into choices, and trying things out before you decide.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "An artistic intention says what you want to express and how you plan to do it.",
+        "A useful form is: 'I want my audience to feel or think..., so I will use...'",
+        "Research artists who have dealt with the same theme, and say what you will borrow or change.",
+        "Try at least two or three options and compare them before you choose.",
+        "Feedback works best when you ask a precise question, such as 'Where do you look first?'",
+        "Your intention can change. Explain why in your journal."
+      ],
+      "definitions": [
+        [
+          "Artistic intention",
+          "A statement of what an artist wants to express and how."
+        ],
+        [
+          "Experimentation",
+          "Trying different methods to see what works."
+        ],
+        [
+          "Audience",
+          "The people who see, hear or experience the work."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is the clearest artistic intention?",
+          "options": [
+            "I want viewers to feel trapped, so I will use tight framing and dark tones",
+            "I will make a painting",
+            "I like blue",
+            "My work will be good"
+          ],
+          "answer": 0,
+          "explanation": "It links a feeling to choices."
+        },
+        {
+          "q": "Which question gets the most useful feedback?",
+          "options": [
+            "Do you like it?",
+            "Is it finished?",
+            "Is it better than yours?",
+            "What do you think is happening in this scene?"
+          ],
+          "answer": 3,
+          "explanation": "The answer shows whether your idea is clear."
+        },
+        {
+          "q": "Why try several options first?",
+          "options": [
+            "To use up materials",
+            "To fill the journal",
+            "To avoid deciding",
+            "To choose with reasons"
+          ],
+          "answer": 3,
+          "explanation": "Comparing options gives you evidence."
+        },
+        {
+          "q": "What should you do if your intention changes?",
+          "options": [
+            "Hide the first idea",
+            "Explain the change and the reason",
+            "Start the year again",
+            "Copy another artist"
+          ],
+          "answer": 1,
+          "explanation": "Change is a normal part of making art."
+        }
+      ],
+      "flashcards": [
+        [
+          "What two parts does an intention need?",
+          "What you want to express and how you will do it."
+        ],
+        [
+          "What is a mood board?",
+          "A collection of images, colours and textures that sets a direction."
+        ],
+        [
+          "How do you use another artist's influence honestly?",
+          "Name them and explain what you took and what you changed."
+        ],
+        [
+          "What is a maquette?",
+          "A small model of a sculpture."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write an artistic intention for a work about memory, in any art form, with two choices and reasons.",
+          "marks": 3,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Effect on audience",
+              "keywords": [
+                "audience",
+                "viewer"
+              ]
+            },
+            {
+              "point": "First choice",
+              "keywords": [
+                "I will"
+              ]
+            },
+            {
+              "point": "Reasons",
+              "keywords": [
+                "because"
+              ]
+            }
+          ],
+          "modelAnswer": "I want the audience to feel how memories fade. I will record my grandmother telling a story and play it several times, with a few words missing each time, because this copies the way we lose details. I will also dim the lights slowly, because the listener will then depend on the voice alone."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Unit overview",
+      "summary": "A typical MYP 5 arts year (age 15 to 16) asks students to produce a sustained, personal body of work with a clear artistic intention, often leading to an exhibition, performance or the MYP arts ePortfolio; schools set their own units, so this is a typical example.",
+      "notes": [
+        "Students choose more of their own direction, developing a body of work or a performance over several weeks from research, experiment and refinement.",
+        "Work is presented to an audience through an exhibition, concert, performance or digital showcase, with an artist statement or programme note.",
+        "Schools can submit an ePortfolio for MYP 5 arts that is moderated by the IB and assessed on all four criteria.",
+        "Students evaluate their own work critically and reflect on how they have grown as artists over the programme.",
+        "A typical unit might be 'Art and technology', using digital tools to create or perform, with key concept aesthetics, related concepts innovation, presentation and audience, and global context scientific and technical innovation."
+      ],
+      "definitions": [
+        [
+          "Body of work",
+          "A connected series of artworks or performances that explore one idea or theme."
+        ],
+        [
+          "Artist statement",
+          "A short written explanation of the ideas, influences and techniques behind a work, written for the audience."
+        ],
+        [
+          "ePortfolio",
+          "A digital collection of a student's process and final work submitted for IB moderation in MYP 5."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the main purpose of an artist statement at an exhibition?",
+          "options": [
+            "To list the price of each work",
+            "To explain the ideas, influences and techniques behind the work to the audience",
+            "To give the artist's biography only",
+            "To replace the artwork"
+          ],
+          "answer": 1,
+          "explanation": "An artist statement helps the audience understand the intention and process behind the work."
+        },
+        {
+          "q": "Which MYP arts key concept is most concerned with beauty, taste and how art is judged?",
+          "options": [
+            "Identity",
+            "Change",
+            "Communication",
+            "Aesthetics"
+          ],
+          "answer": 3,
+          "explanation": "Aesthetics deals with the qualities of beauty and taste and how we judge and respond to art."
+        },
+        {
+          "q": "How is the MYP 5 arts ePortfolio checked by the IB?",
+          "options": [
+            "It is moderated against the four criteria",
+            "It is not checked",
+            "Only the final piece is marked by a computer",
+            "Students mark their own work"
+          ],
+          "answer": 0,
+          "explanation": "Teachers mark the ePortfolio against the criteria and the IB moderates the marks."
+        },
+        {
+          "q": "Which is the best evidence of refinement in a body of work?",
+          "options": [
+            "One finished piece with no drafts",
+            "A list of artists' names",
+            "Several versions showing changes made after feedback and reflection",
+            "A photograph of the art room"
+          ],
+          "answer": 2,
+          "explanation": "Refinement means improving through stages, so drafts with annotated changes show it."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is curation?",
+          "Selecting, arranging and presenting works for an audience, as in an exhibition."
+        ],
+        [
+          "What does a programme note do in a concert?",
+          "Tells the audience about the piece, its context and what to listen for."
+        ],
+        [
+          "What should MYP 5 students reflect on in Criterion D?",
+          "Both the quality of their final work and their development as an artist."
+        ],
+        [
+          "Give one way digital technology is used in contemporary art.",
+          "Examples: digital painting, projection mapping, music production software, video art."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how a student can show development over time in an MYP 5 body of work.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Documents experiments, drafts or rehearsals in the process journal",
+              "keywords": [
+                "draft",
+                "experiment",
+                "rehears",
+                "journal",
+                "trial"
+              ]
+            },
+            {
+              "point": "Shows changes made in response to feedback or reflection",
+              "keywords": [
+                "feedback",
+                "reflect",
+                "change",
+                "improv"
+              ]
+            },
+            {
+              "point": "Links the development back to the artistic intention",
+              "keywords": [
+                "intention",
+                "aim",
+                "purpose"
+              ]
+            }
+          ],
+          "modelAnswer": "The student should document each stage in their process journal, including experiments, drafts or rehearsal recordings. They should annotate what they changed after teacher or peer feedback and their own reflection, so improvement is visible. Each change should be linked back to the artistic intention, showing how the work moved closer to what they wanted to communicate."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Creating a body of work and exhibiting it",
+      "summary": "Linking several pieces with one idea, and planning how people will see them.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A body of work is a group of pieces joined by a theme, question, material or process.",
+        "Consistency does not mean that every piece looks the same. The link should be clear but still leave room for surprise.",
+        "Curating means choosing, ordering and placing the works to guide the viewer.",
+        "Think about the space: height, distance, light, sound and the route that people take.",
+        "Labels give the title, artist, date, medium and size. A short text can explain the idea.",
+        "Leave pieces out if they weaken the whole."
+      ],
+      "definitions": [
+        [
+          "Body of work",
+          "A group of artworks connected by an idea or approach."
+        ],
+        [
+          "Curate",
+          "To choose and arrange works for an exhibition."
+        ],
+        [
+          "Medium line",
+          "The part of a label that lists the materials used."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What does a curator do?",
+          "options": [
+            "Sells paint",
+            "Writes music",
+            "Cleans brushes",
+            "Selects and arranges works"
+          ],
+          "answer": 3,
+          "explanation": "The order and placing change how we see each piece."
+        },
+        {
+          "q": "You have eight pieces but one does not fit the theme. What is the best choice?",
+          "options": [
+            "Show it in the centre",
+            "Leave it out and explain why",
+            "Change the theme to fit it",
+            "Hide all eight"
+          ],
+          "answer": 1,
+          "explanation": "A focused show is stronger."
+        },
+        {
+          "q": "Which item belongs on a label?",
+          "options": [
+            "Medium",
+            "The artist's phone number",
+            "The price of the frame",
+            "The names of visitors"
+          ],
+          "answer": 0,
+          "explanation": "It tells the viewer what the work is made of."
+        },
+        {
+          "q": "Why hang two pictures side by side?",
+          "options": [
+            "To make the viewer compare them",
+            "To save nails",
+            "Because walls are flat",
+            "To hide one of them"
+          ],
+          "answer": 0,
+          "explanation": "Placing works together creates meaning."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is a series?",
+          "Several works that explore the same idea or subject."
+        ],
+        [
+          "At what height are pictures often hung?",
+          "With the centre near the eye level of an average adult, about 1.5 m."
+        ],
+        [
+          "What is a curatorial statement?",
+          "A short text that explains the idea of an exhibition."
+        ],
+        [
+          "What should lighting avoid?",
+          "Glare and damage to delicate works."
+        ]
+      ],
+      "free": [
+        {
+          "q": "You have five photos about your street. Explain how you would order and display them.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Theme",
+              "keywords": [
+                "theme",
+                "idea"
+              ]
+            },
+            {
+              "point": "Order with reason",
+              "keywords": [
+                "first",
+                "last"
+              ]
+            },
+            {
+              "point": "Display choice",
+              "keywords": [
+                "height",
+                "line",
+                "light"
+              ]
+            }
+          ],
+          "modelAnswer": "The idea is one day in the life of the street. The first photo shows the empty road at dawn and the last shows lit windows at night, so the viewer moves through time. I would hang them in one line at eye level, and I would make the light slightly dimmer towards the last picture."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Composing with technology",
+      "summary": "Layers, loops, effects and structure in a digital audio workstation.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A digital audio workstation (DAW) lets you record, arrange, edit and mix sound.",
+        "MIDI stores instructions such as pitch, length and strength, not sound. You can change the instrument later.",
+        "Common tools are loops, quantising (moving notes onto the beat), equalisation (EQ), reverb and panning.",
+        "Build a piece by adding and taking away layers. Contrast keeps listeners interested.",
+        "Mixing balances volume so that each part can be heard. Too much volume causes clipping, which sounds distorted.",
+        "Use samples only if you have the right to, and credit them."
+      ],
+      "definitions": [
+        [
+          "DAW",
+          "Software for recording, arranging and mixing music."
+        ],
+        [
+          "MIDI",
+          "Data that tells instruments which notes to play and how."
+        ],
+        [
+          "Panning",
+          "Placing a sound to the left or right in stereo."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What does quantising do?",
+          "options": [
+            "Moves notes onto the beat",
+            "Makes a track louder",
+            "Deletes a track",
+            "Adds an echo"
+          ],
+          "answer": 0,
+          "explanation": "It corrects timing, but too much can sound stiff."
+        },
+        {
+          "q": "What does MIDI store?",
+          "options": [
+            "Instructions for notes",
+            "Recorded singing",
+            "Album covers",
+            "Finished audio only"
+          ],
+          "answer": 0,
+          "explanation": "This is why you can change the instrument afterwards."
+        },
+        {
+          "q": "The mix sounds harsh and distorted. What should you check first?",
+          "options": [
+            "The song title",
+            "The tempo",
+            "Whether the levels are clipping",
+            "The key signature"
+          ],
+          "answer": 2,
+          "explanation": "Levels that are too high cut off the sound wave."
+        },
+        {
+          "q": "Which effect makes a sound seem to be in a large hall?",
+          "options": [
+            "Panning",
+            "Quantising",
+            "Looping",
+            "Reverb"
+          ],
+          "answer": 3,
+          "explanation": "It adds the reflections of a space."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does EQ change?",
+          "The balance of low, middle and high frequencies."
+        ],
+        [
+          "What is a loop?",
+          "A short section that repeats."
+        ],
+        [
+          "What does BPM stand for?",
+          "Beats per minute"
+        ],
+        [
+          "What is automation in a DAW?",
+          "Changes in volume or effects that are programmed over time."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Plan a one-minute piece for a film scene in which someone finds a hidden door. Give the structure and two technical choices.",
+          "marks": 3,
+          "commandTerm": "Plan",
+          "markScheme": [
+            {
+              "point": "Structure",
+              "keywords": [
+                "begins",
+                "then"
+              ]
+            },
+            {
+              "point": "Technical choice",
+              "keywords": [
+                "reverb",
+                "panning",
+                "EQ",
+                "loop"
+              ]
+            },
+            {
+              "point": "Link to mood",
+              "keywords": [
+                "mystery",
+                "tension"
+              ]
+            }
+          ],
+          "modelAnswer": "It begins with one low, held note and a quiet clock loop, which creates mystery. At 20 seconds a second layer enters and the panning moves slowly from left to right, as if we are searching. Then everything stops for one beat when the door opens, and a chord with long reverb suggests a large space beyond."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Directing and performing",
+      "summary": "From concept to rehearsal, technical design and performance.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A director's concept is the main idea that joins all the choices in a production.",
+        "Plan rehearsals in stages: read, block, work on detail, run through, technical rehearsal and dress rehearsal.",
+        "Design covers set, costume, light, sound and props. Each should support the concept.",
+        "Light can set time, place and mood, and guide the eye. A cue is the signal for a change.",
+        "Give actors notes that are clear and can be acted on: 'Wait until she has turned before you speak.'",
+        "Performers need focus, timing and energy, and must keep going if something goes wrong."
+      ],
+      "definitions": [
+        [
+          "Director's concept",
+          "The main idea that guides all choices in a production."
+        ],
+        [
+          "Cue",
+          "A signal for an actor or technician to do something."
+        ],
+        [
+          "Technical rehearsal",
+          "A rehearsal for practising lights, sound and scene changes."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which note from a director is the most useful?",
+          "options": [
+            "Be better",
+            "Take a pause before the last line",
+            "I didn't like it",
+            "Try harder"
+          ],
+          "answer": 1,
+          "explanation": "The actor knows exactly what to do."
+        },
+        {
+          "q": "When are light and sound cues mainly practised?",
+          "options": [
+            "At the first reading",
+            "At the technical rehearsal",
+            "At the audition",
+            "After the last show"
+          ],
+          "answer": 1,
+          "explanation": "This rehearsal is for the technical parts."
+        },
+        {
+          "q": "A cold blue light fades in slowly. What is it most likely to suggest?",
+          "options": [
+            "A sunny beach",
+            "A birthday party",
+            "Night or loneliness",
+            "A kitchen at noon"
+          ],
+          "answer": 2,
+          "explanation": "Cool colours often suggest cold, night or distance."
+        },
+        {
+          "q": "An actor forgets a line. What should the others do?",
+          "options": [
+            "Laugh",
+            "Stop the show",
+            "Leave the stage",
+            "Stay in role and help the scene to go on"
+          ],
+          "answer": 3,
+          "explanation": "The audience may not even notice."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is a dress rehearsal?",
+          "A full run in costume, as if there were an audience."
+        ],
+        [
+          "What is a prompt book?",
+          "The master copy of the script with all moves and cues."
+        ],
+        [
+          "What is an ensemble?",
+          "A group that works together with no single star."
+        ],
+        [
+          "What is a wash in lighting?",
+          "Even light over a large area."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Give a director's concept for a well-known story, and explain two design choices that support it.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Concept",
+              "keywords": [
+                "concept"
+              ]
+            },
+            {
+              "point": "First design choice",
+              "keywords": [
+                "set",
+                "costume"
+              ]
+            },
+            {
+              "point": "Second design choice",
+              "keywords": [
+                "light",
+                "sound"
+              ]
+            },
+            {
+              "point": "Link to concept",
+              "keywords": [
+                "shows",
+                "suggest"
+              ]
+            }
+          ],
+          "modelAnswer": "My concept for Little Red Riding Hood is that the forest is a modern city at night. The set has tall grey towers in place of trees, which shows how small she is. The sound of a train grows louder each time the wolf comes close, and this suggests danger that she does not see."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Evaluating your work and writing an artist statement",
+      "summary": "Judging your own work with evidence, and explaining it to others.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Evaluation compares the result with your intention. Say what works, what does not, and how you know.",
+        "Use evidence, such as audience reactions, photos, recordings and changes in your journal.",
+        "An artist statement is short, often 100 to 300 words, and is written in the first person.",
+        "It explains the idea, the process, the materials and the influences.",
+        "Use plain words. Avoid telling the viewer what they must feel.",
+        "Finish with what you would develop next."
+      ],
+      "definitions": [
+        [
+          "Artist statement",
+          "A short text by an artist about the ideas and process behind their work."
+        ],
+        [
+          "Evaluation",
+          "A judgement about how successful something is, supported by evidence."
+        ],
+        [
+          "Influence",
+          "An artist, work or experience that affects how you create."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which sentence is evaluation supported by evidence?",
+          "options": [
+            "The show was good",
+            "I worked hard",
+            "We performed on Friday",
+            "The pause worked, because the audience went silent"
+          ],
+          "answer": 3,
+          "explanation": "It makes a judgement and says how the writer knows."
+        },
+        {
+          "q": "What is an artist statement for?",
+          "options": [
+            "To list prices",
+            "To praise the artist",
+            "To help people understand the ideas and process",
+            "To replace the artwork"
+          ],
+          "answer": 2,
+          "explanation": "It supports the work and does not repeat it."
+        },
+        {
+          "q": "What should you compare your final work with?",
+          "options": [
+            "A famous painting",
+            "Your artistic intention",
+            "Your friend's mark",
+            "The first page of the textbook"
+          ],
+          "answer": 1,
+          "explanation": "The question is whether you did what you set out to do."
+        },
+        {
+          "q": "Which line suits an artist statement?",
+          "options": [
+            "I use torn maps to show journeys that were cut short",
+            "This is the best work ever",
+            "You will cry",
+            "I had to do this for school"
+          ],
+          "answer": 0,
+          "explanation": "It links material to meaning in plain words."
+        }
+      ],
+      "flashcards": [
+        [
+          "What person is an artist statement written in?",
+          "The first person"
+        ],
+        [
+          "Give two kinds of evidence for an evaluation.",
+          "Audience feedback and journal notes"
+        ],
+        [
+          "How long is a typical artist statement?",
+          "About 100 to 300 words"
+        ],
+        [
+          "What should an evaluation end with?",
+          "What you would improve or develop next."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a short artist statement of three or four sentences about a work you have made or could make.",
+          "marks": 3,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Idea",
+              "keywords": [
+                "about"
+              ]
+            },
+            {
+              "point": "Material or process with reason",
+              "keywords": [
+                "because"
+              ]
+            },
+            {
+              "point": "Influence",
+              "keywords": [
+                "influence",
+                "inspired"
+              ]
+            }
+          ],
+          "modelAnswer": "This series of photos is about waiting. I took them in bus stations at night, because people there are between two places. I was influenced by the painter Edward Hopper and his quiet, empty rooms. I kept the colours cold and left out faces, so that anyone could be the person in the picture."
+        }
+      ]
+    },
+    {
+      "name": "Criterion A",
+      "summary": "Criterion A, Investigating, assesses how well you research an art movement or genre and analyse an artwork or performance connected to it.",
+      "notes": [
+        "In the current MYP arts guide (first teaching 2022) Criterion A has two strands: investigate a movement or genre linked to the unit's inquiry, and analyse an artwork or performance from that movement or genre.",
+        "Band 1 to 2: research is limited and only partly relevant, and you can only identify some features of the work.",
+        "Band 3 to 4: research is mostly relevant and you outline features of the work. Band 5 to 6: research is relevant and substantial and you describe and begin to explain features.",
+        "Band 7 to 8: research is thorough, well chosen and clearly linked to the inquiry, and you analyse the work, explaining how its features create meaning in its context.",
+        "Command terms rise through the years (identify in MYP 1, outline or describe in MYP 3, analyse in MYP 5), so check which command term your year uses.",
+        "To score highly, use several reliable sources and reference them, use subject vocabulary, and always explain why a choice was made, not only what it is."
+      ],
+      "definitions": [
+        [
+          "Genre",
+          "A category of art with shared features, such as hip-hop, film noir or still life."
+        ],
+        [
+          "Movement",
+          "A style or approach shared by a group of artists in a particular time and place, such as Surrealism."
+        ],
+        [
+          "Analyse",
+          "Break a work into its parts and explain how they work together to create meaning or effect."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the title of MYP arts Criterion A in the current guide?",
+          "options": [
+            "Knowing and understanding",
+            "Responding",
+            "Investigating",
+            "Evaluating"
+          ],
+          "answer": 2,
+          "explanation": "The current guide uses A Investigating, B Developing, C Creating or performing, D Evaluating. 'Knowing and understanding' was the older title."
+        },
+        {
+          "q": "Which response best fits the top band of Criterion A?",
+          "options": [
+            "'The painting uses red.'",
+            "'Picasso fragments the faces in Guernica into sharp angles, which mirrors the violence of the bombing and makes the viewer feel chaos.'",
+            "'I like this painting because it is nice.'",
+            "'Guernica is a famous painting by Picasso.'"
+          ],
+          "answer": 1,
+          "explanation": "This answer analyses: it links a feature (fragmented forms) to its effect and its context."
+        },
+        {
+          "q": "What are the two strands of Criterion A?",
+          "options": [
+            "Investigate a movement or genre, and analyse an artwork or performance",
+            "Explore ideas and present an intention",
+            "Create a piece and perform it",
+            "Appraise your work and reflect on your growth"
+          ],
+          "answer": 0,
+          "explanation": "Investigating covers research into a movement or genre and analysis of a work. The others are B, C and D."
+        },
+        {
+          "q": "Which habit most improves research in Criterion A?",
+          "options": [
+            "Copying a whole website",
+            "Using only one source",
+            "Avoiding subject vocabulary",
+            "Using several reliable sources, referenced and linked to the inquiry"
+          ],
+          "answer": 3,
+          "explanation": "Relevant, varied, referenced sources make research substantial and honest."
+        }
+      ],
+      "flashcards": [
+        [
+          "Two strands of arts Criterion A?",
+          "Investigate a movement or genre; analyse an artwork or performance."
+        ],
+        [
+          "What makes research 'relevant'?",
+          "It connects to the unit's inquiry question and to the work you will make."
+        ],
+        [
+          "Difference between describing and analysing?",
+          "Describing says what is there; analysing explains how and why the features create meaning."
+        ],
+        [
+          "Where is Criterion A evidence usually kept?",
+          "In the process journal, often as annotated research pages or a short presentation."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Analyse how one feature of a piece of music or an artwork you have studied creates an effect on the audience.",
+          "marks": 3,
+          "commandTerm": "Analyse",
+          "markScheme": [
+            {
+              "point": "Identifies a specific feature using subject vocabulary",
+              "keywords": [
+                "tempo",
+                "colour",
+                "dynamic",
+                "texture",
+                "composition",
+                "rhythm",
+                "line",
+                "tone",
+                "harmony",
+                "contrast"
+              ]
+            },
+            {
+              "point": "Explains the effect on the audience",
+              "keywords": [
+                "effect",
+                "feel",
+                "audience",
+                "viewer",
+                "listener",
+                "creates"
+              ]
+            },
+            {
+              "point": "Links the feature to the context or intention of the work",
+              "keywords": [
+                "context",
+                "intention",
+                "because",
+                "message",
+                "meaning"
+              ]
+            }
+          ],
+          "modelAnswer": "In Munch's The Scream, the swirling lines in the sky and water contrast with the straight lines of the bridge. This creates a feeling of unease, as if the whole world is warping around the figure, and the viewer shares his anxiety. The effect fits Munch's intention to show an inner emotional state rather than a realistic scene, which links the work to Expressionism."
+        }
+      ]
+    },
+    {
+      "name": "Criterion B",
+      "summary": "Criterion B, Developing, assesses how well you explore ideas through practical experiments and present a clear artistic intention for your final work.",
+      "notes": [
+        "In the current guide Criterion B has two strands: practically explore ideas to inform the development of a final artwork or performance, and present a clear artistic intention for it.",
+        "Band 1 to 2: limited practical exploration that barely shapes the final work, and an intention that is unclear.",
+        "Band 3 to 4: some exploration that partly informs the work, and an intention that is stated but simple. Band 5 to 6: substantial exploration that clearly informs development, and a clear intention.",
+        "Band 7 to 8: thorough, purposeful exploration of materials, techniques and ideas that clearly drives the final work, and a clear, well thought out intention.",
+        "Evidence includes thumbnail sketches, material tests, recorded rehearsals, short composition drafts and annotations that explain what each experiment taught you.",
+        "To score highly, explore clearly different options, annotate every experiment with what worked and why, and connect the intention to your Criterion A research."
+      ],
+      "definitions": [
+        [
+          "Practical exploration",
+          "Trying out materials, techniques or ideas in actual practice, such as test prints or recorded improvisations."
+        ],
+        [
+          "Annotation",
+          "Notes added beside an experiment explaining what you did, what you learned and what you will do next."
+        ],
+        [
+          "Thumbnail sketch",
+          "A small, quick drawing used to try out compositions or ideas before committing to one."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is the strongest evidence for Criterion B?",
+          "options": [
+            "A photo of the final piece only",
+            "A list of artists",
+            "A series of annotated experiments showing how ideas changed",
+            "A biography of a composer"
+          ],
+          "answer": 2,
+          "explanation": "Criterion B is about practical exploration that informs development, so annotated experiments are the best evidence."
+        },
+        {
+          "q": "What does 'present a clear artistic intention' require?",
+          "options": [
+            "Saying what the work will communicate and how",
+            "Finishing the work early",
+            "Copying an artist's intention",
+            "Listing your materials"
+          ],
+          "answer": 0,
+          "explanation": "An intention explains what you want to communicate and the choices you will use."
+        },
+        {
+          "q": "What is the title of MYP arts Criterion B in the current guide?",
+          "options": [
+            "Creating",
+            "Thinking creatively",
+            "Responding",
+            "Developing"
+          ],
+          "answer": 3,
+          "explanation": "Criterion B is Developing. 'Developing skills' and 'Thinking creatively' were older titles."
+        },
+        {
+          "q": "Why should experiments be annotated?",
+          "options": [
+            "To make the journal look full",
+            "To show what was learned and how it shaped the next step",
+            "Because teachers cannot see pictures",
+            "To avoid making a final piece"
+          ],
+          "answer": 1,
+          "explanation": "Annotations show your thinking and link exploration to development."
+        }
+      ],
+      "flashcards": [
+        [
+          "Two strands of arts Criterion B?",
+          "Practically explore ideas to inform a final work; present a clear artistic intention."
+        ],
+        [
+          "Example of practical exploration in music?",
+          "Recording three versions of a melody with different rhythms or instruments and comparing them."
+        ],
+        [
+          "Example of practical exploration in drama?",
+          "Rehearsing a scene with different staging or vocal choices and noting the effect."
+        ],
+        [
+          "How should B connect to A?",
+          "Your experiments and intention should be informed by what you learned from researching the movement or genre."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe how a visual arts student could practically explore ideas before making a final lino print.",
+          "marks": 3,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Makes several sketches or compositions to try layouts",
+              "keywords": [
+                "sketch",
+                "composition",
+                "layout",
+                "thumbnail"
+              ]
+            },
+            {
+              "point": "Tests materials or techniques, such as test cuts or ink colours",
+              "keywords": [
+                "test",
+                "trial",
+                "ink",
+                "cut",
+                "colour"
+              ]
+            },
+            {
+              "point": "Annotates or reflects on what worked to choose the final design",
+              "keywords": [
+                "annotat",
+                "reflect",
+                "chose",
+                "select",
+                "decid"
+              ]
+            }
+          ],
+          "modelAnswer": "The student could draw several thumbnail sketches to try different compositions and decide where to place the focal point. They could make small test cuts and print them in different ink colours and papers to see which gives the best contrast. They would annotate each test, explaining what worked and why, and use this to select and refine the final design."
+        }
+      ]
+    },
+    {
+      "name": "Criterion C",
+      "summary": "Criterion C, Creating or performing, assesses the final artwork or performance itself: the skill shown and how well it achieves your artistic intention.",
+      "notes": [
+        "In the current guide Criterion C has a single strand: create or perform an artwork, so it is judged as a whole on the finished piece.",
+        "Band 1 to 2: the work shows limited technical skill and little sense of the intention. Band 3 to 4: some skill, and the intention is partly realised.",
+        "Band 5 to 6: good, mostly secure skill, and the intention is clearly realised. Band 7 to 8: confident, accomplished skill that fully realises the intention and communicates it effectively.",
+        "Performances are usually recorded on video or audio as evidence, and visual work is photographed clearly, sometimes with detail shots.",
+        "The guide's change from 'creating' to 'creating or performing' means a concert, play or dance performance counts as the final work, not only a made object.",
+        "To score highly, rehearse or practise the key technical skills well before the deadline, and make sure every choice in the final piece serves your stated intention."
+      ],
+      "definitions": [
+        [
+          "Technical skill",
+          "Control of the tools, materials, instrument, voice or body needed for the art form."
+        ],
+        [
+          "Realise an intention",
+          "Make the final work actually communicate what the artistic intention said it would."
+        ],
+        [
+          "Holistic judgement",
+          "Marking a piece as a whole against the band descriptors rather than adding up separate points."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "How many strands does arts Criterion C have in the current guide?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "answer": 0,
+          "explanation": "Criterion C has one strand: create or perform an artwork."
+        },
+        {
+          "q": "Which evidence is most suitable for a dance performance in Criterion C?",
+          "options": [
+            "A written essay only",
+            "A clear video recording of the performance",
+            "The costume on a hanger",
+            "A list of moves"
+          ],
+          "answer": 1,
+          "explanation": "A recording lets the teacher and moderator see the actual performance."
+        },
+        {
+          "q": "A student's final painting is technically excellent but has nothing to do with their stated intention. Which band issue is this?",
+          "options": [
+            "Criterion A research",
+            "It automatically gets band 7 to 8",
+            "Criterion D reflection",
+            "The intention is not realised, which limits the Criterion C level"
+          ],
+          "answer": 3,
+          "explanation": "Criterion C looks at both skill and how well the work realises the intention."
+        },
+        {
+          "q": "What does the 7 to 8 band in Criterion C mainly look for?",
+          "options": [
+            "The longest piece",
+            "Expensive materials",
+            "Accomplished skill that fully communicates the artistic intention",
+            "A finished piece of any quality"
+          ],
+          "answer": 2,
+          "explanation": "The top band needs high skill and a clearly realised intention."
+        }
+      ],
+      "flashcards": [
+        [
+          "Title of arts Criterion C?",
+          "Creating or performing."
+        ],
+        [
+          "Two things Criterion C judges in the final piece?",
+          "Technical skill and how well it realises the artistic intention."
+        ],
+        [
+          "Why record performances?",
+          "They are the evidence for assessment and moderation."
+        ],
+        [
+          "Tip for a strong Criterion C?",
+          "Practise the key technical skills early and make every choice serve the intention."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain two ways a music student could prepare to reach a high level in Criterion C for a performance.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Regular, focused practice or rehearsal of difficult passages to secure technical skill",
+              "keywords": [
+                "practi",
+                "rehears",
+                "technique",
+                "difficult"
+              ]
+            },
+            {
+              "point": "Makes interpretive choices (dynamics, tempo, phrasing) that match the artistic intention",
+              "keywords": [
+                "intention",
+                "dynamic",
+                "phrasing",
+                "tempo",
+                "interpret",
+                "express"
+              ]
+            }
+          ],
+          "modelAnswer": "First, the student should practise regularly, slowing down the hardest passages until they are secure, so the performance shows confident technical skill. Second, they should plan expressive choices of dynamics, tempo and phrasing that match their artistic intention, so the performance communicates the mood they described."
+        }
+      ]
+    },
+    {
+      "name": "Criterion D",
+      "summary": "Criterion D, Evaluating, assesses how well you appraise your own artwork or performance and reflect on your development as an artist.",
+      "notes": [
+        "In the current guide Criterion D has two strands: appraise your own artwork or performance, and reflect on your development as an artist.",
+        "Band 1 to 2: a limited appraisal with little reflection, often just saying whether you liked the work.",
+        "Band 3 to 4: an appraisal that outlines strengths and weaknesses with some reflection. Band 5 to 6: a clear appraisal with evidence and a reflection on how skills and thinking have developed.",
+        "Band 7 to 8: a thorough, honest appraisal backed by specific evidence and feedback, measured against the intention, with insightful reflection on growth and next steps.",
+        "The reflection on development as an artist is the newer part: talk about how your skills, ideas and working process have changed, not only the final product.",
+        "To score highly, judge the work against your artistic intention, use audience or peer feedback as evidence, and set specific targets for the future."
+      ],
+      "definitions": [
+        [
+          "Appraise",
+          "Judge the quality of your own work against criteria, using evidence, and weigh its strengths and weaknesses."
+        ],
+        [
+          "Reflect",
+          "Think about your own learning and process, and how and why you have changed."
+        ],
+        [
+          "Feedback",
+          "Responses from teachers, peers or an audience that you can use as evidence when evaluating."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which statement is the best appraisal for Criterion D?",
+          "options": [
+            "'I like it.'",
+            "'It was hard.'",
+            "'My intention was to show loneliness; the cool blues and empty space achieved this, and three peers described it as isolated, but the figure is too small to be the focal point.'",
+            "'I finished on time.'"
+          ],
+          "answer": 2,
+          "explanation": "It judges the work against the intention, uses evidence and feedback, and names a weakness."
+        },
+        {
+          "q": "What are the two strands of arts Criterion D?",
+          "options": [
+            "Appraise your own work, and reflect on your development as an artist",
+            "Research a genre, and analyse a work",
+            "Explore ideas, and present an intention",
+            "Create, and perform"
+          ],
+          "answer": 0,
+          "explanation": "Evaluating has two strands: appraising your work and reflecting on your growth as an artist."
+        },
+        {
+          "q": "What should you mainly measure your final piece against?",
+          "options": [
+            "A famous artist's work",
+            "Your friend's work",
+            "The time you spent",
+            "Your own artistic intention"
+          ],
+          "answer": 3,
+          "explanation": "Appraisal should judge whether the work did what your intention set out to do."
+        },
+        {
+          "q": "Which is an example of reflecting on development as an artist?",
+          "options": [
+            "Describing the colours in the final piece",
+            "Explaining that you now plan with thumbnails before painting, which made your compositions stronger than in MYP 3",
+            "Listing materials",
+            "Giving the date of the exhibition"
+          ],
+          "answer": 1,
+          "explanation": "It shows how your process has changed over time and why."
+        }
+      ],
+      "flashcards": [
+        [
+          "Two strands of arts Criterion D?",
+          "Appraise your own artwork or performance; reflect on your development as an artist."
+        ],
+        [
+          "Good sources of evidence for appraisal?",
+          "Audience, peer and teacher feedback, recordings, and comparison with the intention."
+        ],
+        [
+          "What makes a target useful?",
+          "It is specific and actionable, for example 'use a wider tonal range in portraits'."
+        ],
+        [
+          "What was the old title of Criterion D?",
+          "Responding. The current guide calls it Evaluating."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Evaluate a piece of your own artwork or a performance using the strands of Criterion D. (You may use an imagined example.)",
+          "marks": 4,
+          "commandTerm": "Evaluate",
+          "markScheme": [
+            {
+              "point": "Identifies strengths linked to the artistic intention",
+              "keywords": [
+                "strength",
+                "success",
+                "intention",
+                "achiev"
+              ]
+            },
+            {
+              "point": "Identifies weaknesses or areas to improve",
+              "keywords": [
+                "weak",
+                "improve",
+                "less success",
+                "could have"
+              ]
+            },
+            {
+              "point": "Uses evidence or feedback to support the judgement",
+              "keywords": [
+                "feedback",
+                "audience",
+                "peer",
+                "evidence",
+                "recording"
+              ]
+            },
+            {
+              "point": "Reflects on development as an artist or sets future targets",
+              "keywords": [
+                "develop",
+                "grown",
+                "learned",
+                "next time",
+                "target",
+                "future"
+              ]
+            }
+          ],
+          "modelAnswer": "My intention was to show the stress of exam season through a short drama scene. A strength was the overlapping dialogue, which built tension, and audience feedback said it felt chaotic in the right way, so this part was successful. A weakness was that the ending was rushed, so the change of mood was less clear; the recording shows we lost pace. I have developed as a performer because I now plan pauses deliberately, and next time I will rehearse transitions separately."
+        }
+      ]
+    }
+  ]
+}

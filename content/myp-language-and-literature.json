@@ -1,0 +1,3649 @@
+{
+  "slug": "myp-language-and-literature",
+  "name": "MYP Language and Literature",
+  "description": "Reading, analysing and writing literary and non-literary texts across MYP years 1 to 5, plus how the four assessment criteria (Analysing, Organizing, Producing text, Using language) are marked.",
+  "level": "MYP",
+  "officialUrl": "https://www.ibo.org/programmes/middle-years-programme/curriculum/language-and-literature/",
+  "topics": [
+    {
+      "name": "MYP 1: Unit overview",
+      "summary": "A typical example of an MYP 1 unit (schools set their own): reading a coming-of-age novel and short stories to explore identity, using the key concept of creativity, related concepts of character and setting, and the global context identities and relationships.",
+      "notes": [
+        "MYP 1 students (age 11 to 12) learn the basic building blocks of a story: plot, character, setting, conflict and theme.",
+        "A common unit pairs a novel about growing up with personal writing, such as a memoir or diary entry, so students both analyse and create.",
+        "The key concept is often creativity or communication, with related concepts such as character, setting and self-expression, set in the global context identities and relationships.",
+        "Students practise the point, evidence, explain paragraph: make a point, quote a short piece of the text, then explain what the quotation shows.",
+        "Teachers usually assess Criterion A with a short analytical paragraph or response and Criterion C or D with a creative piece written in the first person.",
+        "At this level the criteria ask you to identify and comment on features of a text, so clear examples matter more than long analysis."
+      ],
+      "definitions": [
+        [
+          "Protagonist",
+          "The main character of a story, whose goals and problems drive the plot."
+        ],
+        [
+          "Conflict",
+          "The struggle or problem a character faces, either with someone or something else (external) or inside their own mind (internal)."
+        ],
+        [
+          "Setting",
+          "The time and place in which a story happens, which can shape the mood and the characters' choices."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which part of a story is the turning point where tension is highest?",
+          "options": [
+            "Exposition",
+            "Climax",
+            "Resolution",
+            "Rising action"
+          ],
+          "answer": 1,
+          "explanation": "The climax is the moment of greatest tension, after the rising action and before the falling action and resolution."
+        },
+        {
+          "q": "A character who is scared of speaking in class decides to give a speech anyway. What type of conflict is this mainly?",
+          "options": [
+            "Character against nature",
+            "Character against society",
+            "Character against technology",
+            "Character against self"
+          ],
+          "answer": 3,
+          "explanation": "The struggle is with the character's own fear, so it is an internal conflict, character against self."
+        },
+        {
+          "q": "In a point, evidence, explain paragraph, what should come straight after the quotation?",
+          "options": [
+            "An explanation of what the quotation shows",
+            "A new point on a different idea",
+            "A summary of the whole plot",
+            "A second unrelated quotation"
+          ],
+          "answer": 0,
+          "explanation": "After the evidence you explain how it supports your point; that is where most of the marks for analysis come from."
+        },
+        {
+          "q": "Which global context fits best with a unit on how teenagers form their sense of who they are?",
+          "options": [
+            "Scientific and technical innovation",
+            "Globalization and sustainability",
+            "Identities and relationships",
+            "Orientation in space and time"
+          ],
+          "answer": 2,
+          "explanation": "Identities and relationships covers who we are, our beliefs, values and relationships with others."
+        }
+      ],
+      "flashcards": [
+        [
+          "Five basic elements of a story",
+          "Plot, character, setting, conflict and theme."
+        ],
+        [
+          "Theme",
+          "The big idea or message about life that a text explores, such as friendship or courage."
+        ],
+        [
+          "First-person narrator",
+          "A narrator who tells the story using 'I', usually a character in the story."
+        ],
+        [
+          "PEE paragraph",
+          "Point, evidence, explain: state an idea, support it with a quotation, then explain the link."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how a writer can show a character's personality without stating it directly. Refer to two methods.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Names a first method such as dialogue or what the character says",
+              "keywords": [
+                "dialogue",
+                "what they say",
+                "speech",
+                "says"
+              ]
+            },
+            {
+              "point": "Names a second method such as actions, thoughts or how others react",
+              "keywords": [
+                "action",
+                "does",
+                "thought",
+                "other characters",
+                "react",
+                "behav"
+              ]
+            },
+            {
+              "point": "Explains that the reader infers or works out the personality from these clues",
+              "keywords": [
+                "infer",
+                "work out",
+                "reader",
+                "show",
+                "reveal"
+              ]
+            }
+          ],
+          "modelAnswer": "A writer can use dialogue, so a character who interrupts and boasts comes across as arrogant. They can also use actions, for example a character who quietly helps a classmate seems kind. These methods let the reader infer the personality from evidence instead of being told, which feels more realistic."
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: Plot, setting and conflict",
+      "summary": "The parts of a story, where and when it happens, and the problem that drives it.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Many stories follow five stages: exposition (we meet the characters), rising action, climax, falling action and resolution.",
+        "Setting is the time and place of a story. It also creates mood: an empty house at night feels different from a busy market.",
+        "Conflict is the problem that keeps readers interested. It can be external, against a person, society or nature, or internal, inside a character's mind.",
+        "A flashback goes back in time, and foreshadowing gives a hint of what will come.",
+        "When you write about setting, choose details from different senses and say what mood they create."
+      ],
+      "definitions": [
+        [
+          "Exposition",
+          "The opening of a story, which introduces the characters, setting and situation."
+        ],
+        [
+          "Climax",
+          "The moment of greatest tension, where the main conflict comes to a head."
+        ],
+        [
+          "Internal conflict",
+          "A struggle inside a character's own mind."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A girl cannot decide whether to tell the truth about a friend. What type of conflict is this?",
+          "options": [
+            "Conflict with nature",
+            "Conflict with society",
+            "Internal conflict",
+            "No conflict"
+          ],
+          "answer": 2,
+          "explanation": "The struggle is in her own mind."
+        },
+        {
+          "q": "Which stage usually has the most tension?",
+          "options": [
+            "Exposition",
+            "Climax",
+            "Resolution",
+            "Falling action"
+          ],
+          "answer": 1,
+          "explanation": "The main problem reaches its turning point there."
+        },
+        {
+          "q": "'The clouds were black, and nobody had come back from the hill.' What does this do?",
+          "options": [
+            "Resolves the plot",
+            "Gives a flashback",
+            "Foreshadows danger",
+            "Introduces the narrator"
+          ],
+          "answer": 2,
+          "explanation": "It hints that something bad may happen."
+        },
+        {
+          "q": "Which detail tells us most about setting?",
+          "options": [
+            "Tom was tired",
+            "She loved chess",
+            "He shouted at his brother",
+            "Gas lamps flickered along the wet street"
+          ],
+          "answer": 3,
+          "explanation": "It shows the place and suggests the time."
+        }
+      ],
+      "flashcards": [
+        [
+          "What happens in the resolution?",
+          "The conflict is settled and loose ends are tied up."
+        ],
+        [
+          "What two things make up setting?",
+          "Time and place."
+        ],
+        [
+          "What is a flashback?",
+          "A scene that goes back to an earlier time."
+        ],
+        [
+          "Give an example of conflict with nature.",
+          "A sailor trying to survive a storm."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how a writer could use setting to make the opening of a ghost story tense. Give an example.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Names a detail of setting",
+              "keywords": [
+                "dark",
+                "fog",
+                "empty"
+              ]
+            },
+            {
+              "point": "Links it to mood",
+              "keywords": [
+                "mood",
+                "uneasy"
+              ]
+            },
+            {
+              "point": "Explains the effect on the reader",
+              "keywords": [
+                "reader"
+              ]
+            }
+          ],
+          "modelAnswer": "The writer could set the opening in an empty house at night, with a door that will not stay shut. The dark rooms and small sounds create an uneasy mood. This makes the reader expect that something is hidden there, so the tension builds before anything happens."
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: Character and theme",
+      "summary": "How writers show what characters are like, and how to find the big idea in a story.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Writers can tell us directly ('Sam was brave') or show us through speech, thoughts, actions, looks and how others react.",
+        "The protagonist is the main character. The antagonist works against them.",
+        "A character who changes during the story is dynamic. One who stays the same is static.",
+        "A theme is a message or idea about life that runs through a text, such as 'real courage means admitting you are afraid'.",
+        "A topic is one or two words, such as friendship. A theme is a full statement about the topic."
+      ],
+      "definitions": [
+        [
+          "Protagonist",
+          "The main character, whose story we follow."
+        ],
+        [
+          "Theme",
+          "An idea about life that a text explores."
+        ],
+        [
+          "Characterisation",
+          "The ways a writer shows what a character is like."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "'Mia gave her last sandwich to the new boy.' How is Mia's character shown?",
+          "options": [
+            "Through her actions",
+            "Through direct telling",
+            "Through her looks",
+            "Through a flashback"
+          ],
+          "answer": 0,
+          "explanation": "We work out that she is kind from what she does."
+        },
+        {
+          "q": "Which of these is a theme and not only a topic?",
+          "options": [
+            "Friendship is tested by jealousy",
+            "Friendship",
+            "War",
+            "Growing up"
+          ],
+          "answer": 0,
+          "explanation": "A theme makes a statement about the topic."
+        },
+        {
+          "q": "A selfish king learns to care for his people. What type of character is he?",
+          "options": [
+            "Static",
+            "Minor",
+            "Antagonist",
+            "Dynamic"
+          ],
+          "answer": 3,
+          "explanation": "He changes during the story."
+        },
+        {
+          "q": "What is an antagonist?",
+          "options": [
+            "The person who tells the story",
+            "The character or force that opposes the main character",
+            "The writer",
+            "The main character's friend"
+          ],
+          "answer": 1,
+          "explanation": "The antagonist creates conflict."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name five ways to show character.",
+          "Speech, thoughts, effect on others, actions, looks"
+        ],
+        [
+          "What does 'show, don't tell' mean?",
+          "Let readers work it out from details."
+        ],
+        [
+          "How can you find the theme?",
+          "Ask what the main character learns."
+        ],
+        [
+          "Can a story have more than one theme?",
+          "Yes, most do."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Choose a character from a story you know. Explain how the writer shows one quality of the character.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Names a quality",
+              "keywords": [
+                "brave",
+                "kind",
+                "loyal"
+              ]
+            },
+            {
+              "point": "Gives evidence from the text",
+              "keywords": [
+                "when"
+              ]
+            },
+            {
+              "point": "Explains what the evidence shows",
+              "keywords": [
+                "shows"
+              ]
+            }
+          ],
+          "modelAnswer": "In Charlotte's Web, Charlotte is loyal. For example, when Wilbur is in danger she stays up at night to weave words into her web. This shows that she puts her friend's life before her own rest."
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: Point, evidence, explain paragraphs",
+      "summary": "Building a clear paragraph about a text, with a quotation and an explanation.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Start with a point that answers the question in one clear sentence.",
+        "Give evidence: a short quotation in quotation marks, or a precise reference to the text.",
+        "Explain what the evidence shows and how it supports your point. This is where most of the credit is earned.",
+        "Keep quotations short and fit them into your own sentence: The writer says that the sea was 'hungry'.",
+        "Close reading of one word is better than a long quotation with no comment."
+      ],
+      "definitions": [
+        [
+          "Quotation",
+          "Words copied exactly from a text and placed inside quotation marks."
+        ],
+        [
+          "Evidence",
+          "Details from a text that support a point."
+        ],
+        [
+          "Topic sentence",
+          "The first sentence of a paragraph, which gives its main point."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which sentence is the best point?",
+          "options": [
+            "Leo is in the story",
+            "I liked this chapter",
+            "The book has 200 pages",
+            "The writer presents Leo as lonely"
+          ],
+          "answer": 3,
+          "explanation": "It answers a question about the text and can be supported."
+        },
+        {
+          "q": "What should come straight after the evidence?",
+          "options": [
+            "A new topic",
+            "Another long quotation",
+            "An explanation of what it shows",
+            "The title of the book"
+          ],
+          "answer": 2,
+          "explanation": "Evidence does not explain itself."
+        },
+        {
+          "q": "Which one fits the quotation in best?",
+          "options": [
+            "Quote: 'silent as a held breath'",
+            "The house is 'silent as a held breath', which suggests fear",
+            "The house. 'silent as a held breath'. Fear.",
+            "'silent as a held breath' is a quotation"
+          ],
+          "answer": 1,
+          "explanation": "The quotation is part of a full sentence and is explained."
+        },
+        {
+          "q": "Which phrase introduces an explanation?",
+          "options": [
+            "Once upon a time",
+            "In chapter two",
+            "This suggests that",
+            "The end"
+          ],
+          "answer": 2,
+          "explanation": "It leads into what the evidence means."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does PEE stand for?",
+          "Point, evidence, explain"
+        ],
+        [
+          "Give three useful verbs for explaining.",
+          "Suggests, shows, implies"
+        ],
+        [
+          "Should you change words inside a quotation?",
+          "No. Copy them exactly."
+        ],
+        [
+          "How long should a quotation be?",
+          "Usually a few words."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write one paragraph on how the character feels: 'Amir folded the letter smaller and smaller until it would not fold again.'",
+          "marks": 3,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Makes a point about feeling",
+              "keywords": [
+                "anxious",
+                "nervous",
+                "upset"
+              ]
+            },
+            {
+              "point": "Uses a short quotation",
+              "keywords": [
+                "smaller and smaller"
+              ]
+            },
+            {
+              "point": "Explains the effect",
+              "keywords": [
+                "suggests"
+              ]
+            }
+          ],
+          "modelAnswer": "The writer presents Amir as anxious about the letter. He folds it 'smaller and smaller', and the repetition suggests that he cannot stop thinking about it. It is as if he hopes that the news will disappear with the paper."
+        }
+      ]
+    },
+    {
+      "name": "MYP 1: Memoirs, diaries and personal writing",
+      "summary": "Writing about real experience with a clear voice, sensory detail and good structure.",
+      "syllabus": "Typical MYP 1 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Personal writing uses the first person: I, me, my.",
+        "A diary is written close to the events and can sound private and informal. A memoir looks back and reflects on why the event mattered.",
+        "Choose one small moment and describe it in detail. That works better than trying to cover a whole holiday.",
+        "Use the five senses, precise verbs and some short direct speech.",
+        "Vary your sentence length. A short sentence can stop the reader.",
+        "End with a reflection: what did you learn, or how did you change?"
+      ],
+      "definitions": [
+        [
+          "First person",
+          "A point of view that uses 'I' or 'we'."
+        ],
+        [
+          "Memoir",
+          "A true account in which a writer looks back on part of their life."
+        ],
+        [
+          "Voice",
+          "The personality and tone that comes through in a piece of writing."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which sentence uses sensory detail best?",
+          "options": [
+            "The gravel bit into my knees and I could taste dust",
+            "I fell and it hurt",
+            "It was a bad day",
+            "The day was a Tuesday"
+          ],
+          "answer": 0,
+          "explanation": "Touch and taste put the reader in the moment."
+        },
+        {
+          "q": "What makes a memoir different from a diary?",
+          "options": [
+            "It is always invented",
+            "It has no first person",
+            "It reflects on the past from a distance",
+            "It is written every day"
+          ],
+          "answer": 2,
+          "explanation": "Time has passed, so the writer can say what it meant."
+        },
+        {
+          "q": "Which verb is the most precise for walking slowly and tiredly?",
+          "options": [
+            "trudged",
+            "went",
+            "moved",
+            "walked"
+          ],
+          "answer": 0,
+          "explanation": "A precise verb does the work of several weak words."
+        },
+        {
+          "q": "Which ending reflects?",
+          "options": [
+            "Then we went home",
+            "The end",
+            "It was 4 pm",
+            "I still knock twice, in case somebody is asleep"
+          ],
+          "answer": 3,
+          "explanation": "It shows a lasting change."
+        }
+      ],
+      "flashcards": [
+        [
+          "What tense are most memoirs written in?",
+          "The past tense."
+        ],
+        [
+          "What is direct speech?",
+          "The exact words that someone said, in quotation marks."
+        ],
+        [
+          "Name the five senses.",
+          "Sight, hearing, smell, taste, touch"
+        ],
+        [
+          "What is a good way to start a personal piece?",
+          "In the middle of the action."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write the opening of a memoir about a first day somewhere new, in three or four sentences.",
+          "marks": 3,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Uses first person",
+              "keywords": [
+                "I ",
+                " my"
+              ]
+            },
+            {
+              "point": "Uses sensory detail",
+              "keywords": [
+                "smell",
+                "sound",
+                "cold"
+              ]
+            },
+            {
+              "point": "Shows a feeling",
+              "keywords": [
+                "heart",
+                "stomach",
+                "hands"
+              ]
+            }
+          ],
+          "modelAnswer": "The corridor had the smell of new paint and old oranges. I held my timetable so tightly that my hands left damp marks on it. Everyone else seemed to know where to turn. I picked a door, any door, and pushed."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Unit overview",
+      "summary": "A typical example of an MYP 2 unit (schools set their own): exploring poetry and figurative language, using the key concept of connections, related concepts of genre, structure and style, and the global context personal and cultural expression.",
+      "notes": [
+        "MYP 2 students (age 12 to 13) often study poetry, or myths and legends from different cultures, to see how form and language shape meaning.",
+        "Core tools include simile, metaphor, personification, imagery, alliteration, onomatopoeia, rhyme scheme and stanza.",
+        "A typical unit uses the key concept connections, related concepts such as genre, structure and style, and the global context personal and cultural expression.",
+        "Students move from naming a device to explaining its effect: say what the device makes the reader see, feel or think.",
+        "Summative tasks often include a written analysis of an unseen poem (Criterion A) and writing an original poem with a short commentary on choices (Criterion C).",
+        "Reading poems aloud helps you notice rhythm, repetition and sound effects that are easy to miss in silent reading."
+      ],
+      "definitions": [
+        [
+          "Metaphor",
+          "A comparison that says one thing is another, such as 'the classroom was a zoo', without using 'like' or 'as'."
+        ],
+        [
+          "Imagery",
+          "Descriptive language that appeals to the senses so the reader can picture, hear, smell, taste or feel something."
+        ],
+        [
+          "Rhyme scheme",
+          "The pattern of rhymes at the ends of lines, labelled with letters such as ABAB or AABB."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which line contains personification?",
+          "options": [
+            "The wind howled angrily at the door",
+            "The snow was as white as paper",
+            "Bang! The door slammed shut",
+            "Silver stars sparkled silently"
+          ],
+          "answer": 0,
+          "explanation": "The wind is given a human emotion (anger), which is personification. The others are a simile, onomatopoeia and alliteration."
+        },
+        {
+          "q": "A poem has the rhyme pattern day, night, play, light. What is its rhyme scheme?",
+          "options": [
+            "AABB",
+            "ABBA",
+            "ABAB",
+            "ABCD"
+          ],
+          "answer": 2,
+          "explanation": "Day and play rhyme (A), night and light rhyme (B), giving ABAB."
+        },
+        {
+          "q": "What is the best way to improve the comment 'The poet uses a simile'?",
+          "options": [
+            "Count how many similes there are",
+            "Explain what the comparison suggests and how it makes the reader feel",
+            "Copy out the whole stanza",
+            "Say whether you liked the poem"
+          ],
+          "answer": 1,
+          "explanation": "Marks come from the effect of the device on the reader, not from simply naming it."
+        },
+        {
+          "q": "Which related concept is most about how a text is put together and ordered?",
+          "options": [
+            "Self-expression",
+            "Purpose",
+            "Point of view",
+            "Structure"
+          ],
+          "answer": 3,
+          "explanation": "Structure is how a text is organized, for example stanzas, line breaks and the order of ideas."
+        }
+      ],
+      "flashcards": [
+        [
+          "Simile",
+          "A comparison using 'like' or 'as', for example 'as brave as a lion'."
+        ],
+        [
+          "Stanza",
+          "A group of lines in a poem, like a paragraph in prose."
+        ],
+        [
+          "Onomatopoeia",
+          "A word that sounds like what it describes, such as buzz, crash or sizzle."
+        ],
+        [
+          "Enjambment",
+          "When a sentence runs on from one line of poetry to the next without a pause."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Analyse the effect of the metaphor in this line: 'My little brother is a hurricane in the kitchen.'",
+          "marks": 3,
+          "commandTerm": "Analyse",
+          "markScheme": [
+            {
+              "point": "Identifies the comparison between the brother and a hurricane",
+              "keywords": [
+                "hurricane",
+                "compar",
+                "metaphor"
+              ]
+            },
+            {
+              "point": "Explains what it suggests about his behaviour, such as being messy, wild or destructive",
+              "keywords": [
+                "mess",
+                "wild",
+                "destruct",
+                "chaos",
+                "energy",
+                "fast"
+              ]
+            },
+            {
+              "point": "Comments on the effect on the reader, such as humour or a vivid picture",
+              "keywords": [
+                "reader",
+                "humor",
+                "humour",
+                "funny",
+                "vivid",
+                "imagine",
+                "picture",
+                "exaggerat"
+              ]
+            }
+          ],
+          "modelAnswer": "The metaphor compares the brother to a hurricane, suggesting he moves fast and leaves chaos and mess wherever he goes. Because it is an exaggeration, it creates a vivid and funny picture for the reader, showing the speaker's frustration but also some affection."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Figurative language and sound",
+      "summary": "Simile, metaphor, personification and sound devices, and the effect each one has.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A simile compares with 'like' or 'as'. A metaphor says that one thing is another.",
+        "Personification gives human actions or feelings to something that is not human: 'the wind begged at the door'.",
+        "Alliteration repeats sounds at the start of words. Onomatopoeia is a word that sounds like its meaning, such as 'hiss'.",
+        "Hyperbole is exaggeration for effect.",
+        "Naming a device is only the first step. Say what it makes the reader see, hear or feel, and why the writer would want that."
+      ],
+      "definitions": [
+        [
+          "Metaphor",
+          "A comparison that says one thing is another."
+        ],
+        [
+          "Personification",
+          "Giving human qualities to something that is not human."
+        ],
+        [
+          "Imagery",
+          "Language that creates a picture or appeals to the senses."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "'The classroom was a zoo.' Which device is this?",
+          "options": [
+            "Metaphor",
+            "Simile",
+            "Onomatopoeia",
+            "Alliteration"
+          ],
+          "answer": 0,
+          "explanation": "It says the room was a zoo, without 'like' or 'as'."
+        },
+        {
+          "q": "'The old stairs complained under his feet.' Which device is this?",
+          "options": [
+            "Personification",
+            "Simile",
+            "Hyperbole",
+            "Rhyme"
+          ],
+          "answer": 0,
+          "explanation": "Complaining is a human action."
+        },
+        {
+          "q": "Which phrase is a simile?",
+          "options": [
+            "the snow whispered",
+            "snow is a blanket",
+            "soft silver snow",
+            "as quiet as snow"
+          ],
+          "answer": 3,
+          "explanation": "It compares using 'as'."
+        },
+        {
+          "q": "What is the effect of the hard sounds in 'crack, clatter and crash'?",
+          "options": [
+            "They make it calm",
+            "They make the scene sound violent",
+            "They slow it down",
+            "They make it rhyme"
+          ],
+          "answer": 1,
+          "explanation": "Repeated hard 'c' sounds are sharp and sudden."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is hyperbole?",
+          "Deliberate exaggeration."
+        ],
+        [
+          "Give an example of onomatopoeia.",
+          "buzz, sizzle, thud"
+        ],
+        [
+          "What is the difference between a simile and a metaphor?",
+          "A simile uses 'like' or 'as'. A metaphor does not."
+        ],
+        [
+          "What should follow the name of a device?",
+          "Its effect on the reader."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain the effect of the metaphor 'her words were stones'.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Hard or painful",
+              "keywords": [
+                "hurt",
+                "hard"
+              ]
+            },
+            {
+              "point": "Link to throwing or weight",
+              "keywords": [
+                "thrown",
+                "heavy"
+              ]
+            },
+            {
+              "point": "Effect on the reader",
+              "keywords": [
+                "reader"
+              ]
+            }
+          ],
+          "modelAnswer": "The metaphor compares words to stones, which are hard and heavy and can be thrown. It suggests that she means to hurt the listener. The reader can almost feel each word land, so the argument seems like a physical attack."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Rhythm, rhyme and poetic form",
+      "summary": "How poems are built: stanzas, rhyme schemes, line breaks and common forms.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A stanza is a group of lines in a poem, a little like a paragraph.",
+        "Label a rhyme scheme with letters. If lines 1 and 3 rhyme and lines 2 and 4 rhyme, it is ABAB.",
+        "Rhythm is the pattern of stressed and unstressed syllables. A regular beat can sound calm or like a song, and a broken one can sound uneasy.",
+        "Enjambment is when a sentence runs on past the end of a line. A caesura is a pause inside a line.",
+        "A haiku in English usually has 5, 7 and 5 syllables. A sonnet has 14 lines. Free verse has no fixed rhyme or rhythm."
+      ],
+      "definitions": [
+        [
+          "Stanza",
+          "A group of lines that forms a section of a poem."
+        ],
+        [
+          "Enjambment",
+          "When a sentence runs on from one line of a poem to the next with no pause."
+        ],
+        [
+          "Free verse",
+          "Poetry without a regular rhyme scheme or rhythm."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "The lines end: night, tree, light, sea. What is the rhyme scheme?",
+          "options": [
+            "ABAB",
+            "AABB",
+            "ABBA",
+            "AAAA"
+          ],
+          "answer": 0,
+          "explanation": "Night rhymes with light, and tree rhymes with sea."
+        },
+        {
+          "q": "How many lines does a sonnet have?",
+          "options": [
+            "12",
+            "10",
+            "16",
+            "14"
+          ],
+          "answer": 3,
+          "explanation": "Fourteen lines is the main rule of the form."
+        },
+        {
+          "q": "What can enjambment do?",
+          "options": [
+            "End the poem",
+            "Show the title",
+            "Hurry the reader on to the next line",
+            "Make every line rhyme"
+          ],
+          "answer": 2,
+          "explanation": "With no pause at the line end, the voice keeps moving."
+        },
+        {
+          "q": "Which form usually has three lines of 5, 7 and 5 syllables?",
+          "options": [
+            "Sonnet",
+            "Haiku",
+            "Ballad",
+            "Limerick"
+          ],
+          "answer": 1,
+          "explanation": "It began in Japan and is often about nature."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is a couplet?",
+          "Two lines together, often rhyming."
+        ],
+        [
+          "What is a caesura?",
+          "A pause within a line."
+        ],
+        [
+          "What does a ballad usually do?",
+          "Tells a story, often in four-line stanzas."
+        ],
+        [
+          "Why might a poet break a steady rhythm?",
+          "To make a moment stand out or feel uneasy."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how form can match meaning in a poem about a heartbeat or a train.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Mentions a regular rhythm",
+              "keywords": [
+                "regular rhythm"
+              ]
+            },
+            {
+              "point": "Links it to the subject",
+              "keywords": [
+                "heartbeat",
+                "wheels"
+              ]
+            },
+            {
+              "point": "Explains the effect of a change",
+              "keywords": [
+                "change",
+                "breaks"
+              ]
+            }
+          ],
+          "modelAnswer": "A regular rhythm of short lines can copy the wheels of a train, so the reader hears the journey as well as reading about it. If the rhythm suddenly breaks, the reader notices the change and feels that something has gone wrong."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Myths, legends and folk tales",
+      "summary": "What traditional stories have in common and why cultures tell them.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A myth explains something about the world or human nature, often with gods. A legend is about a hero or event that may have a little truth in it.",
+        "A folk tale is passed on by word of mouth. A fable is short and teaches a clear lesson, often with animals.",
+        "Many hero stories share a pattern: a call to adventure, helpers and trials, a great test, and a return home changed.",
+        "Archetypes are character types that appear in many cultures, such as the hero, the trickster and the wise guide.",
+        "Versions of a tale change from place to place, because each teller fits it to the listeners."
+      ],
+      "definitions": [
+        [
+          "Myth",
+          "A traditional story that explains the world or human nature, often with gods or magic."
+        ],
+        [
+          "Archetype",
+          "A typical character or pattern found in stories from many cultures."
+        ],
+        [
+          "Oral tradition",
+          "Passing on stories by speaking rather than writing."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A story explains why the sea is salty, using a god's anger. What is it?",
+          "options": [
+            "A legend",
+            "A memoir",
+            "A news report",
+            "A myth"
+          ],
+          "answer": 3,
+          "explanation": "It explains nature through a god."
+        },
+        {
+          "q": "Which character is a trickster?",
+          "options": [
+            "A king who gives advice",
+            "A soldier who always obeys",
+            "A fox who wins by being clever",
+            "A baby in a basket"
+          ],
+          "answer": 2,
+          "explanation": "Tricksters break rules and use their wits."
+        },
+        {
+          "q": "What does a fable always include?",
+          "options": [
+            "A real event",
+            "A map",
+            "A villain with magic",
+            "A moral"
+          ],
+          "answer": 3,
+          "explanation": "The lesson is the point of the story."
+        },
+        {
+          "q": "Why do versions of one folk tale differ?",
+          "options": [
+            "Printers made mistakes",
+            "Tellers changed it for their listeners",
+            "Each version is about a real person",
+            "Tales may not be repeated"
+          ],
+          "answer": 1,
+          "explanation": "Oral stories change as they travel."
+        }
+      ],
+      "flashcards": [
+        [
+          "Name a trickster from world stories.",
+          "Anansi, Loki or Molla Nasreddin"
+        ],
+        [
+          "What is a quest?",
+          "A long journey to reach a goal."
+        ],
+        [
+          "How is a legend different from a myth?",
+          "It is about a person or event that may be partly real."
+        ],
+        [
+          "What often happens to the hero at the end?",
+          "They return home changed."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Compare a myth and a fable.",
+          "marks": 3,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Both are traditional",
+              "keywords": [
+                "both"
+              ]
+            },
+            {
+              "point": "Myth explains",
+              "keywords": [
+                "explain"
+              ]
+            },
+            {
+              "point": "Fable teaches a moral",
+              "keywords": [
+                "moral"
+              ]
+            }
+          ],
+          "modelAnswer": "Both are traditional stories that were often passed on by word of mouth. A myth sets out to explain something about the world and usually has gods in it. A fable is short, often uses animals and ends with a clear moral."
+        }
+      ]
+    },
+    {
+      "name": "MYP 2: Writing about a poem",
+      "summary": "A step-by-step way to read an unseen poem and write a short analysis.",
+      "syllabus": "Typical MYP 2 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Read the poem at least twice, once for the general meaning and once with a pencil.",
+        "Ask who is speaking, to whom, and how they feel. The speaker is not always the poet.",
+        "Mark words that stand out, repeated ideas, images and any change of mood. The change is often called the turn.",
+        "Write about language, structure and effect together: what the poet does, how, and why.",
+        "Use careful words such as 'suggests' or 'perhaps', because poems can have more than one meaning.",
+        "Quote short phrases, and comment on single words."
+      ],
+      "definitions": [
+        [
+          "Speaker",
+          "The voice in a poem, which may not be the poet."
+        ],
+        [
+          "Tone",
+          "The attitude or feeling that comes through in the writing."
+        ],
+        [
+          "Turn (volta)",
+          "A point in a poem where the mood or idea changes."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What should you do first with an unseen poem?",
+          "options": [
+            "Read it right through for general meaning",
+            "Count the commas",
+            "Write the conclusion",
+            "Look only for similes"
+          ],
+          "answer": 0,
+          "explanation": "Details make sense only when you know the whole."
+        },
+        {
+          "q": "Which comment is the strongest analysis?",
+          "options": [
+            "The poet uses a verb",
+            "There are three stanzas",
+            "'Crawled' suggests that time is slow and painful",
+            "The poem is good"
+          ],
+          "answer": 2,
+          "explanation": "It takes one word and explains its effect."
+        },
+        {
+          "q": "Who is the 'I' in a poem?",
+          "options": [
+            "Always the poet",
+            "The reader",
+            "The speaker",
+            "The publisher"
+          ],
+          "answer": 2,
+          "explanation": "A poet can write in the voice of another person."
+        },
+        {
+          "q": "Which word best describes a tone of quiet sadness about the past?",
+          "options": [
+            "furious",
+            "nostalgic",
+            "playful",
+            "boastful"
+          ],
+          "answer": 1,
+          "explanation": "Nostalgia is longing for the past."
+        }
+      ],
+      "flashcards": [
+        [
+          "What three things should each comment cover?",
+          "What, how and why."
+        ],
+        [
+          "Give three words for tone.",
+          "Bitter, hopeful, playful"
+        ],
+        [
+          "Why use 'perhaps' or 'may'?",
+          "A poem can have more than one meaning."
+        ],
+        [
+          "What is a theme of a poem?",
+          "The main idea about life that it explores."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Analyse the effect of this line about an old man: 'He wears his silence like a winter coat.'",
+          "marks": 3,
+          "commandTerm": "Analyse",
+          "markScheme": [
+            {
+              "point": "Names the simile",
+              "keywords": [
+                "simile"
+              ]
+            },
+            {
+              "point": "Explains protection or heaviness",
+              "keywords": [
+                "protect",
+                "heavy"
+              ]
+            },
+            {
+              "point": "Links to character",
+              "keywords": [
+                "alone",
+                "lonely",
+                "distance"
+              ]
+            }
+          ],
+          "modelAnswer": "The simile compares silence with a winter coat, which is thick and used to protect the body from cold. It suggests that he stays quiet to protect himself from other people. A coat is also heavy, so the reader may feel that this habit keeps him alone."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Unit overview",
+      "summary": "A typical example of an MYP 3 unit (schools set their own): analysing persuasive and media texts such as speeches and advertisements, using the key concept of communication, related concepts of audience imperatives, purpose and context, and the global context fairness and development.",
+      "notes": [
+        "MYP 3 students (age 13 to 14) study non-literary texts such as advertisements, speeches, opinion articles and campaign posters.",
+        "Key persuasive techniques include ethos (credibility), pathos (emotion), logos (logic and evidence), rhetorical questions, the rule of three, direct address and emotive language.",
+        "A typical unit uses the key concept communication, related concepts audience imperatives, purpose and context, and the global context fairness and development, for example a campaign for a social cause.",
+        "Visual texts are analysed too: colour, layout, camera angle, font and the placement of images all affect how a message is received.",
+        "Summative tasks often include analysing a speech or advert (Criterion A) and writing or delivering a persuasive speech (Criteria C and D).",
+        "Always link a technique to its intended audience and purpose: who is being persuaded, and to do what?"
+      ],
+      "definitions": [
+        [
+          "Audience imperatives",
+          "What the creator must consider about the intended audience, such as age, beliefs and interests, so that the text works for them."
+        ],
+        [
+          "Pathos",
+          "A persuasive appeal to the audience's emotions, such as pity, anger or hope."
+        ],
+        [
+          "Rhetorical question",
+          "A question asked for effect that does not expect an answer, used to make the audience think or agree."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A charity advert shows a photo of a lonely, injured dog with sad music. Which appeal is mainly used?",
+          "options": [
+            "Logos",
+            "Ethos",
+            "Pathos",
+            "Kairos"
+          ],
+          "answer": 2,
+          "explanation": "The image and music target emotions such as pity, so this is pathos."
+        },
+        {
+          "q": "'Nine out of ten dentists recommend this toothpaste.' Which techniques are combined here?",
+          "options": [
+            "Statistics and appeal to authority",
+            "Alliteration and onomatopoeia",
+            "Rhetorical question and imagery",
+            "Irony and hyperbole"
+          ],
+          "answer": 0,
+          "explanation": "It uses a statistic (logos) and the authority of dentists (ethos)."
+        },
+        {
+          "q": "Which sentence best analyses the use of direct address in a speech?",
+          "options": [
+            "The speaker says 'you' a lot.",
+            "The speech is very good.",
+            "The speech has many paragraphs.",
+            "By repeating 'you', the speaker makes each listener feel personally responsible for acting."
+          ],
+          "answer": 3,
+          "explanation": "Good analysis names the technique and explains its effect on the audience."
+        },
+        {
+          "q": "In a magazine advert, why might the product be placed in the top right with the largest font?",
+          "options": [
+            "Because adverts must always do this",
+            "To draw the reader's eye and make the product the focal point",
+            "To hide the product from the reader",
+            "Because it is the cheapest layout to print"
+          ],
+          "answer": 1,
+          "explanation": "Placement and size control where the eye goes, making the product the most noticeable element."
+        }
+      ],
+      "flashcards": [
+        [
+          "Ethos",
+          "Persuading through the speaker's credibility, expertise or trustworthiness."
+        ],
+        [
+          "Logos",
+          "Persuading through logic, facts, statistics and reasoning."
+        ],
+        [
+          "Rule of three",
+          "Grouping ideas in threes to make a point memorable, such as 'safe, fair and free'."
+        ],
+        [
+          "Emotive language",
+          "Words chosen to provoke a strong feeling, such as 'devastated' instead of 'upset'."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how a speaker could persuade students to reduce food waste. Refer to three persuasive techniques.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Uses statistics or facts (logos) with a reason why they persuade",
+              "keywords": [
+                "statistic",
+                "fact",
+                "logos",
+                "evidence",
+                "percent",
+                "per cent"
+              ]
+            },
+            {
+              "point": "Uses an emotional appeal (pathos) with a reason why it persuades",
+              "keywords": [
+                "emotion",
+                "pathos",
+                "guilt",
+                "feel",
+                "emotive"
+              ]
+            },
+            {
+              "point": "Uses a third technique such as rhetorical question, direct address or rule of three with its effect",
+              "keywords": [
+                "rhetorical",
+                "direct address",
+                "you",
+                "rule of three",
+                "repetition",
+                "ethos"
+              ]
+            }
+          ],
+          "modelAnswer": "The speaker could use statistics, for example the amount of food the school throws away each week, because logical evidence makes the problem seem real. They could add pathos by describing people who go hungry, so students feel guilty about waste. Finally, direct address and a rhetorical question such as 'What will you leave on your plate today?' makes each listener feel personally involved."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Persuasion: ethos, pathos and logos",
+      "summary": "The three appeals and the language tricks that make speeches and adverts work.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Ethos builds trust: the speaker shows that they are an expert, honest or like you.",
+        "Pathos works on feelings such as fear, pity, pride or hope.",
+        "Logos uses reasons, facts, figures and examples.",
+        "Useful techniques include rhetorical questions, the rule of three, repetition, direct address ('you') and emotive words.",
+        "Good persuasion mixes all three appeals. To judge it, ask whether the evidence is real and whether feelings are being used to hide a weak argument."
+      ],
+      "definitions": [
+        [
+          "Ethos",
+          "An appeal to the trust and authority of the speaker."
+        ],
+        [
+          "Pathos",
+          "An appeal to the emotions of the audience."
+        ],
+        [
+          "Rhetorical question",
+          "A question asked for effect, not to get an answer."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "'As a doctor for 20 years, I have seen this work.' Which appeal is this?",
+          "options": [
+            "Pathos",
+            "Logos",
+            "Ethos",
+            "Hyperbole"
+          ],
+          "answer": 2,
+          "explanation": "The speaker uses experience to win trust."
+        },
+        {
+          "q": "'Nine out of ten schools cut waste by a third.' Which appeal is this?",
+          "options": [
+            "Ethos",
+            "Logos",
+            "Pathos",
+            "Direct address"
+          ],
+          "answer": 1,
+          "explanation": "It uses figures as evidence."
+        },
+        {
+          "q": "'We will fight, we will build, we will win.' Which technique is this?",
+          "options": [
+            "Rule of three with repetition",
+            "Simile",
+            "Rhetorical question",
+            "Understatement"
+          ],
+          "answer": 0,
+          "explanation": "Three matching parts are easy to remember."
+        },
+        {
+          "q": "Which word is the most emotive for 'cut down'?",
+          "options": [
+            "removed",
+            "reduced",
+            "trimmed",
+            "slaughtered"
+          ],
+          "answer": 3,
+          "explanation": "It makes the audience feel shock."
+        }
+      ],
+      "flashcards": [
+        [
+          "Which appeal uses facts and logic?",
+          "Logos"
+        ],
+        [
+          "What does direct address do?",
+          "Speaks to the audience as 'you' to involve them."
+        ],
+        [
+          "Give an example of a rhetorical question.",
+          "How long will we wait?"
+        ],
+        [
+          "What should you check in a statistic?",
+          "Who collected it, how, and from how many people."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write two sentences to persuade students to join a beach clean-up. Use two different appeals and name them.",
+          "marks": 3,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Uses pathos",
+              "keywords": [
+                "pathos"
+              ]
+            },
+            {
+              "point": "Uses logos or ethos",
+              "keywords": [
+                "logos",
+                "ethos"
+              ]
+            },
+            {
+              "point": "Speaks to the audience",
+              "keywords": [
+                "you"
+              ]
+            }
+          ],
+          "modelAnswer": "Last week a turtle was found on our beach with a plastic bag around its neck, and you can stop it happening again (pathos). Thirty people cleared 200 kg of waste in one morning last year, so two hours of your time really counts (logos)."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Reading adverts and visual texts",
+      "summary": "How images, colour, layout and words work together to send a message.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Look at what is in the image, where it is placed and what has been left out.",
+        "Colours carry associations, such as red for danger or energy and green for nature. These can change between cultures.",
+        "A low camera angle makes a subject look powerful. A high angle makes it look small or weak.",
+        "Layout guides the eye. The largest item, usually the headline or main image, is seen first.",
+        "Ask four questions: who made it, who is it for, what does it want them to do, and how does it try to do it?"
+      ],
+      "definitions": [
+        [
+          "Target audience",
+          "The group of people that a text is made for."
+        ],
+        [
+          "Connotation",
+          "The ideas or feelings that a word, colour or image suggests beyond its basic meaning."
+        ],
+        [
+          "Slogan",
+          "A short, memorable phrase used in advertising or a campaign."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What does a low camera angle usually suggest?",
+          "options": [
+            "Power",
+            "Weakness",
+            "Distance in time",
+            "Confusion"
+          ],
+          "answer": 0,
+          "explanation": "We look up at the subject, so it seems larger."
+        },
+        {
+          "q": "An advert for a watch shows a pilot and no price. What is it selling besides the watch?",
+          "options": [
+            "A flying lesson",
+            "A lifestyle of adventure and success",
+            "A cheap product",
+            "A repair service"
+          ],
+          "answer": 1,
+          "explanation": "The image links the product with a way of life."
+        },
+        {
+          "q": "What is the connotation of a wilting flower?",
+          "options": [
+            "A plant with petals",
+            "Something is dying or fading",
+            "A garden shop",
+            "The colour pink"
+          ],
+          "answer": 1,
+          "explanation": "The basic meaning is a flower. The connotation is what it suggests."
+        },
+        {
+          "q": "What usually catches the eye first?",
+          "options": [
+            "The small print",
+            "The bottom left corner",
+            "The website address",
+            "The largest or brightest part"
+          ],
+          "answer": 3,
+          "explanation": "Size and contrast draw attention."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is denotation?",
+          "The basic, literal meaning."
+        ],
+        [
+          "What is salience?",
+          "How much a part of an image stands out."
+        ],
+        [
+          "What does a high camera angle suggest?",
+          "The subject is small, weak or in danger."
+        ],
+        [
+          "What is a call to action?",
+          "Words that tell the audience what to do next."
+        ]
+      ],
+      "free": [
+        {
+          "q": "A charity poster shows one empty chair in a full classroom, with the words 'Where is Lina?'. Analyse how it persuades.",
+          "marks": 3,
+          "commandTerm": "Analyse",
+          "markScheme": [
+            {
+              "point": "Comments on the image",
+              "keywords": [
+                "empty chair"
+              ]
+            },
+            {
+              "point": "Comments on the words",
+              "keywords": [
+                "question",
+                "name"
+              ]
+            },
+            {
+              "point": "Explains the effect on the audience",
+              "keywords": [
+                "audience"
+              ]
+            }
+          ],
+          "modelAnswer": "The empty chair stands out because every other seat is full, so it shows that someone is missing. Using a name makes the problem personal, and the question asks the audience to care about one real child. Together they create concern before any facts are given."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: News reports and opinion articles",
+      "summary": "Telling fact from opinion, spotting bias and knowing the features of each text type.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A news report answers who, what, when, where, why and how, with the most important facts first.",
+        "It uses the third person, quotations from witnesses and a neutral tone.",
+        "An opinion article argues a view. It uses 'I' or 'we', a strong opening, reasons, examples and a clear final point.",
+        "A fact can be checked. An opinion is a judgement that people may disagree with.",
+        "Bias can be in the choice of words ('mob' or 'crowd'), in what is left out and in whose voice is quoted.",
+        "Check important claims in more than one reliable source."
+      ],
+      "definitions": [
+        [
+          "Bias",
+          "Showing one side more favourably than another."
+        ],
+        [
+          "Editorial",
+          "An article that gives the official opinion of a newspaper."
+        ],
+        [
+          "Headline",
+          "The title of a news story, written to sum it up and attract readers."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is a fact?",
+          "options": [
+            "The match ended 2-1",
+            "It was a brilliant match",
+            "The referee was unfair",
+            "Football is the best sport"
+          ],
+          "answer": 0,
+          "explanation": "It can be checked."
+        },
+        {
+          "q": "Which headline is the most neutral?",
+          "options": [
+            "Heartless council kills our library",
+            "At last, a wasteful library goes",
+            "Library shock horror",
+            "Council votes to close library"
+          ],
+          "answer": 3,
+          "explanation": "It reports without judging."
+        },
+        {
+          "q": "Where are the main facts in a news report?",
+          "options": [
+            "In the last paragraph",
+            "Only in the photo",
+            "At the start",
+            "In the middle"
+          ],
+          "answer": 2,
+          "explanation": "This order is called the inverted pyramid."
+        },
+        {
+          "q": "What does the word 'mob' suggest that 'crowd' does not?",
+          "options": [
+            "The people are happy",
+            "The people are violent or out of control",
+            "There are only two people",
+            "The people are waiting quietly"
+          ],
+          "answer": 1,
+          "explanation": "The choice of word shows bias."
+        }
+      ],
+      "flashcards": [
+        [
+          "What are the five Ws?",
+          "Who, what, when, where, why"
+        ],
+        [
+          "What is a byline?",
+          "The line that names the writer."
+        ],
+        [
+          "What makes a source reliable?",
+          "It is accurate, checked, and open about where facts come from."
+        ],
+        [
+          "What person is a news report written in?",
+          "The third person."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain two ways in which a news story could be biased without telling a lie.",
+          "marks": 2,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Choice of words",
+              "keywords": [
+                "words"
+              ]
+            },
+            {
+              "point": "Leaving things out or choosing who to quote",
+              "keywords": [
+                "leave out",
+                "quote"
+              ]
+            }
+          ],
+          "modelAnswer": "A writer can choose words with strong feelings, such as calling a protest a riot. A writer can also leave out facts or quote only one side. Every statement may be true, but the reader still gets an unbalanced picture."
+        }
+      ]
+    },
+    {
+      "name": "MYP 3: Writing and giving a speech",
+      "summary": "Planning, structuring and performing a speech for a real audience.",
+      "syllabus": "Typical MYP 3 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Start with a hook: a question, a surprising fact or a short story.",
+        "State your main message early, then give about three reasons, each with evidence.",
+        "Use signposts such as 'first', 'another reason' and 'finally', because listeners cannot go back and read again.",
+        "Answer one argument from the other side. It makes you look fair and makes your case stronger.",
+        "When you speak, look at the audience, vary your pace and volume, and pause after key points.",
+        "End with a clear call to action."
+      ],
+      "definitions": [
+        [
+          "Hook",
+          "An opening that catches the interest of the audience."
+        ],
+        [
+          "Counter-argument",
+          "A view against your own that you mention and answer."
+        ],
+        [
+          "Register",
+          "How formal or informal language is."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which opening is the strongest hook?",
+          "options": [
+            "Hello, my speech is about trees",
+            "I was told to talk today",
+            "By the time I finish, 200 trees will be gone",
+            "This is my introduction"
+          ],
+          "answer": 2,
+          "explanation": "It is surprising and makes people listen."
+        },
+        {
+          "q": "Why do speeches need signposts?",
+          "options": [
+            "They make speeches shorter",
+            "Listeners cannot go back to check",
+            "They replace evidence",
+            "They are for the speaker only"
+          ],
+          "answer": 1,
+          "explanation": "Signposts show where the argument is going."
+        },
+        {
+          "q": "What is a good way to use a pause?",
+          "options": [
+            "After an important point",
+            "In the middle of a word",
+            "Only at the end",
+            "Instead of evidence"
+          ],
+          "answer": 0,
+          "explanation": "It gives the audience time to think."
+        },
+        {
+          "q": "Which sentence deals with a counter-argument?",
+          "options": [
+            "It is cheap",
+            "I agree with everyone",
+            "Thank you for listening",
+            "Some say it costs too much, but it pays for itself in a year"
+          ],
+          "answer": 3,
+          "explanation": "It states the other view and answers it."
+        }
+      ],
+      "flashcards": [
+        [
+          "How many main points suit a short speech?",
+          "About three."
+        ],
+        [
+          "What is a call to action?",
+          "Telling the audience what you want them to do."
+        ],
+        [
+          "What should you do with your notes?",
+          "Use short cards, and look up often."
+        ],
+        [
+          "What does register depend on?",
+          "Audience and purpose."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline a two-minute speech arguing that your school should start later.",
+          "marks": 4,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Hook",
+              "keywords": [
+                "hook"
+              ]
+            },
+            {
+              "point": "Reasons with evidence",
+              "keywords": [
+                "reason"
+              ]
+            },
+            {
+              "point": "Counter-argument",
+              "keywords": [
+                "counter-argument"
+              ]
+            },
+            {
+              "point": "Call to action",
+              "keywords": [
+                "vote",
+                "sign"
+              ]
+            }
+          ],
+          "modelAnswer": "The hook is a question: who here slept eight hours? My first reason is that teenagers' body clocks run later, so they learn better after more sleep. My second reason is safer travel in winter daylight. The counter-argument is that parents start work early, so I would suggest an early study room. I would finish by asking everyone to sign the petition."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Unit overview",
+      "summary": "A typical example of an MYP 4 unit (schools set their own): studying a play or novel set in a specific historical period, using the key concept of perspective, related concepts of context, point of view and theme, and the global context orientation in space and time.",
+      "notes": [
+        "MYP 4 students (age 14 to 15) read more demanding texts, such as a Shakespeare play or a novel dealing with prejudice and justice.",
+        "A typical unit uses the key concept perspective, related concepts such as context, point of view, character and theme, and the global context orientation in space and time.",
+        "Students learn to separate the context of production (when and why the text was written) from the context of reception (how readers respond today).",
+        "Drama brings new terms: soliloquy, aside, dramatic irony, stage directions and foreshadowing.",
+        "Analytical essays now need a clear thesis, topic sentences, embedded quotations and analysis of individual word choices.",
+        "Summative tasks are often a literary essay (Criteria A and B) and an oral or creative response, such as a diary entry from a minor character's point of view (Criterion C)."
+      ],
+      "definitions": [
+        [
+          "Dramatic irony",
+          "When the audience knows something a character does not, which creates tension or sympathy."
+        ],
+        [
+          "Soliloquy",
+          "A speech in which a character alone on stage speaks their thoughts aloud, revealing inner feelings to the audience."
+        ],
+        [
+          "Context of production",
+          "The historical, social and personal circumstances in which a text was written."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "In a play, the audience knows a letter has been lost but the character waiting for it does not. What does this create?",
+          "options": [
+            "A soliloquy",
+            "Dramatic irony",
+            "An aside",
+            "Enjambment"
+          ],
+          "answer": 1,
+          "explanation": "The audience knows more than the character, which is dramatic irony."
+        },
+        {
+          "q": "Which is the strongest thesis statement for an essay on a novel about racial injustice?",
+          "options": [
+            "This essay is about a novel.",
+            "The novel has many characters and a trial.",
+            "The writer uses a child narrator to expose how adult prejudice corrupts justice in a small community.",
+            "I think the novel is very sad."
+          ],
+          "answer": 2,
+          "explanation": "A strong thesis makes an arguable claim about how and why the writer creates meaning."
+        },
+        {
+          "q": "Which of these is an example of context of reception?",
+          "options": [
+            "A modern reader finding a character's language offensive today",
+            "The author's childhood in the 1930s",
+            "The year the play was first performed",
+            "The political events when the book was written"
+          ],
+          "answer": 0,
+          "explanation": "Context of reception is about how readers at a particular time and place respond to the text."
+        },
+        {
+          "q": "What is foreshadowing?",
+          "options": [
+            "A flashback to earlier events",
+            "A speech to the audience",
+            "A summary at the end of a chapter",
+            "A hint early in a text about something that will happen later"
+          ],
+          "answer": 3,
+          "explanation": "Foreshadowing plants clues about later events, which builds suspense."
+        }
+      ],
+      "flashcards": [
+        [
+          "Aside",
+          "A short comment a character makes to the audience that other characters on stage do not hear."
+        ],
+        [
+          "Embedded quotation",
+          "A short quotation woven into your own sentence instead of standing alone."
+        ],
+        [
+          "Perspective (key concept)",
+          "The position or point of view from which we observe and interpret ideas, which can differ by person, culture or time."
+        ],
+        [
+          "Topic sentence",
+          "The first sentence of a paragraph, stating the point the paragraph will prove."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain why knowing the context of a text can change how a reader interprets it. Use an example.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Defines context as the historical, social or personal circumstances of the text",
+              "keywords": [
+                "histor",
+                "social",
+                "time",
+                "circumstance",
+                "period",
+                "background"
+              ]
+            },
+            {
+              "point": "Explains that context helps the reader understand attitudes, choices or meaning",
+              "keywords": [
+                "attitude",
+                "understand",
+                "meaning",
+                "why",
+                "values",
+                "interpret"
+              ]
+            },
+            {
+              "point": "Gives a relevant example",
+              "keywords": [
+                "for example",
+                "for instance",
+                "such as",
+                "e.g"
+              ]
+            }
+          ],
+          "modelAnswer": "Context is the historical and social background in which a text was written and read. Knowing it helps readers understand why characters hold certain attitudes and what the writer may be criticizing. For example, knowing that a novel was written during the civil rights movement makes its unfair trial scene read as a direct challenge to racism at the time."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Shakespeare and drama terms",
+      "summary": "Reading a play as something performed, and understanding Shakespeare's language.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A play is written to be performed, so think about voice, movement, lighting and stage directions as well as words.",
+        "In a soliloquy a character alone on stage speaks their thoughts. An aside is a short remark that the other characters do not hear.",
+        "Dramatic irony is when the audience knows something that a character does not.",
+        "Shakespeare's important characters often speak in blank verse: lines of iambic pentameter with no rhyme. Comic or lower-status characters often use prose.",
+        "'Thou', 'thee' and 'thy' mean 'you' and 'your'. They can show closeness, or a lack of respect.",
+        "A tragic hero has a high position, and a flaw or mistake that leads to their fall."
+      ],
+      "definitions": [
+        [
+          "Soliloquy",
+          "A speech in which a character alone on stage tells the audience their thoughts."
+        ],
+        [
+          "Dramatic irony",
+          "When the audience knows something important that a character does not."
+        ],
+        [
+          "Iambic pentameter",
+          "A line of ten syllables in five pairs, each with a weak beat and then a strong one."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Romeo thinks Juliet is dead, but the audience knows that she is asleep. What is this?",
+          "options": [
+            "A soliloquy",
+            "An aside",
+            "Comic relief",
+            "Dramatic irony"
+          ],
+          "answer": 3,
+          "explanation": "The audience knows more than the character."
+        },
+        {
+          "q": "What is blank verse?",
+          "options": [
+            "Lines with no words",
+            "Unrhymed iambic pentameter",
+            "Rhyming couplets",
+            "Ordinary prose"
+          ],
+          "answer": 1,
+          "explanation": "It has a regular beat but no rhyme."
+        },
+        {
+          "q": "Why might a playwright use a soliloquy?",
+          "options": [
+            "To change the scenery",
+            "To introduce the actors",
+            "To make other characters listen",
+            "To show a character's private thoughts"
+          ],
+          "answer": 3,
+          "explanation": "No other character hears it."
+        },
+        {
+          "q": "What does 'thy' mean?",
+          "options": [
+            "your",
+            "they",
+            "that",
+            "thank"
+          ],
+          "answer": 0,
+          "explanation": "It is an older form of 'your'."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is an aside?",
+          "A remark to the audience that other characters do not hear."
+        ],
+        [
+          "What is hubris?",
+          "Too much pride, which often leads to a fall."
+        ],
+        [
+          "What do stage directions give?",
+          "Instructions on movement, voice, setting and sound."
+        ],
+        [
+          "When did Shakespeare live?",
+          "1564 to 1616"
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how dramatic irony can create tension in a play. Use an example.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Says the audience knows more",
+              "keywords": [
+                "audience knows"
+              ]
+            },
+            {
+              "point": "Gives an example",
+              "keywords": [
+                "Romeo",
+                "Macbeth",
+                "Othello"
+              ]
+            },
+            {
+              "point": "Explains the tension",
+              "keywords": [
+                "tension"
+              ]
+            }
+          ],
+          "modelAnswer": "Dramatic irony means that the audience knows something the character does not. In Othello, the audience knows that Iago is lying, but Othello calls him honest. This creates tension, because we want to warn Othello and can only watch as he makes the wrong choice."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Context and perspective",
+      "summary": "How the time, place and people behind a text affect its meaning.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "The context of production is when, where and why a text was made. The context of reception is when and by whom it is read.",
+        "The same text can be received differently over time. A joke accepted a century ago may offend people today.",
+        "Every narrator has a perspective, shaped by age, culture, class, gender and experience.",
+        "Ask whose voice is heard and whose is missing.",
+        "Use context to explain a detail in the text. A block of history with no link to the words earns little credit."
+      ],
+      "definitions": [
+        [
+          "Context of production",
+          "The time, place and situation in which a text was made."
+        ],
+        [
+          "Context of reception",
+          "The situation in which a reader or audience meets the text."
+        ],
+        [
+          "Perspective",
+          "The way a person sees things, shaped by their background and experience."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which sentence uses context well?",
+          "options": [
+            "The Great Depression began in 1929",
+            "Steinbeck was born in 1902",
+            "The book is old",
+            "Curley's wife has no name, which reflects how little power women had in 1930s America"
+          ],
+          "answer": 3,
+          "explanation": "It links history to a detail in the text."
+        },
+        {
+          "q": "A 1950s advert showing only women cooking now seems sexist. What has changed?",
+          "options": [
+            "The words in the advert",
+            "The context of production",
+            "The context of reception",
+            "The product"
+          ],
+          "answer": 2,
+          "explanation": "The audience's values are different."
+        },
+        {
+          "q": "What does it mean to ask whose voice is missing?",
+          "options": [
+            "To look for people the text leaves out",
+            "To check the sound",
+            "To find spelling mistakes",
+            "To count the characters"
+          ],
+          "answer": 0,
+          "explanation": "Silence can tell us about power."
+        },
+        {
+          "q": "A story about a war is told by a young child. What is a likely effect?",
+          "options": [
+            "The facts are always complete",
+            "The reader understands more than the narrator does",
+            "The story has no viewpoint",
+            "It becomes a report"
+          ],
+          "answer": 1,
+          "explanation": "A child may not see what events mean."
+        }
+      ],
+      "flashcards": [
+        [
+          "What two contexts should you think about?",
+          "Production and reception."
+        ],
+        [
+          "What shapes a perspective?",
+          "Age, culture, class, gender and experience."
+        ],
+        [
+          "Where should context go in an essay?",
+          "Next to the evidence it helps to explain."
+        ],
+        [
+          "What is a stereotype?",
+          "A fixed, oversimplified idea about a group."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain why a modern reader and a reader at the time might respond differently to a novel that shows children working in factories.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Reader at the time saw it as common or needing reform",
+              "keywords": [
+                "common"
+              ]
+            },
+            {
+              "point": "Modern reader is shocked",
+              "keywords": [
+                "shock"
+              ]
+            },
+            {
+              "point": "Links to values or laws",
+              "keywords": [
+                "laws",
+                "values"
+              ]
+            }
+          ],
+          "modelAnswer": "When the novel was written, child labour was common, so some readers saw it as normal while others were moved to ask for change. A modern reader is more likely to feel shock, because laws now protect children and values have changed. The words are the same, but the context of reception is different."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: Narrators and points of view",
+      "summary": "First, second and third person, reliable and unreliable narrators, and the effect of each.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A first-person narrator uses 'I' and gives a close but limited view.",
+        "A third-person limited narrator uses 'he', 'she' or 'they' and follows the thoughts of one character. A third-person omniscient narrator knows everyone's thoughts.",
+        "The second person uses 'you'. It is rare in novels and can feel direct or uneasy.",
+        "An unreliable narrator cannot be fully trusted, because of age, lies, strong feelings or what they do not know.",
+        "Ask how the scene would change if another character told it."
+      ],
+      "definitions": [
+        [
+          "Omniscient narrator",
+          "A narrator who knows the thoughts and actions of all the characters."
+        ],
+        [
+          "Unreliable narrator",
+          "A narrator whose account the reader has reason to doubt."
+        ],
+        [
+          "Third-person limited",
+          "A narrator outside the story who follows the thoughts of only one character."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "'You open the door. You wish you had not.' Which point of view is this?",
+          "options": [
+            "First person",
+            "Third-person limited",
+            "Second person",
+            "Omniscient"
+          ],
+          "answer": 2,
+          "explanation": "It uses 'you'."
+        },
+        {
+          "q": "Which narrator can tell us what two enemies are secretly thinking?",
+          "options": [
+            "Omniscient",
+            "First person",
+            "Third-person limited",
+            "None"
+          ],
+          "answer": 0,
+          "explanation": "Only this narrator sees into every mind."
+        },
+        {
+          "q": "A narrator says 'I am perfectly calm', but his hands shake and he hides the knife. What is he?",
+          "options": [
+            "Omniscient",
+            "Neutral",
+            "Second person",
+            "Unreliable"
+          ],
+          "answer": 3,
+          "explanation": "His actions do not match his words."
+        },
+        {
+          "q": "What is one limit of first-person narration?",
+          "options": [
+            "We know only what the narrator knows",
+            "We never learn feelings",
+            "It cannot use dialogue",
+            "It must be true"
+          ],
+          "answer": 0,
+          "explanation": "Everything comes through one person."
+        }
+      ],
+      "flashcards": [
+        [
+          "Which pronouns show third person?",
+          "he, she, they, it"
+        ],
+        [
+          "Give one reason a narrator may be unreliable.",
+          "They are young, lying, confused or leaving things out."
+        ],
+        [
+          "Is the narrator the same as the author?",
+          "No, not in fiction."
+        ],
+        [
+          "What effect does first person often have?",
+          "It makes the reader feel close to the character."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Rewrite this in the first person and explain what changes: 'Dana smiled, but she did not believe him.'",
+          "marks": 3,
+          "commandTerm": "Rewrite",
+          "markScheme": [
+            {
+              "point": "Changes to first person",
+              "keywords": [
+                "I smiled"
+              ]
+            },
+            {
+              "point": "Explains closeness or limits",
+              "keywords": [
+                "closer"
+              ]
+            },
+            {
+              "point": "Comments on what we can know",
+              "keywords": [
+                "only"
+              ]
+            }
+          ],
+          "modelAnswer": "I smiled, but I did not believe him. The reader is now closer to Dana, because we hear her doubt in her own voice. We also know only what she thinks, so her view of him may be wrong."
+        }
+      ]
+    },
+    {
+      "name": "MYP 4: The literary essay",
+      "summary": "Thesis, topic sentences, embedded quotations and a conclusion that answers the question.",
+      "syllabus": "Typical MYP 4 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "The introduction names the text and writer, answers the question in a thesis and says what the main points are.",
+        "Each body paragraph has a topic sentence, evidence, analysis of words or techniques, and a link back to the question.",
+        "Embed quotations inside your own sentences, and look closely at single words.",
+        "Write about the writer's choices: 'Lee presents Atticus as...' and not only what happens.",
+        "The conclusion brings the argument together and says why it matters. It should not add new evidence.",
+        "Write in the present tense and in a formal style."
+      ],
+      "definitions": [
+        [
+          "Thesis",
+          "A sentence that states the main argument of an essay."
+        ],
+        [
+          "Embedded quotation",
+          "A short quotation that fits inside your own sentence."
+        ],
+        [
+          "Analysis",
+          "Explaining how and why language or structure creates meaning."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which is the best thesis?",
+          "options": [
+            "Animal Farm is a book by Orwell",
+            "In Animal Farm, Orwell shows how leaders use language to control people",
+            "This essay is about Animal Farm",
+            "The pigs live on a farm"
+          ],
+          "answer": 1,
+          "explanation": "It makes an arguable claim that answers a question."
+        },
+        {
+          "q": "What should you avoid in a conclusion?",
+          "options": [
+            "New evidence",
+            "Your main argument",
+            "A link to the question",
+            "A final thought"
+          ],
+          "answer": 0,
+          "explanation": "New points belong in the body paragraphs."
+        },
+        {
+          "q": "Which sentence focuses on the writer's choices?",
+          "options": [
+            "The creature is cold",
+            "The creature walks away",
+            "I felt sad",
+            "Shelley uses cold imagery to isolate the creature"
+          ],
+          "answer": 3,
+          "explanation": "It names what the writer does and why."
+        },
+        {
+          "q": "What tense is normally used to write about a text?",
+          "options": [
+            "Past",
+            "Future",
+            "Present",
+            "Any mixture"
+          ],
+          "answer": 2,
+          "explanation": "Writers say 'the poem suggests', not 'suggested'."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does each paragraph need at the end?",
+          "A link back to the question."
+        ],
+        [
+          "Name three analytical verbs.",
+          "Implies, emphasises, contrasts"
+        ],
+        [
+          "What is retelling the plot?",
+          "Saying what happens without analysing it."
+        ],
+        [
+          "How should you use a quotation?",
+          "Short, exact and explained."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a thesis and one topic sentence for: How does a writer you have studied present power?",
+          "marks": 3,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Thesis names text and argument",
+              "keywords": [
+                "shows that"
+              ]
+            },
+            {
+              "point": "Topic sentence makes one point",
+              "keywords": [
+                "first"
+              ]
+            },
+            {
+              "point": "Focus on the writer's choices",
+              "keywords": [
+                "Orwell",
+                "Shakespeare",
+                "Golding"
+              ]
+            }
+          ],
+          "modelAnswer": "In Lord of the Flies, Golding shows that power based on fear is stronger in the short term than power based on rules. Golding first presents this through the conch, which works only for as long as the boys agree to respect it."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Unit overview",
+      "summary": "A typical example of an MYP 5 unit (schools set their own): comparing texts across genres and preparing for the on-screen eAssessment, using the key concept of connections, related concepts of intertextuality, genre and style, and the global context identities and relationships.",
+      "notes": [
+        "MYP 5 students (age 15 to 16) compare texts, for example a poem, a short story and a documentary on the same theme such as belonging or migration.",
+        "A typical unit uses the key concept connections, related concepts intertextuality, genre and style, and a global context such as identities and relationships.",
+        "Comparative writing should discuss similarities and differences together, point by point, instead of writing about one text and then the other.",
+        "Students analyse unseen texts under time pressure, so practise annotating quickly for purpose, audience, language, structure and effect.",
+        "Schools that take part in the optional eAssessment sit a two-hour on-screen exam in year 5, which tests all four criteria with analysis and writing tasks.",
+        "Year 5 command terms are the most demanding: you are expected to analyse, evaluate and justify, not just identify."
+      ],
+      "definitions": [
+        [
+          "Intertextuality",
+          "The ways texts connect to, borrow from or respond to other texts, for example through allusion, parody or adaptation."
+        ],
+        [
+          "Genre",
+          "A category of text with shared conventions, such as tragedy, memoir, news report or science fiction."
+        ],
+        [
+          "Comparative essay",
+          "An essay that explores how two or more texts are alike and different in their ideas and methods."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which essay structure is usually best for a comparative essay?",
+          "options": [
+            "All of text 1, then all of text 2",
+            "A list of quotations from each text",
+            "Point-by-point, comparing both texts within each paragraph",
+            "Plot summaries of both texts"
+          ],
+          "answer": 2,
+          "explanation": "Point-by-point comparison keeps the texts in conversation, which is what the comparison strand rewards."
+        },
+        {
+          "q": "A modern novel retells a Greek myth from the point of view of a female minor character. This is an example of:",
+          "options": [
+            "Intertextuality",
+            "Onomatopoeia",
+            "Dramatic irony",
+            "Alliteration"
+          ],
+          "answer": 0,
+          "explanation": "The novel responds to and reworks an earlier text, which is intertextuality."
+        },
+        {
+          "q": "Which connective is most useful for introducing a difference between two texts?",
+          "options": [
+            "Similarly",
+            "Likewise",
+            "In the same way",
+            "Whereas"
+          ],
+          "answer": 3,
+          "explanation": "'Whereas' signals a contrast. The others signal similarity."
+        },
+        {
+          "q": "In the year 5 strands of Criterion A, what does 'justify' ask you to do?",
+          "options": [
+            "Retell the plot",
+            "Support opinions with examples, explanation and terminology",
+            "Write a creative response",
+            "Count literary devices"
+          ],
+          "answer": 1,
+          "explanation": "Justifying means giving valid reasons and evidence for your interpretations."
+        }
+      ],
+      "flashcards": [
+        [
+          "Allusion",
+          "A brief reference to another text, person or event that the reader is expected to recognize."
+        ],
+        [
+          "Convention",
+          "A typical feature of a genre or text type, such as a headline in a news article."
+        ],
+        [
+          "Point-by-point comparison",
+          "Each paragraph covers one idea or technique across both texts."
+        ],
+        [
+          "Unseen text",
+          "A text you have not studied before and must analyse in exam conditions."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Compare how a poem and a news article might present the same event, such as a flood, differently. Refer to purpose and language.",
+          "marks": 4,
+          "commandTerm": "Compare",
+          "markScheme": [
+            {
+              "point": "Identifies the news article's purpose as informing with facts",
+              "keywords": [
+                "inform",
+                "fact",
+                "report",
+                "objective"
+              ]
+            },
+            {
+              "point": "Identifies the poem's purpose as expressing feeling or experience",
+              "keywords": [
+                "feeling",
+                "emotion",
+                "express",
+                "experience",
+                "personal"
+              ]
+            },
+            {
+              "point": "Contrasts language, for example neutral or factual versus figurative or imagery",
+              "keywords": [
+                "figurative",
+                "imagery",
+                "metaphor",
+                "neutral",
+                "formal",
+                "simile"
+              ]
+            },
+            {
+              "point": "Uses comparative language or notes a similarity",
+              "keywords": [
+                "whereas",
+                "while",
+                "however",
+                "both",
+                "similarly",
+                "in contrast",
+                "unlike"
+              ]
+            }
+          ],
+          "modelAnswer": "A news article aims to inform, so it uses facts, statistics and neutral, formal language about the flood's damage. A poem, however, aims to express the experience, so it may use imagery and metaphor to show fear or loss. Both may describe the same water and destruction, whereas only the poem invites the reader to share a personal emotional response."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Comparing texts",
+      "summary": "Planning and writing a comparison that keeps both texts in view.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Find a clear basis for comparison, such as the same theme, purpose or audience.",
+        "Plan by point, not by text. Each paragraph discusses one idea in both texts.",
+        "Look for similarities and differences in message, language, structure, tone and context.",
+        "Use linking words: 'similarly', 'in contrast', 'whereas', 'both'.",
+        "Explain why the differences exist. A poem and an advert have different purposes, so they make different choices.",
+        "A strong conclusion says what the comparison shows that one text alone would not."
+      ],
+      "definitions": [
+        [
+          "Comparative thesis",
+          "A statement of argument that covers both texts and how they relate."
+        ],
+        [
+          "Intertextuality",
+          "The way that texts refer to, borrow from or respond to other texts."
+        ],
+        [
+          "Point-by-point structure",
+          "An essay plan in which each paragraph compares both texts on one idea."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "Which plan suits a comparison best?",
+          "options": [
+            "All of text A and then all of text B with no links",
+            "One paragraph for each idea, covering both texts",
+            "Only the similarities",
+            "A summary of each plot"
+          ],
+          "answer": 1,
+          "explanation": "The reader can see the comparison all the way through."
+        },
+        {
+          "q": "Which word shows a difference?",
+          "options": [
+            "similarly",
+            "also",
+            "likewise",
+            "whereas"
+          ],
+          "answer": 3,
+          "explanation": "'Whereas' sets two things against each other."
+        },
+        {
+          "q": "A film ends with the same words as an old poem. What is this called?",
+          "options": [
+            "Intertextuality",
+            "Enjambment",
+            "Bias",
+            "Onomatopoeia"
+          ],
+          "answer": 0,
+          "explanation": "One text refers to another."
+        },
+        {
+          "q": "Which is a comparative thesis?",
+          "options": [
+            "The poem is about exile",
+            "Both texts show exile as loss, but only the poem finds hope in it",
+            "The article was written in 2015",
+            "I prefer the poem"
+          ],
+          "answer": 1,
+          "explanation": "It covers both texts and states a relationship."
+        }
+      ],
+      "flashcards": [
+        [
+          "Give three words for similarity.",
+          "Similarly, likewise, both"
+        ],
+        [
+          "What should you compare besides content?",
+          "Language, structure, tone, purpose and context."
+        ],
+        [
+          "What is a common weak plan?",
+          "Writing about one text and then the other with no links."
+        ],
+        [
+          "Why do two texts on one theme differ?",
+          "Different purpose, audience, form or context."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline a paragraph comparing how a photograph and a poem could present migration.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Shared idea",
+              "keywords": [
+                "both"
+              ]
+            },
+            {
+              "point": "Technique in each",
+              "keywords": [
+                "photograph",
+                "poem"
+              ]
+            },
+            {
+              "point": "Contrast with reason",
+              "keywords": [
+                "whereas"
+              ]
+            }
+          ],
+          "modelAnswer": "Both texts could present migration as leaving something behind. A photograph might place one small suitcase in the centre of an empty platform, so the viewer sees the loss at once. Whereas the picture freezes one moment, a poem can move between past and present, so it can also show what the traveller remembers."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Unseen texts under time pressure",
+      "summary": "A method for annotating and answering quickly when the text is new to you.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "Read the question first, so that you know what to look for.",
+        "On the first reading, work out the text type, audience, purpose and main message.",
+        "On the second, mark five or six details that help to answer the question. You do not need to mark everything.",
+        "Divide your time by marks, and keep a few minutes at the end to check.",
+        "Match the command term: 'identify' needs a short answer, 'analyse' needs how and why, and 'evaluate' needs a judgement with reasons.",
+        "If you don't know a word, use the words around it."
+      ],
+      "definitions": [
+        [
+          "Command term",
+          "The word in a question that tells you what kind of answer to give."
+        ],
+        [
+          "Annotate",
+          "To add short notes to a text as you read."
+        ],
+        [
+          "Purpose",
+          "The reason a text was made, such as to inform, persuade or entertain."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What should you read first in a timed task?",
+          "options": [
+            "The last line of the text",
+            "The author's biography",
+            "The dictionary",
+            "The question"
+          ],
+          "answer": 3,
+          "explanation": "Then you read with an aim."
+        },
+        {
+          "q": "What does 'evaluate' ask for?",
+          "options": [
+            "A list",
+            "A definition",
+            "A judgement supported by reasons",
+            "A copy of the text"
+          ],
+          "answer": 2,
+          "explanation": "You weigh strengths and weaknesses."
+        },
+        {
+          "q": "A task has 60 minutes and 30 marks. About how long should a 10-mark question take?",
+          "options": [
+            "10 minutes",
+            "20 minutes",
+            "30 minutes",
+            "6 minutes"
+          ],
+          "answer": 1,
+          "explanation": "That is 2 minutes for each mark."
+        },
+        {
+          "q": "Which note is the most useful?",
+          "options": [
+            "'drowning' = he feels he has no control",
+            "nice word",
+            "metaphor",
+            "line 4"
+          ],
+          "answer": 0,
+          "explanation": "It gives the meaning and not only a label."
+        }
+      ],
+      "flashcards": [
+        [
+          "What does 'analyse' ask for?",
+          "How and why something creates meaning."
+        ],
+        [
+          "What does 'identify' ask for?",
+          "A brief, exact answer."
+        ],
+        [
+          "What four things should you find on the first read?",
+          "Text type, audience, purpose, message"
+        ],
+        [
+          "What should you do with five spare minutes?",
+          "Check that every answer matches its question."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how you would use the first ten minutes of a 60-minute analysis of an unseen speech.",
+          "marks": 4,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Reads the question",
+              "keywords": [
+                "question"
+              ]
+            },
+            {
+              "point": "Finds audience and purpose",
+              "keywords": [
+                "audience"
+              ]
+            },
+            {
+              "point": "Annotates chosen details",
+              "keywords": [
+                "annotate"
+              ]
+            },
+            {
+              "point": "Plans",
+              "keywords": [
+                "plan"
+              ]
+            }
+          ],
+          "modelAnswer": "I would read the question and underline the command term. Then I would read the speech once for its audience, purpose and message. On the second reading I would annotate five or six details that fit the question. I would use the last few minutes to plan three paragraphs in order."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Genre, style and satire",
+      "summary": "How writers use, mix and break the rules of a genre, and how satire criticises.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A genre has conventions that readers expect, such as a crime, clues and a detective.",
+        "Writers can follow conventions, blend genres or subvert them, which means breaking them on purpose.",
+        "Style is the way a writer uses words, sentences, images and tone. Two writers can tell the same story in very different styles.",
+        "Satire uses humour, irony or exaggeration to criticise people, power or society.",
+        "With irony, the meaning is different from the words. Look for a gap between what is said and what is true.",
+        "Parody imitates a style to make fun of it."
+      ],
+      "definitions": [
+        [
+          "Convention",
+          "A feature that readers expect in a certain genre."
+        ],
+        [
+          "Satire",
+          "Writing that uses humour to criticise people, ideas or society."
+        ],
+        [
+          "Irony",
+          "A gap between what is said or expected and what is really meant or happens."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "A fairy tale princess refuses to marry and opens a shop. What has the writer done?",
+          "options": [
+            "Subverted a convention",
+            "Followed every convention",
+            "Written a news report",
+            "Used alliteration"
+          ],
+          "answer": 0,
+          "explanation": "Readers expect a wedding, so breaking the rule makes them think."
+        },
+        {
+          "q": "What is the main aim of satire?",
+          "options": [
+            "To criticise through humour",
+            "To give instructions",
+            "To describe nature",
+            "To record facts"
+          ],
+          "answer": 0,
+          "explanation": "The joke has a serious target."
+        },
+        {
+          "q": "In a storm with a flat tyre, someone says 'What a perfect day'. What is this?",
+          "options": [
+            "A metaphor",
+            "Verbal irony",
+            "Foreshadowing",
+            "A fact"
+          ],
+          "answer": 1,
+          "explanation": "The words mean the opposite."
+        },
+        {
+          "q": "Which pair contains conventions of science fiction?",
+          "options": [
+            "Clues and suspects",
+            "Haunted houses and ghosts",
+            "Future technology and other worlds",
+            "Knights and dragons"
+          ],
+          "answer": 2,
+          "explanation": "The other pairs belong to crime, horror and fantasy."
+        }
+      ],
+      "flashcards": [
+        [
+          "What is a parody?",
+          "A comic imitation of a style or text."
+        ],
+        [
+          "What makes up style?",
+          "Word choice, sentences, images and tone."
+        ],
+        [
+          "Name a famous satire.",
+          "Animal Farm or Gulliver's Travels"
+        ],
+        [
+          "What does 'subvert' mean?",
+          "To go against what is expected on purpose."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how exaggeration can be used in satire. Give an example.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Makes a fault very clear",
+              "keywords": [
+                "fault",
+                "ridiculous"
+              ]
+            },
+            {
+              "point": "Gives an example",
+              "keywords": [
+                "for example"
+              ]
+            },
+            {
+              "point": "States the criticism",
+              "keywords": [
+                "criticise"
+              ]
+            }
+          ],
+          "modelAnswer": "Exaggeration takes a real fault and makes it so large that it looks ridiculous. For example, a story might show a town that measures children by their test scores and gives them numbers instead of names. Readers laugh, but the writer wants to criticise schools that care only about marks."
+        }
+      ]
+    },
+    {
+      "name": "MYP 5: Argument, evidence and formal style",
+      "summary": "Building a balanced argument, judging evidence and writing in a formal register.",
+      "syllabus": "Typical MYP 5 topic. Schools choose their own MYP units, so yours may teach it in a different year.",
+      "notes": [
+        "A claim needs reasons, and reasons need evidence such as data, examples or expert views.",
+        "Deal with the strongest counter-argument, not the weakest one, and explain why your view still stands.",
+        "Common faults in reasoning include attacking the person, offering only two choices, and treating one example as proof.",
+        "Formal style avoids slang, contractions and exaggeration, and uses precise words.",
+        "Credit your sources. Using someone's words or ideas without saying so is plagiarism.",
+        "Link paragraphs so that the argument builds: 'this matters because', 'however', 'as a result'."
+      ],
+      "definitions": [
+        [
+          "Claim",
+          "A statement that a writer wants the reader to accept."
+        ],
+        [
+          "Logical fallacy",
+          "A fault in reasoning that makes an argument weak."
+        ],
+        [
+          "Plagiarism",
+          "Using another person's words or ideas without giving credit."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "'You can't trust her view on tax, she can't even park a car.' Which fault is this?",
+          "options": [
+            "Using data",
+            "A balanced view",
+            "Attacking the person",
+            "A definition"
+          ],
+          "answer": 2,
+          "explanation": "Parking has nothing to do with the argument."
+        },
+        {
+          "q": "Which sentence is in a formal register?",
+          "options": [
+            "This policy's totally rubbish",
+            "The evidence suggests that the policy has failed",
+            "Loads of folks hate it",
+            "It's kind of a mess"
+          ],
+          "answer": 1,
+          "explanation": "It is precise and has no slang or contractions."
+        },
+        {
+          "q": "'Either we ban phones or nobody will ever learn.' What is wrong?",
+          "options": [
+            "It gives only two choices",
+            "It uses too much evidence",
+            "It is too polite",
+            "It quotes an expert"
+          ],
+          "answer": 0,
+          "explanation": "Other options exist, such as limits on use."
+        },
+        {
+          "q": "Which counter-argument should you answer?",
+          "options": [
+            "The silliest one",
+            "None",
+            "One that nobody holds",
+            "The strongest one"
+          ],
+          "answer": 3,
+          "explanation": "Answering a weak point proves little."
+        }
+      ],
+      "flashcards": [
+        [
+          "What three parts does a strong argument need?",
+          "Claim, reasons, evidence"
+        ],
+        [
+          "What does 'however' signal?",
+          "A contrast."
+        ],
+        [
+          "What is anecdotal evidence?",
+          "One personal story, which cannot prove a general claim."
+        ],
+        [
+          "How do you avoid plagiarism?",
+          "Quote or put it in your own words, and name the source."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Write a formal paragraph with a claim, evidence, a counter-argument and a reply on whether homework should be limited.",
+          "marks": 4,
+          "commandTerm": "Write",
+          "markScheme": [
+            {
+              "point": "Claim",
+              "keywords": [
+                "should be limited"
+              ]
+            },
+            {
+              "point": "Evidence or reason",
+              "keywords": [
+                "because",
+                "sleep"
+              ]
+            },
+            {
+              "point": "Counter-argument",
+              "keywords": [
+                "some argue"
+              ]
+            },
+            {
+              "point": "Reply",
+              "keywords": [
+                "however"
+              ]
+            }
+          ],
+          "modelAnswer": "Homework in the early years of secondary school should be limited, because students who work late lose sleep, and tired students learn less the next day. Some argue that long assignments build discipline. However, short tasks completed regularly can build the same habit without harming health."
+        }
+      ]
+    },
+    {
+      "name": "Criterion A",
+      "summary": "Criterion A: Analysing, which assesses how well you analyse texts, the creator's choices and their effects, justify your ideas and compare texts.",
+      "notes": [
+        "Criterion A is called Analysing and is marked out of 8, in bands of 1 to 2, 3 to 4, 5 to 6 and 7 to 8.",
+        "Its four strands cover: analysing content, context, language, structure, technique and style; analysing the effects of the creator's choices on an audience; justifying opinions with examples, explanation and terminology; and evaluating similarities and differences across texts.",
+        "Command terms grow over the years: MYP 1 asks you to identify and comment, MYP 3 to identify and explain, and MYP 5 to analyse and evaluate.",
+        "Bands 1 to 2 show minimal or limited analysis with few examples; bands 3 to 4 show adequate analysis with some examples; bands 5 to 6 show substantial analysis with sufficient examples and accurate terminology.",
+        "Bands 7 to 8 show perceptive analysis: detailed, well-chosen evidence, precise terminology and insightful comparison of texts.",
+        "To score highly, zoom in on specific words, always explain effect on the reader, use subject terms correctly and offer more than one interpretation where possible."
+      ],
+      "definitions": [
+        [
+          "Analyse",
+          "Break down a text into its parts to show how they work together to create meaning and effect."
+        ],
+        [
+          "Creator's choices",
+          "The deliberate decisions an author or director makes, such as word choice, structure or camera angle."
+        ],
+        [
+          "Terminology",
+          "Subject-specific vocabulary such as 'metaphor', 'juxtaposition' or 'unreliable narrator', used accurately."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the title of Criterion A in MYP Language and Literature?",
+          "options": [
+            "Organizing",
+            "Using language",
+            "Analysing",
+            "Producing text"
+          ],
+          "answer": 2,
+          "explanation": "Criterion A is Analysing; B is Organizing, C is Producing text and D is Using language."
+        },
+        {
+          "q": "Which response is most likely to reach the 7 to 8 band?",
+          "options": [
+            "The writer uses lots of adjectives.",
+            "The verb 'crept' suggests the fog is alive and threatening, which builds unease before the attack, while its slow rhythm mirrors the character's hesitation.",
+            "I liked this text because it was exciting.",
+            "The text is about fog and a ship."
+          ],
+          "answer": 1,
+          "explanation": "It focuses on a precise word choice, explains effect and links to structure, showing perceptive analysis."
+        },
+        {
+          "q": "Which strand is about comparing texts?",
+          "options": [
+            "Evaluating similarities and differences by connecting features across and within genres and texts",
+            "Using correct grammar and spelling",
+            "Using referencing and formatting tools",
+            "Making stylistic choices in your own writing"
+          ],
+          "answer": 0,
+          "explanation": "The comparison strand belongs to Criterion A. The others belong to Criteria D, B and C."
+        },
+        {
+          "q": "What usually separates the 3 to 4 band from the 5 to 6 band?",
+          "options": [
+            "Handwriting quality",
+            "Length of the plot summary",
+            "Using more quotations without explanation",
+            "Moving from adequate to substantial analysis, with sufficient examples and accurate terminology"
+          ],
+          "answer": 3,
+          "explanation": "Higher bands depend on the depth of analysis and the quality of evidence, not length."
+        }
+      ],
+      "flashcards": [
+        [
+          "Criterion A title",
+          "Analysing."
+        ],
+        [
+          "Top band language for A",
+          "Perceptive analysis, with detailed examples and precise terminology."
+        ],
+        [
+          "Effect",
+          "What a choice makes the reader think, feel or notice."
+        ],
+        [
+          "Tip for high marks in A",
+          "Zoom in on single words, explain effect, use terminology and compare across texts."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Outline three things a student can do to move a Criterion A response from the 3 to 4 band to the 7 to 8 band.",
+          "marks": 3,
+          "commandTerm": "Outline",
+          "markScheme": [
+            {
+              "point": "Analyse specific words or techniques closely",
+              "keywords": [
+                "word",
+                "zoom",
+                "specific",
+                "close",
+                "technique",
+                "language"
+              ]
+            },
+            {
+              "point": "Explain the effect on the audience or reader",
+              "keywords": [
+                "effect",
+                "reader",
+                "audience",
+                "impact"
+              ]
+            },
+            {
+              "point": "Use accurate terminology or well-chosen evidence or alternative interpretations",
+              "keywords": [
+                "terminolog",
+                "evidence",
+                "quotation",
+                "example",
+                "interpretation",
+                "term"
+              ]
+            }
+          ],
+          "modelAnswer": "First, the student should zoom in on specific words and techniques rather than general comments. Second, each point should explain the effect on the reader and link it to the creator's purpose. Third, they should use accurate terminology, support each idea with well-chosen evidence and consider alternative interpretations."
+        }
+      ]
+    },
+    {
+      "name": "Criterion B",
+      "summary": "Criterion B: Organizing, which assesses how well you structure your work, develop ideas logically and use referencing and formatting suited to the task.",
+      "notes": [
+        "Criterion B is called Organizing and is marked out of 8 in four bands.",
+        "Its three strands cover: using organizational structures that suit the context and intention; organizing opinions and ideas in a sustained, coherent and logical way; and using referencing and formatting tools to create a suitable presentation style.",
+        "Bands 1 to 2 show minimal organization, with ideas that jump around; bands 3 to 4 show adequate organization with some logical order and some referencing.",
+        "Bands 5 to 6 show competent, mostly coherent organization; bands 7 to 8 show sophisticated organization where every paragraph builds on the last and referencing is consistent.",
+        "Organization depends on the text type: an essay needs an introduction, body paragraphs and conclusion, while a news article needs a headline, lead and inverted pyramid.",
+        "To score highly, plan before writing, use clear topic sentences, link paragraphs with transitions and quote and cite sources consistently."
+      ],
+      "definitions": [
+        [
+          "Coherence",
+          "The quality of writing where ideas connect logically so the reader can follow the argument easily."
+        ],
+        [
+          "Transition",
+          "A word or phrase that links ideas or paragraphs, such as 'furthermore', 'in contrast' or 'as a result'."
+        ],
+        [
+          "Referencing",
+          "Showing where quotations and information come from, using page numbers, line numbers or a citation style."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the title of Criterion B?",
+          "options": [
+            "Analysing",
+            "Producing text",
+            "Using language",
+            "Organizing"
+          ],
+          "answer": 3,
+          "explanation": "Criterion B is Organizing."
+        },
+        {
+          "q": "Which feature most directly shows the 'sustained, coherent and logical' strand?",
+          "options": [
+            "Accurate spelling",
+            "Paragraphs that follow a clear line of argument with linking transitions",
+            "Using lots of adjectives",
+            "A creative title"
+          ],
+          "answer": 1,
+          "explanation": "Coherence and logic come from a clear argument and smooth links between ideas."
+        },
+        {
+          "q": "A student writes a formal letter as one long paragraph with no greeting or sign-off. Which strand is weakest?",
+          "options": [
+            "Using organizational structures that suit the context and intention",
+            "Analysing the creator's choices",
+            "Using non-verbal communication",
+            "Evaluating similarities between texts"
+          ],
+          "answer": 0,
+          "explanation": "A formal letter has expected structural conventions, which the student has ignored."
+        },
+        {
+          "q": "Which is an example of using a referencing tool correctly in a literary essay?",
+          "options": [
+            "Copying a quotation with no indication of where it is from",
+            "Writing the author's name in capitals every time",
+            "Giving the page or line number after an embedded quotation",
+            "Putting all quotations at the end"
+          ],
+          "answer": 2,
+          "explanation": "Page or line references let the reader locate evidence, which is what the referencing strand rewards."
+        }
+      ],
+      "flashcards": [
+        [
+          "Criterion B title",
+          "Organizing."
+        ],
+        [
+          "Three strands of B",
+          "Structure suited to context and intention; sustained, coherent, logical ideas; referencing and formatting tools."
+        ],
+        [
+          "Inverted pyramid",
+          "News structure that gives the most important information first and details later."
+        ],
+        [
+          "Tip for high marks in B",
+          "Plan first, use topic sentences and transitions, and reference consistently."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Describe how a student should organize a literary analysis essay to score highly in Criterion B.",
+          "marks": 4,
+          "commandTerm": "Describe",
+          "markScheme": [
+            {
+              "point": "Introduction with a clear thesis",
+              "keywords": [
+                "introduc",
+                "thesis"
+              ]
+            },
+            {
+              "point": "Body paragraphs each with a topic sentence and one main idea",
+              "keywords": [
+                "topic sentence",
+                "paragraph",
+                "one idea",
+                "main idea"
+              ]
+            },
+            {
+              "point": "Transitions or links between ideas so the argument flows logically",
+              "keywords": [
+                "transition",
+                "link",
+                "connect",
+                "flow",
+                "logical"
+              ]
+            },
+            {
+              "point": "Consistent referencing or a conclusion that pulls ideas together",
+              "keywords": [
+                "referenc",
+                "cite",
+                "citation",
+                "page",
+                "conclusion",
+                "conclude"
+              ]
+            }
+          ],
+          "modelAnswer": "The essay should open with an introduction that ends in a clear thesis. Each body paragraph should start with a topic sentence and develop one main idea with evidence. Transitions should link paragraphs so the argument builds logically, and quotations should be referenced consistently. A conclusion should pull the ideas together and answer the question."
+        }
+      ]
+    },
+    {
+      "name": "Criterion C",
+      "summary": "Criterion C: Producing text, which assesses how well you create your own texts with insight and imagination, make stylistic choices for an audience and develop ideas with relevant detail.",
+      "notes": [
+        "Criterion C is called Producing text and is marked out of 8 in four bands.",
+        "Its three strands cover: producing texts that show insight, imagination and sensitivity while exploring new perspectives; making stylistic choices with linguistic, literary and visual devices that show awareness of impact on an audience; and selecting relevant details and examples to develop ideas.",
+        "Bands 1 to 2 show limited personal engagement and few deliberate choices; bands 3 to 4 show some insight and some appropriate choices.",
+        "Bands 5 to 6 show considerable insight and imagination with thoughtful choices; bands 7 to 8 show a high degree of insight and imagination with perceptive, purposeful stylistic choices.",
+        "Tasks include stories, poems, speeches, letters, blogs, scripts and multimodal texts, often with a short rationale explaining your choices.",
+        "To score highly, have a clear purpose and audience in mind, use devices deliberately, show rather than tell, and explain your choices in a reflective rationale if one is required."
+      ],
+      "definitions": [
+        [
+          "Stylistic choice",
+          "A deliberate decision about language, form or visuals made to create a specific effect on the audience."
+        ],
+        [
+          "Show, don't tell",
+          "Revealing feelings or traits through action, detail and dialogue instead of stating them directly."
+        ],
+        [
+          "Rationale",
+          "A short explanation of the choices you made in your own text and why they suit your purpose and audience."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the title of Criterion C?",
+          "options": [
+            "Producing text",
+            "Organizing",
+            "Investigating",
+            "Analysing"
+          ],
+          "answer": 0,
+          "explanation": "Criterion C in Language and Literature is Producing text."
+        },
+        {
+          "q": "Which sentence best shows rather than tells that a character is nervous?",
+          "options": [
+            "She was very nervous.",
+            "She felt nervous about it.",
+            "Nervousness was what she felt.",
+            "She twisted the ring on her finger and read the same line three times."
+          ],
+          "answer": 3,
+          "explanation": "Actions and detail let the reader infer nervousness, which is a deliberate stylistic choice."
+        },
+        {
+          "q": "A student writes a children's story using long, technical vocabulary. Which strand is weakest?",
+          "options": [
+            "Using referencing tools",
+            "Making stylistic choices that show awareness of impact on an audience",
+            "Evaluating similarities between texts",
+            "Spelling accurately"
+          ],
+          "answer": 1,
+          "explanation": "The vocabulary does not suit the young audience, so stylistic awareness of audience is weak."
+        },
+        {
+          "q": "What does the 7 to 8 band typically require?",
+          "options": [
+            "A long plot summary",
+            "Perfect spelling only",
+            "A high degree of insight and imagination with perceptive, purposeful choices",
+            "Copying the style of a published text exactly"
+          ],
+          "answer": 2,
+          "explanation": "The top band rewards insight, imagination and deliberate choices aimed at an audience."
+        }
+      ],
+      "flashcards": [
+        [
+          "Criterion C title",
+          "Producing text."
+        ],
+        [
+          "Three strands of C",
+          "Insight, imagination and sensitivity; stylistic choices with audience awareness; relevant details and examples."
+        ],
+        [
+          "Purpose",
+          "The reason a text is created, such as to entertain, persuade or inform."
+        ],
+        [
+          "Tip for high marks in C",
+          "Know your audience, choose devices deliberately and explain your choices."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Explain how a student writing a persuasive blog post for teenagers could make effective stylistic choices for Criterion C.",
+          "marks": 3,
+          "commandTerm": "Explain",
+          "markScheme": [
+            {
+              "point": "Chooses a register or tone suited to teenagers",
+              "keywords": [
+                "register",
+                "tone",
+                "informal",
+                "conversational",
+                "teenage",
+                "young"
+              ]
+            },
+            {
+              "point": "Uses deliberate devices such as rhetorical questions, direct address or anecdotes",
+              "keywords": [
+                "rhetorical",
+                "direct address",
+                "anecdote",
+                "devic",
+                "imagery",
+                "repetition"
+              ]
+            },
+            {
+              "point": "Links choices to their effect on the audience",
+              "keywords": [
+                "effect",
+                "audience",
+                "engage",
+                "reader",
+                "persuad"
+              ]
+            }
+          ],
+          "modelAnswer": "The student could use a conversational, slightly informal tone so teenagers feel addressed as equals. They could open with a personal anecdote and use rhetorical questions and direct address to draw readers in. Each choice should be made to engage the audience and persuade them, which shows awareness of impact."
+        }
+      ]
+    },
+    {
+      "name": "Criterion D",
+      "summary": "Criterion D: Using language, which assesses the accuracy, range and appropriateness of your vocabulary, grammar, register and, in spoken tasks, delivery.",
+      "notes": [
+        "Criterion D is called Using language and is marked out of 8 in four bands.",
+        "Its five strands cover: appropriate and varied vocabulary, sentence structures and forms of expression; register and style suited to context and intention; correct grammar, syntax and punctuation; accurate spelling (or writing) and pronunciation; and appropriate non-verbal communication.",
+        "Bands 1 to 2 show limited vocabulary and frequent errors that get in the way of meaning; bands 3 to 4 show adequate range with some errors that sometimes affect meaning.",
+        "Bands 5 to 6 show a varied range with considerable accuracy; bands 7 to 8 show a wide, effective range with a high degree of accuracy, and errors are minor.",
+        "Non-verbal communication matters in orals: eye contact, gesture, posture and pace all count.",
+        "To score highly, vary sentence openings and lengths, pick precise vocabulary, match register to audience and proofread carefully for agreement, tense and punctuation."
+      ],
+      "definitions": [
+        [
+          "Register",
+          "The level of formality in language, chosen to fit the audience, purpose and situation."
+        ],
+        [
+          "Syntax",
+          "The way words are arranged to form sentences."
+        ],
+        [
+          "Non-verbal communication",
+          "Meaning conveyed without words, such as eye contact, gestures, facial expression and posture."
+        ]
+      ],
+      "formulas": [],
+      "mcq": [
+        {
+          "q": "What is the title of Criterion D?",
+          "options": [
+            "Organizing",
+            "Using language",
+            "Communicating",
+            "Writing"
+          ],
+          "answer": 1,
+          "explanation": "Criterion D in Language and Literature is Using language."
+        },
+        {
+          "q": "Which sentence contains a punctuation error?",
+          "options": [
+            "Its tail wagged happily.",
+            "The students' bags were by the door.",
+            "However, the plan failed.",
+            "The dog chased it's tail."
+          ],
+          "answer": 3,
+          "explanation": "'It's' means 'it is'. The possessive form is 'its'."
+        },
+        {
+          "q": "A student gives a formal speech to the school board but uses slang throughout. Which strand is weakest?",
+          "options": [
+            "Register and style suited to context and intention",
+            "Analysing the creator's choices",
+            "Selecting relevant details",
+            "Using referencing tools"
+          ],
+          "answer": 0,
+          "explanation": "Slang does not fit a formal context, so register is inappropriate."
+        },
+        {
+          "q": "What best describes the 7 to 8 band in Criterion D?",
+          "options": [
+            "Frequent errors that block meaning",
+            "Basic vocabulary used repetitively",
+            "A wide, effective range of language with a high degree of accuracy",
+            "Many long sentences regardless of clarity"
+          ],
+          "answer": 2,
+          "explanation": "The top band rewards range, precision and accuracy, with only minor slips."
+        }
+      ],
+      "flashcards": [
+        [
+          "Criterion D title",
+          "Using language."
+        ],
+        [
+          "Formal register features",
+          "No contractions or slang, precise vocabulary, complete sentences."
+        ],
+        [
+          "Sentence variety",
+          "Mixing simple, compound and complex sentences and varying openings for effect."
+        ],
+        [
+          "Tip for high marks in D",
+          "Choose precise words, vary sentences, match register and proofread."
+        ]
+      ],
+      "free": [
+        {
+          "q": "Suggest three ways a student could improve the Criterion D mark of a piece of formal writing.",
+          "marks": 3,
+          "commandTerm": "Suggest",
+          "markScheme": [
+            {
+              "point": "Use more precise or varied vocabulary",
+              "keywords": [
+                "vocabulary",
+                "word choice",
+                "precise",
+                "varied word"
+              ]
+            },
+            {
+              "point": "Vary sentence structures",
+              "keywords": [
+                "sentence",
+                "structure",
+                "complex",
+                "variety",
+                "vary"
+              ]
+            },
+            {
+              "point": "Proofread for grammar, spelling, punctuation or keep a formal register",
+              "keywords": [
+                "proofread",
+                "grammar",
+                "spelling",
+                "punctuation",
+                "register",
+                "formal",
+                "check"
+              ]
+            }
+          ],
+          "modelAnswer": "The student could replace vague words such as 'good' or 'bad' with precise vocabulary like 'effective' or 'harmful'. They could vary sentence structures, mixing short and complex sentences. Finally, they should proofread for grammar, spelling and punctuation errors and remove informal phrases to keep a consistent formal register."
+        }
+      ]
+    }
+  ]
+}
